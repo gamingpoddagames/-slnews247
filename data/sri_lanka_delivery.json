@@ -10619,7 +10619,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795902598.4731455
+        "at": 1795909967.2669556
       }
     },
     "5377b72b71a80123d16bda2e": {
@@ -10635,7 +10635,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795902598.4731455
+        "at": 1795909967.2669556
       }
     }
   },
@@ -10658,7 +10658,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795902598.4731455,
+  "last_scan_at": 1795909967.2669556,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
