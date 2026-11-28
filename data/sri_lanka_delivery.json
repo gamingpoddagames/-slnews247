@@ -10516,7 +10516,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795887964.858839
+        "at": 1795893323.3472183
       }
     },
     "a288ec6289e55ccbec019ee8": {
@@ -10555,7 +10555,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795887964.858839
+        "at": 1795893323.3472183
       }
     },
     "ef0fedd4dddace9363ef90a5": {
@@ -10587,7 +10587,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795887964.858839
+        "at": 1795893323.3472183
       }
     },
     "ba2112d0db8802e48db3af67": {
@@ -10603,7 +10603,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795887964.858839
+        "at": 1795893323.3472183
       }
     },
     "d213db0faeb82535df01a1af": {
@@ -10619,7 +10619,23 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795887964.858839
+        "at": 1795893323.3472183
+      }
+    },
+    "5377b72b71a80123d16bda2e": {
+      "article": {
+        "id": "5377b72b71a80123d16bda2e",
+        "title_si": "මිරිස්ස වෙරළෙන් මත් බවට සැක මළු තොගයක් අල්ලයි",
+        "summary_si": "නාවික හමුදාව සහ වෙරළ ආරක්ෂක දෙපාර්තමේන්තුව එක්ව මිරිස්ස වෙරළ තීරයේ සිදුකළ ඒකාබද්ධ මෙහෙයුමකදී මත්ද්‍රව්‍ය අඩංගු බවට සැක කෙරෙන මළු 10කට වැඩි ප්‍රමාණයක් සිය භාරයට ගෙන ඇතැයි ආරක්ෂක අංශ පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මිරිස්ස-වෙරළෙන්-මත්-බවට-සැක-මළු-තොගයක්-අල්ලයි/1-701275",
+        "source": "Lankadeepa Latest",
+        "published": 1795887960
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795893323.3472183
       }
     }
   },
@@ -10642,7 +10658,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795887964.858839,
+  "last_scan_at": 1795893323.3472183,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
