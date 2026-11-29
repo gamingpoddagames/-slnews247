@@ -10635,7 +10635,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795920403.6075368
+        "at": 1795924455.46008
       }
     },
     "83da83c4e9e9e353cbbab8da": {
@@ -10651,7 +10651,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795920403.6075368
+        "at": 1795924455.46008
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795920403.6075368
+        "at": 1795924455.46008
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10683,7 +10683,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795920403.6075368
+        "at": 1795924455.46008
       }
     },
     "c4c3fd8e1f844234b718fb99": {
@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795920403.6075368
+        "at": 1795924455.46008
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10724,6 +10724,38 @@
         }
       },
       "uncertain": {}
+    },
+    "12de8e5eb4d7bf20395f7a43": {
+      "article": {
+        "id": "12de8e5eb4d7bf20395f7a43",
+        "title_si": "ඉහළ උසාවි විනිසුරු පුටු 40 ක් තවම හිස්",
+        "summary_si": "ඉහළ අධිකරණවල විනිසුරු පුරප්පාඩු හතළිහක් තවමත් පුරවා නැතැයි වාර්තාවේ. ශ්‍රේෂ්ඨාධිකරණයේ පුරප්පාඩු 04ක් අභියාචනාධිකරණයේ පුරප්පාඩු 09ක් සහ මහාධිකරණවල පුරප්පාඩු 27ක් මෙසේ පුරවා නොමැත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉහළ-උසාවි-විනිසුරු-පුටු-40-ක්-තවම-හිස්/1-701283",
+        "source": "Lankadeepa Latest",
+        "published": 1795921560
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795924455.46008
+      }
+    },
+    "14f81fcb83810631357f899b": {
+      "article": {
+        "id": "14f81fcb83810631357f899b",
+        "title_si": "නර්තන ශිල්පියා ඝාතනය කළ වාදන ශිල්පින් තිදෙනෙක් අල්ලයි",
+        "summary_si": "කාන්තාවක සමග අනියම් සබඳතාවක ඇති කර ගැනීමට උත්සාහ කළ බව කියන සිද්ධියකට නර්තන ශිල්පියෙකුට පොලු වලින් පහරදී ඝාතනය කර පොල්ගස්ඕවිට ප්‍රදේශයේ කැලෑ බද ප්‍රදේශයක වල දැමූ බව කියන සැකකරුවන් තිදෙනෙකු අත්අඩංගුවට ගත් බව කැස්බෑව පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නර්තන-ශිල්පියා-ඝාතනය-කළ-වාදන-ශිල්පින්-තිදෙනෙක්-අල්ලයි/1-701282",
+        "source": "Lankadeepa Latest",
+        "published": 1795920900
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795924455.46008
+      }
     }
   },
   "videos": {
@@ -10745,7 +10777,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795920403.6075368,
+  "last_scan_at": 1795924455.46008,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11015,6 +11047,14 @@
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "c4c3fd8e1f844234b718fb99": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
