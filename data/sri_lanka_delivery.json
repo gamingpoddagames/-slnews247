@@ -10651,7 +10651,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10683,7 +10683,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "c4c3fd8e1f844234b718fb99": {
@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10738,7 +10738,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "14f81fcb83810631357f899b": {
@@ -10754,7 +10754,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "22c59ccfb18a569508294d73": {
@@ -10770,7 +10770,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "434f4aaeac44b72c682184c6": {
@@ -10786,7 +10786,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
       }
     },
     "4ea7c4dc7936677cf64b7da4": {
@@ -10802,7 +10802,39 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795931678.394639
+        "at": 1795935180.6338906
+      }
+    },
+    "724973831fcebc4a8f1dd6d1": {
+      "article": {
+        "id": "724973831fcebc4a8f1dd6d1",
+        "title_si": "විපක්ෂයෙන් පොල්ලක්: පළාත් ඡන්ද කමිටුව තනිවෙයි",
+        "summary_si": "මේ සම්බන්ධයෙන් අදහස් දක්වන එම කමිටුවේ සභාපති අමාත්‍ය විජිත හේරත් මහතා පැවසුවේ විපක්ෂයේ මන්ත්‍රීවරුන් එම කමිටුව දිගින් දිගටම වර්ජනය කරමින් සිටින බවයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/විපක්ෂයෙන්-පොල්ලක්:-පළාත්-ඡන්ද-කමිටුව-තනිවෙයි/1-701287",
+        "source": "Lankadeepa Latest",
+        "published": 1795931820
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795935180.6338906
+      }
+    },
+    "a53d2e5186614e4b56c31c39": {
+      "article": {
+        "id": "a53d2e5186614e4b56c31c39",
+        "title_si": "මදන මෝදක කෑ සිසුන් තිදෙනෙක් හා සිසුවියන් දෙදෙනෙක් රෝහලට",
+        "summary_si": "ගලෙන්බිදුණුවැව ප්‍රදේශයේ රජයේ පාසල් දෙකක අධ්‍යාපනය ලබන 13 වැනි වසරේ සිසු සිසුවියන් පස් දෙනෙකු මදන මෝදක ගුලි කෑමේ හේතුවෙන් රෝගාතුරවි පසුගි 27 වැනිදා රෝහල් ගත කළ බව මිහින්තලය පොලිසිය කියයි. මෙසේ රෝහල් ගත කොට ඇත්තේ 17 හැවිරිදි වියේ පසුවන පාසල් සිසුන් තිදෙනෙකු හා සිසුවියන් දෙදෙනෙකි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මදන-මෝදක-කෑ-සිසුන්-තිදෙනෙක්-හා-සිසුවියන්-දෙදෙනෙක්-රෝහලට/1-701291",
+        "source": "Lankadeepa Latest",
+        "published": 1795931700
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795935180.6338906
       }
     }
   },
@@ -10825,7 +10857,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795931678.394639,
+  "last_scan_at": 1795935180.6338906,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11119,6 +11151,14 @@
       }
     },
     "22c59ccfb18a569508294d73": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "4ea7c4dc7936677cf64b7da4": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
