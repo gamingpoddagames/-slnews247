@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795946032.8695238,
+  "checked_at": 1795949306.1493082,
   "configured_feeds": 25,
   "sources": [
     {
@@ -55,8 +55,10 @@
     },
     {
       "source": "Lankadeepa Sports",
-      "error": "ReadTimeout",
-      "http": null
+      "http": 200,
+      "entries": 0,
+      "fresh_sinhala": 0,
+      "feed_url": "https://www.lankadeepa.lk/rss/sport/6"
     },
     {
       "source": "Lankadeepa World",
@@ -88,7 +90,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 2,
+      "fresh_sinhala": 5,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
