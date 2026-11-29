@@ -10873,7 +10873,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "9850c8f3418b268bf214a96a": {
@@ -10905,7 +10905,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "d09e98ae0850fdc872419344": {
@@ -10921,7 +10921,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "abaee7f8da1c92f453f5afae": {
@@ -10937,7 +10937,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "58bbc95ea5bb6ac78c880ea4": {
@@ -10953,7 +10953,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "42081cae58180d68249c5037": {
@@ -10969,7 +10969,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "4de5212b8f7d0fbb5100c33c": {
@@ -10985,7 +10985,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "c55892dd6e86e6ab49fb5297": {
@@ -11024,7 +11024,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
     },
     "7374e1001ec845a7497678d2": {
@@ -11040,8 +11040,54 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795970659.7070684
+        "at": 1795975135.2140887
       }
+    },
+    "6c43ef2389adaf837033d7ba": {
+      "article": {
+        "id": "6c43ef2389adaf837033d7ba",
+        "title_si": "ශ්‍රී ලංකාව නැඟී එන ක්‍රිකට් ශූරතාව දිනයි",
+        "summary_si": "ශ්‍රී ලංකා ඒ කණ්ඩායම ආසියානු කුසලාන නැඟීඑන කණ්ඩායම් එක්දින ක්‍රිකට් තරගාවලියේ ශූරතාව දිනාගැනීමට අද (29) රාත්‍රී සමත් විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාව-නැඟී-එන-ක්‍රිකට්-ශූරතාව-දිනයි/1-701301",
+        "source": "Lankadeepa Latest",
+        "published": 1795973640
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1330",
+          "at": 1795975135.2140887,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128486383318605",
+          "at": 1795975135.2140887,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
+    },
+    "f7c2880866703530ea9e41e8": {
+      "article": {
+        "id": "f7c2880866703530ea9e41e8",
+        "title_si": "ඔක්ටේන් 92 පෙට්‍රල් මිල පහළට",
+        "summary_si": "ලංකා පෙට්‍රල් ඔක්ටේන් 92 ලීටරයක මිල රුපියල් 30 කින් පහළ දැමූ බවත් සෙසු ඉන්ධනවල මිල නොවෙනස්ව පවතින බවත් ලංකා ඛනිජ තෙල් නීතිගත සංස්ථාව අද (29) රාත්‍රී නිවේදනය කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඔක්ටේන්-92-පෙට්‍රල්-මිල-පහළට/1-701299",
+        "source": "Lankadeepa Latest",
+        "published": 1795970460
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1331",
+          "at": 1795975135.2140887,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128486485318605",
+          "at": 1795975135.2140887,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -11063,7 +11109,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795970659.7070684,
+  "last_scan_at": 1795975135.2140887,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11413,6 +11459,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128482297318605",
+        "format": "licensed_subject_stock"
+      }
+    },
+    "92d78132d0021e81d51c8cb1": {
+      "telegram": {
+        "id": "1332",
+        "format": "licensed_subject_stock"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128486593318605",
         "format": "licensed_subject_stock"
       }
     }
@@ -14661,6 +14717,42 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1795970659.7070684
+    },
+    "6c43ef2389adaf837033d7ba": {
+      "at": 1795975135.2140887,
+      "article": {
+        "id": "6c43ef2389adaf837033d7ba",
+        "title_si": "ශ්‍රී ලංකාව නැඟී එන ක්‍රිකට් ශූරතාව දිනයි",
+        "summary_si": "ශ්‍රී ලංකා ඒ කණ්ඩායම ආසියානු කුසලාන නැඟීඑන කණ්ඩායම් එක්දින ක්‍රිකට් තරගාවලියේ ශූරතාව දිනාගැනීමට අද (29) රාත්‍රී සමත් විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාව-නැඟී-එන-ක්‍රිකට්-ශූරතාව-දිනයි/1-701301",
+        "source": "Lankadeepa Latest",
+        "published": 1795973640
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1795975135.2140887
+    },
+    "f7c2880866703530ea9e41e8": {
+      "at": 1795975135.2140887,
+      "article": {
+        "id": "f7c2880866703530ea9e41e8",
+        "title_si": "ඔක්ටේන් 92 පෙට්‍රල් මිල පහළට",
+        "summary_si": "ලංකා පෙට්‍රල් ඔක්ටේන් 92 ලීටරයක මිල රුපියල් 30 කින් පහළ දැමූ බවත් සෙසු ඉන්ධනවල මිල නොවෙනස්ව පවතින බවත් ලංකා ඛනිජ තෙල් නීතිගත සංස්ථාව අද (29) රාත්‍රී නිවේදනය කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඔක්ටේන්-92-පෙට්‍රල්-මිල-පහළට/1-701299",
+        "source": "Lankadeepa Latest",
+        "published": 1795970460
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1795975135.2140887
     }
   },
   "reels_started_at": 1795349700,
@@ -15252,6 +15344,30 @@
       },
       "status": "queued",
       "queued_at": 1795970659.7070684
+    },
+    "6c43ef2389adaf837033d7ba": {
+      "article": {
+        "id": "6c43ef2389adaf837033d7ba",
+        "title_si": "ශ්‍රී ලංකාව නැඟී එන ක්‍රිකට් ශූරතාව දිනයි",
+        "summary_si": "ශ්‍රී ලංකා ඒ කණ්ඩායම ආසියානු කුසලාන නැඟීඑන කණ්ඩායම් එක්දින ක්‍රිකට් තරගාවලියේ ශූරතාව දිනාගැනීමට අද (29) රාත්‍රී සමත් විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාව-නැඟී-එන-ක්‍රිකට්-ශූරතාව-දිනයි/1-701301",
+        "source": "Lankadeepa Latest",
+        "published": 1795973640
+      },
+      "status": "queued",
+      "queued_at": 1795975135.2140887
+    },
+    "f7c2880866703530ea9e41e8": {
+      "article": {
+        "id": "f7c2880866703530ea9e41e8",
+        "title_si": "ඔක්ටේන් 92 පෙට්‍රල් මිල පහළට",
+        "summary_si": "ලංකා පෙට්‍රල් ඔක්ටේන් 92 ලීටරයක මිල රුපියල් 30 කින් පහළ දැමූ බවත් සෙසු ඉන්ධනවල මිල නොවෙනස්ව පවතින බවත් ලංකා ඛනිජ තෙල් නීතිගත සංස්ථාව අද (29) රාත්‍රී නිවේදනය කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඔක්ටේන්-92-පෙට්‍රල්-මිල-පහළට/1-701299",
+        "source": "Lankadeepa Latest",
+        "published": 1795970460
+      },
+      "status": "queued",
+      "queued_at": 1795975135.2140887
     }
   },
   "tiktok_started_at": 1795370479.455068,
