@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10738,7 +10738,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "14f81fcb83810631357f899b": {
@@ -10754,7 +10754,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "22c59ccfb18a569508294d73": {
@@ -10770,7 +10770,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "434f4aaeac44b72c682184c6": {
@@ -10786,7 +10786,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "4ea7c4dc7936677cf64b7da4": {
@@ -10802,7 +10802,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "724973831fcebc4a8f1dd6d1": {
@@ -10818,7 +10818,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
       }
     },
     "a53d2e5186614e4b56c31c39": {
@@ -10834,7 +10834,62 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795935180.6338906
+        "at": 1795939076.5232286
+      }
+    },
+    "eb7576434a88db98497b5f77": {
+      "article": {
+        "id": "eb7576434a88db98497b5f77",
+        "title_si": "ලංකාව ගෙවන ණය පොලිය සියයට 80 සිට 40ට අඩුවෙලා",
+        "summary_si": "මේ වන විට රටක් වශයෙන් ගෙවනු ලබන ණය පොලී ප්‍රමාණය සියයට 80 සිට සියයට 40 දක්වා අඩු වී ඇති බව මුදල් අමාත්‍යාංශයේ ලේකම් හර්ෂණ සූරියප්පෙරුම මහතා පැවසීය. රජයේ ප්‍රවෘත්ති දෙපාර්තමේන්තුවේ පැවැති මාධ්‍ය හමුවකදී ඔහු පැවැසුවේ රජය ගෙන ගිය ක්‍රමානුකූල වැඩපිළිවෙළ හේතුවෙන් මෙරට ණය ශ්‍රේණිගත කිරීම් ඉහළ මට්ටමකට ගෙන ඒමට හැකි වූ බවයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාව-ගෙවන-ණය-පොලිය-සියයට-80-සිට-40ට-අඩුවෙලා/1-701289",
+        "source": "Lankadeepa Latest",
+        "published": 1795938540
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1323",
+          "at": 1795939076.5232286,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128411815318605",
+          "at": 1795939076.5232286,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
+    },
+    "92d78132d0021e81d51c8cb1": {
+      "article": {
+        "id": "92d78132d0021e81d51c8cb1",
+        "title_si": "හෙට සියලුම දුම්රියන් සාමාන්‍ය ලෙස ධාවනයට",
+        "summary_si": "හෙට(30) සියලුම දුම්රියන් සාමාන්‍ය පරිදි ධාවනය කරන බව දුම්රිය දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/හෙට-සියලුම-දුම්රියන්-සාමාන්‍ය-ලෙස-ධාවනයට/1-701292",
+        "source": "Lankadeepa Latest",
+        "published": 1795935900
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795939076.5232286
+      }
+    },
+    "9850c8f3418b268bf214a96a": {
+      "article": {
+        "id": "9850c8f3418b268bf214a96a",
+        "title_si": "මාදැල් දෙකකට බෙම්බර් පරව් කිලෝ 50,000 ක අස්වැන්නක්, වටිනාකම කෝටි 4ක්",
+        "summary_si": "එලෙස ලැබි ඇති බෙම්බර් පරව් කිලෝ 50,000 ක තොගය කිලෝව රුපියල් 800 බැගින් අලේවි කිරීමට කටයුතු කර තිබුනී. මාදැල් කර්මාන්තකරුවන් පවසන්නේ මෙය රුපියල් කෝටි 40,000,000 (කෝටි හතරකට ) වැඩි මිලකට අලේවි වු බවයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මාදැල්-දෙකකට-බෙම්බර්-පරව්-කිලෝ-50-000-ක-අස්වැන්නක්--වටිනාකම-කෝටි-4ක්/1-701288",
+        "source": "Lankadeepa Latest",
+        "published": 1795935180
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795939076.5232286
       }
     }
   },
@@ -10857,7 +10912,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795935180.6338906,
+  "last_scan_at": 1795939076.5232286,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11159,6 +11214,14 @@
       }
     },
     "4ea7c4dc7936677cf64b7da4": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "434f4aaeac44b72c682184c6": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
@@ -14375,6 +14438,24 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1795920403.6075368
+    },
+    "eb7576434a88db98497b5f77": {
+      "at": 1795939076.5232286,
+      "article": {
+        "id": "eb7576434a88db98497b5f77",
+        "title_si": "ලංකාව ගෙවන ණය පොලිය සියයට 80 සිට 40ට අඩුවෙලා",
+        "summary_si": "මේ වන විට රටක් වශයෙන් ගෙවනු ලබන ණය පොලී ප්‍රමාණය සියයට 80 සිට සියයට 40 දක්වා අඩු වී ඇති බව මුදල් අමාත්‍යාංශයේ ලේකම් හර්ෂණ සූරියප්පෙරුම මහතා පැවසීය. රජයේ ප්‍රවෘත්ති දෙපාර්තමේන්තුවේ පැවැති මාධ්‍ය හමුවකදී ඔහු පැවැසුවේ රජය ගෙන ගිය ක්‍රමානුකූල වැඩපිළිවෙළ හේතුවෙන් මෙරට ණය ශ්‍රේණිගත කිරීම් ඉහළ මට්ටමකට ගෙන ඒමට හැකි වූ බවයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාව-ගෙවන-ණය-පොලිය-සියයට-80-සිට-40ට-අඩුවෙලා/1-701289",
+        "source": "Lankadeepa Latest",
+        "published": 1795938540
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1795939076.5232286
     }
   },
   "reels_started_at": 1795349700,
@@ -14942,6 +15023,18 @@
       },
       "status": "queued",
       "queued_at": 1795920403.6075368
+    },
+    "eb7576434a88db98497b5f77": {
+      "article": {
+        "id": "eb7576434a88db98497b5f77",
+        "title_si": "ලංකාව ගෙවන ණය පොලිය සියයට 80 සිට 40ට අඩුවෙලා",
+        "summary_si": "මේ වන විට රටක් වශයෙන් ගෙවනු ලබන ණය පොලී ප්‍රමාණය සියයට 80 සිට සියයට 40 දක්වා අඩු වී ඇති බව මුදල් අමාත්‍යාංශයේ ලේකම් හර්ෂණ සූරියප්පෙරුම මහතා පැවසීය. රජයේ ප්‍රවෘත්ති දෙපාර්තමේන්තුවේ පැවැති මාධ්‍ය හමුවකදී ඔහු පැවැසුවේ රජය ගෙන ගිය ක්‍රමානුකූල වැඩපිළිවෙළ හේතුවෙන් මෙරට ණය ශ්‍රේණිගත කිරීම් ඉහළ මට්ටමකට ගෙන ඒමට හැකි වූ බවයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාව-ගෙවන-ණය-පොලිය-සියයට-80-සිට-40ට-අඩුවෙලා/1-701289",
+        "source": "Lankadeepa Latest",
+        "published": 1795938540
+      },
+      "status": "queued",
+      "queued_at": 1795939076.5232286
     }
   },
   "tiktok_started_at": 1795370479.455068,
