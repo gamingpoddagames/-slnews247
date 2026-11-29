@@ -10985,7 +10985,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795975135.2140887
+        "at": 1795992892.9557707
       }
     },
     "c55892dd6e86e6ab49fb5297": {
@@ -11088,6 +11088,29 @@
         }
       },
       "uncertain": {}
+    },
+    "8f856d834aa0f7c08a16ac02": {
+      "article": {
+        "id": "8f856d834aa0f7c08a16ac02",
+        "title_si": "ආසියාවේ නැගී එන ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට",
+        "summary_si": "ආසියානු නැගී එන ක්‍රිකට් තරගාවලියේ ශූරතාව තෙවැනි වරටත් දිනා ගැනීමට ශ්‍රී ලංකා ‘ඒ’ කණ්ඩායම සමත්ව තිබේ.",
+        "link": "https://lankatruth.com/si/?p=207114",
+        "source": "Lanka Truth Sinhala",
+        "published": 1795976580
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1336",
+          "at": 1795992892.9557707,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128551843318605",
+          "at": 1795992892.9557707,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -11109,7 +11132,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795975135.2140887,
+  "last_scan_at": 1795992892.9557707,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14753,6 +14776,24 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1795975135.2140887
+    },
+    "8f856d834aa0f7c08a16ac02": {
+      "at": 1795992892.9557707,
+      "article": {
+        "id": "8f856d834aa0f7c08a16ac02",
+        "title_si": "ආසියාවේ නැගී එන ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට",
+        "summary_si": "ආසියානු නැගී එන ක්‍රිකට් තරගාවලියේ ශූරතාව තෙවැනි වරටත් දිනා ගැනීමට ශ්‍රී ලංකා ‘ඒ’ කණ්ඩායම සමත්ව තිබේ.",
+        "link": "https://lankatruth.com/si/?p=207114",
+        "source": "Lanka Truth Sinhala",
+        "published": 1795976580
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1795992892.9557707
     }
   },
   "reels_started_at": 1795349700,
@@ -15368,6 +15409,18 @@
       },
       "status": "queued",
       "queued_at": 1795975135.2140887
+    },
+    "8f856d834aa0f7c08a16ac02": {
+      "article": {
+        "id": "8f856d834aa0f7c08a16ac02",
+        "title_si": "ආසියාවේ නැගී එන ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට",
+        "summary_si": "ආසියානු නැගී එන ක්‍රිකට් තරගාවලියේ ශූරතාව තෙවැනි වරටත් දිනා ගැනීමට ශ්‍රී ලංකා ‘ඒ’ කණ්ඩායම සමත්ව තිබේ.",
+        "link": "https://lankatruth.com/si/?p=207114",
+        "source": "Lanka Truth Sinhala",
+        "published": 1795976580
+      },
+      "status": "queued",
+      "queued_at": 1795992892.9557707
     }
   },
   "tiktok_started_at": 1795370479.455068,
