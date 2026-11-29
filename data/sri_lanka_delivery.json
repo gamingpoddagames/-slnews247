@@ -10635,7 +10635,23 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795912868.442625
+        "at": 1795916171.9239345
+      }
+    },
+    "83da83c4e9e9e353cbbab8da": {
+      "article": {
+        "id": "83da83c4e9e9e353cbbab8da",
+        "title_si": "ස්පාඤ්ඤයේ හදිසි මැතිවරණයක්",
+        "summary_si": "ස්පාඤ්ඤ හදිසි මහ මැතිවරණය අද (29) ආරම්භ වෙයි. දිගටම බලයේ රැඳී සිටීමට, පේද්‍රෝ සැන්චෙස් උත්සාහ ගනිමින් සිටින අතර ඔහු ද මැතිවරණයට ඉදිරිපත් වෙයි. සැන්චේස් නායකත්වය දෙන්නේ ස්පාඤ්ඤ සමාජවාදී කම්කරු පක්ෂයටය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ස්පාඤ්ඤයේ-හදිසි-මැතිවරණයක්/1-701276",
+        "source": "Lankadeepa Latest",
+        "published": 1795915560
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795916171.9239345
       }
     }
   },
@@ -10658,7 +10674,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795912868.442625,
+  "last_scan_at": 1795916171.9239345,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
