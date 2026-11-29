@@ -10635,7 +10635,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "83da83c4e9e9e353cbbab8da": {
@@ -10651,7 +10651,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10683,7 +10683,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "c4c3fd8e1f844234b718fb99": {
@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10738,7 +10738,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
       }
     },
     "14f81fcb83810631357f899b": {
@@ -10754,7 +10754,39 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795924455.46008
+        "at": 1795928010.6371095
+      }
+    },
+    "22c59ccfb18a569508294d73": {
+      "article": {
+        "id": "22c59ccfb18a569508294d73",
+        "title_si": "කාවන්තිස්සට වෙඩි තැබුවේයැයි කියන සැකකරුවන් මහාධිකරණයෙන් ඇප ඉල්ලයි",
+        "summary_si": "කාවන්තිස්‌ස හස්තියාට වෙඩි තැබුවැයි බන්ධනාගාර ගතව සිටින සැකකරුවන් කුරුණෑගල මහාධිකරණයෙන් ඇප ඉල්ලයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කාවන්තිස්සට-වෙඩි-තැබුවේයැයි-කියන-සැකකරුවන්-මහාධිකරණයෙන්-ඇප-ඉල්ලයි/1-701285",
+        "source": "Lankadeepa Latest",
+        "published": 1795926540
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795928010.6371095
+      }
+    },
+    "434f4aaeac44b72c682184c6": {
+      "article": {
+        "id": "434f4aaeac44b72c682184c6",
+        "title_si": "ගාලුකොටුවේ රජයේ ඉඩම් 17ක් පුද්ගලික පරිහරණයට අරගෙන",
+        "summary_si": "ලෝක උරුම ගාලුකොටුවේ පර්චස් 21. 8ක් වු රජයේ ඉඩම් කැබලි 17ක් පුද්ගලික පරිහරණයට යොදාගෙන තිබුණද එම ඉඩම්වල භුක්තිය යලි රජයට හෝ ගාලු උරුමය පදනමට පවරාගැනිමට කටයුතු කරනොතිබු බව ජාතික විගණන කාර්යාලය මගින් නිකුත්කොට ඇති නවතම විගණන වාර්තාවක් මගින් අනාවරණය වි ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගාලුකොටුවේ-රජයේ-ඉඩම්-17ක්--පුද්ගලික-පරිහරණයට-අරගෙන/1-701284",
+        "source": "Lankadeepa Latest",
+        "published": 1795926180
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795928010.6371095
       }
     }
   },
@@ -10777,7 +10809,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795924455.46008,
+  "last_scan_at": 1795928010.6371095,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11055,6 +11087,14 @@
       }
     },
     "c4c3fd8e1f844234b718fb99": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "12de8e5eb4d7bf20395f7a43": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
