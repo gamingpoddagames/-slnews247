@@ -10651,7 +10651,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10683,7 +10683,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "c4c3fd8e1f844234b718fb99": {
@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10738,7 +10738,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "14f81fcb83810631357f899b": {
@@ -10754,7 +10754,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "22c59ccfb18a569508294d73": {
@@ -10770,7 +10770,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
       }
     },
     "434f4aaeac44b72c682184c6": {
@@ -10786,7 +10786,23 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795928010.6371095
+        "at": 1795931678.394639
+      }
+    },
+    "4ea7c4dc7936677cf64b7da4": {
+      "article": {
+        "id": "4ea7c4dc7936677cf64b7da4",
+        "title_si": "බහලු වරායන් අතර කොළඹ වරාය ලෝකයේ 17 වැනි ස්ථානයට",
+        "summary_si": "එක්සත් ජාතීන්ගේ වෙළෙඳ හා සංවර්ධන සමුළුව මගින් ප්‍රකාශයට පත් කරන ලද 2026 ජුනි මාසය සඳහා වූ නෞකා සේවා සම්බන්ධතා දර්ශකයට අනුව, ලොව වඩාත්ම සම්බන්ධිත බහලු වරායයන් අතර කොළඹ වරාය 17 වැනි ස්ථානයට පත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/බහලු-වරායන්-අතර-කොළඹ-වරාය-ලෝකයේ-17-වැනි-ස්ථානයට/1-701286",
+        "source": "Lankadeepa Latest",
+        "published": 1795928460
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795931678.394639
       }
     }
   },
@@ -10809,7 +10825,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795928010.6371095,
+  "last_scan_at": 1795931678.394639,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11095,6 +11111,14 @@
       }
     },
     "12de8e5eb4d7bf20395f7a43": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "22c59ccfb18a569508294d73": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
