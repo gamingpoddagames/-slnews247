@@ -10635,7 +10635,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795916171.9239345
+        "at": 1795917046.668023
       }
     },
     "83da83c4e9e9e353cbbab8da": {
@@ -10651,7 +10651,39 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795916171.9239345
+        "at": 1795917046.668023
+      }
+    },
+    "ce12ed4b1024fbe2df351c3e": {
+      "article": {
+        "id": "ce12ed4b1024fbe2df351c3e",
+        "title_si": "රජයක් පිහිටුවන්න නෙදන්යාහු විපක්ෂ නායකයාට ඇරැයුම් කරලා",
+        "summary_si": "ඊශ්‍රායල මහ මැතිවරණයෙන් කිසිදු පක්ෂයකට බහුතර බලය හිමි නොවුණු බැවින්, රජයක් පිහිටුවීම සම්බන්ධයෙන් ගැටලුවක් නිර්මාණය වීමත් සමග, භාරකාර අග්‍රාමාත්‍ය ලෙස කටයුතු කරන බෙන්ජමින් නෙදන්යාහු රජයක් පිහිටුවීමේ අභියෝගය බාරගත් ප්‍රධාන විපක්ෂ නායක ගාඩි අයිසෙන්කොට්ට යෝජනා කළේ, හවුල් රජයක් පිහිටුවීමට තමන් සහ තමන්ගේ පක්ෂය සමග අත්වැල් බැඳ ගන්නා ලෙසය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රජයක්-පිහිටුවන්න-නෙදන්යාහු-විපක්ෂ-නායකයාට-ඇරැයුම්-කරලා/1-701279",
+        "source": "Lankadeepa Latest",
+        "published": 1795916280
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795917046.668023
+      }
+    },
+    "2f6bf21e43e81562a2fc1855": {
+      "article": {
+        "id": "2f6bf21e43e81562a2fc1855",
+        "title_si": "ඉන්දීය පාර්ලිමේන්තුවේ ආසන වැඩි කිරීමේ යෝජනාවක්",
+        "summary_si": "ඉන්දීය පාර්ලිමේන්තුවේ පහළ මන්ත්‍රී මණ්ඩලය හෙවත් ලෝක් සභාවේ සහ ප්‍රාන්ත ව්‍යවස්ථාදායක සභාවල ආසන සංඛ්‍යාව සියයට 50 කින් ඉහළ නැංවීමට අදාළ ආණ්ඩුක්‍රම ව්‍යවස්ථා සංශෝධන පනත් කෙටුම්පතකට එරට කැබිනට් මණ්ඩලයේ අනුමැතිය හිමිවී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉන්දීය-පාර්ලිමේන්තුවේ-ආසන-වැඩි-කිරීමේ-යෝජනාවක්/1-701277",
+        "source": "Lankadeepa Latest",
+        "published": 1795915860
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795917046.668023
       }
     }
   },
@@ -10674,7 +10706,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795916171.9239345,
+  "last_scan_at": 1795917046.668023,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -10928,6 +10960,14 @@
       }
     },
     "5377b72b71a80123d16bda2e": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "83da83c4e9e9e353cbbab8da": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
