@@ -10635,7 +10635,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795917046.668023
+        "at": 1795920403.6075368
       }
     },
     "83da83c4e9e9e353cbbab8da": {
@@ -10651,7 +10651,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795917046.668023
+        "at": 1795920403.6075368
       }
     },
     "ce12ed4b1024fbe2df351c3e": {
@@ -10667,7 +10667,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795917046.668023
+        "at": 1795920403.6075368
       }
     },
     "2f6bf21e43e81562a2fc1855": {
@@ -10683,8 +10683,47 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795917046.668023
+        "at": 1795920403.6075368
       }
+    },
+    "c4c3fd8e1f844234b718fb99": {
+      "article": {
+        "id": "c4c3fd8e1f844234b718fb99",
+        "title_si": "හෘද සැත්කම් වලට 11000ක පෝලිමක්",
+        "summary_si": "කොළඹ ජාතික රෝහලේ විවෘත හෘද සැත්කම් සඳහා 11000 ක පමණ පිරිසකගේ ලොකු පෝලිමක් පවතින බව ශ්‍රී ලංකා පොදු ජන පෙරමුණේ පාර්ලිමේන්තු මන්ත්‍රී ඩී. වී චානක මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/හෘද-සැත්කම්-වලට-11000ක-පෝලිමක්/1-701281",
+        "source": "Lankadeepa Latest",
+        "published": 1795918020
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795920403.6075368
+      }
+    },
+    "151684f6e913038dac78e8d0": {
+      "article": {
+        "id": "151684f6e913038dac78e8d0",
+        "title_si": "අන්දමන් මුහුද යළි කැලඹේන හැඩ",
+        "summary_si": "දකුණු අන්දමන් මුහුද සහ ඊට යාබද ප්‍රදේශ ආශ්‍රිතව අද දින පහළ වියුගෝලීය කැලඹිලි ස්වභාවයක් වර්ධනය වීමට ඉඩ ඇතැයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අන්දමන්-මුහුද-යළි-කැලඹේන-හැඩ/1-701280",
+        "source": "Lankadeepa Latest",
+        "published": 1795917240
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1321",
+          "at": 1795920403.6075368,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128363995318605",
+          "at": 1795920403.6075368,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -10706,7 +10745,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795917046.668023,
+  "last_scan_at": 1795920403.6075368,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -10968,6 +11007,14 @@
       }
     },
     "83da83c4e9e9e353cbbab8da": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "ce12ed4b1024fbe2df351c3e": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
@@ -14166,6 +14213,24 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1795852385.635551
+    },
+    "151684f6e913038dac78e8d0": {
+      "at": 1795920403.6075368,
+      "article": {
+        "id": "151684f6e913038dac78e8d0",
+        "title_si": "අන්දමන් මුහුද යළි කැලඹේන හැඩ",
+        "summary_si": "දකුණු අන්දමන් මුහුද සහ ඊට යාබද ප්‍රදේශ ආශ්‍රිතව අද දින පහළ වියුගෝලීය කැලඹිලි ස්වභාවයක් වර්ධනය වීමට ඉඩ ඇතැයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අන්දමන්-මුහුද-යළි-කැලඹේන-හැඩ/1-701280",
+        "source": "Lankadeepa Latest",
+        "published": 1795917240
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1795920403.6075368
     }
   },
   "reels_started_at": 1795349700,
@@ -14721,6 +14786,18 @@
       },
       "status": "queued",
       "queued_at": 1795852385.635551
+    },
+    "151684f6e913038dac78e8d0": {
+      "article": {
+        "id": "151684f6e913038dac78e8d0",
+        "title_si": "අන්දමන් මුහුද යළි කැලඹේන හැඩ",
+        "summary_si": "දකුණු අන්දමන් මුහුද සහ ඊට යාබද ප්‍රදේශ ආශ්‍රිතව අද දින පහළ වියුගෝලීය කැලඹිලි ස්වභාවයක් වර්ධනය වීමට ඉඩ ඇතැයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අන්දමන්-මුහුද-යළි-කැලඹේන-හැඩ/1-701280",
+        "source": "Lankadeepa Latest",
+        "published": 1795917240
+      },
+      "status": "queued",
+      "queued_at": 1795920403.6075368
     }
   },
   "tiktok_started_at": 1795370479.455068,
