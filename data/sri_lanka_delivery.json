@@ -10699,7 +10699,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "151684f6e913038dac78e8d0": {
@@ -10738,7 +10738,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "14f81fcb83810631357f899b": {
@@ -10754,7 +10754,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "22c59ccfb18a569508294d73": {
@@ -10770,7 +10770,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "434f4aaeac44b72c682184c6": {
@@ -10786,7 +10786,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "4ea7c4dc7936677cf64b7da4": {
@@ -10802,7 +10802,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "724973831fcebc4a8f1dd6d1": {
@@ -10818,7 +10818,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "a53d2e5186614e4b56c31c39": {
@@ -10834,7 +10834,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "eb7576434a88db98497b5f77": {
@@ -10873,7 +10873,7 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
       }
     },
     "9850c8f3418b268bf214a96a": {
@@ -10889,7 +10889,39 @@
       "uncertain": {},
       "photo_review": {
         "status": "awaiting_exact_event_photo",
-        "at": 1795939076.5232286
+        "at": 1795944100.1471312
+      }
+    },
+    "f42f6139039faaae4005b29b": {
+      "article": {
+        "id": "f42f6139039faaae4005b29b",
+        "title_si": "ඉන්දියාව පරදවන්න තව 09යි…",
+        "summary_si": "ඊයේ අවසන් වූ (28 දින) ජාත්‍යන්තර මළල ක්‍රීඩා තරඟයකදී ඉන්දියාව සමග කරට කර තරගයක් දීමට ශ්‍රී ලංකාව සමත් වී සිටී.",
+        "link": "https://lankatruth.com/si/?p=207073",
+        "source": "Lanka Truth Sinhala",
+        "published": 1795943471
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795944100.1471312
+      }
+    },
+    "d09e98ae0850fdc872419344": {
+      "article": {
+        "id": "d09e98ae0850fdc872419344",
+        "title_si": "2026 සාපෙළට උපකාරක පංති දෙසැ 2 මධ්‍යම රාත්‍රියෙන් අවසන්",
+        "summary_si": "2026 වසරේ අ. පො. ස. සාමාන්‍ය පෙළ විභාගයට අදාළ උපකාරක පන්ති, සම්මන්ත්‍රණ පැවැත්වීම දෙසැම්බර් 02 වැනිදා මධ්‍යම රාත්‍රියේ සිට විභාගය අවසන් වන තෙක් තහනම් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/2026-සාපෙළට-උපකාරක-පංති-දෙසැ-2-මධ්‍යම-රාත්‍රියෙන්-අවසන්/1-701290",
+        "source": "Lankadeepa Latest",
+        "published": 1795942260
+      },
+      "receipts": {},
+      "uncertain": {},
+      "photo_review": {
+        "status": "awaiting_exact_event_photo",
+        "at": 1795944100.1471312
       }
     }
   },
@@ -10912,7 +10944,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1795939076.5232286,
+  "last_scan_at": 1795944100.1471312,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -11222,6 +11254,14 @@
       }
     },
     "434f4aaeac44b72c682184c6": {
+      "telegram": {
+        "error": "exact_event_photo_required"
+      },
+      "facebook": {
+        "error": "exact_event_photo_required"
+      }
+    },
+    "14f81fcb83810631357f899b": {
       "telegram": {
         "error": "exact_event_photo_required"
       },
