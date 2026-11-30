@@ -286,49 +286,11 @@ def _select_real_photo(article):
         # A failed clip decode never substitutes an unrelated image.
         print('Approved event frame unavailable:', type(exc).__name__)
 
-    import os
-    if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true':
-        from source_photos import source_photo_set
-        photos = source_photo_set(article.get('link', ''), article.get('title_si', ''))
-        if photos:
-            return photos[0]
-
-    try:
-        subject = select_subject_photo(article)
-        if subject:
-            return subject, "licensed_subject_photo", None
-    except (requests.RequestException, OSError, ValueError, KeyError):
-        pass
-
-    from institution_photo import select_institution_photo
-    try:
-        institutional, credit = select_institution_photo(article)
-        if institutional:
-            return institutional, "verified_institution_photo", credit
-    except (requests.RequestException, OSError, ValueError) as exc:
-        print("Verified institution photo unavailable:", type(exc).__name__)
-
-    # Classroom archive photo only for teacher/principal labour and policy
-    # news. No image is ever claimed to depict that union announcement.
-    from education_photo import select_education_photo
-    try:
-        classroom, credit = select_education_photo(article)
-        if classroom:
-            return classroom, "verified_education_context_photo", credit
-    except (requests.RequestException, OSError, ValueError) as exc:
-        print("Vetted classroom archive photo unavailable:", type(exc).__name__)
-    try:
-        named, credit = select_named_subject_photo(article)
-        if named:
-            return named, 'verified_named_subject_photo', credit
-    except (requests.RequestException, OSError, ValueError, KeyError):
-        pass
-    if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true':
-        from subject_photos import subject_photo_set
-        photos = subject_photo_set(article.get('title_si',''), article.get('id',''),
-                                   article.get('summary_si', ''))
-        if photos:
-            return photos[0]
+    # Only article-specific licensed photos; never reuse category/archive stock.
+    from source_photos import source_photo_set
+    photos = source_photo_set(article.get('link', ''), article.get('title_si', ''))
+    if photos:
+        return photos[0]
     return None, None, None
 
 
@@ -339,14 +301,22 @@ _SCAN_PHOTOS = {}
 
 
 def select_real_photo(article):
-    import os
-    if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() != 'true':
-        return _select_real_photo(article)
     key = (article.get('id'), article.get('link'), article.get('title_si'),
            article.get('summary_si'))
     if key not in _SCAN_PHOTOS:
-        _SCAN_PHOTOS[key] = _select_real_photo(article)
+        selected = _select_real_photo(article)
+        if selected[0]:
+            digest = hashlib.sha256(Path(selected[0]).read_bytes()).hexdigest()
+            owner = _PHOTO_OWNERS.get(digest)
+            if owner is not None and owner != key:
+                print('Repeated image rejected for different news story')
+                selected = (None, None, None)
+            else:
+                _PHOTO_OWNERS[digest] = key
+        _SCAN_PHOTOS[key] = selected
     return _SCAN_PHOTOS[key]
+
+_PHOTO_OWNERS = {}
 
 
 def reel_photo_set(article):
