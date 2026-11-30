@@ -291,6 +291,18 @@ def _select_real_photo(article):
     photos = source_photo_set(article.get('link', ''), article.get('title_si', ''))
     if photos:
         return photos[0]
+    # Named locations and institutions may be used as labelled context only.
+    from institution_photo import select_institution_photo
+    from education_photo import select_education_photo
+    for selector, kind in ((select_institution_photo, 'verified_institution_photo'),
+                           (select_education_photo, 'verified_education_context_photo'),
+                           (select_named_subject_photo, 'verified_named_subject_photo')):
+        try:
+            path, credit = selector(article)
+            if path and credit:
+                return path, kind, credit
+        except (requests.RequestException, OSError, ValueError, KeyError):
+            continue
     return None, None, None
 
 
@@ -306,7 +318,7 @@ def select_real_photo(article):
     if key not in _SCAN_PHOTOS:
         selected = _select_real_photo(article)
         if selected[0]:
-            digest = hashlib.sha256(Path(selected[0]).read_bytes()).hexdigest()
+            digest = hashlib.sha256(Path(selected[0]).read_bytes()).hexdigest() if Path(selected[0]).is_file() else str(selected[0])
             owner = _PHOTO_OWNERS.get(digest)
             if owner is not None and owner != key:
                 print('Repeated image rejected for different news story')
