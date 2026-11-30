@@ -196,7 +196,16 @@ def caption(article):
     video_notice = ('\n\n🎬 මෙය Sinhala narration සහ graphic animation සහිත පුවත් සාරාංශයකි. '
                     'සිද්ධියේ සත්‍ය වීඩියෝ දර්ශන නොවේ.'
                     if article.get('animated_bulletin') else '')
-    return f"🇱🇰 {title}\n\n{body}{attribution}{video_notice}{video_attribution}\n\n🕒 {stamp}\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag"
+    from visual_news import topic_for
+    question = {
+        'economy': 'මේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?',
+        'transport': 'මේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?',
+        'education': 'මේ ගැන ඔබේ අදහස මොකක්ද?',
+        'sport': 'මේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?',
+        'government': 'මේ තීරණය ගැන ඔබේ අදහස මොකක්ද?',
+    }.get(topic_for(article), '')
+    discussion = '\n\n' + question if question else ''
+    return f"🇱🇰 {title}\n\n{body}{discussion}{attribution}{video_notice}{video_attribution}\n\n🕒 {stamp}\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag"
 
 
 def send_article_preview(platform, article):
