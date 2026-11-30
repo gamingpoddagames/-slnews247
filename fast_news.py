@@ -263,7 +263,8 @@ def send_text(platform, article):
             image_path = news_card(article, image_path=photo_path, illustrative=False,
                                    photo_label=credit['label_si'])
         else:
-            return {'error': 'exact_event_photo_required'}
+            image_kind, credit = 'branded_news_graphic', None
+            image_path = news_card(article, graphic_fallback=True)
         if not image_path or not Path(image_path).is_file() or Path(image_path).stat().st_size < 1000:
             return {'error': 'news_card_failed'}
     except (OSError, ValueError) as exc:
