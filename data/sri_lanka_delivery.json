@@ -10981,12 +10981,19 @@
         "source": "Lankadeepa Latest",
         "published": 1795967520
       },
-      "receipts": {},
-      "uncertain": {},
-      "photo_review": {
-        "status": "awaiting_exact_event_photo",
-        "at": 1795996695.4514916
-      }
+      "receipts": {
+        "telegram": {
+          "id": "1345",
+          "at": 1796007731.6258242,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128583031318605",
+          "at": 1796007731.6258242,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "c55892dd6e86e6ab49fb5297": {
       "article": {
@@ -11236,7 +11243,18 @@
         "source": "Neth Politics",
         "published": 1796001807
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1344",
+          "at": 1796007731.6258242,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128582935318605",
+          "at": 1796007731.6258242,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2ffbe450fb9d63145cb654c7": {
@@ -11282,7 +11300,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796007668.8003926,
+  "last_scan_at": 1796007731.6258242,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14957,7 +14975,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     },
     "d09c7ca022b0180a1ec3d6ff": {
@@ -14972,7 +14990,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     },
     "dbac3a83033dfcc1154c0eee": {
@@ -14987,7 +15005,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     },
     "2ffbe450fb9d63145cb654c7": {
@@ -15002,7 +15020,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     },
     "1a7da020283d61a16ecfd235": {
@@ -15017,7 +15035,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     },
     "44cf2d17d3b60356a52bf453": {
@@ -15032,7 +15050,37 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796007668.8003926,
+      "last_attempt_at": 1796007731.6258242,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "98df90f1b78d759b391098e1": {
+      "at": 1796007731.6258242,
+      "article": {
+        "id": "98df90f1b78d759b391098e1",
+        "title_si": "ක්‍රිකට් ලෝලීන් අමන්දානන්දයට පත් කරමින් ආසියානු රයිසින් ස්ටාර්ස් එක් දින ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට",
+        "summary_si": "ඉතා උණුසුම් තරඟයකින් පසු ආසියානු Rising Stars ක්‍රිකට් කිරුළ දිනා ගැනීමට පවන් රත්නායකගේ නායකත්වයෙන් යුත් ශ්‍රී ලංකා A කණ්ඩායම මීට නොබෝ වෙලාවකට පෙර සමත් වුණා. ඒ පකිස්ථාන A කණ්ඩායම එක් කඩුල්ලකින් පරාජය කරමින්. පළමුවෙන් පන්දුවට පහර දුන් පකිස්ථාන A කණ්ඩායම නියමිත පන්දුවාර 50දී කඩුලු 9ක් දැවී ලකුණු 216ක් ලබාගත්තා. පිළිතුරු ඉනිම ක්‍රීඩා කළ ශ්‍රී ලංකා ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%8a%e0%b6%bb%e0%b7%92%e0%b6%9a%e0%b6%a7%e0%b7%8a-%e0%b6%bd%e0%b7%9d%e0%b6%bd%e0%b7%93%e0%b6%b1%e0%b7%8a-%e0%b6%85%e0%b6%b8%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%8f%e0%b6%b1%e0%b6%b1/",
+        "source": "Neth Politics",
+        "published": 1796001807
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796007731.6258242,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "4de5212b8f7d0fbb5100c33c": {
+      "at": 1796007731.6258242,
+      "article": {
+        "id": "4de5212b8f7d0fbb5100c33c",
+        "title_si": "ජනතාව පීඩාවට පත් නොකර අද වැඩට එන්න",
+        "summary_si": "මහජනතාව පීඩාවට පත් නොකර අද දින රාජකාරියට වාර්තා කරන්නැයි සියලුම රාජ්‍ය සේවකයන්ගෙන් තමා කාරුණිකව ඉල්ලීමක් කරන බව රාජ්‍ය පරිපාලන, පළාත් සභා හා පළාත් පාලන අමාත්‍ය මහාචාර්ය චන්දන අබයරත්න මහතා පැවසීය. එසේම සාකච්ඡාවෙන් ප්‍රශ්න විසඳා ගැනීමට කටයුතු කරන්නැයිද ඔහු ඉල්ලා සිටින්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනතාව-පීඩාවට-පත්-නොකර-අද-වැඩට-එන්න/1-701313",
+        "source": "Lankadeepa Latest",
+        "published": 1796001180
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796007731.6258242,
       "media_status": "awaiting_verified_event_media"
     }
   },
