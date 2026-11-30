@@ -52,7 +52,8 @@ class EducationPhotoTests(unittest.TestCase):
                        summary_si=(self.ARTICLE['summary_si'] * 14))
         resp = MagicMock(ok=True, status_code=200)
         resp.json.return_value = {'ok': True, 'result': {'message_id': 7}}
-        with patch('fast_news.publishable', return_value=True), \
+        with patch('real_photo.select_real_photo', return_value=(*select_education_photo(article)[:1], 'verified_education_context_photo', select_education_photo(article)[1])), \
+             patch('fast_news.publishable', return_value=True), \
              patch.dict(os.environ, {'TG_TOKEN':'dummy','TG_CHAT_ID':'dummy'}), \
              patch('requests.post', return_value=resp) as request:
             result = fast_news.send_text('telegram', article)
