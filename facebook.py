@@ -19,6 +19,8 @@ def with_follow_links(text):
         additions.append('අලුත් පුවත් සඳහා SL NEWS 24/7 Follow කරන්න.\n' + PAGE_URL)
     if TELEGRAM_URL not in text:
         additions.append('තවත් පුවත් සඳහා අපේ Telegram channel එකට එක්වන්න.\n' + TELEGRAM_URL)
+    if 'https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df' not in text:
+        additions.append('Sponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag')
     return '\n\n'.join([text] + additions)
 
 
