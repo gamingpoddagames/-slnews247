@@ -127,6 +127,8 @@ def build_scene_images(article, script, directory):
         print('Bulletin photo unavailable, using original information scenes:',
               type(exc).__name__)
         image_path, image_kind, credit = None, None, None
+    if not image_path:
+        raise ValueError('Article-specific real photo required for reel scenes')
     if (article.get('require_event_media')
             or __import__('os').getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() == 'true'):
         if not image_path or image_kind != 'verified_event_photo':
