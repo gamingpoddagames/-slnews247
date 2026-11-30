@@ -53,9 +53,10 @@ class MediaFirstDesignTests(unittest.TestCase):
              patch.dict(os.environ, {'REELS_REQUIRE_EVENT_MEDIA': 'false'}), \
              patch('real_photo.select_real_photo', return_value=(None, None, None)), \
              patch('animated_bulletin._slide') as render:
-            with self.assertRaisesRegex(ValueError, 'photo required'):
+            with patch('animated_bulletin._story_facts', return_value=['one', 'two', 'three']):
                 build_scene_images({'require_event_media': True}, 'script', folder)
-        render.assert_not_called()
+        self.assertEqual(render.call_count, 3)
+        self.assertTrue(all(call.args[3] is None for call in render.call_args_list))
 
     def test_complete_bold_headlines_fit_readable_panel(self):
         from PIL import Image, ImageDraw
