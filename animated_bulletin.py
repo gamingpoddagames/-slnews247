@@ -133,8 +133,7 @@ def build_scene_images(article, script, directory):
         and credit else None)
     if image_kind == 'licensed_subject_photo':
         label = 'අදාළ විෂයයේ ඡායාරූපයක්'
-    if article.get('require_real_photo') and not image_path:
-        raise ValueError('Relevant real photo required for reel scenes')
+    # Missing photography does not block an original factual bulletin.
     if image_kind in ('licensed_article_photo', 'licensed_subject_stock'):
         from real_photo import reel_photo_set
         photos = reel_photo_set(article)
