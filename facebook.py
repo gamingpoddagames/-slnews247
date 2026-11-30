@@ -89,6 +89,7 @@ def upload_video(video_path, caption):
 
         if response.status_code == 200 and response.json().get("id"):
 
+            share_video_story(video_path)
             return True
 
 
@@ -101,6 +102,36 @@ def upload_video(video_path, caption):
 
         return False
 
+
+
+def share_video_story(video_path):
+    """Best-effort Page Story publishing; never retry an uncertain upload."""
+    if not PAGE_ID or not PAGE_TOKEN:
+        return False
+    endpoint = f"https://graph.facebook.com/{GRAPH_VERSION}/{PAGE_ID}/video_stories"
+    try:
+        start = requests.post(endpoint, data={'access_token': PAGE_TOKEN,
+                              'upload_phase': 'start'}, timeout=30)
+        start.raise_for_status()
+        session = start.json()
+        video_id, upload_url = session['video_id'], session['upload_url']
+        from urllib.parse import urlparse
+        if urlparse(upload_url).scheme != 'https' or urlparse(upload_url).hostname != 'rupload.facebook.com':
+            return False
+        with open(video_path, 'rb') as stream:
+            upload = requests.post(upload_url, headers={
+                'Authorization': 'OAuth ' + PAGE_TOKEN,
+                'offset': '0', 'file_size': str(os.path.getsize(video_path)),
+            }, data=stream, timeout=300)
+        upload.raise_for_status()
+        finish = requests.post(endpoint, data={'access_token': PAGE_TOKEN,
+                               'upload_phase': 'finish', 'video_id': video_id}, timeout=60)
+        accepted = finish.ok and bool(finish.json().get('success') or finish.json().get('post_id'))
+        print('Facebook Story accepted:', accepted)
+        return accepted
+    except Exception as exc:
+        print('Facebook Story unavailable:', type(exc).__name__)
+        return False
 
 
 # ==========================================
