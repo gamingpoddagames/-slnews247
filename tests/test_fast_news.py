@@ -77,7 +77,8 @@ class PresentationTests(unittest.TestCase):
                    'source':'Publisher', 'link':'https://example.com/story', 'published':time.time()}
         text = pipeline.caption(article)
         self.assertNotIn('Publisher', text)
-        self.assertNotIn('https://', text)
+        self.assertNotIn(article['link'], text)
+        self.assertIn('https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df', text)
         self.assertNotIn('මූලාශ්‍රය', text)
         self.assertIn('SL NEWS 24/7', text)
 
@@ -159,8 +160,9 @@ class PresentationTests(unittest.TestCase):
              patch('real_photo.select_real_photo', return_value=(None, None, None)), \
              patch('image.news_card') as render, \
              patch('requests.post') as sender:
-            self.assertEqual(pipeline.send_text('facebook', article)['error'], 'exact_event_photo_required')
-        render.assert_not_called()
+            render.return_value = None
+            self.assertEqual(pipeline.send_text('facebook', article)['error'], 'news_card_failed')
+        render.assert_called_once_with(article, graphic_fallback=True)
         sender.assert_not_called()
 
     def test_unrelated_contextual_photo_is_never_published(self):
