@@ -1,0 +1,20 @@
+name: Verify SL News Buffer TikTok
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests==2.32.5
+      - name: Check exact TikTok account without posting
+        env:
+          BUFFER_API_KEY: ${{ secrets.SLNEWS_BUFFER_API_KEY }}
+          EXPECTED_TIKTOK_HANDLE: ${{ vars.SLNEWS_TIKTOK_EXPECTED_USERNAME || '' }}
+        run: python scripts/buffer_tiktok_check.py
