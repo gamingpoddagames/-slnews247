@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/slnews-tiktok-check.yml'
+      - 'scripts/check_slnews_tiktok.py'
   workflow_dispatch:
 permissions:
   contents: read
