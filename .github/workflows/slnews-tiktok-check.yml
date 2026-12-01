@@ -21,5 +21,5 @@ jobs:
           SLNEWS_TIKTOK_MODE: ${{ vars.SLNEWS_TIKTOK_MODE || 'off' }}
           SLNEWS_TIKTOK_ACCESS_TOKEN: ${{ secrets.SLNEWS_TIKTOK_ACCESS_TOKEN }}
           SLNEWS_TIKTOK_EXPECTED_OPEN_ID: ${{ secrets.SLNEWS_TIKTOK_EXPECTED_OPEN_ID }}
-          SLNEWS_TIKTOK_EXPECTED_USERNAME: ${{ vars.SLNEWS_TIKTOK_EXPECTED_USERNAME }}
+          SLNEWS_TIKTOK_EXPECTED_USERNAME: 'slnewstwentyfourseven'
         run: python -m scripts.check_slnews_tiktok
