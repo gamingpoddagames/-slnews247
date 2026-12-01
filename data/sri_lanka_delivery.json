@@ -12183,7 +12183,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796128080
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1366",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128814367318605",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "efa16acec6b63e6aa899d2f2": {
       "article": {
@@ -12194,7 +12206,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796127000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8553b64ab9bd10aaa74d08b1": {
       "article": {
@@ -12205,7 +12218,19 @@
         "source": "Siyatha News",
         "published": 1796124711
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1368",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128814553318605",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "2eb0e716126ce87d22c2ee0d": {
       "article": {
@@ -12216,7 +12241,8 @@
         "source": "Siyatha News",
         "published": 1796124526
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "81cd41a31d61f1976a49ad50": {
       "article": {
@@ -12227,7 +12253,8 @@
         "source": "Siyatha News",
         "published": 1796124270
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fd31d3d020315b51245b2529": {
       "article": {
@@ -12238,7 +12265,8 @@
         "source": "Siyatha News",
         "published": 1796124093
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "cf077fe78e26582c60265900": {
       "article": {
@@ -12249,7 +12277,8 @@
         "source": "Siyatha News",
         "published": 1796123803
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "df32e776a1aeca88465bab14": {
       "article": {
@@ -12260,7 +12289,8 @@
         "source": "Siyatha News",
         "published": 1796122830
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "40f0a4809e7a5df8695e066b": {
       "article": {
@@ -12270,6 +12300,63 @@
         "link": "https://www.lankadeepa.lk/latest_news/මොන-කරුණු-ආවත්-අයවැය-වෙනස්-කරන්නේ-නෑ/1-701406",
         "source": "Lankadeepa Latest",
         "published": 1796122800
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "5ca993f73cf0f3e536f52a2e": {
+      "article": {
+        "id": "5ca993f73cf0f3e536f52a2e",
+        "title_si": "කැළණිය පැරණි දුම්රිය පාලම ප්‍රතිසංස්කරණය කරයි",
+        "summary_si": "ප්‍රධාන දුම්රිය මාර්ගයේ පිහිටි කැළණිය පැරණි දුම්රිය පාලම ප්‍රතිසංස්කරණය කිරිමට ප්‍රවාහන අමාත්‍යවරයා ඉදිරිපත් කළ යෝජනාවට කැබිනට් අනුමැතිය ලැබි තිබේ. මෙම කොන්ත්‍රාත්තුව රුපියල් බිලියන 4. 87ක මුදලකට ඇක්සස් ඉංජිනීරින් සමාගම වෙත පවරා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැළණිය-පැරණි-දුම්රිය-පාලම-ප්‍රතිසංස්කරණය-කරයි/1-701411",
+        "source": "Lankadeepa Latest",
+        "published": 1796127000
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1367",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128814463318605",
+          "at": 1796147238.7913392,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "ee0cf54cafddf406622c9a9a": {
+      "article": {
+        "id": "ee0cf54cafddf406622c9a9a",
+        "title_si": "උතුරු කොරියානු නායක කිම් ජොන් උන් සිය පළමු නිල රාජ්‍ය සංචාරය සඳහා බීජිං නුවරට පැමිණෙයි",
+        "summary_si": "උතුරු කොරියානු නායක කිම් ජොන් උන් සිය පළමු නිල රාජ්‍ය සංචාරය (State Visit) සඳහා අද (01) පස්වරුවේ චීනයේ බීජිං අගනුවර වෙත පැමිණ තිබේ. චීන ජනාධිපති ෂී ජින්පින්ගේ විශේෂ ආරාධනයකට අනුව මෙම සංචාරය සිදු කෙරේ.",
+        "link": "https://siyathanews.lk/archives/174947",
+        "source": "Siyatha News",
+        "published": 1796122656
+      },
+      "receipts": {}
+    },
+    "24e50f0db482e6fc2186ab6d": {
+      "article": {
+        "id": "24e50f0db482e6fc2186ab6d",
+        "title_si": "පිළිගැනීමේ උත්සවයක් නැතිවම ශූරයෝ ලංකාවට (VIDEO)",
+        "summary_si": "ආසියානු නැගී එන තරු එක්දින ක්‍රිකට් තරඟාවලියේ ශූරතාවය හිමි කර ගත් ශ්‍රී ලංකා කණ්ඩායම අද අලයම දිවයිනට පැමිණියා. වසර 08 කට පසු මෙම සුවිශේෂී ජයග්‍රහණය ලබා දිවයිනට පැමිණි ශ්‍රී ලංකා ක්‍රීඩකයන් පිළිගැනීමට කිසිදු උත්සවයක් සංවිධාන කර නොතිබීම බොහෝ ක්‍රීඩාලෝලීන්ගේ කණස්සල්ලට හේතුවක් වී තිබෙනවා. මේ පිළිබඳව තවත් තොරතුරු පහතින් නැරඹිය හැකිය.",
+        "link": "https://siyathanews.lk/archives/174944",
+        "source": "Siyatha News",
+        "published": 1796120280
+      },
+      "receipts": {}
+    },
+    "1532516690b6dc095e0a3f95": {
+      "article": {
+        "id": "1532516690b6dc095e0a3f95",
+        "title_si": "පේරේ සිසුවියක් අභිරහස් ලෙස මැරිලා",
+        "summary_si": "පේරාදෙණිය විශ්ව විද්‍යාලයේ කෘෂිකර්ම පීඨයේ තුන්වැනි වසරේ සිසුවියක අභිරහස් ලෙස මේ ගොස් ඇති බව විශ්වවිද්‍යාල ආරංචි මාර්ග සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පේරේ-සිසුවියක්-අභිරහස්-ලෙස-මැරිලා/1-701401",
+        "source": "Lankadeepa Latest",
+        "published": 1796119620
       },
       "receipts": {}
     }
@@ -12293,7 +12380,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796143233.0258498,
+  "last_scan_at": 1796147238.7913392,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16268,7 +16355,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     },
     "8ea12feb300ee1070aa7db68": {
@@ -16283,7 +16370,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     },
     "806190149ca3ddf08e3dbed1": {
@@ -16298,7 +16385,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     },
     "66e7dba95c6cf7aea5096993": {
@@ -16313,7 +16400,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     },
     "76766a0a108568d24ee38faf": {
@@ -16328,7 +16415,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     },
     "8e7cacc290b4077da95af5d0": {
@@ -16343,7 +16430,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796143233.0258498,
+      "last_attempt_at": 1796147238.7913392,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "072db19b531be516a29d3759": {
+      "at": 1796147238.7913392,
+      "article": {
+        "id": "072db19b531be516a29d3759",
+        "title_si": "ලක්ෂ 210ක අල්ලසක් දුන් මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරු තිදෙනෙකුට එරෙහිව විමර්ශනයක්",
+        "summary_si": "මත්පැන් නිෂ්පාදනය කර බෙදා හැරී ඩබ්ලිව්. එම්. මෙන්ඩිස් සහ සමාගම රජයට ගෙවිය යුතු බදු අඩු කර ගැනීම සඳහා කළුතර සුරාබදු අධිකාරීට ලක්ෂ 210 ක අල්ලසක් පිරිනැමූවේ යැයි කියන එම සමාගමේ අධ්‍යක්ෂකවරුන් තිදෙනෙකුට එරෙහිව විමර්ශනයක් ආරම්භ කළ බව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා හමුවේ කරුණු දැක්වූ අල්ලස් කොමිසම අද (01) පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලක්ෂ-210ක-අල්ලසක්-දුන්-මෙන්ඩිස්-සමාගමේ-අධ්‍යක්ෂවරු-තිදෙනෙකුට-එරෙහිව-විමර්ශනයක්/1-701409",
+        "source": "Lankadeepa Latest",
+        "published": 1796128080
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796147238.7913392,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "5ca993f73cf0f3e536f52a2e": {
+      "at": 1796147238.7913392,
+      "article": {
+        "id": "5ca993f73cf0f3e536f52a2e",
+        "title_si": "කැළණිය පැරණි දුම්රිය පාලම ප්‍රතිසංස්කරණය කරයි",
+        "summary_si": "ප්‍රධාන දුම්රිය මාර්ගයේ පිහිටි කැළණිය පැරණි දුම්රිය පාලම ප්‍රතිසංස්කරණය කිරිමට ප්‍රවාහන අමාත්‍යවරයා ඉදිරිපත් කළ යෝජනාවට කැබිනට් අනුමැතිය ලැබි තිබේ. මෙම කොන්ත්‍රාත්තුව රුපියල් බිලියන 4. 87ක මුදලකට ඇක්සස් ඉංජිනීරින් සමාගම වෙත පවරා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැළණිය-පැරණි-දුම්රිය-පාලම-ප්‍රතිසංස්කරණය-කරයි/1-701411",
+        "source": "Lankadeepa Latest",
+        "published": 1796127000
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796147238.7913392,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "8553b64ab9bd10aaa74d08b1": {
+      "at": 1796147238.7913392,
+      "article": {
+        "id": "8553b64ab9bd10aaa74d08b1",
+        "title_si": "නාමල් සහ ජානකි ලබන 15 දක්වා යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුවේ අල්ලස් සිද්ධියට අදාළව පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ සහ ක්‍රිෂ් සමාගමේ හිටපු අධ්‍යක්ෂවරියක වන ජානකි සිරිවර්ධන ලබන දෙසැම්බර් 15 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාරගත කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/174968",
+        "source": "Siyatha News",
+        "published": 1796124711
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796147238.7913392,
       "media_status": "awaiting_verified_event_media"
     }
   },
