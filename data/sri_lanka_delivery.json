@@ -12441,7 +12441,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796176500
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1373",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128902279318605",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "a2f83909d5b576407ed7a129": {
       "article": {
@@ -12452,7 +12464,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796176260
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1374",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128902357318605",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "d31249197c3699c20393c993": {
       "article": {
@@ -12463,7 +12487,19 @@
         "source": "Neth International",
         "published": 1796170562
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1375",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128902459318605",
+          "at": 1796190696.3222897,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -12485,7 +12521,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796190491.4917233,
+  "last_scan_at": 1796190696.3222897,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -12846,6 +12882,16 @@
       "facebook": {
         "id": "1020689164470492_122128486593318605",
         "format": "licensed_subject_stock"
+      }
+    },
+    "7ca18fc513c720c522a46550": {
+      "telegram": {
+        "id": "1376",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128902573318605",
+        "format": "branded_news_graphic"
       }
     }
   },
@@ -16595,7 +16641,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796190491.4917233,
+      "last_attempt_at": 1796190696.3222897,
       "media_status": "awaiting_verified_event_media"
     },
     "988bc3649e7021ed2f91dab1": {
@@ -16610,7 +16656,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796190491.4917233,
+      "last_attempt_at": 1796190696.3222897,
       "media_status": "awaiting_verified_event_media"
     },
     "699033ad6dd41cb8068635e1": {
@@ -16625,7 +16671,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796190491.4917233,
+      "last_attempt_at": 1796190696.3222897,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "0368dc6a393a65f17be09e14": {
+      "at": 1796190696.3222897,
+      "article": {
+        "id": "0368dc6a393a65f17be09e14",
+        "title_si": "බෝගම්බර වැවෙන් මළ සිරුක් හමුවේ",
+        "summary_si": "මහනුවර ඓතිහාසික බෝගම්බර වැවේ නාදුන්න මළ සිරුරක් තිබී හමු වූ බව පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බෝගම්බර-වැවෙන්-මළ-සිරුක්-හමුවේ/1-701414",
+        "source": "Lankadeepa Latest",
+        "published": 1796176500
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796190696.3222897,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "a2f83909d5b576407ed7a129": {
+      "at": 1796190696.3222897,
+      "article": {
+        "id": "a2f83909d5b576407ed7a129",
+        "title_si": "පළාත් කීපයකට ගිගුරුම් සහිත වැසි",
+        "summary_si": "උතුරු, උතුරු-මැද, නැගෙනහිර සහ ඌව පළාත්වලත්, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති වන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පළාත්-කීපයකට-ගිගුරුම්-සහිත-වැසි/1-701413",
+        "source": "Lankadeepa Latest",
+        "published": 1796176260
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796190696.3222897,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "d31249197c3699c20393c993": {
+      "at": 1796190696.3222897,
+      "article": {
+        "id": "d31249197c3699c20393c993",
+        "title_si": "අමෙරිකානු ප්‍රකෝටිපති ව්‍යාපාරික වොරන් බෆට් අභාවප්‍රාප්ත වෙයි",
+        "summary_si": "බර්ක්ෂයර් හැත්වේ (Berkshire Hathaway) සමාගමේ හිටපු ප්‍රධාන විධායක නිලධාරියා මෙන්ම ප්‍රකට පරිත්‍යාගශීලියෙකු ද වන අමෙරිකානු ප්‍රකෝටිපති ව්‍යාපාරික වොරන් බෆට් (96 ) අභාවප්‍රාප්ත වී තිබෙනවා. සිය පියාගේ වියෝව සම්බන්ධයෙන් සමාගම නිවේදනයක් නිකුත් කරමින් බර්ක්ෂයර් අධ්‍යක්ෂ මණ්ඩලයේ සභාපතිවරයා වන ඔහුගේ පුත්‍රයා සඳහන් කර ඇත්තේ, සිය පියාගේ ස්ථාවර පැවැත්ම ප්‍රසිද්ධ ජයග්‍රහණවලින් ඔබ්බට ගොස් තම ජීවිත හැඩගැස්වීමට දායක වූ ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%85%e0%b6%b8%e0%b7%99%e0%b6%bb%e0%b7%92%e0%b6%9a%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%9a%e0%b7%9d%e0%b6%a7%e0%b7%92%e0%b6%b4%e0%b6%ad%e0%b7%92-%e0%b7%80%e0%b7%8a/",
+        "source": "Neth International",
+        "published": 1796170562
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796190696.3222897,
       "media_status": "awaiting_verified_event_media"
     }
   },
