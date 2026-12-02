@@ -658,5 +658,17 @@
     "official_video_url": "https://www.youtube.com/watch?v=UCi4uPkuL8A",
     "official_video_verified": true,
     "official_video_evidence": "The exact Siyatha article embeds this video. The watch page identifies Siyatha News, publication on 2026-12-02, and title “රට පැන්න අපරාධකරුවන් 41ක් ගැන තොරතුරු | Siyatha News”, matching the reported police statement about 41 wanted people."
+  },
+  "24e540272f1c7a5018a17488": {
+    "article_url": "https://www.lankadeepa.lk/latest_news/ආණ්ඩුවේ-ආර්ථික-ඔස්තාර්-අයිඑම්එෆ්-එක-ළඟ-හැරමිටි-ගහගෙන/1-701452",
+    "body_si": "ජාත්‍යන්තර මූල්‍ය අරමුදල සමඟ ඇති ගිවිසුම සංශෝධනය කරන බවට දුන් පොරොන්දුව ආණ්ඩුව ඉටු කර නැතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස දෙසැම්බර් 2 වැනිදා පාර්ලිමේන්තුවේදී පැවසීය. අරමුදලේ වැඩසටහන යටතේ අවශ්‍ය ප්‍රමාණය ඉක්මවා බදු අය කරන බවට චෝදනා කළ ඔහු ජනතාව මත පැටවී ඇති බදු බර අඩු කිරීමට පියවර ගන්නා ලෙස ඉල්ලා සිටියේය.\n\nවිපක්ෂ නායකවරයා අදහස් දැක්වූයේ 2027 අයවැයේ කාරක සභා අවස්ථාවේ නවවැනි දිනයේදීය. එදින විවාදය අවසානයේ කර්මාන්ත හා ව්‍යවසායකත්ව සංවර්ධන අමාත්‍යාංශයේ වැය ශීර්ෂ සංශෝධන රහිතව සම්මත විය. වැවිලි හා ප්‍රජා යටිතල පහසුකම් අමාත්‍යාංශයේ වැය ශීර්ෂ සංශෝධන සහිතව සම්මත වූ බව පාර්ලිමේන්තුව වාර්තා කළේය. අමාත්‍යාංශ දෙකෙහිම වැය ශීර්ෂ සඳහා ඡන්ද විමසීමක් ඉල්ලා සිටියේ නැත.",
+    "facts_reviewed": true,
+    "source_refs": [
+      "https://www.lankadeepa.lk/latest_news/ආණ්ඩුවේ-ආර්ථික-ඔස්තාර්-අයිඑම්එෆ්-එක-ළඟ-හැරමිටි-ගහගෙන/1-701452",
+      "https://www.newswire.lk/2026/12/02/govt-taxing-people-beyond-imf-requirements-sajith-premadasa/",
+      "https://www.parliament.lk/en/home/parliament-news/view/5610",
+      "https://www.parliament.lk/uploaded/budget/budget2027-csd-prog-en.pdf"
+    ],
+    "checked_at": "2026-12-02T16:53:35Z"
   }
 }
