@@ -13182,6 +13182,52 @@
         }
       },
       "uncertain": {}
+    },
+    "8512868fc2e7249278c72423": {
+      "article": {
+        "id": "8512868fc2e7249278c72423",
+        "title_si": "කුඩු සලිඳුගේ ගෝලයෙක් තියුණු අවි සමග මාට්ටු",
+        "summary_si": "මත්ද්‍රව්‍ය හා සංවිධානාත්මක අපරාධ කල්ලි සාමාජික පානදුරේ කුඩු සලිඳු නමැත්තාගේ මත්ද්‍රව්‍ය හා සංවිධානාත්මක අපරාධවලට සම්බන්ධ සැකකරුවකු ඇතුළු තිදෙනෙකු තියුණු ආයුධ සහ මත්ද්‍රව්‍ය සමග අත්අඩංගුවට ගත් බව පොලිස් විශේෂ කාර්ය බළකාය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩු-සලිඳුගේ-ගෝලයෙක්-තියුණු-අවි-සමග-මාට්ටු/1-701458",
+        "source": "Lankadeepa Latest",
+        "published": 1796234220
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1414",
+          "at": 1796236266.451814,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128994847318605",
+          "at": 1796236266.451814,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "2c56bc28afd160ea610a55a6": {
+      "article": {
+        "id": "2c56bc28afd160ea610a55a6",
+        "title_si": "පාසල් දරුවකු බ්‍රාහ්මණගම ඇළට තල්ලු කරලා",
+        "summary_si": "හෝමාගම, නියදගල බණ්ඩාර මාවතේ පිහිටි එගොඩවත්ත පාලම අසලින් බ්‍රාහ්මණගම මහඇළට වැටුණු 13 හැවිරිදි සිසුවකු අතුරුදන්ව ඇතැයි හෝමගම මූලස්ථාන පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාසල්-දරුවකු-බ්‍රාහ්මණගම-ඇළට-තල්ලු-කරලා/1-701457",
+        "source": "Lankadeepa Latest",
+        "published": 1796233800
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1415",
+          "at": 1796236266.451814,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128994937318605",
+          "at": 1796236266.451814,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13203,7 +13249,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796233875.4392395,
+  "last_scan_at": 1796236266.451814,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13673,6 +13719,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128989423318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f60d79e694e303f7b9e4357d": {
+      "telegram": {
+        "id": "1416",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128995015318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17513,7 +17569,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17528,7 +17584,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17543,7 +17599,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17558,7 +17614,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17573,7 +17629,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17603,7 +17659,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17618,7 +17674,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17633,7 +17689,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "454e9606bbd166f7bfcd7e45": {
@@ -17648,7 +17704,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "0a09e6b80637202ad3be1805": {
@@ -17663,7 +17719,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "b94ab2f451e5b667d7b32de5": {
@@ -17678,7 +17734,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "0bf721a8484e29aa84ffb51c": {
@@ -17693,7 +17749,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "42ce0f2bd08dd1e1b5d09774": {
@@ -17708,7 +17764,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "6324115efdb34bdd2c530155": {
@@ -17723,7 +17779,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "a46b8ec3fe8e64b172e54015": {
@@ -17738,7 +17794,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17753,7 +17809,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17768,7 +17824,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "daa5eaf29e9e389a17704bc8": {
@@ -17783,7 +17839,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "ee4b5307c9c7118c8ab9ffe0": {
@@ -17798,7 +17854,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "8b608d50a56583fff48e86d1": {
@@ -17813,7 +17869,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "f60d79e694e303f7b9e4357d": {
@@ -17828,7 +17884,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796233875.4392395,
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     },
     "61ab2be70e359cfe846cc891": {
@@ -17889,6 +17945,36 @@
       "status": "queued",
       "destinations": {},
       "last_attempt_at": 1796233875.4392395,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "8512868fc2e7249278c72423": {
+      "at": 1796236266.451814,
+      "article": {
+        "id": "8512868fc2e7249278c72423",
+        "title_si": "කුඩු සලිඳුගේ ගෝලයෙක් තියුණු අවි සමග මාට්ටු",
+        "summary_si": "මත්ද්‍රව්‍ය හා සංවිධානාත්මක අපරාධ කල්ලි සාමාජික පානදුරේ කුඩු සලිඳු නමැත්තාගේ මත්ද්‍රව්‍ය හා සංවිධානාත්මක අපරාධවලට සම්බන්ධ සැකකරුවකු ඇතුළු තිදෙනෙකු තියුණු ආයුධ සහ මත්ද්‍රව්‍ය සමග අත්අඩංගුවට ගත් බව පොලිස් විශේෂ කාර්ය බළකාය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩු-සලිඳුගේ-ගෝලයෙක්-තියුණු-අවි-සමග-මාට්ටු/1-701458",
+        "source": "Lankadeepa Latest",
+        "published": 1796234220
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796236266.451814,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "2c56bc28afd160ea610a55a6": {
+      "at": 1796236266.451814,
+      "article": {
+        "id": "2c56bc28afd160ea610a55a6",
+        "title_si": "පාසල් දරුවකු බ්‍රාහ්මණගම ඇළට තල්ලු කරලා",
+        "summary_si": "හෝමාගම, නියදගල බණ්ඩාර මාවතේ පිහිටි එගොඩවත්ත පාලම අසලින් බ්‍රාහ්මණගම මහඇළට වැටුණු 13 හැවිරිදි සිසුවකු අතුරුදන්ව ඇතැයි හෝමගම මූලස්ථාන පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාසල්-දරුවකු-බ්‍රාහ්මණගම-ඇළට-තල්ලු-කරලා/1-701457",
+        "source": "Lankadeepa Latest",
+        "published": 1796233800
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796236266.451814,
       "media_status": "awaiting_verified_event_media"
     }
   },
