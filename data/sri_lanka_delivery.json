@@ -12579,7 +12579,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796192520
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1383",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128910505318605",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "82bdf221cebe25bade71dda4": {
       "article": {
@@ -12590,7 +12602,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796192460
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4f12a97feb0a2a9d4bc47c54": {
       "article": {
@@ -12601,7 +12614,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796191680
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "61ab2be70e359cfe846cc891": {
       "article": {
@@ -12612,7 +12626,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796191500
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a48c71f55bf0887ad489f668": {
       "article": {
@@ -12623,7 +12638,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796191320
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6651d22006348ff44906c71f": {
       "article": {
@@ -12634,7 +12650,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796191200
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1ec67630605d888e9aef0c41": {
       "article": {
@@ -12645,7 +12662,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796190960
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "714d9b206437b678856fd1dd": {
       "article": {
@@ -12656,7 +12674,54 @@
         "source": "Ada Derana Sinhala",
         "published": 1796175256
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "10232c2a1e60802a75de0fde": {
+      "article": {
+        "id": "10232c2a1e60802a75de0fde",
+        "title_si": "Donald Trump සහ Benjamin Netanyahu ගේ දේශපාලන ප්‍රතිවාදියා අතර දුරකථන සාකච්ඡාවක්",
+        "summary_si": "ඇමරිකානු ජනාධිපති Donald Trump, ඊශ්‍රායල අගමැති Benjamin Netanyahu ගේ දේශපාලන ප්‍රතිවාදියකු වන හිටපු හමුදා ප්‍රධානී Gadi Eisenkot සමඟ පළමු වරට දුරකථන සාකච්ඡාවක් පවත්වා තිබේ. ඊශ්‍රායලයේ නව ආණ්ඩුවක් පිහිටුවීම සඳහා Eisenkot සිය දේශපාලන සන්ධානය ශක්තිමත් කරමින් සිටින අතර, Netanyahu ගේ දීර්ඝකාලීන නායකත්වය අවසන් කිරීමේ දේශපාලන උත්සාහය ද ඉදිරියට ගෙන යමින් සිටියි.",
+        "link": "https://siyathanews.lk/archives/174983",
+        "source": "Siyatha News",
+        "published": 1796194879
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1381",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128910367318605",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "e0d68e661869ab99e5dba913": {
+      "article": {
+        "id": "e0d68e661869ab99e5dba913",
+        "title_si": "ලෝක බෞද්ධ සංඝ සම්මේලනයේ දී යෝජනා රැසක්",
+        "summary_si": "ලෝක බෞද්ධ සංඝ සම්මේලනයේ (WBSC) 11 වැනි මහා සම්මේලනය, 60 වැනි සංවත්සර සැමරුම සහ දෙවැනි විධායක කමිටු රැස්වීමේදී බුද්ධ ශාසනයේ අභිවෘද්ධිය සහ සමස්ත මානව වර්ගයාගේ යහපත උදෙසා වන යෝජනා ඒකමතිකව සම්මත කර ගනු ලැබූ අතර ඒ පිළිබඳ ප්‍රකාශනය මහනුවරදී පැවැති සමාප්ති උත්සවයේදී නිකුත් කරනු ලැබීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලෝක-බෞද්ධ-සංඝ-සම්මේලනයේ-දී-යෝජනා-රැසක්/1-701435",
+        "source": "Lankadeepa Latest",
+        "published": 1796193600
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1382",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128910445318605",
+          "at": 1796197725.778626,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -12678,7 +12743,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796194289.7425857,
+  "last_scan_at": 1796197725.778626,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13058,6 +13123,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128906173318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "bfdb8e3bfd9f1d541effa772": {
+      "telegram": {
+        "id": "1384",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128910643318605",
         "format": "branded_news_graphic"
       }
     }
@@ -16808,7 +16883,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "988bc3649e7021ed2f91dab1": {
@@ -16823,7 +16898,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "699033ad6dd41cb8068635e1": {
@@ -16838,7 +16913,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "0368dc6a393a65f17be09e14": {
@@ -16853,7 +16928,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "a2f83909d5b576407ed7a129": {
@@ -16868,7 +16943,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "d31249197c3699c20393c993": {
@@ -16883,7 +16958,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "798aea13f0999ec15beb9640": {
@@ -16898,7 +16973,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -16913,7 +16988,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -16928,7 +17003,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796194289.7425857,
+      "last_attempt_at": 1796197725.778626,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "10232c2a1e60802a75de0fde": {
+      "at": 1796197725.778626,
+      "article": {
+        "id": "10232c2a1e60802a75de0fde",
+        "title_si": "Donald Trump සහ Benjamin Netanyahu ගේ දේශපාලන ප්‍රතිවාදියා අතර දුරකථන සාකච්ඡාවක්",
+        "summary_si": "ඇමරිකානු ජනාධිපති Donald Trump, ඊශ්‍රායල අගමැති Benjamin Netanyahu ගේ දේශපාලන ප්‍රතිවාදියකු වන හිටපු හමුදා ප්‍රධානී Gadi Eisenkot සමඟ පළමු වරට දුරකථන සාකච්ඡාවක් පවත්වා තිබේ. ඊශ්‍රායලයේ නව ආණ්ඩුවක් පිහිටුවීම සඳහා Eisenkot සිය දේශපාලන සන්ධානය ශක්තිමත් කරමින් සිටින අතර, Netanyahu ගේ දීර්ඝකාලීන නායකත්වය අවසන් කිරීමේ දේශපාලන උත්සාහය ද ඉදිරියට ගෙන යමින් සිටියි.",
+        "link": "https://siyathanews.lk/archives/174983",
+        "source": "Siyatha News",
+        "published": 1796194879
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796197725.778626,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "e0d68e661869ab99e5dba913": {
+      "at": 1796197725.778626,
+      "article": {
+        "id": "e0d68e661869ab99e5dba913",
+        "title_si": "ලෝක බෞද්ධ සංඝ සම්මේලනයේ දී යෝජනා රැසක්",
+        "summary_si": "ලෝක බෞද්ධ සංඝ සම්මේලනයේ (WBSC) 11 වැනි මහා සම්මේලනය, 60 වැනි සංවත්සර සැමරුම සහ දෙවැනි විධායක කමිටු රැස්වීමේදී බුද්ධ ශාසනයේ අභිවෘද්ධිය සහ සමස්ත මානව වර්ගයාගේ යහපත උදෙසා වන යෝජනා ඒකමතිකව සම්මත කර ගනු ලැබූ අතර ඒ පිළිබඳ ප්‍රකාශනය මහනුවරදී පැවැති සමාප්ති උත්සවයේදී නිකුත් කරනු ලැබීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලෝක-බෞද්ධ-සංඝ-සම්මේලනයේ-දී-යෝජනා-රැසක්/1-701435",
+        "source": "Lankadeepa Latest",
+        "published": 1796193600
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796197725.778626,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "1c5bd8085d58a7a7cf0382b5": {
+      "at": 1796197725.778626,
+      "article": {
+        "id": "1c5bd8085d58a7a7cf0382b5",
+        "title_si": "ජාජබට බලය හිමි යටියන්තොට පුංචි ආණ්ඩුවේ අය වැය පරාදයි",
+        "summary_si": "ජාතික ජන බලවේගයට බලය හිමි යටියන්තොට ප්‍රාදේශීය සභාවේ ලබන 2027 වර්ෂය සඳහා වූ අයවැය කෙටුම්පත අද (2) පැවැති මහා සභාවේදී ඡන්ද හතරකින් පරාජයට පත්විය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාජබට-බලය-හිමි-යටියන්තොට-පුංචි-ආණ්ඩුවේ-අය-වැය-පරාදයි/1-701433",
+        "source": "Lankadeepa Latest",
+        "published": 1796192520
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796197725.778626,
       "media_status": "awaiting_verified_event_media"
     }
   },
