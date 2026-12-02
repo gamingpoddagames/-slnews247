@@ -12626,7 +12626,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796191500
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1407",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128982673318605",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a48c71f55bf0887ad489f668": {
@@ -12638,7 +12649,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796191320
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1408",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128982781318605",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6651d22006348ff44906c71f": {
@@ -13115,6 +13137,29 @@
         }
       },
       "uncertain": {}
+    },
+    "f60d79e694e303f7b9e4357d": {
+      "article": {
+        "id": "f60d79e694e303f7b9e4357d",
+        "title_si": "රුවන්පුර අධිවේගී මාර්ගයේ කහතුඩුව – ඉංගිරිය දක්වා කොටසේ ඉදිකිරීම් ජනපති ප්‍රධානත්වයෙන් ඇරඹේ",
+        "summary_si": "රුවන්පුර අධිවේගී මාර්ග ව්‍යාපෘතියේ කහතුඩුව සිට ඉංගිරිය දක්වා කොටසේ ඉදිකිරීම් ජනාධිපති අනුර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (01) ආරම්භ කෙරිණි.",
+        "link": "https://lankatruth.com/si/?p=207288",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796230016
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1406",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128982589318605",
+          "at": 1796230441.4929986,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13136,7 +13181,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796226948.9185202,
+  "last_scan_at": 1796230441.4929986,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13576,6 +13621,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128979277318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "24e540272f1c7a5018a17488": {
+      "telegram": {
+        "id": "1409",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128982865318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17416,7 +17471,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17431,7 +17486,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17446,7 +17501,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17461,7 +17516,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17476,7 +17531,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17491,7 +17546,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "e68b999a1a655e9dae4037e1": {
@@ -17506,7 +17561,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17521,7 +17576,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17536,7 +17591,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "454e9606bbd166f7bfcd7e45": {
@@ -17551,7 +17606,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "0a09e6b80637202ad3be1805": {
@@ -17566,7 +17621,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "b94ab2f451e5b667d7b32de5": {
@@ -17581,7 +17636,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "0bf721a8484e29aa84ffb51c": {
@@ -17596,7 +17651,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "42ce0f2bd08dd1e1b5d09774": {
@@ -17611,7 +17666,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "6324115efdb34bdd2c530155": {
@@ -17626,7 +17681,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "a46b8ec3fe8e64b172e54015": {
@@ -17641,7 +17696,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17656,7 +17711,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17671,7 +17726,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "daa5eaf29e9e389a17704bc8": {
@@ -17686,7 +17741,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "ee4b5307c9c7118c8ab9ffe0": {
@@ -17701,7 +17756,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     },
     "8b608d50a56583fff48e86d1": {
@@ -17716,7 +17771,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226948.9185202,
+      "last_attempt_at": 1796230441.4929986,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "f60d79e694e303f7b9e4357d": {
+      "at": 1796230441.4929986,
+      "article": {
+        "id": "f60d79e694e303f7b9e4357d",
+        "title_si": "රුවන්පුර අධිවේගී මාර්ගයේ කහතුඩුව – ඉංගිරිය දක්වා කොටසේ ඉදිකිරීම් ජනපති ප්‍රධානත්වයෙන් ඇරඹේ",
+        "summary_si": "රුවන්පුර අධිවේගී මාර්ග ව්‍යාපෘතියේ කහතුඩුව සිට ඉංගිරිය දක්වා කොටසේ ඉදිකිරීම් ජනාධිපති අනුර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (01) ආරම්භ කෙරිණි.",
+        "link": "https://lankatruth.com/si/?p=207288",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796230016
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796230441.4929986,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "61ab2be70e359cfe846cc891": {
+      "at": 1796230441.4929986,
+      "article": {
+        "id": "61ab2be70e359cfe846cc891",
+        "title_si": "වොරන් බෆට් දිවි ගමන අවසන් කරයි",
+        "summary_si": "ලොව ප්‍රකට ඇමරිකන් ප්‍රකෝටිපති ආයෝජක වොරන් බෆට් අභාවප්‍රාප්ත විය. මියයන විය ඔහුගේ වයස අවුරුදු 96 කි. දශක හයකට ආසන්න කාලයක්, ‘බර්ක්ෂයර් හැතවේ’ සමාගමේ ප්‍රධාන විධායක නිලධාරියා ලෙස කටයුතු කළ බෆට්, ආයෝජන ලෝකයේ වඩාත්ම ගෞරවාදරයට පාත්‍ර වූ අයෙකි.",
+        "link": "https://www.lankadeepa.lk/world_news/වොරන්-බෆට්-දිවි-ගමන-අවසන්-කරයි/14-701431",
+        "source": "Lankadeepa World",
+        "published": 1796191500
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796230441.4929986,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "a48c71f55bf0887ad489f668": {
+      "at": 1796230441.4929986,
+      "article": {
+        "id": "a48c71f55bf0887ad489f668",
+        "title_si": "සම්මානනීය ප්‍රවීණ නළු මයිකල් කේන් සමුගනී",
+        "summary_si": "ඔස්කාර් සම්මානලාභී බ්‍රිතාන්‍ය සිනමා තරුව ශ්‍රීමත් මයිකල් කේන් අභාවප්‍රාප්ත විය. ඔහුගේ වයස අවුරුදු 93 කි. මයිකල් කේන් දශක ගණනක් පුරා, හොලිවුඩ් සිනමා නිර්මාණ රැසකට දායක වුණු විශිෂ්ට රංගන ශිල්පියෙකි.",
+        "link": "https://www.lankadeepa.lk/world_news/සම්මානනීය-ප්‍රවීණ-නළු-මයිකල්-කේන්-සමුගනී/14-701430",
+        "source": "Lankadeepa World",
+        "published": 1796191320
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796230441.4929986,
       "media_status": "awaiting_verified_event_media"
     }
   },
