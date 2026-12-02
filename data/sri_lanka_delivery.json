@@ -12801,7 +12801,19 @@
         "source": "Siyatha News",
         "published": 1796207154
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1389",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128925433318605",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "0a09e6b80637202ad3be1805": {
       "article": {
@@ -12812,7 +12824,19 @@
         "source": "Siyatha News",
         "published": 1796206201
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1390",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128925523318605",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "b94ab2f451e5b667d7b32de5": {
       "article": {
@@ -12823,7 +12847,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796206140
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1391",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128925631318605",
+          "at": 1796208855.0948691,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "42ce0f2bd08dd1e1b5d09774": {
       "article": {
@@ -12834,7 +12870,8 @@
         "source": "Siyatha News",
         "published": 1796205514
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6324115efdb34bdd2c530155": {
       "article": {
@@ -12845,7 +12882,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796205180
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "bda71a0cec4894efb6914ce0": {
       "article": {
@@ -12856,7 +12894,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796202780
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "462e3156b26866c84bdf9a66": {
       "article": {
@@ -12867,7 +12906,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796202420
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "47c44183073b28fd4f12a15b": {
       "article": {
@@ -12878,7 +12918,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796201340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "643c25b0c724b86aee06ba74": {
       "article": {
@@ -12889,7 +12930,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796198340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -12911,7 +12953,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796208720.9147358,
+  "last_scan_at": 1796208855.0948691,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13311,6 +13353,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128925235318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "10232c2a1e60802a75de0fde": {
+      "telegram": {
+        "id": "1392",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128925721318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17061,7 +17113,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "988bc3649e7021ed2f91dab1": {
@@ -17076,7 +17128,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "699033ad6dd41cb8068635e1": {
@@ -17091,7 +17143,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "0368dc6a393a65f17be09e14": {
@@ -17106,7 +17158,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "a2f83909d5b576407ed7a129": {
@@ -17121,7 +17173,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "d31249197c3699c20393c993": {
@@ -17136,7 +17188,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "798aea13f0999ec15beb9640": {
@@ -17151,7 +17203,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17166,7 +17218,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17181,7 +17233,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17196,7 +17248,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17211,7 +17263,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17226,7 +17278,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "e68b999a1a655e9dae4037e1": {
@@ -17241,7 +17293,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17256,7 +17308,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17271,7 +17323,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208720.9147358,
+      "last_attempt_at": 1796208855.0948691,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "454e9606bbd166f7bfcd7e45": {
+      "at": 1796208855.0948691,
+      "article": {
+        "id": "454e9606bbd166f7bfcd7e45",
+        "title_si": "GMOA පළාත් 3ක වැඩවර්ජනයක (VIDEO)",
+        "summary_si": "රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය පළාත් 03 ක් ආවරණය වන පරිදි සංකේත වැඩවර්ජනයක් ආරම්භ කර තිබෙනවා. ඒ උතුර, උතුරු මැද සහ වයඹ පළාත් කේන්ද්‍ර කර ගනිමිනුයි. මේ අතර විශ්වවිද්‍යාල අනධ්‍යයන සේවකයන් ආරම්භ කළ වර්ජන ක්‍රියාමාර්ගය අද දෙවන දිනටත් ක්‍රියාත්මකයි.",
+        "link": "https://siyathanews.lk/archives/175002",
+        "source": "Siyatha News",
+        "published": 1796207154
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796208855.0948691,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "0a09e6b80637202ad3be1805": {
+      "at": 1796208855.0948691,
+      "article": {
+        "id": "0a09e6b80637202ad3be1805",
+        "title_si": "රට පැන්න අපරාධකරුවන් 41ක් ගැන තොරතුරු (VIDEO)",
+        "summary_si": "රටවල් කිහිපයක සැඟව සිටින මෙරට සංවිධානාත්මක අපරාධකරුවන් 41 දෙනෙකු පිළිබඳ තොරතුරු ලැබී ඇති බව පොලිස්පති නීතිඥ ප්‍රියන්ත වීරසූරිය පවසනවා. ඔවුන් ශ්‍රී ලංකාවට රැගෙන ඒමට කටයුතු කරමින් සිටින බවයි ඔහු වැඩිදුරටත් ප්‍රකාශ කළේ. චීනයේ පැවැත්වෙන ජාත්‍යන්තර පොලිස් මහා සමුළුවට එක්වෙමින් පොලිස්පතිවරයා මේ බව ප්‍රකාශ කළා.",
+        "link": "https://siyathanews.lk/archives/174996",
+        "source": "Siyatha News",
+        "published": 1796206201
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796208855.0948691,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "b94ab2f451e5b667d7b32de5": {
+      "at": 1796208855.0948691,
+      "article": {
+        "id": "b94ab2f451e5b667d7b32de5",
+        "title_si": "මැණික් ව්‍යාපාරකයාගේ සිරුර හෝටල් කාමරයේ",
+        "summary_si": "​බෙලිහුල්ඔය ප්‍රදේශයේ හෝටලයක නවාතැන් ගෙන සිටි මැණික් ව්‍යාපාරිකයකු මියගොස් සිටියදී පෙරේදා 30 වැනිදා රාත්‍රියේ සොයාගත් බව සමනලවැව පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මැණික්-ව්‍යාපාරකයාගේ-සිරුර-හෝටල්-කාමරයේ/1-701447",
+        "source": "Lankadeepa Latest",
+        "published": 1796206140
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796208855.0948691,
       "media_status": "awaiting_verified_event_media"
     }
   },
