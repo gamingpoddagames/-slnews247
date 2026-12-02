@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T10:51:24Z",
+  "timestamp": "2026-12-02T15:53:51Z",
   "reason": "stale_production_run",
-  "last_success_run_id": 46835670074,
-  "note": "Resume production scanning after the 07:49:37 UTC success."
+  "last_success_run_id": 46874704072,
+  "note": "Resume scanning after the last success at 11:48:57 UTC."
 }
