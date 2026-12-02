@@ -13228,6 +13228,29 @@
         }
       },
       "uncertain": {}
+    },
+    "11860ec5b85cb9e40a8e2602": {
+      "article": {
+        "id": "11860ec5b85cb9e40a8e2602",
+        "title_si": "රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් යුක්‍රේනයේ පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට – කියෙව්හි ජර්මානු තානාපති කාර්යාලයටත් හානි",
+        "summary_si": "යුක්‍රේනය පුරා එල්ල වූ රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට පත්ව, 90කට වැඩි පිරිසක් තුවාල ලබා තිබෙනවා. මෙම ප්‍රහාරවලින් කියෙව් අගනුවර පිහිටි ජර්මානු තානාපති කාර්යාල ගොඩනැගිල්ලට ද හානි සිදුව ඇති බව ජර්මනිය පවසනවා. කෙසේවෙතත් ඉන් කිසිවෙකුටත් තුවාල සිදුව නැහැ. කියෙව් අගනුවරින් පමණක් මරණ 10ක් වාර්තා වී ඇති අතර, තවත් 50 දෙනෙකු තුවාල ලබා තිබෙනවා. ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%bb%e0%b7%94%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b6%a9%e0%b7%8a%e0%b6%bb%e0%b7%9d%e0%b6%b1-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%84%e0%b7%8f%e0%b6%bb%e0%b7%80/",
+        "source": "Neth International",
+        "published": 1796254973
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1418",
+          "at": 1796255606.9739375,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129019519318605",
+          "at": 1796255606.9739375,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13249,7 +13272,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796248163.591337,
+  "last_scan_at": 1796255606.9739375,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -17804,7 +17827,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17819,7 +17842,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17834,7 +17857,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "daa5eaf29e9e389a17704bc8": {
@@ -17849,7 +17872,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "ee4b5307c9c7118c8ab9ffe0": {
@@ -17864,7 +17887,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "8b608d50a56583fff48e86d1": {
@@ -17879,7 +17902,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "f60d79e694e303f7b9e4357d": {
@@ -17894,7 +17917,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "61ab2be70e359cfe846cc891": {
@@ -17969,7 +17992,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     },
     "2c56bc28afd160ea610a55a6": {
@@ -17984,7 +18007,22 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796248163.591337,
+      "last_attempt_at": 1796255606.9739375,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "11860ec5b85cb9e40a8e2602": {
+      "at": 1796255606.9739375,
+      "article": {
+        "id": "11860ec5b85cb9e40a8e2602",
+        "title_si": "රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් යුක්‍රේනයේ පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට – කියෙව්හි ජර්මානු තානාපති කාර්යාලයටත් හානි",
+        "summary_si": "යුක්‍රේනය පුරා එල්ල වූ රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට පත්ව, 90කට වැඩි පිරිසක් තුවාල ලබා තිබෙනවා. මෙම ප්‍රහාරවලින් කියෙව් අගනුවර පිහිටි ජර්මානු තානාපති කාර්යාල ගොඩනැගිල්ලට ද හානි සිදුව ඇති බව ජර්මනිය පවසනවා. කෙසේවෙතත් ඉන් කිසිවෙකුටත් තුවාල සිදුව නැහැ. කියෙව් අගනුවරින් පමණක් මරණ 10ක් වාර්තා වී ඇති අතර, තවත් 50 දෙනෙකු තුවාල ලබා තිබෙනවා. ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%bb%e0%b7%94%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b6%a9%e0%b7%8a%e0%b6%bb%e0%b7%9d%e0%b6%b1-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%84%e0%b7%8f%e0%b6%bb%e0%b7%80/",
+        "source": "Neth International",
+        "published": 1796254973
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796255606.9739375,
       "media_status": "awaiting_verified_event_media"
     }
   },
