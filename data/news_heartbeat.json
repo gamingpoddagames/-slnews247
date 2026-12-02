@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T15:53:51Z",
+  "timestamp": "2026-12-02T17:49:25Z",
   "reason": "stale_production_run",
-  "last_success_run_id": 46874704072,
-  "note": "Resume scanning after the last success at 11:48:57 UTC."
+  "last_success_run_id": 46920495370,
+  "note": "Latest listed success ended at 15:56:45 UTC. Delivery journal last scanned at 16:54:01 UTC."
 }
