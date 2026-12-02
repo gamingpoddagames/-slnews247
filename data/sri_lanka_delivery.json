@@ -12870,7 +12870,18 @@
         "source": "Siyatha News",
         "published": 1796205514
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1395",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128958121318605",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6324115efdb34bdd2c530155": {
@@ -12882,7 +12893,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796205180
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1396",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128958223318605",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bda71a0cec4894efb6914ce0": {
@@ -12932,6 +12954,29 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "0bf721a8484e29aa84ffb51c": {
+      "article": {
+        "id": "0bf721a8484e29aa84ffb51c",
+        "title_si": "තව ලොකු පුටු දෙකකට මැතිසබේ අනුමැතිය",
+        "summary_si": "නව තානාපතිවරයෙකු සහ අමාත්‍යාංශ ලේකම්වරියක පත් කිරීමට පාර්ලිමේන්තුවේ උසස් නිලතල පිළිබඳ කාරක සභාවේ අනුමැතිය පසුගියදා හිමි විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/තව-ලොකු-පුටු-දෙකකට-මැතිසබේ-අනුමැතිය/1-701451",
+        "source": "Lankadeepa Latest",
+        "published": 1796208720
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1394",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128958061318605",
+          "at": 1796212082.9774857,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -12953,7 +12998,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796208855.0948691,
+  "last_scan_at": 1796212082.9774857,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13363,6 +13408,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128925721318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "e68b999a1a655e9dae4037e1": {
+      "telegram": {
+        "id": "1397",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128958301318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17113,7 +17168,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "988bc3649e7021ed2f91dab1": {
@@ -17128,7 +17183,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "699033ad6dd41cb8068635e1": {
@@ -17143,7 +17198,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "0368dc6a393a65f17be09e14": {
@@ -17158,7 +17213,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "a2f83909d5b576407ed7a129": {
@@ -17173,7 +17228,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "d31249197c3699c20393c993": {
@@ -17188,7 +17243,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "798aea13f0999ec15beb9640": {
@@ -17203,7 +17258,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17218,7 +17273,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17233,7 +17288,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17248,7 +17303,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17263,7 +17318,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17278,7 +17333,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "e68b999a1a655e9dae4037e1": {
@@ -17293,7 +17348,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17308,7 +17363,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17323,7 +17378,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "454e9606bbd166f7bfcd7e45": {
@@ -17338,7 +17393,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "0a09e6b80637202ad3be1805": {
@@ -17353,7 +17408,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     },
     "b94ab2f451e5b667d7b32de5": {
@@ -17368,7 +17423,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796208855.0948691,
+      "last_attempt_at": 1796212082.9774857,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "0bf721a8484e29aa84ffb51c": {
+      "at": 1796212082.9774857,
+      "article": {
+        "id": "0bf721a8484e29aa84ffb51c",
+        "title_si": "තව ලොකු පුටු දෙකකට මැතිසබේ අනුමැතිය",
+        "summary_si": "නව තානාපතිවරයෙකු සහ අමාත්‍යාංශ ලේකම්වරියක පත් කිරීමට පාර්ලිමේන්තුවේ උසස් නිලතල පිළිබඳ කාරක සභාවේ අනුමැතිය පසුගියදා හිමි විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/තව-ලොකු-පුටු-දෙකකට-මැතිසබේ-අනුමැතිය/1-701451",
+        "source": "Lankadeepa Latest",
+        "published": 1796208720
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796212082.9774857,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "42ce0f2bd08dd1e1b5d09774": {
+      "at": 1796212082.9774857,
+      "article": {
+        "id": "42ce0f2bd08dd1e1b5d09774",
+        "title_si": "7වන සමාලෝචනය අද විධායක මණ්ඩලයට (VIDEO)",
+        "summary_si": "ශ්‍රී ලංකාවට ලබා දී ඇති විස්තීර්ණ ණය පහසුකම් යටතේ 07 වන සමාලෝචනය ඇගයීම අද සිදු කිරීමට නියමිතයි. ඒ ජාත්‍යන්තර මූල්‍ය අරමුදලේ විධායක මණ්ඩලය විසිනුයි. මේ අතර ආසියානු සංවර්ධන බැංකුව ලබා දීමට නියමිත ඩොලර් මිලියන 200 ක ණය මුදල සඳහා ගිවිසුම අත්සන් කිරීම ඊයේ සිදු කෙරුණා.",
+        "link": "https://siyathanews.lk/archives/174989",
+        "source": "Siyatha News",
+        "published": 1796205514
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796212082.9774857,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "6324115efdb34bdd2c530155": {
+      "at": 1796212082.9774857,
+      "article": {
+        "id": "6324115efdb34bdd2c530155",
+        "title_si": "අරක්කු ෆැක්ටරියක් අරින්න හඳුන්නෙත්තිගෙන් දයාසිරිට ඇරියුම්",
+        "summary_si": "දයාසිරි ජයසේකර මහතා අරක්කු ෆැක්ටරියක් පටන් ගන්නේ නම් තමා බලපත්‍රය ලබාදීමට සූදානම් බව කර්මාන්ත සහ ව්‍යවසායකත්ව සංවර්ධන අමාත්‍ය සුනිල් හඳුන්නෙත්ති මහතා පාර්ලිමේන්තුවේදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අරක්කු-ෆැක්ටරියක්-අරින්න-හඳුන්නෙත්තිගෙන්-දයාසිරිට-ඇරියුම්/1-701446",
+        "source": "Lankadeepa Latest",
+        "published": 1796205180
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796212082.9774857,
       "media_status": "awaiting_verified_event_media"
     }
   },
