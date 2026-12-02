@@ -12672,7 +12672,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796191200
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1410",
+          "at": 1796233792.0853744,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128989045318605",
+          "at": 1796233792.0853744,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1ec67630605d888e9aef0c41": {
@@ -12684,7 +12695,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796190960
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1411",
+          "at": 1796233792.0853744,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128989141318605",
+          "at": 1796233792.0853744,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "714d9b206437b678856fd1dd": {
@@ -13181,7 +13203,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796230441.4929986,
+  "last_scan_at": 1796233792.0853744,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13631,6 +13653,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128982865318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "454e9606bbd166f7bfcd7e45": {
+      "telegram": {
+        "id": "1412",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128989225318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17471,7 +17503,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17486,7 +17518,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17501,7 +17533,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17516,7 +17548,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17531,7 +17563,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17546,7 +17578,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "e68b999a1a655e9dae4037e1": {
@@ -17561,7 +17593,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17576,7 +17608,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17591,7 +17623,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "454e9606bbd166f7bfcd7e45": {
@@ -17606,7 +17638,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "0a09e6b80637202ad3be1805": {
@@ -17621,7 +17653,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "b94ab2f451e5b667d7b32de5": {
@@ -17636,7 +17668,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "0bf721a8484e29aa84ffb51c": {
@@ -17651,7 +17683,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "42ce0f2bd08dd1e1b5d09774": {
@@ -17666,7 +17698,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "6324115efdb34bdd2c530155": {
@@ -17681,7 +17713,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "a46b8ec3fe8e64b172e54015": {
@@ -17696,7 +17728,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17711,7 +17743,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17726,7 +17758,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "daa5eaf29e9e389a17704bc8": {
@@ -17741,7 +17773,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "ee4b5307c9c7118c8ab9ffe0": {
@@ -17756,7 +17788,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "8b608d50a56583fff48e86d1": {
@@ -17771,7 +17803,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "f60d79e694e303f7b9e4357d": {
@@ -17786,7 +17818,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "61ab2be70e359cfe846cc891": {
@@ -17801,7 +17833,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     },
     "a48c71f55bf0887ad489f668": {
@@ -17816,7 +17848,37 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796230441.4929986,
+      "last_attempt_at": 1796233792.0853744,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "6651d22006348ff44906c71f": {
+      "at": 1796233792.0853744,
+      "article": {
+        "id": "6651d22006348ff44906c71f",
+        "title_si": "එන්විඩියා ලොක්කා කරුණු දක්වයි",
+        "summary_si": "චීන ඔත්තුකාරියක යැයි සැක කෙරෙන තරුණියක සමග අනියම් අසුරක් පැවැත්වූ බවට එල්ල වන චෝදනා සම්බන්ධයෙන්, එන්වීඩියා සමාගමේ ප්‍රධාන විධායක නිලධාරී ජෙන්සන් හුවාංග් විශේෂ පාර්ලිමේන්තු (කොංග්‍රස්) කමිටුවක් හමුවේ කරුණු පැහැදිලි කළේය.",
+        "link": "https://www.lankadeepa.lk/world_news/එන්විඩියා-ලොක්කා-කරුණු-දක්වයි/14-701429",
+        "source": "Lankadeepa World",
+        "published": 1796191200
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796233792.0853744,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "1ec67630605d888e9aef0c41": {
+      "at": 1796233792.0853744,
+      "article": {
+        "id": "1ec67630605d888e9aef0c41",
+        "title_si": "පාකිස්තාන අගමැති රුසියන් ජනපති හමුවෙයි",
+        "summary_si": "රුසියාවේ නිල සංචාරයක නියැළෙන පාකිස්තාන අග්‍රාමාත්‍ය ෂෙහ්බාස් ෂරීෆ් සහ රුසියන් ජනාධිපති ව්ලැදිමීර් පුටින් අතරේ හමුවක් ඊයේ (2) මොස්කව් නුවරදී පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/world_news/පාකිස්තාන-අගමැති-රුසියන්-ජනපති-හමුවෙයි/14-701428",
+        "source": "Lankadeepa World",
+        "published": 1796190960
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796233792.0853744,
       "media_status": "awaiting_verified_event_media"
     }
   },
