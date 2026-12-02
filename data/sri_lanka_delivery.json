@@ -13056,7 +13056,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796216700
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1402",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128979001318605",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ee4b5307c9c7118c8ab9ffe0": {
       "article": {
@@ -13067,7 +13079,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796215260
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1403",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128979079318605",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "8b608d50a56583fff48e86d1": {
       "article": {
@@ -13078,7 +13102,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796212920
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1404",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122128979169318605",
+          "at": 1796226948.9185202,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13100,7 +13136,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796226857.7139213,
+  "last_scan_at": 1796226948.9185202,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13530,6 +13566,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122128978845318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "0bf721a8484e29aa84ffb51c": {
+      "telegram": {
+        "id": "1405",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122128979277318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17280,7 +17326,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "988bc3649e7021ed2f91dab1": {
@@ -17370,7 +17416,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "bfdb8e3bfd9f1d541effa772": {
@@ -17385,7 +17431,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "e22c05028015a034038abfd1": {
@@ -17400,7 +17446,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "10232c2a1e60802a75de0fde": {
@@ -17415,7 +17461,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "e0d68e661869ab99e5dba913": {
@@ -17430,7 +17476,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "1c5bd8085d58a7a7cf0382b5": {
@@ -17445,7 +17491,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "e68b999a1a655e9dae4037e1": {
@@ -17460,7 +17506,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "eb845540c4e0ac4dc58ea8b2": {
@@ -17475,7 +17521,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "1eff18a96456db1950987ed0": {
@@ -17490,7 +17536,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "454e9606bbd166f7bfcd7e45": {
@@ -17505,7 +17551,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "0a09e6b80637202ad3be1805": {
@@ -17520,7 +17566,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "b94ab2f451e5b667d7b32de5": {
@@ -17535,7 +17581,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "0bf721a8484e29aa84ffb51c": {
@@ -17550,7 +17596,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "42ce0f2bd08dd1e1b5d09774": {
@@ -17565,7 +17611,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "6324115efdb34bdd2c530155": {
@@ -17580,7 +17626,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "a46b8ec3fe8e64b172e54015": {
@@ -17595,7 +17641,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17610,7 +17656,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17625,7 +17671,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796226857.7139213,
+      "last_attempt_at": 1796226948.9185202,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "daa5eaf29e9e389a17704bc8": {
+      "at": 1796226948.9185202,
+      "article": {
+        "id": "daa5eaf29e9e389a17704bc8",
+        "title_si": "නකල්ස්හි අතරමං වූ තරුණයින් දෙදෙනා බේරා ගනියි",
+        "summary_si": "නකල්ස් රක්ෂිතයේ සංචාරයක් ස ඳහා පිටව ගොස් සිටි තරුණයින් දෙදෙනෙක් රක්ෂිතය තුළ අතරමංව සිටියදී නිරුපද්‍රිතව බේරා ගත් බව පන්විල පොලීසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නකල්ස්හි-අතරමං-වූ-තරුණයින්-දෙදෙනා-බේරා-ගනියි/1-701453",
+        "source": "Lankadeepa Latest",
+        "published": 1796216700
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796226948.9185202,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "ee4b5307c9c7118c8ab9ffe0": {
+      "at": 1796226948.9185202,
+      "article": {
+        "id": "ee4b5307c9c7118c8ab9ffe0",
+        "title_si": "පුත්තලම දුම්රිය මාර්ගයේ දුම්රිය ගමනය සාමාන්‍ය පරිදි",
+        "summary_si": "පුත්තලම් මාර්ගයේ ගමනාගමන කටයුතු සාමාන්‍ය පරිදි. පසුගිය මස 29 වන දින රාත්‍රී රාගම දුම්රිය ස්ථානයේ පිලී පැනීමකට ලක් වූ ඉන්දන දුම්රියේ පිලී ගත කිරීමේ කටයුතු අවසන් කොට අවහිරවී තිබු එම මාර්ගය ද අද සවස එම මාර්ගය යලි ධාවනයට ලබා දී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/පුත්තලම-දුම්රිය-මාර්ගයේ-දුම්රිය-ගමනය-සාමාන්‍ය-පරිදි/1-701455",
+        "source": "Lankadeepa Latest",
+        "published": 1796215260
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796226948.9185202,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "8b608d50a56583fff48e86d1": {
+      "at": 1796226948.9185202,
+      "article": {
+        "id": "8b608d50a56583fff48e86d1",
+        "title_si": "බැදුම්කර කඩකල නිලධාරින් 618කගෙන් රුපියල් මිලියන 3,435ක පොල්ලක්",
+        "summary_si": "විශ්වවිද්‍යාල ප්‍රතිපාදන කොමිෂන් සභාවට අයත් උසස් අධ්‍යාපන ආයතන 20ක බැදුම්කර කඩකළ නිලධාරින් 618 දෙනෙකුගෙන් රුපියල් මිලියන 3,435ක මුදලක් අයවිය යුතුව ඇති බැව් ජාතික විගණන කාර්යාලය මගින් නිකුත්කොට ඇති නවතම විගණන වාර්තාවක් මගින් අනාවරණය වි ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/බැදුම්කර-කඩකල-නිලධාරින්-618කගෙන්-රුපියල්-මිලියන-3-435ක-පොල්ලක්/1-701454",
+        "source": "Lankadeepa Latest",
+        "published": 1796212920
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796226948.9185202,
       "media_status": "awaiting_verified_event_media"
     }
   },
