@@ -13913,7 +13913,77 @@
         "source": "Lankadeepa Latest",
         "published": 1796278080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "f7fbe7eb5e7a575f45ae469b": {
+      "article": {
+        "id": "f7fbe7eb5e7a575f45ae469b",
+        "title_si": "මෙරට කෘෂිකර්මාන්තය වෙනුවෙන් ADBයෙන් ඩොලර් මිලියන 102.5ක මූල්‍ය ආධාරයක්",
+        "summary_si": "මෙරට කෘෂිකර්මාන්තය වෙනුවෙන් ADBයෙන් ඩොලර් මිලියන 102.",
+        "link": "https://sinhala.adaderana.lk/news/255599",
+        "source": "Ada Derana Sinhala",
+        "published": 1796289654
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1448",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129116053318605",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "40e20d4185d96f1c223d56a7": {
+      "article": {
+        "id": "40e20d4185d96f1c223d56a7",
+        "title_si": "පහළ වායුගෝලය යලි කැළඹෙයි – මිලි මීටර් 100 ඉක්මවූ තද වැසි (VIDEO)",
+        "summary_si": "ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැළඹිලි තත්ත්වයක් හටගෙන ඇති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. මේ හේතුවෙන් උතුර සහ නැගෙනහිර ප්‍රදේශවලට මිලි මීටර් 100 ඉක්මවූ තද වැසි ඇති විය හැකි බවයි එම දෙපාර්තමේන්තුව සඳහන් කළේ. ගත වූ පැය 24 තුළ මිලි මීටර් 173 ක වැඩිම වර්ෂාපතනයක් ලැබී ඇත්තේ කිළිනොච්චිය ප්‍රදේශයටයි.",
+        "link": "https://siyathanews.lk/archives/175036",
+        "source": "Siyatha News",
+        "published": 1796289155
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1449",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129116131318605",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4f3e21eddc9c9fd8115abc3c": {
+      "article": {
+        "id": "4f3e21eddc9c9fd8115abc3c",
+        "title_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ආදායම කෝටි 2876ක්",
+        "summary_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත ආදායම රුපියල් මිලියන 28,765. 14 ක් බවත් එම නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත වියදම රුපියල් මිලියන 28,764. 53 ක් බවත් නගරාධිපතිනී ව්‍රායි කැලී බල්තසාර් මහත්මිය අද (3) පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-මහ-නගර-සභාවේ-ලබන-වසරේ-ආදායම-කෝටි-2876ක්/1-701506",
+        "source": "Lankadeepa Latest",
+        "published": 1796287080
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1450",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129116215318605",
+          "at": 1796290187.8158555,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13935,7 +14005,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796287746.832748,
+  "last_scan_at": 1796290187.8158555,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14505,6 +14575,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129110827318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "197055250d47b75422ca8079": {
+      "telegram": {
+        "id": "1451",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129116311318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18765,7 +18845,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18780,7 +18860,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18795,7 +18875,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18810,7 +18890,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18825,7 +18905,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18840,7 +18920,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18855,7 +18935,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18870,7 +18950,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -18885,7 +18965,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -18900,7 +18980,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -18915,7 +18995,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -18930,7 +19010,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -18945,7 +19025,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -18960,7 +19040,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -18975,7 +19055,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -18990,7 +19070,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19005,7 +19085,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19020,7 +19100,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19035,7 +19115,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19050,7 +19130,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19065,7 +19145,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796287746.832748,
+      "last_attempt_at": 1796290187.8158555,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "f7fbe7eb5e7a575f45ae469b": {
+      "at": 1796290187.8158555,
+      "article": {
+        "id": "f7fbe7eb5e7a575f45ae469b",
+        "title_si": "මෙරට කෘෂිකර්මාන්තය වෙනුවෙන් ADBයෙන් ඩොලර් මිලියන 102.5ක මූල්‍ය ආධාරයක්",
+        "summary_si": "මෙරට කෘෂිකර්මාන්තය වෙනුවෙන් ADBයෙන් ඩොලර් මිලියන 102.",
+        "link": "https://sinhala.adaderana.lk/news/255599",
+        "source": "Ada Derana Sinhala",
+        "published": 1796289654
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796290187.8158555,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "40e20d4185d96f1c223d56a7": {
+      "at": 1796290187.8158555,
+      "article": {
+        "id": "40e20d4185d96f1c223d56a7",
+        "title_si": "පහළ වායුගෝලය යලි කැළඹෙයි – මිලි මීටර් 100 ඉක්මවූ තද වැසි (VIDEO)",
+        "summary_si": "ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැළඹිලි තත්ත්වයක් හටගෙන ඇති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. මේ හේතුවෙන් උතුර සහ නැගෙනහිර ප්‍රදේශවලට මිලි මීටර් 100 ඉක්මවූ තද වැසි ඇති විය හැකි බවයි එම දෙපාර්තමේන්තුව සඳහන් කළේ. ගත වූ පැය 24 තුළ මිලි මීටර් 173 ක වැඩිම වර්ෂාපතනයක් ලැබී ඇත්තේ කිළිනොච්චිය ප්‍රදේශයටයි.",
+        "link": "https://siyathanews.lk/archives/175036",
+        "source": "Siyatha News",
+        "published": 1796289155
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796290187.8158555,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "4f3e21eddc9c9fd8115abc3c": {
+      "at": 1796290187.8158555,
+      "article": {
+        "id": "4f3e21eddc9c9fd8115abc3c",
+        "title_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ආදායම කෝටි 2876ක්",
+        "summary_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත ආදායම රුපියල් මිලියන 28,765. 14 ක් බවත් එම නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත වියදම රුපියල් මිලියන 28,764. 53 ක් බවත් නගරාධිපතිනී ව්‍රායි කැලී බල්තසාර් මහත්මිය අද (3) පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-මහ-නගර-සභාවේ-ලබන-වසරේ-ආදායම-කෝටි-2876ක්/1-701506",
+        "source": "Lankadeepa Latest",
+        "published": 1796287080
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796290187.8158555,
       "media_status": "awaiting_verified_event_media"
     }
   },
