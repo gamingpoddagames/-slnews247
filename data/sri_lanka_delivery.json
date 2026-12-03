@@ -14263,6 +14263,75 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "f7ed5116bc8e04fcafbf6f48": {
+      "article": {
+        "id": "f7ed5116bc8e04fcafbf6f48",
+        "title_si": "’සම්පත් අත්තටගේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් සමග සබඳතා පවත්වලා’",
+        "summary_si": "මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කාරයකු යැයි ප්‍රකට ශිරාන් බාසික් සහ ඔහුගේ පියා වන අබ්දුල් රසාක් මොහොමඩ් බාසික් සැකකරුවන් නීති විරෝධීව උපයාගත් බවට සැක කෙරෙන රුපියල් කෝටි හතක (7) දේපළ සන්තකයේ තබා ගත්තේ යැයි කියන ආචාර්ය සම්පත් අත්තටගේ උපකාරක පන්ති ගුරුවරයා මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් සමීපව ඇසුරු කර ඇති බව කොළඹ අතිරේක මහේස්ත්‍රාත් ලහිරු සිල්වා මහතා ඉදිරියේ කරුණු දැක්වූ මධ්‍යම අපරාධ කාර්යාංශය අද (03) පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/’සම්පත්-අත්තටගේ-මත්ද්‍රව්‍ය-ජාවාරම්කරුවන්-සමග-සබඳතා-පවත්වලා’/1-701521",
+        "source": "Lankadeepa Latest",
+        "published": 1796304060
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1464",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129166339318605",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "57156689117e667d02568cbb": {
+      "article": {
+        "id": "57156689117e667d02568cbb",
+        "title_si": "අධිවේගයේ මුදල් එකතු කරන්න සමාගමකට කෝටි 4100ක් ගෙවලා",
+        "summary_si": "අධිවේගී මාර්ගවල මුදල් එකතු කිරීමට පමණක් පෞද්ගලික සමාගමකට පසුගිය සමයේ වසර අටකදී රුපියල් කෝටි 4100 ක් ගෙවා ලොකු මුදලක් නාස්ති කර ඇතැයි ප්‍රවාහන මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍ය බිමල් රත්නායක මහතා පාර්ලිමේන්තුවේදී අද (03) පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අධිවේගයේ-මුදල්-එකතු-කරන්න-සමාගමකට-කෝටි-4100ක්-ගෙවලා/1-701525",
+        "source": "Lankadeepa Latest",
+        "published": 1796302740
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1465",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129166417318605",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "eb06b1bdc7de72059374427a": {
+      "article": {
+        "id": "eb06b1bdc7de72059374427a",
+        "title_si": "ඇපමත සිටි ක්ලබ් වසන්ත ඝාතනයේ වෙඩික්කරු කුඩු සමග මාට්ටු",
+        "summary_si": "ක්ලබ් වසන්ත ඝාතනයේ වෙඩික්කරු ලෙස චෝදනා ලබා රක්ෂිත බන්ධනාගාරගතව සිට ඇපමත සිටි සැකකරු තවත් අපරාධයක් කිරීමට අහුන්ගල්ලට පැමිණ සිටියදී මත්ද්‍රව්‍ය තොගයක් සමග අද (3) උදේ අහුන්ගල්ල බෝගහපිටිය ප්‍රදේශයේදී අත්අඩංගුවට ගත් බව අහුන්ගල්ල පොලීසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඇපමත-සිටි-ක්ලබ්-වසන්ත-ඝාතනයේ-වෙඩික්කරු-කුඩු-සමග-මාට්ටු/1-701523",
+        "source": "Lankadeepa Latest",
+        "published": 1796301120
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1466",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129166507318605",
+          "at": 1796306039.0581326,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14284,7 +14353,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796302249.3105958,
+  "last_scan_at": 1796306039.0581326,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14894,6 +14963,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129161251318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "8e6b531b2afdf4b76bd8ef39": {
+      "telegram": {
+        "id": "1467",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129166603318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19199,7 +19278,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -19214,7 +19293,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -19229,7 +19308,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -19244,7 +19323,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -19259,7 +19338,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -19274,7 +19353,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -19289,7 +19368,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -19304,7 +19383,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -19319,7 +19398,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -19334,7 +19413,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19349,7 +19428,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19364,7 +19443,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19379,7 +19458,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19394,7 +19473,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19409,7 +19488,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19424,7 +19503,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19439,7 +19518,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19454,7 +19533,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19469,7 +19548,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19484,7 +19563,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19499,7 +19578,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19514,7 +19593,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19529,7 +19608,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19544,7 +19623,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19559,7 +19638,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19574,7 +19653,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19589,7 +19668,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19604,7 +19683,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19619,7 +19698,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19634,7 +19713,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
+      "last_attempt_at": 1796306039.0581326,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "f7ed5116bc8e04fcafbf6f48": {
+      "at": 1796306039.0581326,
+      "article": {
+        "id": "f7ed5116bc8e04fcafbf6f48",
+        "title_si": "’සම්පත් අත්තටගේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් සමග සබඳතා පවත්වලා’",
+        "summary_si": "මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කාරයකු යැයි ප්‍රකට ශිරාන් බාසික් සහ ඔහුගේ පියා වන අබ්දුල් රසාක් මොහොමඩ් බාසික් සැකකරුවන් නීති විරෝධීව උපයාගත් බවට සැක කෙරෙන රුපියල් කෝටි හතක (7) දේපළ සන්තකයේ තබා ගත්තේ යැයි කියන ආචාර්ය සම්පත් අත්තටගේ උපකාරක පන්ති ගුරුවරයා මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් සමීපව ඇසුරු කර ඇති බව කොළඹ අතිරේක මහේස්ත්‍රාත් ලහිරු සිල්වා මහතා ඉදිරියේ කරුණු දැක්වූ මධ්‍යම අපරාධ කාර්යාංශය අද (03) පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/’සම්පත්-අත්තටගේ-මත්ද්‍රව්‍ය-ජාවාරම්කරුවන්-සමග-සබඳතා-පවත්වලා’/1-701521",
+        "source": "Lankadeepa Latest",
+        "published": 1796304060
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796306039.0581326,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "57156689117e667d02568cbb": {
+      "at": 1796306039.0581326,
+      "article": {
+        "id": "57156689117e667d02568cbb",
+        "title_si": "අධිවේගයේ මුදල් එකතු කරන්න සමාගමකට කෝටි 4100ක් ගෙවලා",
+        "summary_si": "අධිවේගී මාර්ගවල මුදල් එකතු කිරීමට පමණක් පෞද්ගලික සමාගමකට පසුගිය සමයේ වසර අටකදී රුපියල් කෝටි 4100 ක් ගෙවා ලොකු මුදලක් නාස්ති කර ඇතැයි ප්‍රවාහන මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍ය බිමල් රත්නායක මහතා පාර්ලිමේන්තුවේදී අද (03) පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අධිවේගයේ-මුදල්-එකතු-කරන්න-සමාගමකට-කෝටි-4100ක්-ගෙවලා/1-701525",
+        "source": "Lankadeepa Latest",
+        "published": 1796302740
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796306039.0581326,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "eb06b1bdc7de72059374427a": {
+      "at": 1796306039.0581326,
+      "article": {
+        "id": "eb06b1bdc7de72059374427a",
+        "title_si": "ඇපමත සිටි ක්ලබ් වසන්ත ඝාතනයේ වෙඩික්කරු කුඩු සමග මාට්ටු",
+        "summary_si": "ක්ලබ් වසන්ත ඝාතනයේ වෙඩික්කරු ලෙස චෝදනා ලබා රක්ෂිත බන්ධනාගාරගතව සිට ඇපමත සිටි සැකකරු තවත් අපරාධයක් කිරීමට අහුන්ගල්ලට පැමිණ සිටියදී මත්ද්‍රව්‍ය තොගයක් සමග අද (3) උදේ අහුන්ගල්ල බෝගහපිටිය ප්‍රදේශයේදී අත්අඩංගුවට ගත් බව අහුන්ගල්ල පොලීසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඇපමත-සිටි-ක්ලබ්-වසන්ත-ඝාතනයේ-වෙඩික්කරු-කුඩු-සමග-මාට්ටු/1-701523",
+        "source": "Lankadeepa Latest",
+        "published": 1796301120
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796306039.0581326,
       "media_status": "awaiting_verified_event_media"
     }
   },
