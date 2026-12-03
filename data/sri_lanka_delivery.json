@@ -13748,7 +13748,18 @@
         "source": "Lankadeepa Business",
         "published": 1796281500
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1446",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129110743318605",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "86663675ef2849f6146c1cae": {
@@ -13820,7 +13831,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796279700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fb0f79d2cc30ad95e7fce96e": {
       "article": {
@@ -13831,7 +13843,8 @@
         "source": "Neth International",
         "published": 1796279095
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "38f0567b8ac7b560ea233ab7": {
       "article": {
@@ -13841,6 +13854,64 @@
         "link": "https://www.lankadeepa.lk/business/2027-දී-බිලියන-3800-ක-ණය--ගන්න-වෙනවා/9-701488",
         "source": "Lankadeepa Business",
         "published": 1796278200
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "3b5ab29fb89d8223e91690ed": {
+      "article": {
+        "id": "3b5ab29fb89d8223e91690ed",
+        "title_si": "නිව්සවුත්වේල්ස් නියෝජ්‍ය කතානායකවරිය මැතිසබයට",
+        "summary_si": "ඕස්ට්‍රේලියාවේ නිව්සවුත්වේල්ස් ප්‍රාන්ත ව්‍යවස්ථාදායකයේ නියෝජ්‍ය කථානායකවරිය වන සෝනියාකැත්ලීන් හෝනර මහත්මිය ශ්‍රීලංකා පාර්ලිමේන්තුවේ සංචාරයක නිරතවූවාය. එහිදී ඇය පාර්ලිමේන්තුවේ නියෝජ්‍ය කථානායක වෛද්‍ය රිස්වි සාලි මහතා හමුවී සුහද සාකච්ඡාවක නිරතවූවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිව්සවුත්වේල්ස්--නියෝජ්‍ය-කතානායකවරිය-මැතිසබයට/1-701490",
+        "source": "Lankadeepa Latest",
+        "published": 1796285340
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1444",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129110581318605",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "b5fbace6860fd5f2d84644f2": {
+      "article": {
+        "id": "b5fbace6860fd5f2d84644f2",
+        "title_si": "ලොක්කන්ගේ සැප රථ විකුණා ගත් කෝටි 22ක් මහ භාණ්ඩාගාරයට",
+        "summary_si": "ඉකුත් ආණ්ඩු සමයේ ඇමතිවරුන්, නිලධාරීන් ඇතුළු ඉහළ තනතුරු දැරූ පිරිස් භාවිත කළ සුඛෝපභෝගී වාහන වෙන්දේසි කිරීමෙන් මහ භාණ්ඩාගාරයට රුපියල් විසි දෙකෝටියකට වැඩි මුදලක් උපයා දී ඇති බව වැවිලි කර්මාන්ත අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පාර්ලිමේන්තුවේදී පැවසීය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ලොක්කන්ගේ-සැප-රථ-විකුණා-ගත්-කෝටි-22ක්-මහ-භාණ්ඩාගාරයට/1-701505",
+        "source": "Lankadeepa Latest",
+        "published": 1796285220
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1445",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129110659318605",
+          "at": 1796287746.832748,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "a2efd0ede4b5a620e561b957": {
+      "article": {
+        "id": "a2efd0ede4b5a620e561b957",
+        "title_si": "ජීවත්වීමට අවශ්‍ය අවම මුදල රුපියල් 17,814 ක් වෙයි",
+        "summary_si": "මෙරට ජීවත් වන පුද්ගලයකුට සිය මූලික අවශ්‍යතා සපුරාගැනීම සඳහා මාසිකව වැය වන අවම වියදම පසුගිය ඔක්තෝබර් මාසයේ දී රුපියල් 17,814ක් ලෙසින් ගණනය කර ඇතැයි ජන ලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජීවත්වීමට-අවශ්‍ය-අවම-මුදල-රුපියල්-17-814-ක්-වෙයි/1-701486",
+        "source": "Lankadeepa Latest",
+        "published": 1796278080
       },
       "receipts": {}
     }
@@ -13864,7 +13935,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796284196.7499347,
+  "last_scan_at": 1796287746.832748,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14424,6 +14495,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129107263318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "85f9b6af4f32bc70f282cc77": {
+      "telegram": {
+        "id": "1447",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129110827318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18684,7 +18765,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18699,7 +18780,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18714,7 +18795,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18729,7 +18810,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18744,7 +18825,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18759,7 +18840,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18774,7 +18855,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18789,7 +18870,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -18804,7 +18885,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -18819,7 +18900,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -18834,7 +18915,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -18849,7 +18930,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -18864,7 +18945,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -18879,7 +18960,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -18894,7 +18975,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -18909,7 +18990,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -18924,7 +19005,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -18939,7 +19020,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284196.7499347,
+      "last_attempt_at": 1796287746.832748,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "3b5ab29fb89d8223e91690ed": {
+      "at": 1796287746.832748,
+      "article": {
+        "id": "3b5ab29fb89d8223e91690ed",
+        "title_si": "නිව්සවුත්වේල්ස් නියෝජ්‍ය කතානායකවරිය මැතිසබයට",
+        "summary_si": "ඕස්ට්‍රේලියාවේ නිව්සවුත්වේල්ස් ප්‍රාන්ත ව්‍යවස්ථාදායකයේ නියෝජ්‍ය කථානායකවරිය වන සෝනියාකැත්ලීන් හෝනර මහත්මිය ශ්‍රීලංකා පාර්ලිමේන්තුවේ සංචාරයක නිරතවූවාය. එහිදී ඇය පාර්ලිමේන්තුවේ නියෝජ්‍ය කථානායක වෛද්‍ය රිස්වි සාලි මහතා හමුවී සුහද සාකච්ඡාවක නිරතවූවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිව්සවුත්වේල්ස්--නියෝජ්‍ය-කතානායකවරිය-මැතිසබයට/1-701490",
+        "source": "Lankadeepa Latest",
+        "published": 1796285340
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796287746.832748,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "b5fbace6860fd5f2d84644f2": {
+      "at": 1796287746.832748,
+      "article": {
+        "id": "b5fbace6860fd5f2d84644f2",
+        "title_si": "ලොක්කන්ගේ සැප රථ විකුණා ගත් කෝටි 22ක් මහ භාණ්ඩාගාරයට",
+        "summary_si": "ඉකුත් ආණ්ඩු සමයේ ඇමතිවරුන්, නිලධාරීන් ඇතුළු ඉහළ තනතුරු දැරූ පිරිස් භාවිත කළ සුඛෝපභෝගී වාහන වෙන්දේසි කිරීමෙන් මහ භාණ්ඩාගාරයට රුපියල් විසි දෙකෝටියකට වැඩි මුදලක් උපයා දී ඇති බව වැවිලි කර්මාන්ත අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පාර්ලිමේන්තුවේදී පැවසීය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ලොක්කන්ගේ-සැප-රථ-විකුණා-ගත්-කෝටි-22ක්-මහ-භාණ්ඩාගාරයට/1-701505",
+        "source": "Lankadeepa Latest",
+        "published": 1796285220
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796287746.832748,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "0862ccee9fdeb45b749d3354": {
+      "at": 1796287746.832748,
+      "article": {
+        "id": "0862ccee9fdeb45b749d3354",
+        "title_si": "AI යුගයේ ලාංකික නියමුවන් බිහි කරන්නට SLIIT ‘School of Business and AI’ ආරම්භ කෙරේ",
+        "summary_si": "ශ්‍රී ලංකා තොරතුරු තාක්ෂණ ආයතනය (SLIIT) විසින් ‘SLIIT School of Business and AI (SBAI)’ නමින් නව අධ්‍යාපන ආයතනයක් ආරම්භ කර ඇති අතර, ලෝකයේ අලු‍තින් බිහිවන නව රැකියා අවස්ථා සඳහා ලාංකිකයන්ට වැඩි අවස්ථා සලසා දීම මෙහි අරමුණ වී ඇත.",
+        "link": "https://www.lankadeepa.lk/business/AI-යුගයේ-ලාංකික-නියමුවන්-බිහි-කරන්නට-SLIIT-‘School-of-Business-and-AI’-ආරම්භ-කෙරේ/9-701494",
+        "source": "Lankadeepa Business",
+        "published": 1796281500
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796287746.832748,
       "media_status": "awaiting_verified_event_media"
     }
   },

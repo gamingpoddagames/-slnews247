@@ -1,11 +1,13 @@
 {
-  "checked_at": 1796284196.7499347,
+  "checked_at": 1796287746.832748,
   "configured_feeds": 25,
   "sources": [
     {
       "source": "Ada Derana Sinhala",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 10,
+      "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
       "source": "Dinamina",
@@ -109,7 +111,7 @@
       "source": "Neth International",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 4,
+      "fresh_sinhala": 6,
       "feed_url": "https://www.nethnews.lk/international-news/feed/"
     },
     {
