@@ -14201,7 +14201,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796296380
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1470",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129171823318605",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "cc35b6e9a8cd60e7f119ef9c": {
@@ -14332,6 +14343,52 @@
         }
       },
       "uncertain": {}
+    },
+    "24860497a28589675f14c9eb": {
+      "article": {
+        "id": "24860497a28589675f14c9eb",
+        "title_si": "විදේශගතව සැඟව සිටින සැකකරුවන් ගෙන්වා ගැනීමට INTERPOL සහ ලංකාව අතර සහයෝගීතාව ශක්තිමත් කෙරේ",
+        "summary_si": "විදේශගතව සැඟව සිටින සැකකරුවන් ශ්‍රී ලංකාවට ගෙන්වා ගැනීමට ජාත්‍යන්තර පොලිස් සහයෝගීතාව ශක්තිමත් කෙරේ.",
+        "link": "https://lankatruth.com/si/?p=207323",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796308310
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1468",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129171607318605",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "bff0f661f4c932feef2d1b8e": {
+      "article": {
+        "id": "bff0f661f4c932feef2d1b8e",
+        "title_si": "බ්‍රිතාන්‍ය ජාතික හෝටල් හිමියාගේ සිරුර සිමෙන්ති කනුවක එල්ලෙයි",
+        "summary_si": "සීදුව, කිදිගොඩ ප්‍රදේශයේ බ්‍රිතාන්‍ය ජාතික හෝටල් හිමිකරුවකුගේ සිරුර හෝටලය ඉදිරිපිට සිමෙන්ති කනුවක එල්ලෙමින් තිබියදී සොයාගත් බව සීදූව පොලිසිය පවසයි. මෙසේ මියගොස් ඇත්තේ පෝල් ලෝන්ටන් නැමැති 60 හැවිරිදි බ්‍රිතාන්‍ය ජාතිකයෙකි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බ්‍රිතාන්‍ය-ජාතික-හෝටල්-හිමියාගේ-සිරුර-සිමෙන්ති-කනුවක-එල්ලෙයි/1-701515",
+        "source": "Lankadeepa Latest",
+        "published": 1796308260
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1469",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129171703318605",
+          "at": 1796309227.7406085,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14353,7 +14410,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796306039.0581326,
+  "last_scan_at": 1796309227.7406085,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14973,6 +15030,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129166603318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f7ed5116bc8e04fcafbf6f48": {
+      "telegram": {
+        "id": "1471",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129171913318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19278,7 +19345,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -19353,7 +19420,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -19368,7 +19435,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -19383,7 +19450,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -19398,7 +19465,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -19413,7 +19480,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19428,7 +19495,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19443,7 +19510,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19458,7 +19525,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19473,7 +19540,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19488,7 +19555,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19503,7 +19570,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19518,7 +19585,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19533,7 +19600,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19548,7 +19615,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19563,7 +19630,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19578,7 +19645,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19593,7 +19660,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19608,7 +19675,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19623,7 +19690,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19638,7 +19705,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19653,7 +19720,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19668,7 +19735,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19683,7 +19750,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19698,7 +19765,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19713,7 +19780,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -19728,7 +19795,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "57156689117e667d02568cbb": {
@@ -19743,7 +19810,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     },
     "eb06b1bdc7de72059374427a": {
@@ -19758,7 +19825,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
+      "last_attempt_at": 1796309227.7406085,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "24860497a28589675f14c9eb": {
+      "at": 1796309227.7406085,
+      "article": {
+        "id": "24860497a28589675f14c9eb",
+        "title_si": "විදේශගතව සැඟව සිටින සැකකරුවන් ගෙන්වා ගැනීමට INTERPOL සහ ලංකාව අතර සහයෝගීතාව ශක්තිමත් කෙරේ",
+        "summary_si": "විදේශගතව සැඟව සිටින සැකකරුවන් ශ්‍රී ලංකාවට ගෙන්වා ගැනීමට ජාත්‍යන්තර පොලිස් සහයෝගීතාව ශක්තිමත් කෙරේ.",
+        "link": "https://lankatruth.com/si/?p=207323",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796308310
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796309227.7406085,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "bff0f661f4c932feef2d1b8e": {
+      "at": 1796309227.7406085,
+      "article": {
+        "id": "bff0f661f4c932feef2d1b8e",
+        "title_si": "බ්‍රිතාන්‍ය ජාතික හෝටල් හිමියාගේ සිරුර සිමෙන්ති කනුවක එල්ලෙයි",
+        "summary_si": "සීදුව, කිදිගොඩ ප්‍රදේශයේ බ්‍රිතාන්‍ය ජාතික හෝටල් හිමිකරුවකුගේ සිරුර හෝටලය ඉදිරිපිට සිමෙන්ති කනුවක එල්ලෙමින් තිබියදී සොයාගත් බව සීදූව පොලිසිය පවසයි. මෙසේ මියගොස් ඇත්තේ පෝල් ලෝන්ටන් නැමැති 60 හැවිරිදි බ්‍රිතාන්‍ය ජාතිකයෙකි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බ්‍රිතාන්‍ය-ජාතික-හෝටල්-හිමියාගේ-සිරුර-සිමෙන්ති-කනුවක-එල්ලෙයි/1-701515",
+        "source": "Lankadeepa Latest",
+        "published": 1796308260
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796309227.7406085,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "ee87bb51eb11c07aa80f7fa1": {
+      "at": 1796309227.7406085,
+      "article": {
+        "id": "ee87bb51eb11c07aa80f7fa1",
+        "title_si": "ජාජබට බලය හිමි දඹුල්ල අයවැයත් පරාදයි",
+        "summary_si": "දඹුල්ල ප්‍රාදේශීය සභාවේ 2027 අයවැය ලේඛනය දෙවන වරටත් අද දින වැඩි ඡන්දයෙන් පරාජයට පත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාජබට-බලය-හිමි-දඹුල්ල-අයවැයත්-පරාදයි/1-701519",
+        "source": "Lankadeepa Latest",
+        "published": 1796296380
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796309227.7406085,
       "media_status": "awaiting_verified_event_media"
     }
   },
