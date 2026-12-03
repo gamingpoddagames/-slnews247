@@ -14224,7 +14224,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796295360
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1474",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129179269318605",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "10aff403430dace100fdb661": {
@@ -14272,7 +14283,18 @@
         "source": "Siyatha News",
         "published": 1796291719
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1475",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129179353318605",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -14389,6 +14411,29 @@
         }
       },
       "uncertain": {}
+    },
+    "1a629024566a68a1b1979a16": {
+      "article": {
+        "id": "1a629024566a68a1b1979a16",
+        "title_si": "රත්තොට මාලිමා අයවැයට එජාප, සජබ ජන අරගල සහාය",
+        "summary_si": "ජාතික ජන බලවේගයට බලය හිමි රත්තොට ප්‍රාදේශීය සභාවේ 2027 වර්ෂය සඳහා වූ අයවැය වැඩි ඡන්ද හතකින් සම්මත වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/රත්තොට-මාලිමා-අයවැයට-එජාප--සජබ-ජන-අරගල-සහාය/1-701513",
+        "source": "Lankadeepa Latest",
+        "published": 1796311320
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1473",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129179191318605",
+          "at": 1796312285.5052655,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14410,7 +14455,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796309227.7406085,
+  "last_scan_at": 1796312285.5052655,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15040,6 +15085,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129171913318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "57156689117e667d02568cbb": {
+      "telegram": {
+        "id": "1476",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129179443318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19345,7 +19400,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -19420,7 +19475,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -19435,7 +19490,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -19450,7 +19505,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -19465,7 +19520,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -19480,7 +19535,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19495,7 +19550,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19510,7 +19565,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19525,7 +19580,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19540,7 +19595,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19555,7 +19610,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19570,7 +19625,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19585,7 +19640,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19600,7 +19655,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19615,7 +19670,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19630,7 +19685,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19645,7 +19700,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19660,7 +19715,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19675,7 +19730,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19690,7 +19745,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19705,7 +19760,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19720,7 +19775,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19735,7 +19790,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19750,7 +19805,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19765,7 +19820,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19780,7 +19835,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -19795,7 +19850,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "57156689117e667d02568cbb": {
@@ -19810,7 +19865,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "eb06b1bdc7de72059374427a": {
@@ -19825,7 +19880,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "24860497a28589675f14c9eb": {
@@ -19840,7 +19895,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "bff0f661f4c932feef2d1b8e": {
@@ -19855,7 +19910,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     },
     "ee87bb51eb11c07aa80f7fa1": {
@@ -19870,7 +19925,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796309227.7406085,
+      "last_attempt_at": 1796312285.5052655,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "1a629024566a68a1b1979a16": {
+      "at": 1796312285.5052655,
+      "article": {
+        "id": "1a629024566a68a1b1979a16",
+        "title_si": "රත්තොට මාලිමා අයවැයට එජාප, සජබ ජන අරගල සහාය",
+        "summary_si": "ජාතික ජන බලවේගයට බලය හිමි රත්තොට ප්‍රාදේශීය සභාවේ 2027 වර්ෂය සඳහා වූ අයවැය වැඩි ඡන්ද හතකින් සම්මත වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/රත්තොට-මාලිමා-අයවැයට-එජාප--සජබ-ජන-අරගල-සහාය/1-701513",
+        "source": "Lankadeepa Latest",
+        "published": 1796311320
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796312285.5052655,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "cc35b6e9a8cd60e7f119ef9c": {
+      "at": 1796312285.5052655,
+      "article": {
+        "id": "cc35b6e9a8cd60e7f119ef9c",
+        "title_si": "කුඩු සමග ඇල්ලූ විදේශිකයන් හත් දෙනා රිමාන්ඩ්",
+        "summary_si": "ඉරානයේ සිට සිංගප්පූරුවට මත්ද්‍රව්‍ය ප්‍රවාහනය කළේ යැයි දකුණු ගැඹුරු මුහුද තීරයේ දී නාවික හමුදාව අත්අඩංගුවට පත් විදේශීය ධීවරයන් හත් දෙනා මෙම මස 08 වෙනි දක්වා රිමාන්ඩ් බාරයේ තබන ලෙස කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා අද නියෝග කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩු-සමග-ඇල්ලූ-විදේශිකයන්-හත්-දෙනා-රිමාන්ඩ්/1-701518",
+        "source": "Lankadeepa Latest",
+        "published": 1796295360
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796312285.5052655,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "b76df89da85e7e714965c619": {
+      "at": 1796312285.5052655,
+      "article": {
+        "id": "b76df89da85e7e714965c619",
+        "title_si": "ඉන්ධනහල් වලට තවත් සහන ඉල්ලන මුජිබර් (VIDEO)",
+        "summary_si": "ඉන්ධන මත පනවා ඇති බදු අඩු කර ඉන්ධන මිල තවත් අඩු කළ යුතු බව පාර්ලිමේන්තු මන්ත්‍රී මුජිබර් රහුමාන් පවසනවා. වත්මන් ආණ්ඩුව ඉන්ධන මත බදු පනවා නැති බවත් ඉන්ධන සහනාධාරය ලබා දීම සඳහා අවශ්‍ය මුදල් රජය වෙන් කර ඇති බවත් අමාත්‍ය අනුර කරුණාතිලක අද පාර්ලිමේන්තුවේදී ප්‍රකාශ කළා.",
+        "link": "https://siyathanews.lk/archives/175039",
+        "source": "Siyatha News",
+        "published": 1796291719
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796312285.5052655,
       "media_status": "awaiting_verified_event_media"
     }
   },
