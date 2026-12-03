@@ -1,11 +1,13 @@
 {
-  "checked_at": 1796259215.8688612,
+  "checked_at": 1796262484.5650554,
   "configured_feeds": 25,
   "sources": [
     {
       "source": "Ada Derana Sinhala",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 6,
+      "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
       "source": "Dinamina",
@@ -21,7 +23,7 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 8,
+      "fresh_sinhala": 6,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
@@ -88,10 +90,8 @@
     },
     {
       "source": "Lanka Truth Sinhala",
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 4,
-      "feed_url": "https://lankatruth.com/si/?feed=rss2"
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lankadeepa Politics",
@@ -111,14 +111,14 @@
       "source": "Neth International",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 2,
       "feed_url": "https://www.nethnews.lk/international-news/feed/"
     },
     {
       "source": "Neth Politics",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 2,
       "feed_url": "https://www.nethnews.lk/politics/feed/"
     },
     {
@@ -144,24 +144,18 @@
     },
     {
       "source": "Lanka Truth World",
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0,
-      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=3"
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lanka Truth Economy",
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0,
-      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=5"
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lanka Truth Sport",
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0,
-      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6"
+      "error": "HTTPError",
+      "http": 401
     }
   ]
 }

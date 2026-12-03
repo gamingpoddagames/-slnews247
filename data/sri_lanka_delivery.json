@@ -13251,6 +13251,52 @@
         }
       },
       "uncertain": {}
+    },
+    "5fdd1ff98d2551cf164dcdeb": {
+      "article": {
+        "id": "5fdd1ff98d2551cf164dcdeb",
+        "title_si": "7 වන සමාලෝචනය සම්පූර්ණයි – අමෙරිකානු ඩොලර් මිලියන 340ක මීළඟ වාරිකයට IMF විධායක මණ්ඩල අනුමැතිය",
+        "summary_si": "ජාත්‍යන්තර මූල්‍ය අරමුදලේ විධායක මණ්ඩලය විසින් ශ්‍රී ලංකාව සමඟ ක්‍රියාත්මක වන මාස 48ක විස්තීර්ණ ණය පහසුකම යටතේ වන 7 වන සමාලෝචනය සහ 2026 වර්ෂයට අදාළ 4 වන වගන්තිය යටතේ කෙරෙන උපදේශන අවසන් කර තිබෙනවා. ඒ අනුව, ශ්‍රී ලංකාවේ ආර්ථික ප්‍රතිපත්ති සහ ප්‍රතිසංස්කරණ සඳහා සහාය වීම වෙනුවෙන් අමෙරිකානු ඩොලර් මිලියන 340ක පමණ මුදලක් ක්ෂණිකව නිදහස් කිරීමටයි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/7-%e0%b7%80%e0%b6%b1-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%bd%e0%b7%9d%e0%b6%a0%e0%b6%b1%e0%b6%ba-%e0%b7%83%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b7%96%e0%b6%bb%e0%b7%8a%e0%b6%ab%e0%b6%ba%e0%b7%92-%e0%b6%85/",
+        "source": "Neth International",
+        "published": 1796260194
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1420",
+          "at": 1796262484.5650554,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129055159318605",
+          "at": 1796262484.5650554,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "3c1044473eb56351418cabf4": {
+      "article": {
+        "id": "3c1044473eb56351418cabf4",
+        "title_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැලඹිලි ස්වභාවයක්-ප්‍රදේශ කිහිපයකට මි.මී 100ට වැඩි වැසි",
+        "summary_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැලඹිලි ස්වභාවයක්-ප්‍රදේශ කිහිපයකට මි.",
+        "link": "https://sinhala.adaderana.lk/news/255569",
+        "source": "Ada Derana Sinhala",
+        "published": 1796258047
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1421",
+          "at": 1796262484.5650554,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129055219318605",
+          "at": 1796262484.5650554,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13272,7 +13318,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796259215.8688612,
+  "last_scan_at": 1796262484.5650554,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13772,6 +13818,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129052579318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "8512868fc2e7249278c72423": {
+      "telegram": {
+        "id": "1422",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129055321318605",
         "format": "branded_news_graphic"
       }
     }
@@ -17837,7 +17893,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     },
     "38801c2a159e6f1494482598": {
@@ -17852,7 +17908,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     },
     "24e540272f1c7a5018a17488": {
@@ -17927,7 +17983,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     },
     "61ab2be70e359cfe846cc891": {
@@ -18002,7 +18058,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     },
     "2c56bc28afd160ea610a55a6": {
@@ -18017,7 +18073,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     },
     "11860ec5b85cb9e40a8e2602": {
@@ -18032,7 +18088,37 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796259215.8688612,
+      "last_attempt_at": 1796262484.5650554,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "5fdd1ff98d2551cf164dcdeb": {
+      "at": 1796262484.5650554,
+      "article": {
+        "id": "5fdd1ff98d2551cf164dcdeb",
+        "title_si": "7 වන සමාලෝචනය සම්පූර්ණයි – අමෙරිකානු ඩොලර් මිලියන 340ක මීළඟ වාරිකයට IMF විධායක මණ්ඩල අනුමැතිය",
+        "summary_si": "ජාත්‍යන්තර මූල්‍ය අරමුදලේ විධායක මණ්ඩලය විසින් ශ්‍රී ලංකාව සමඟ ක්‍රියාත්මක වන මාස 48ක විස්තීර්ණ ණය පහසුකම යටතේ වන 7 වන සමාලෝචනය සහ 2026 වර්ෂයට අදාළ 4 වන වගන්තිය යටතේ කෙරෙන උපදේශන අවසන් කර තිබෙනවා. ඒ අනුව, ශ්‍රී ලංකාවේ ආර්ථික ප්‍රතිපත්ති සහ ප්‍රතිසංස්කරණ සඳහා සහාය වීම වෙනුවෙන් අමෙරිකානු ඩොලර් මිලියන 340ක පමණ මුදලක් ක්ෂණිකව නිදහස් කිරීමටයි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/7-%e0%b7%80%e0%b6%b1-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%bd%e0%b7%9d%e0%b6%a0%e0%b6%b1%e0%b6%ba-%e0%b7%83%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b7%96%e0%b6%bb%e0%b7%8a%e0%b6%ab%e0%b6%ba%e0%b7%92-%e0%b6%85/",
+        "source": "Neth International",
+        "published": 1796260194
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796262484.5650554,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "3c1044473eb56351418cabf4": {
+      "at": 1796262484.5650554,
+      "article": {
+        "id": "3c1044473eb56351418cabf4",
+        "title_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැලඹිලි ස්වභාවයක්-ප්‍රදේශ කිහිපයකට මි.මී 100ට වැඩි වැසි",
+        "summary_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහළ වායුගෝලයේ කැලඹිලි ස්වභාවයක්-ප්‍රදේශ කිහිපයකට මි.",
+        "link": "https://sinhala.adaderana.lk/news/255569",
+        "source": "Ada Derana Sinhala",
+        "published": 1796258047
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796262484.5650554,
       "media_status": "awaiting_verified_event_media"
     }
   },
