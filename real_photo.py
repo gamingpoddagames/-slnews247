@@ -303,6 +303,12 @@ def _select_real_photo(article):
                 return path, kind, credit
         except (requests.RequestException, OSError, ValueError, KeyError):
             continue
+    # Use the existing narrow, licensed subject search only as a last resort.
+    from subject_photos import subject_photo_set
+    for candidate in subject_photo_set(article.get('title_si', ''), article.get('id', ''),
+                                       article.get('summary_si', '')):
+        if _claim_photo(candidate, _story_key(article)):
+            return candidate
     return None, None, None
 
 
@@ -312,36 +318,85 @@ def _select_real_photo(article):
 _SCAN_PHOTOS = {}
 
 
-def select_real_photo(article):
-    key = (article.get('id'), article.get('link'), article.get('title_si'),
-           article.get('summary_si'))
-    if key not in _SCAN_PHOTOS:
-        selected = _select_real_photo(article)
-        if selected[0]:
-            digest = hashlib.sha256(Path(selected[0]).read_bytes()).hexdigest() if Path(selected[0]).is_file() else str(selected[0])
-            owner = _PHOTO_OWNERS.get(digest)
-            if owner is not None and owner != key:
-                print('Repeated image rejected for different news story')
-                selected = (None, None, None)
-            else:
-                _PHOTO_OWNERS[digest] = key
-        _SCAN_PHOTOS[key] = selected
-    return _SCAN_PHOTOS[key]
-
 _PHOTO_OWNERS = {}
 
 
+def _story_key(article):
+    return (article.get('id'), article.get('link'), article.get('title_si'),
+            article.get('summary_si'))
+
+
+def _photo_identity(candidate):
+    path, _, credit = candidate
+    if not path or not Path(path).is_file():
+        return ()
+    keys = ['sha256:' + hashlib.sha256(Path(path).read_bytes()).hexdigest()]
+    source = (credit or {}).get('source')
+    if source:
+        keys.append('source:' + str(source))
+    return tuple(keys)
+
+
+def _claim_photo(candidate, key):
+    identities = _photo_identity(candidate)
+    if not identities:
+        return False
+    if any(identity in _PHOTO_OWNERS and _PHOTO_OWNERS[identity] != key
+           for identity in identities):
+        print('Repeated image rejected for different news story')
+        return False
+    for identity in identities:
+        _PHOTO_OWNERS[identity] = key
+    return True
+
+
+def select_real_photo(article):
+    key = _story_key(article)
+    if key not in _SCAN_PHOTOS:
+        selected = _select_real_photo(article)
+        if not _claim_photo(selected, key):
+            # A duplicate first choice must not prevent trying distinct licensed
+            # alternatives from the same article or its explicit subject.
+            from source_photos import source_photo_set
+            from subject_photos import subject_photo_set
+            selected = (None, None, None)
+            for candidates in (
+                lambda: source_photo_set(article.get('link', ''), article.get('title_si', '')),
+                lambda: subject_photo_set(article.get('title_si', ''), article.get('id', ''),
+                                          article.get('summary_si', '')),
+            ):
+                for candidate in candidates():
+                    if _claim_photo(candidate, key):
+                        selected = candidate
+                        break
+                if selected[0]:
+                    break
+        _SCAN_PHOTOS[key] = selected
+    return _SCAN_PHOTOS[key]
+
+
 def reel_photo_set(article):
-    """Use multiple licensed images from the same exact article where available."""
+    """Keep distinct licensed scenes matched to this story, up to three."""
     first = select_real_photo(article)
     if not first[0]:
         return []
+    candidates = [first]
     if first[1] == 'licensed_subject_stock':
         from subject_photos import subject_photo_set
-        return list(subject_photo_set(article.get('title_si',''), article.get('id',''),
-                                      article.get('summary_si', ''))) or [first]
-    if first[1] == 'licensed_article_photo':
+        candidates.extend(subject_photo_set(article.get('title_si', ''), article.get('id', ''),
+                                            article.get('summary_si', '')))
+    elif first[1] == 'licensed_article_photo':
         from source_photos import source_photo_set
-        return list(source_photo_set(article.get('link', ''), article.get('title_si', ''))) or [first]
-    return [first]
-
+        candidates.extend(source_photo_set(article.get('link', ''), article.get('title_si', '')))
+    seen = set()
+    output = []
+    for candidate in candidates:
+        identities = _photo_identity(candidate)
+        if not identities or seen.intersection(identities):
+            continue
+        if _claim_photo(candidate, _story_key(article)):
+            seen.update(identities)
+            output.append(candidate)
+        if len(output) >= 3:
+            break
+    return output
