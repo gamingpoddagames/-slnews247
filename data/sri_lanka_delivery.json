@@ -14569,7 +14569,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796320305.0254898,
+  "last_scan_at": 1796324069.9314322,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15219,6 +15219,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129190885318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "63b0393d5587bf47f79218dc": {
+      "telegram": {
+        "id": "1484",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129196717318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19659,7 +19669,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19674,7 +19684,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19689,7 +19699,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19704,7 +19714,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19719,7 +19729,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19734,7 +19744,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19749,7 +19759,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19764,7 +19774,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19779,7 +19789,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19794,7 +19804,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19809,7 +19819,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19824,7 +19834,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19839,7 +19849,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19854,7 +19864,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19869,7 +19879,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19884,7 +19894,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19899,7 +19909,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19914,7 +19924,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19929,7 +19939,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19944,7 +19954,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19959,7 +19969,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -19974,7 +19984,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "57156689117e667d02568cbb": {
@@ -19989,7 +19999,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "eb06b1bdc7de72059374427a": {
@@ -20004,7 +20014,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "24860497a28589675f14c9eb": {
@@ -20019,7 +20029,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "bff0f661f4c932feef2d1b8e": {
@@ -20034,7 +20044,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "ee87bb51eb11c07aa80f7fa1": {
@@ -20049,7 +20059,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "1a629024566a68a1b1979a16": {
@@ -20064,7 +20074,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "cc35b6e9a8cd60e7f119ef9c": {
@@ -20079,7 +20089,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "b76df89da85e7e714965c619": {
@@ -20094,7 +20104,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "63b0393d5587bf47f79218dc": {
@@ -20109,7 +20119,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "f1ab7505098bb111c413ab48": {
@@ -20124,7 +20134,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "0da5c79cd530888b91a1fff4": {
@@ -20139,7 +20149,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320213.7109504,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "98d16dfe51ed16db20b8b0c3": {
@@ -20154,7 +20164,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796320305.0254898,
+      "last_attempt_at": 1796324069.9314322,
       "media_status": "awaiting_verified_event_media"
     },
     "8f28eafdfcc4060a6c00ab87": {
