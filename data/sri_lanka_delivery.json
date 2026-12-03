@@ -14132,7 +14132,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796300220
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1460",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129160969318605",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "c3ab670604b2a5e6c48ebb39": {
       "article": {
@@ -14143,7 +14155,19 @@
         "source": "Lanka Truth Sinhala",
         "published": 1796297248
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1461",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129161065318605",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "c5d1d12edd6863f9fb2d8071": {
       "article": {
@@ -14154,7 +14178,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796296620
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1462",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129161149318605",
+          "at": 1796302249.3105958,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ee87bb51eb11c07aa80f7fa1": {
       "article": {
@@ -14165,7 +14201,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796296380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "cc35b6e9a8cd60e7f119ef9c": {
       "article": {
@@ -14176,7 +14213,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796295360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "10aff403430dace100fdb661": {
       "article": {
@@ -14187,7 +14225,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796294880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d81923c6f031cb3903e3f59d": {
       "article": {
@@ -14198,7 +14237,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796293740
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e844f4001fc174bd099677c0": {
       "article": {
@@ -14209,7 +14249,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796293020
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b76df89da85e7e714965c619": {
       "article": {
@@ -14220,7 +14261,8 @@
         "source": "Siyatha News",
         "published": 1796291719
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14242,7 +14284,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796302157.1869025,
+  "last_scan_at": 1796302249.3105958,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14842,6 +14884,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129160789318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "b988411557cfaab1d79f8411": {
+      "telegram": {
+        "id": "1463",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129161251318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19117,7 +19169,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -19147,7 +19199,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -19162,7 +19214,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -19177,7 +19229,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -19192,7 +19244,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -19207,7 +19259,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -19222,7 +19274,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -19237,7 +19289,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -19252,7 +19304,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -19267,7 +19319,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -19282,7 +19334,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19297,7 +19349,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19312,7 +19364,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19327,7 +19379,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19342,7 +19394,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19357,7 +19409,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19372,7 +19424,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19387,7 +19439,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19402,7 +19454,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19417,7 +19469,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19432,7 +19484,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19447,7 +19499,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19462,7 +19514,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19477,7 +19529,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19492,7 +19544,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19507,7 +19559,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19522,7 +19574,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19537,7 +19589,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796302157.1869025,
+      "last_attempt_at": 1796302249.3105958,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "9d32a040d54b8771faff7644": {
+      "at": 1796302249.3105958,
+      "article": {
+        "id": "9d32a040d54b8771faff7644",
+        "title_si": "රාජ්‍ය ආයතන සේවකයන්ට ලාභාංශ හා දිරිදීමනා දීමට කැබිනට් මණ්ඩලයේ සාකච්ඡා",
+        "summary_si": "රාජ්‍ය ආයතන සේවකයන්ට ලාභාංශ හා දිරිදීමනා ලබාදීම පිළිබඳ අවධානය යොමුව ඇති බව නිෂ්පාදන කටයුතු මඟින් ලාභ උපයන රාජ්‍ය ආයතනවල සේවකයන්ට එම ලාභයෙන් සැලකිය යුතු කොටසක් දීමනාවක් ලෙස ලබාදීමට කැබිනට් මණ්ඩලයේදී සාකච්ඡා කර කළ බවත්, ඊට අමතරව නිෂ්පාදන නොවන සේවා සපයන රාජ්‍ය ආයතනවල කාර්ය මණ්ඩලවලටද ඔවුන්ගේ කාර්ය සාධනය මත පදනම්ව දිරිදීමනා ලබාදීමට රජය අපේක්ෂා කරන බවත් සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස බව ද පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-ආයතන-සේවකයන්ට-ලාභාංශ-හා-දිරිදීමනා-දීමට-කැබිනට්-මණ්ඩලයේ-සාකච්ඡා/1-701524",
+        "source": "Lankadeepa Latest",
+        "published": 1796300220
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796302249.3105958,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "c3ab670604b2a5e6c48ebb39": {
+      "at": 1796302249.3105958,
+      "article": {
+        "id": "c3ab670604b2a5e6c48ebb39",
+        "title_si": "බුද්ධික පතිරණ CID අත්අඩංගුවට",
+        "summary_si": "සමගි ජනබලවේගයේ හිටපු මාතර දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව විසින් අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://lankatruth.com/si/?p=207314",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796297248
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796302249.3105958,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "c5d1d12edd6863f9fb2d8071": {
+      "at": 1796302249.3105958,
+      "article": {
+        "id": "c5d1d12edd6863f9fb2d8071",
+        "title_si": "සොනාල් එක්දින සංචිතයට",
+        "summary_si": "මෙම සංචාරයේදී ටෙස්ට් පිටියේ දක්ෂතා දැක්වූ සොනාල් දිනූෂ එක්දින සංචිතයට කැඳවා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/සොනාල්-එක්දින-සංචිතයට/1-701520",
+        "source": "Lankadeepa Latest",
+        "published": 1796296620
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796302249.3105958,
       "media_status": "awaiting_verified_event_media"
     }
   },
