@@ -13679,7 +13679,19 @@
         "source": "Lankadeepa Business",
         "published": 1796282400
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1440",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129106921318605",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "c294e77e63aa22c7416d53fc": {
       "article": {
@@ -13690,7 +13702,19 @@
         "source": "Lankadeepa Business",
         "published": 1796282040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1441",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129107053318605",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "8faa9045cb22c447eca9875f": {
       "article": {
@@ -13701,7 +13725,19 @@
         "source": "Lankadeepa Business",
         "published": 1796281620
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1442",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129107161318605",
+          "at": 1796284196.7499347,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "0862ccee9fdeb45b749d3354": {
       "article": {
@@ -13712,7 +13748,8 @@
         "source": "Lankadeepa Business",
         "published": 1796281500
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "86663675ef2849f6146c1cae": {
       "article": {
@@ -13723,7 +13760,8 @@
         "source": "Lankadeepa Business",
         "published": 1796281380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c5ce7b9398f0b86b0c8768e8": {
       "article": {
@@ -13734,7 +13772,8 @@
         "source": "Lankadeepa Business",
         "published": 1796281140
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8f28eafdfcc4060a6c00ab87": {
       "article": {
@@ -13745,7 +13784,8 @@
         "source": "Neth Politics",
         "published": 1796280405
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d1e01874cf89438a69c0523b": {
       "article": {
@@ -13756,7 +13796,8 @@
         "source": "Neth Sports",
         "published": 1796280125
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d71e3bda0ef346bb0ecb293a": {
       "article": {
@@ -13766,6 +13807,40 @@
         "link": "https://www.lankadeepa.lk/latest_news/රුසියානු-ප්‍රහාරවලින්-යුක්රේනයේ-25ක්-මරුට/1-701481",
         "source": "Lankadeepa Latest",
         "published": 1796280000
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "adc22afe564e4bddbfe0f477": {
+      "article": {
+        "id": "adc22afe564e4bddbfe0f477",
+        "title_si": "ආබාධිත අයට අද මෙට්‍රෝ නොමිලේ",
+        "summary_si": "ජාත්‍යන්තර ආබාධ සහිත පුද්ගලයින්ගේ දිනය නිමිත්තෙන් ආබාධ සහිත පුද්ගලයින් වෙනුවෙන් අද (03) නොමිලේ ප්‍රවාහන පහසුකම් සැලසීමට ලංකා මෙට්‍රෝ ට්‍රාන්සිට් සමාගම තීරණය කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආබාධිත-අයට-අද-මෙට්‍රෝ-නොමිලේ/1-701491",
+        "source": "Lankadeepa Latest",
+        "published": 1796279700
+      },
+      "receipts": {}
+    },
+    "fb0f79d2cc30ad95e7fce96e": {
+      "article": {
+        "id": "fb0f79d2cc30ad95e7fce96e",
+        "title_si": "බොරතෙල් මිල තවදුරටත් ඉහළට",
+        "summary_si": "ලෝක වෙළඳපොළේ බොරතෙල් මිල තවදුරටත් ඉහළ යමින් ඇති බව විදෙස් මාධ්‍ය වාර්තා කරනවා. ඒ අනුව බ්‍රෙන්ට් වර්ගයේ බොරතෙල් බැරලයක මිල ශත 20කින් ඉහළ ගොස් ඇමරිකානු ඩොලර් 95. 53ක් ලෙස සටහන්ව තිබෙනවා. ඇමරිකානු WTI බොරතෙල් බැරලයක මිල ද ශත 17කින්ඉහළ ගොස් ඩොලර් 87. 16ක් ලෙස වාර්තා වන බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. ගල්ෆ් කලාපයේ ඉන්ධන ප්‍රවාහන නෞකා වෙත ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%9c%e0%b6%bb%e0%b6%ad%e0%b7%99%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%bd-%e0%b6%ad%e0%b7%80%e0%b6%af%e0%b7%94%e0%b6%bb%e0%b6%a7%e0%b6%ad%e0%b7%8a-%e0%b6%89%e0%b7%84%e0%b7%85-2/",
+        "source": "Neth International",
+        "published": 1796279095
+      },
+      "receipts": {}
+    },
+    "38f0567b8ac7b560ea233ab7": {
+      "article": {
+        "id": "38f0567b8ac7b560ea233ab7",
+        "title_si": "2027 දී බිලියන 3800 ක ණය ගන්න වෙනවා",
+        "summary_si": "2027 වසර සඳහා ඉදිරිපත් කර ඇති අයවැය ලේඛනයේ ප්‍රධානතම වැය ශීර්ෂ හතර වෙනුවෙන් ප්‍රමාණවත් මුදල් රජය සතු නොමැති බවත්, ඒ අනුව එම මුදල්පි යවා ගැනීමට රජයට ලබන වසරේදී රුපියල් බිලියන 3,800ක් ණයට ගැනීමට සිදුව තිබෙන බවත් ජනාධිපති අනුර කුමාර දිසානායක මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/2027-දී-බිලියන-3800-ක-ණය--ගන්න-වෙනවා/9-701488",
+        "source": "Lankadeepa Business",
+        "published": 1796278200
       },
       "receipts": {}
     }
@@ -13789,7 +13864,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796284063.4791212,
+  "last_scan_at": 1796284196.7499347,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14339,6 +14414,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129099361318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f94daecb7026e4b1bef88337": {
+      "telegram": {
+        "id": "1443",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129107263318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18599,7 +18684,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18614,7 +18699,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18629,7 +18714,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18644,7 +18729,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18659,7 +18744,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18674,7 +18759,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18689,7 +18774,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18704,7 +18789,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -18719,7 +18804,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -18734,7 +18819,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -18749,7 +18834,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -18764,7 +18849,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -18779,7 +18864,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -18794,7 +18879,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -18809,7 +18894,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796284063.4791212,
+      "last_attempt_at": 1796284196.7499347,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "9f25a246aed9eac218032130": {
+      "at": 1796284196.7499347,
+      "article": {
+        "id": "9f25a246aed9eac218032130",
+        "title_si": "වාහන ලීසිං පහසුකම්වලට සුවිශේෂී ප්‍රතිලාභ හඳුන්වා දීමට HNB United Motors අත්වැල් බැඳගනී",
+        "summary_si": "වාණිජ සහ මගී ප්‍රවාහන වාහන මිලදී ගන්නා පාරිභෝගිකයන් වෙනුවෙන් සුවිශේෂී ලීසිං ප්‍රතිලාභ රැසක් හඳුන්වා දීම සඳහා හැටන් නැෂනල් බැංකුව, United Motors සමග අත්වැල් බැඳගෙන ඇත. පාරිභෝගිකයන්ගේ වාහන මිලදී ගැනීමේ ක්‍රියාවලිය වඩාත් පහසු කිරීම සඳහා නම්‍යශීලී ලීසිං සැලසුම්, විශේෂ පොලී අනුපාත සහ වාහන හිමිකාරිත්වයට අදාළ අමතර ප්‍රතිලාභ රැසක් මෙම හවුල්කාරිත්වයෙන් එකට එක් කර ඇත.",
+        "link": "https://www.lankadeepa.lk/business/වාහන-ලීසිං-පහසුකම්වලට-සුවිශේෂී-ප්‍රතිලාභ-හඳුන්වා-දීමට-HNB-United-Motors-අත්වැල්-බැඳගනී/9-701497",
+        "source": "Lankadeepa Business",
+        "published": 1796282400
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284196.7499347,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "c294e77e63aa22c7416d53fc": {
+      "at": 1796284196.7499347,
+      "article": {
+        "id": "c294e77e63aa22c7416d53fc",
+        "title_si": "LOLC ෆයිනෑන්ස් සේරුනුවර ශාඛාව සේරුවිල හෝරා ස්ථම්භය අලු‍ත්වැඩියා කරයි",
+        "summary_si": "ජනතාවට මූල්‍ය සේවා සපයමින් ජනතා සමාජ සත්කාරයට කැපවී සිටින L. O. L. C ෆයිනෑන්ස් පී. එල්. සී සමාගමේ සේරුනුවර ශාඛාවෙන් සේරුවිල ඉදිකර තිබූ අක්‍රීයව පැවති හෝරා ස්ථම්භය අලු‍ත්වැඩියා කර ජනතා අයිතියට පත් කරනු ලැබීය.",
+        "link": "https://www.lankadeepa.lk/business/LOLC-ෆයිනෑන්ස්-සේරුනුවර-ශාඛාව-සේරුවිල-හෝරා-ස්ථම්භය-අලු‍ත්වැඩියා-කරයි/9-701496",
+        "source": "Lankadeepa Business",
+        "published": 1796282040
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284196.7499347,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "8faa9045cb22c447eca9875f": {
+      "at": 1796284196.7499347,
+      "article": {
+        "id": "8faa9045cb22c447eca9875f",
+        "title_si": "මහජන බැංකුවේ ව්‍යාපාර පුනර්ජීවන ඒකකයෙන් ජාතික ආර්ථිකයට නව ජීවයක්",
+        "summary_si": "පුරා හැට පස් වසරක් පුරා මෙරට ජනතාවට බැංකු පහසුකම් පිරිනමන මහජන බැංකුව, විවිධ බාධක හමුවේ බිඳවැටී ඇති ව්‍යාපාර යළි නගා සිටුවීම, රැකියා අවස්ථා සුරක්ෂිත කිරීම සහ බැංකුවේ වත්කම්වල ගුණාත්මකභාවය ආරක්ෂා කිරීම අරමුණු කරගනිමින් ව්‍යාපාර පුනර්ජීවන ඒකකය (Business Revival Unit) නමින් විශේෂිත ඒකකයක් ස්ථාපිත කර ඇත. මෙහි කාර්යභාරය හා ලබාදෙන සේවා පිළිබඳ මහජන බැංකුවේ සහකාර සාමාන්‍යාධිකාරී (ව්‍යාපාර පුනර්ජීවන) මාධව කනක්කහේවගේ මහතා සමග සිදුකළ සාකච්ඡාවකි මේ.",
+        "link": "https://www.lankadeepa.lk/business/මහජන-බැංකුවේ-ව්‍යාපාර-පුනර්ජීවන-ඒකකයෙන්-ජාතික-ආර්ථිකයට-නව-ජීවයක්/9-701495",
+        "source": "Lankadeepa Business",
+        "published": 1796281620
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284196.7499347,
       "media_status": "awaiting_verified_event_media"
     }
   },
