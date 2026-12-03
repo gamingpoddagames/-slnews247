@@ -13514,7 +13514,8 @@
         "source": "Lankadeepa Business",
         "published": 1796275380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0210f75d24edaddb8793236f": {
       "article": {
@@ -13525,7 +13526,8 @@
         "source": "Siyatha News",
         "published": 1796275362
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "16cbedff438c529d26f0965f": {
       "article": {
@@ -13536,7 +13538,8 @@
         "source": "Siyatha News",
         "published": 1796275273
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0a7be57f84ad91da6d47214b": {
       "article": {
@@ -13547,7 +13550,8 @@
         "source": "Lankadeepa Business",
         "published": 1796275260
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "84a1541ffeef22b2911847ac": {
       "article": {
@@ -13558,7 +13562,8 @@
         "source": "Lankadeepa Business",
         "published": 1796275200
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "716bdc8ed051b13f6b1c8316": {
       "article": {
@@ -13569,7 +13574,8 @@
         "source": "Lankadeepa Business",
         "published": 1796274960
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "124eab253a0f65eb0806fc60": {
       "article": {
@@ -13580,7 +13586,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796274660
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9ae3da7bd58c6a6a40a42ecd": {
       "article": {
@@ -13590,6 +13597,175 @@
         "link": "https://www.lankadeepa.lk/business/සැබෑ--ප්‍රතිලාභ--හිමිකාරිත්වය--ලියාපදිංචි---කිරීම-:අන්තර්ජාල-පෝලිමට-පසුව-අපට-පුරුදු--පෝලිමට/9-701470",
         "source": "Lankadeepa Business",
         "published": 1796272560
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "3df2dc43fb1af5d44f991f30": {
+      "article": {
+        "id": "3df2dc43fb1af5d44f991f30",
+        "title_si": "තද වැසි ගැන අවවාදාත්මක නිවේදනයක්",
+        "summary_si": "උතුරු, උතුරුමැද, නැගෙනහිර හා ඌව පළාත්වලත් මාතලේ, නුවරඑළිය හා හම්බන්තොට දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම්සහිත වැසි ඇතිවන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව අවවාදාත්මක නිවේදනයක් නිකුත් කරමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/තද-වැසි-ගැන-අවවාදාත්මක-නිවේදනයක්/1-701484",
+        "source": "Lankadeepa Latest",
+        "published": 1796282940
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1437",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129106513318605",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "85f9b6af4f32bc70f282cc77": {
+      "article": {
+        "id": "85f9b6af4f32bc70f282cc77",
+        "title_si": "HNB FINANCE වත්කම් බිලියන 100 පසුකරමින් පළමු අර්ධ වර්ෂයේ බදු පසු ලාබය සියයට 50 කින් ඉහළට",
+        "summary_si": "ශ්‍රී ලංකාවේ ප්‍රමුඛ පෙළේ බලපත්‍රලාභී මූල්‍ය සමාගමක් වන HNB FINANCE PLC, 2026/27 මූල්‍ය වර්ෂයේ පළමු මාස හය තුළ ශක්තිමත් මූල්‍ය කාර්යසාධනයක් වාර්තා කරමින් සිය සමස්ත වත්කම් ප්‍රමාණය රුපියල් බිලියන 106. 67ක් දක්වා ඉහළ නංවාගෙන තිබේ. 2026 සැප්තැම්බර් 30 වැනිදායින් අවසන් වූ මාස හයක කාලය තුළ සමාගමේ බදු පසු ලාභය පෙර වසරට සාපේක්ෂව සියයට 50කින් වර්ධනය වී රුපියල් මිලියන 929ක් ලෙස වාර්තා වී ඇත.",
+        "link": "https://www.lankadeepa.lk/business/HNB-FINANCE-වත්කම්-බිලියන-100-පසුකරමින්-පළමු-අර්ධ-වර්ෂයේ-බදු-පසු-ලාබය-සියයට-50-කින්-ඉහළට/9-701499",
+        "source": "Lankadeepa Business",
+        "published": 1796282700
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1438",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129106603318605",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "197055250d47b75422ca8079": {
+      "article": {
+        "id": "197055250d47b75422ca8079",
+        "title_si": "RDB බැංකුව සියයට 47.4 ශුද්ධ ලාබ වර්ධනයක් සමගම වත්කම් රුපියල් මිලියන 400 සීමාව ආසන්නයට",
+        "summary_si": "ප්‍රාදේශීය සංවර්ධන බැංකුව (RDB) 2026 සැප්තැම්බර් 30 දිනෙන් අවසන් වූ මාස නවයක කාලසීමාව තුළ බදු පසු ලාභය (Profit After Tax - PAT) සියයට 47. 4ක සැලකිය යුතු වර්ධනයක් වාර්තා කරමින් රුපියල් බිලියන 2. 39ක් දක්වා ඉහළ නංවා ගැනීමට සමත්ව ඇත.",
+        "link": "https://www.lankadeepa.lk/business/RDB-බැංකුව-සියයට-47-4-ශුද්ධ-ලාබ-වර්ධනයක්-සමගම--වත්කම්-රුපියල්-මිලියන-400-සීමාව-ආසන්නයට/9-701498",
+        "source": "Lankadeepa Business",
+        "published": 1796282460
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1439",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129106687318605",
+          "at": 1796284063.4791212,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9f25a246aed9eac218032130": {
+      "article": {
+        "id": "9f25a246aed9eac218032130",
+        "title_si": "වාහන ලීසිං පහසුකම්වලට සුවිශේෂී ප්‍රතිලාභ හඳුන්වා දීමට HNB United Motors අත්වැල් බැඳගනී",
+        "summary_si": "වාණිජ සහ මගී ප්‍රවාහන වාහන මිලදී ගන්නා පාරිභෝගිකයන් වෙනුවෙන් සුවිශේෂී ලීසිං ප්‍රතිලාභ රැසක් හඳුන්වා දීම සඳහා හැටන් නැෂනල් බැංකුව, United Motors සමග අත්වැල් බැඳගෙන ඇත. පාරිභෝගිකයන්ගේ වාහන මිලදී ගැනීමේ ක්‍රියාවලිය වඩාත් පහසු කිරීම සඳහා නම්‍යශීලී ලීසිං සැලසුම්, විශේෂ පොලී අනුපාත සහ වාහන හිමිකාරිත්වයට අදාළ අමතර ප්‍රතිලාභ රැසක් මෙම හවුල්කාරිත්වයෙන් එකට එක් කර ඇත.",
+        "link": "https://www.lankadeepa.lk/business/වාහන-ලීසිං-පහසුකම්වලට-සුවිශේෂී-ප්‍රතිලාභ-හඳුන්වා-දීමට-HNB-United-Motors-අත්වැල්-බැඳගනී/9-701497",
+        "source": "Lankadeepa Business",
+        "published": 1796282400
+      },
+      "receipts": {}
+    },
+    "c294e77e63aa22c7416d53fc": {
+      "article": {
+        "id": "c294e77e63aa22c7416d53fc",
+        "title_si": "LOLC ෆයිනෑන්ස් සේරුනුවර ශාඛාව සේරුවිල හෝරා ස්ථම්භය අලු‍ත්වැඩියා කරයි",
+        "summary_si": "ජනතාවට මූල්‍ය සේවා සපයමින් ජනතා සමාජ සත්කාරයට කැපවී සිටින L. O. L. C ෆයිනෑන්ස් පී. එල්. සී සමාගමේ සේරුනුවර ශාඛාවෙන් සේරුවිල ඉදිකර තිබූ අක්‍රීයව පැවති හෝරා ස්ථම්භය අලු‍ත්වැඩියා කර ජනතා අයිතියට පත් කරනු ලැබීය.",
+        "link": "https://www.lankadeepa.lk/business/LOLC-ෆයිනෑන්ස්-සේරුනුවර-ශාඛාව-සේරුවිල-හෝරා-ස්ථම්භය-අලු‍ත්වැඩියා-කරයි/9-701496",
+        "source": "Lankadeepa Business",
+        "published": 1796282040
+      },
+      "receipts": {}
+    },
+    "8faa9045cb22c447eca9875f": {
+      "article": {
+        "id": "8faa9045cb22c447eca9875f",
+        "title_si": "මහජන බැංකුවේ ව්‍යාපාර පුනර්ජීවන ඒකකයෙන් ජාතික ආර්ථිකයට නව ජීවයක්",
+        "summary_si": "පුරා හැට පස් වසරක් පුරා මෙරට ජනතාවට බැංකු පහසුකම් පිරිනමන මහජන බැංකුව, විවිධ බාධක හමුවේ බිඳවැටී ඇති ව්‍යාපාර යළි නගා සිටුවීම, රැකියා අවස්ථා සුරක්ෂිත කිරීම සහ බැංකුවේ වත්කම්වල ගුණාත්මකභාවය ආරක්ෂා කිරීම අරමුණු කරගනිමින් ව්‍යාපාර පුනර්ජීවන ඒකකය (Business Revival Unit) නමින් විශේෂිත ඒකකයක් ස්ථාපිත කර ඇත. මෙහි කාර්යභාරය හා ලබාදෙන සේවා පිළිබඳ මහජන බැංකුවේ සහකාර සාමාන්‍යාධිකාරී (ව්‍යාපාර පුනර්ජීවන) මාධව කනක්කහේවගේ මහතා සමග සිදුකළ සාකච්ඡාවකි මේ.",
+        "link": "https://www.lankadeepa.lk/business/මහජන-බැංකුවේ-ව්‍යාපාර-පුනර්ජීවන-ඒකකයෙන්-ජාතික-ආර්ථිකයට-නව-ජීවයක්/9-701495",
+        "source": "Lankadeepa Business",
+        "published": 1796281620
+      },
+      "receipts": {}
+    },
+    "0862ccee9fdeb45b749d3354": {
+      "article": {
+        "id": "0862ccee9fdeb45b749d3354",
+        "title_si": "AI යුගයේ ලාංකික නියමුවන් බිහි කරන්නට SLIIT ‘School of Business and AI’ ආරම්භ කෙරේ",
+        "summary_si": "ශ්‍රී ලංකා තොරතුරු තාක්ෂණ ආයතනය (SLIIT) විසින් ‘SLIIT School of Business and AI (SBAI)’ නමින් නව අධ්‍යාපන ආයතනයක් ආරම්භ කර ඇති අතර, ලෝකයේ අලු‍තින් බිහිවන නව රැකියා අවස්ථා සඳහා ලාංකිකයන්ට වැඩි අවස්ථා සලසා දීම මෙහි අරමුණ වී ඇත.",
+        "link": "https://www.lankadeepa.lk/business/AI-යුගයේ-ලාංකික-නියමුවන්-බිහි-කරන්නට-SLIIT-‘School-of-Business-and-AI’-ආරම්භ-කෙරේ/9-701494",
+        "source": "Lankadeepa Business",
+        "published": 1796281500
+      },
+      "receipts": {}
+    },
+    "86663675ef2849f6146c1cae": {
+      "article": {
+        "id": "86663675ef2849f6146c1cae",
+        "title_si": "ගම්පහ British Council ශාඛාවෙන් IELTS on Computer සේවාව",
+        "summary_si": "British Council මගින් සිය ගම්පහ මධ්‍යස්ථානය හරහා IELTS on Computer සේවය ලබාදීමට පියවර ගෙන තිබේ. මෙමගින් ගම්පහ ප්‍රදේශයේ පදිංචි උසස් අධ්‍යාපනය ලැබීමට අපේක්ෂා කරන සිසුන්, වෘත්තිකයන් සහ විදේශගත වීමට බලාපොරොත්තු වන්නන් ඇතුළු විශාල පිරිසකට ජාත්‍යන්තරව පිළිගත් ඉංග්‍රීසි භාෂා පරීක්ෂණයක් වන IELTS සඳහා මුහුණ දීම වඩාත් පහසු වනු ඇත.",
+        "link": "https://www.lankadeepa.lk/business/ගම්පහ-British-Council-ශාඛාවෙන්-IELTS-on-Computer-සේවාව/9-701493",
+        "source": "Lankadeepa Business",
+        "published": 1796281380
+      },
+      "receipts": {}
+    },
+    "c5ce7b9398f0b86b0c8768e8": {
+      "article": {
+        "id": "c5ce7b9398f0b86b0c8768e8",
+        "title_si": "සෞඛ්‍ය අධ්‍යාපනයේ නව මංපෙත් විවර කරමින් ජාත්‍යන්තර අවස්ථා උදා කළ IIHS ආයතනය 25 වැනි සංවත්සරය සමරයි",
+        "summary_si": "ශ්‍රී ලංකාවේ සෞඛ්‍ය අධ්‍යාපන ක්ෂේත්‍රයේ ප්‍රමුඛ පෙළේ අධ්‍යාපන ආයතනයක් වන International Institute of Health Sciences – IIHS 2026දී සිය 25 වැනි සංවත්සරය සමරයි. මෙරට සෞඛ්‍ය වෘත්තිකයන්ගේ අධ්‍යාපන හා වෘත්තීය සුදුසුකම් ඉහළ නැංවීමටත්, ඔවුන්ට ජාත්‍යන්තර වෘත්තීය අවස්ථා උදා කර දීමටත් ආයතනය පසුගිය වසර 25 පුරා ඉටු කළ සුවිශේෂ මෙහෙවර මෙම රිදී ජුබිලියෙන් සනිටුහන් වේ.",
+        "link": "https://www.lankadeepa.lk/business/සෞඛ්‍ය-අධ්‍යාපනයේ-නව-මංපෙත්-විවර-කරමින්-ජාත්‍යන්තර-අවස්ථා-උදා-කළ-IIHS-ආයතනය-25-වැනි-සංවත්සරය-සමරයි/9-701492",
+        "source": "Lankadeepa Business",
+        "published": 1796281140
+      },
+      "receipts": {}
+    },
+    "8f28eafdfcc4060a6c00ab87": {
+      "article": {
+        "id": "8f28eafdfcc4060a6c00ab87",
+        "title_si": "ප්‍රවාහන අමාත්‍යාංශයේ වැඩ හොදද? නරකද? මැති සබයේදී සංවාද",
+        "summary_si": "අයවැය කාරක සභා අවස්ථා විවාදය අද 10 වන දිනටත් පාර්ලිමේන්තුවේදී මේ වනවිට පැවැත්වෙනවා. අද දිනයේ විවාදයට ගැනෙන්නේ ප්‍රවාහන, මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍යංශයට අයත් වැය ශීර්ෂයි. විවාදය ආරම්භ කරමින් අදහස් දැක්වු සමගි ජන බලවේගයේ පාර්ලිමේන්තු මන්ත්‍රී එස් එම් මරික්කාර් මහතා ප්‍රවාහන, මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍යාංශයේ ප්‍රගතිය සම්බන්ධයෙන් මෙලෙස අදහස් පළ කළා. ”අපි එන අවුරුද්දේ ... ප්‍රවාහන අමාත්‍යාංශයේ වැඩ හොදද? නරකද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%80%e0%b7%8f%e0%b7%84%e0%b6%b1-%e0%b6%85%e0%b6%b8%e0%b7%8f%e0%b6%ad%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%82%e0%b7%81%e0%b6%ba%e0%b7%9a-%e0%b7%80%e0%b7%90/",
+        "source": "Neth Politics",
+        "published": 1796280405
+      },
+      "receipts": {}
+    },
+    "d1e01874cf89438a69c0523b": {
+      "article": {
+        "id": "d1e01874cf89438a69c0523b",
+        "title_si": "අයවැයෙන් දෙනවා කිව්ව තෑගි රන්සිළුට නැද්ද? සිවි එසවීම ලෝක ශූරයා නෙත් නිවුස් සංවාදයේදී ආණ්ඩුවෙන් ප්‍රශ්න කරයි",
+        "summary_si": "තම ජයග්‍රහණය වෙනුවෙන් යම් රාජ්‍ය අනුග්‍රහයක් හෝ දීමනාවක් ලැබේයැයි බලාපොරොත්තුවෙන් පසුවන බව සවි එසවීමේ ලෝකශුර රන්සිළු ජයතිලක පවසනවා. ඔහු මේ බව සඳහන් කළේ නෙත් නිවුස් යූටියුබ් නාලිකාව වෙනුවෙන් කේසර බණ්ඩාර ඇතිපොල සමග ‘චරිත‘ සංවාදයට සහභාගීවෙමින්. අමෙරිකාවේ පැවති 2026 ජාත්‍යන්තර සවි එසවීමේ ලෝක ශූරතා තරගාවලියේදී ලෝක ශූරතාව දිනාගනිමින් ආසියානු සහ ලෝක වාර්තා පිහිටුවීමට ශ්‍රී ලංකා ක්‍රීඩක ... අයවැයෙන් දෙනවා කිව්ව තෑගි රන්සිළුට නැද්ද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%ba%e0%b7%80%e0%b7%90%e0%b6%ba%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%af%e0%b7%99%e0%b6%b1%e0%b7%80%e0%b7%8f-%e0%b6%9a%e0%b7%92%e0%b7%80%e0%b7%8a%e0%b7%80-%e0%b6%ad%e0%b7%91%e0%b6%9c/",
+        "source": "Neth Sports",
+        "published": 1796280125
+      },
+      "receipts": {}
+    },
+    "d71e3bda0ef346bb0ecb293a": {
+      "article": {
+        "id": "d71e3bda0ef346bb0ecb293a",
+        "title_si": "රුසියානු ප්‍රහාරවලින් යුක්රේනයේ 25ක් මරුට",
+        "summary_si": "යුක්රේනයේ ස්ථාන කිහිපයකට රුසියාව එල්ල කළ ඩ්‍රෝන ප්‍රහාරවලින් අවම වශයෙන් පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බවත් කියෙව්හි ජර්මානු තානාපති කාර්යාලයටද හානි සිදුවී ඇති බවත් යුක්රේන නිලධාරින් උපුටා දක්වමින් ජාත්‍යන්තර මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රුසියානු-ප්‍රහාරවලින්-යුක්රේනයේ-25ක්-මරුට/1-701481",
+        "source": "Lankadeepa Latest",
+        "published": 1796280000
       },
       "receipts": {}
     }
@@ -13613,7 +13789,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796277234.5453472,
+  "last_scan_at": 1796284063.4791212,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -18423,7 +18599,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18438,7 +18614,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18453,7 +18629,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18468,7 +18644,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18483,7 +18659,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18498,7 +18674,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18513,7 +18689,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18528,7 +18704,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -18543,7 +18719,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -18558,7 +18734,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -18573,7 +18749,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -18588,7 +18764,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796277234.5453472,
+      "last_attempt_at": 1796284063.4791212,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "3df2dc43fb1af5d44f991f30": {
+      "at": 1796284063.4791212,
+      "article": {
+        "id": "3df2dc43fb1af5d44f991f30",
+        "title_si": "තද වැසි ගැන අවවාදාත්මක නිවේදනයක්",
+        "summary_si": "උතුරු, උතුරුමැද, නැගෙනහිර හා ඌව පළාත්වලත් මාතලේ, නුවරඑළිය හා හම්බන්තොට දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම්සහිත වැසි ඇතිවන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව අවවාදාත්මක නිවේදනයක් නිකුත් කරමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/තද-වැසි-ගැන-අවවාදාත්මක-නිවේදනයක්/1-701484",
+        "source": "Lankadeepa Latest",
+        "published": 1796282940
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284063.4791212,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "85f9b6af4f32bc70f282cc77": {
+      "at": 1796284063.4791212,
+      "article": {
+        "id": "85f9b6af4f32bc70f282cc77",
+        "title_si": "HNB FINANCE වත්කම් බිලියන 100 පසුකරමින් පළමු අර්ධ වර්ෂයේ බදු පසු ලාබය සියයට 50 කින් ඉහළට",
+        "summary_si": "ශ්‍රී ලංකාවේ ප්‍රමුඛ පෙළේ බලපත්‍රලාභී මූල්‍ය සමාගමක් වන HNB FINANCE PLC, 2026/27 මූල්‍ය වර්ෂයේ පළමු මාස හය තුළ ශක්තිමත් මූල්‍ය කාර්යසාධනයක් වාර්තා කරමින් සිය සමස්ත වත්කම් ප්‍රමාණය රුපියල් බිලියන 106. 67ක් දක්වා ඉහළ නංවාගෙන තිබේ. 2026 සැප්තැම්බර් 30 වැනිදායින් අවසන් වූ මාස හයක කාලය තුළ සමාගමේ බදු පසු ලාභය පෙර වසරට සාපේක්ෂව සියයට 50කින් වර්ධනය වී රුපියල් මිලියන 929ක් ලෙස වාර්තා වී ඇත.",
+        "link": "https://www.lankadeepa.lk/business/HNB-FINANCE-වත්කම්-බිලියන-100-පසුකරමින්-පළමු-අර්ධ-වර්ෂයේ-බදු-පසු-ලාබය-සියයට-50-කින්-ඉහළට/9-701499",
+        "source": "Lankadeepa Business",
+        "published": 1796282700
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284063.4791212,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "197055250d47b75422ca8079": {
+      "at": 1796284063.4791212,
+      "article": {
+        "id": "197055250d47b75422ca8079",
+        "title_si": "RDB බැංකුව සියයට 47.4 ශුද්ධ ලාබ වර්ධනයක් සමගම වත්කම් රුපියල් මිලියන 400 සීමාව ආසන්නයට",
+        "summary_si": "ප්‍රාදේශීය සංවර්ධන බැංකුව (RDB) 2026 සැප්තැම්බර් 30 දිනෙන් අවසන් වූ මාස නවයක කාලසීමාව තුළ බදු පසු ලාභය (Profit After Tax - PAT) සියයට 47. 4ක සැලකිය යුතු වර්ධනයක් වාර්තා කරමින් රුපියල් බිලියන 2. 39ක් දක්වා ඉහළ නංවා ගැනීමට සමත්ව ඇත.",
+        "link": "https://www.lankadeepa.lk/business/RDB-බැංකුව-සියයට-47-4-ශුද්ධ-ලාබ-වර්ධනයක්-සමගම--වත්කම්-රුපියල්-මිලියන-400-සීමාව-ආසන්නයට/9-701498",
+        "source": "Lankadeepa Business",
+        "published": 1796282460
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796284063.4791212,
       "media_status": "awaiting_verified_event_media"
     }
   },
