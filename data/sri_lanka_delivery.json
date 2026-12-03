@@ -13817,7 +13817,18 @@
         "source": "Neth Politics",
         "published": 1796280405
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1481",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190693318605",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d1e01874cf89438a69c0523b": {
@@ -13829,7 +13840,18 @@
         "source": "Neth Sports",
         "published": 1796280125
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1482",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190783318605",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d71e3bda0ef346bb0ecb293a": {
@@ -14513,7 +14535,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796314260
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1480",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190615318605",
+          "at": 1796320305.0254898,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14535,7 +14569,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796320213.7109504,
+  "last_scan_at": 1796320305.0254898,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15175,6 +15209,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129179443318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "1a629024566a68a1b1979a16": {
+      "telegram": {
+        "id": "1483",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129190885318605",
         "format": "branded_news_graphic"
       }
     }
@@ -20096,6 +20140,51 @@
       "status": "queued",
       "destinations": {},
       "last_attempt_at": 1796320213.7109504,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "98d16dfe51ed16db20b8b0c3": {
+      "at": 1796320305.0254898,
+      "article": {
+        "id": "98d16dfe51ed16db20b8b0c3",
+        "title_si": "කොමිෂන් සභාවල පඩි අවුලක්: හර්ෂගෙන් මැතිසබයට යෝජනාවක්",
+        "summary_si": "ව්‍යවස්ථාපිත කොමිෂන් සභා සහ මුදල් අමාත්‍යාංශය යටතේ පාලනය වන ඇතුළු සියලුම කොමිෂන් සභාවල සාමාජිකයින්ගේ වැටුප් එක මට්ටමකට ගෙන එන ලෙස රජයේ මුදල් පිළිබඳ කාරක සභාවේ සභාපති, පාර්ලිමේන්තු මන්ත්‍රී ආචාර්ය හර්ෂ ද සිල්වා මහතා අද (03) පාර්ලිමේන්තුවේදී යෝජනාවක් ඉදිරිපත් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොමිෂන්-සභාවල-පඩි-අවුලක්:-හර්ෂගෙන්-මැතිසබයට-යෝජනාවක්/1-701527",
+        "source": "Lankadeepa Latest",
+        "published": 1796314260
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320305.0254898,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "8f28eafdfcc4060a6c00ab87": {
+      "at": 1796320305.0254898,
+      "article": {
+        "id": "8f28eafdfcc4060a6c00ab87",
+        "title_si": "ප්‍රවාහන අමාත්‍යාංශයේ වැඩ හොදද? නරකද? මැති සබයේදී සංවාද",
+        "summary_si": "අයවැය කාරක සභා අවස්ථා විවාදය අද 10 වන දිනටත් පාර්ලිමේන්තුවේදී මේ වනවිට පැවැත්වෙනවා. අද දිනයේ විවාදයට ගැනෙන්නේ ප්‍රවාහන, මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍යංශයට අයත් වැය ශීර්ෂයි. විවාදය ආරම්භ කරමින් අදහස් දැක්වු සමගි ජන බලවේගයේ පාර්ලිමේන්තු මන්ත්‍රී එස් එම් මරික්කාර් මහතා ප්‍රවාහන, මහාමාර්ග සහ නාගරික සංවර්ධන අමාත්‍යාංශයේ ප්‍රගතිය සම්බන්ධයෙන් මෙලෙස අදහස් පළ කළා. ”අපි එන අවුරුද්දේ ... ප්‍රවාහන අමාත්‍යාංශයේ වැඩ හොදද? නරකද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%80%e0%b7%8f%e0%b7%84%e0%b6%b1-%e0%b6%85%e0%b6%b8%e0%b7%8f%e0%b6%ad%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%82%e0%b7%81%e0%b6%ba%e0%b7%9a-%e0%b7%80%e0%b7%90/",
+        "source": "Neth Politics",
+        "published": 1796280405
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320305.0254898,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "d1e01874cf89438a69c0523b": {
+      "at": 1796320305.0254898,
+      "article": {
+        "id": "d1e01874cf89438a69c0523b",
+        "title_si": "අයවැයෙන් දෙනවා කිව්ව තෑගි රන්සිළුට නැද්ද? සිවි එසවීම ලෝක ශූරයා නෙත් නිවුස් සංවාදයේදී ආණ්ඩුවෙන් ප්‍රශ්න කරයි",
+        "summary_si": "තම ජයග්‍රහණය වෙනුවෙන් යම් රාජ්‍ය අනුග්‍රහයක් හෝ දීමනාවක් ලැබේයැයි බලාපොරොත්තුවෙන් පසුවන බව සවි එසවීමේ ලෝකශුර රන්සිළු ජයතිලක පවසනවා. ඔහු මේ බව සඳහන් කළේ නෙත් නිවුස් යූටියුබ් නාලිකාව වෙනුවෙන් කේසර බණ්ඩාර ඇතිපොල සමග ‘චරිත‘ සංවාදයට සහභාගීවෙමින්. අමෙරිකාවේ පැවති 2026 ජාත්‍යන්තර සවි එසවීමේ ලෝක ශූරතා තරගාවලියේදී ලෝක ශූරතාව දිනාගනිමින් ආසියානු සහ ලෝක වාර්තා පිහිටුවීමට ශ්‍රී ලංකා ක්‍රීඩක ... අයවැයෙන් දෙනවා කිව්ව තෑගි රන්සිළුට නැද්ද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%ba%e0%b7%80%e0%b7%90%e0%b6%ba%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%af%e0%b7%99%e0%b6%b1%e0%b7%80%e0%b7%8f-%e0%b6%9a%e0%b7%92%e0%b7%80%e0%b7%8a%e0%b7%80-%e0%b6%ad%e0%b7%91%e0%b6%9c/",
+        "source": "Neth Sports",
+        "published": 1796280125
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320305.0254898,
       "media_status": "awaiting_verified_event_media"
     }
   },
