@@ -14434,6 +14434,86 @@
         }
       },
       "uncertain": {}
+    },
+    "63b0393d5587bf47f79218dc": {
+      "article": {
+        "id": "63b0393d5587bf47f79218dc",
+        "title_si": "වැඩිහිටි දීමනාව හෙට ගිණුම්වලට",
+        "summary_si": "අස්වැසුම ප්‍රතිලාභ ලබන පවුල් වල වැඩිහිටියන් සඳහා වන වැඩිහිටි දීමනාව හෙට (4) ගිණුම් ගත කරන බව සුබ සාධක ප්‍රතිලාභ මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වැඩිහිටි-දීමනාව-හෙට-ගිණුම්වලට/1-701532",
+        "source": "Lankadeepa Latest",
+        "published": 1796317800
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1477",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190207318605",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f1ab7505098bb111c413ab48": {
+      "article": {
+        "id": "f1ab7505098bb111c413ab48",
+        "title_si": "කැනඩා රැකියා සිහිනය බොඳ කළ අඹු සැමි යුවළක් මාට්ටු",
+        "summary_si": "කැනඩා රටේ රැකියා ලබාදෙන බව පවසා දිවයිනේ විවිධ ප්‍රදේශවල පුද්ගලයන් රැසක ගෙන් රුපියල් කෝටි 15 කට අධික මුදලක් වංචා කළ අඹුසැමි යුවළක් අත්අඩංගුවට ගත් බව විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශය සඳහන්න් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැනඩා-රැකියා-සිහිනය-බොඳ-කළ-අඹු-සැමි-යුවළක්-මාට්ටු/1-701531",
+        "source": "Lankadeepa Latest",
+        "published": 1796317500
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1478",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190297318605",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "0da5c79cd530888b91a1fff4": {
+      "article": {
+        "id": "0da5c79cd530888b91a1fff4",
+        "title_si": "ආසියානු සංවර්ධන බැංකුවෙන් ශ්‍රී ලංකාවට ඩොලර් මිලියන 102.5ක මූල්‍ය ආධාරයක්",
+        "summary_si": "ශ්‍රී ලංකාවේ කෘෂිකර්මාන්ත ක්ෂේත්‍රය නවීකරණය කර එහි තරගකාරීත්වය හා ඔරොත්තු දීමේ හැකියාව ඉහළ නැංවීමේ අරමුණින් අමෙරිකානු ඩොලර් මිලියන 102.",
+        "link": "https://lankatruth.com/si/?p=207326",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796315049
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1479",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129190387318605",
+          "at": 1796320213.7109504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "98d16dfe51ed16db20b8b0c3": {
+      "article": {
+        "id": "98d16dfe51ed16db20b8b0c3",
+        "title_si": "කොමිෂන් සභාවල පඩි අවුලක්: හර්ෂගෙන් මැතිසබයට යෝජනාවක්",
+        "summary_si": "ව්‍යවස්ථාපිත කොමිෂන් සභා සහ මුදල් අමාත්‍යාංශය යටතේ පාලනය වන ඇතුළු සියලුම කොමිෂන් සභාවල සාමාජිකයින්ගේ වැටුප් එක මට්ටමකට ගෙන එන ලෙස රජයේ මුදල් පිළිබඳ කාරක සභාවේ සභාපති, පාර්ලිමේන්තු මන්ත්‍රී ආචාර්ය හර්ෂ ද සිල්වා මහතා අද (03) පාර්ලිමේන්තුවේදී යෝජනාවක් ඉදිරිපත් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොමිෂන්-සභාවල-පඩි-අවුලක්:-හර්ෂගෙන්-මැතිසබයට-යෝජනාවක්/1-701527",
+        "source": "Lankadeepa Latest",
+        "published": 1796314260
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -14455,7 +14535,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796312285.5052655,
+  "last_scan_at": 1796320213.7109504,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -19535,7 +19615,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19550,7 +19630,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19565,7 +19645,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19580,7 +19660,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19595,7 +19675,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19610,7 +19690,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19625,7 +19705,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19640,7 +19720,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19655,7 +19735,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19670,7 +19750,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19685,7 +19765,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19700,7 +19780,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "f255e6ae2ca314e4d35bd2e2": {
@@ -19715,7 +19795,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19730,7 +19810,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -19745,7 +19825,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "91130a81049ecf5a021fd4d6": {
@@ -19760,7 +19840,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19775,7 +19855,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19790,7 +19870,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19805,7 +19885,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19820,7 +19900,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19835,7 +19915,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -19850,7 +19930,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "57156689117e667d02568cbb": {
@@ -19865,7 +19945,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "eb06b1bdc7de72059374427a": {
@@ -19880,7 +19960,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "24860497a28589675f14c9eb": {
@@ -19895,7 +19975,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "bff0f661f4c932feef2d1b8e": {
@@ -19910,7 +19990,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "ee87bb51eb11c07aa80f7fa1": {
@@ -19925,7 +20005,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "1a629024566a68a1b1979a16": {
@@ -19940,7 +20020,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "cc35b6e9a8cd60e7f119ef9c": {
@@ -19955,7 +20035,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     },
     "b76df89da85e7e714965c619": {
@@ -19970,7 +20050,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
+      "last_attempt_at": 1796320213.7109504,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "63b0393d5587bf47f79218dc": {
+      "at": 1796320213.7109504,
+      "article": {
+        "id": "63b0393d5587bf47f79218dc",
+        "title_si": "වැඩිහිටි දීමනාව හෙට ගිණුම්වලට",
+        "summary_si": "අස්වැසුම ප්‍රතිලාභ ලබන පවුල් වල වැඩිහිටියන් සඳහා වන වැඩිහිටි දීමනාව හෙට (4) ගිණුම් ගත කරන බව සුබ සාධක ප්‍රතිලාභ මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වැඩිහිටි-දීමනාව-හෙට-ගිණුම්වලට/1-701532",
+        "source": "Lankadeepa Latest",
+        "published": 1796317800
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320213.7109504,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "f1ab7505098bb111c413ab48": {
+      "at": 1796320213.7109504,
+      "article": {
+        "id": "f1ab7505098bb111c413ab48",
+        "title_si": "කැනඩා රැකියා සිහිනය බොඳ කළ අඹු සැමි යුවළක් මාට්ටු",
+        "summary_si": "කැනඩා රටේ රැකියා ලබාදෙන බව පවසා දිවයිනේ විවිධ ප්‍රදේශවල පුද්ගලයන් රැසක ගෙන් රුපියල් කෝටි 15 කට අධික මුදලක් වංචා කළ අඹුසැමි යුවළක් අත්අඩංගුවට ගත් බව විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශය සඳහන්න් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැනඩා-රැකියා-සිහිනය-බොඳ-කළ-අඹු-සැමි-යුවළක්-මාට්ටු/1-701531",
+        "source": "Lankadeepa Latest",
+        "published": 1796317500
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320213.7109504,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "0da5c79cd530888b91a1fff4": {
+      "at": 1796320213.7109504,
+      "article": {
+        "id": "0da5c79cd530888b91a1fff4",
+        "title_si": "ආසියානු සංවර්ධන බැංකුවෙන් ශ්‍රී ලංකාවට ඩොලර් මිලියන 102.5ක මූල්‍ය ආධාරයක්",
+        "summary_si": "ශ්‍රී ලංකාවේ කෘෂිකර්මාන්ත ක්ෂේත්‍රය නවීකරණය කර එහි තරගකාරීත්වය හා ඔරොත්තු දීමේ හැකියාව ඉහළ නැංවීමේ අරමුණින් අමෙරිකානු ඩොලර් මිලියන 102.",
+        "link": "https://lankatruth.com/si/?p=207326",
+        "source": "Lanka Truth Sinhala",
+        "published": 1796315049
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796320213.7109504,
       "media_status": "awaiting_verified_event_media"
     }
   },
