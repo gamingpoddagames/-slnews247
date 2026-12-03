@@ -14569,7 +14569,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796325813.9476001,
+  "last_scan_at": 1796327662.446052,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15239,6 +15239,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129199147318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "0da5c79cd530888b91a1fff4": {
+      "telegram": {
+        "id": "1488",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129201991318605",
         "format": "branded_news_graphic"
       }
     }
@@ -19814,7 +19824,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796324069.9314322,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19827,10 +19837,11 @@
         "source": "Siyatha News",
         "published": 1796289155
       },
-      "status": "queued",
+      "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1796324069.9314322,
-      "media_status": "awaiting_verified_event_media"
+      "last_attempt_at": 1796327662.446052,
+      "media_status": "awaiting_verified_event_media",
+      "last_error": "ValueError"
     },
     "4f3e21eddc9c9fd8115abc3c": {
       "at": 1796290187.8158555,
@@ -19842,10 +19853,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796287080
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796324069.9314322,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796327662.446052,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "f255e6ae2ca314e4d35bd2e2": {
       "at": 1796291266.4538643,
@@ -19859,7 +19874,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796324069.9314322,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "86663675ef2849f6146c1cae": {
@@ -19904,7 +19919,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "a278dd660c9ab635b319197e": {
@@ -19919,7 +19934,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "8e6b531b2afdf4b76bd8ef39": {
@@ -19934,7 +19949,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "9d32a040d54b8771faff7644": {
@@ -19949,7 +19964,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "c3ab670604b2a5e6c48ebb39": {
@@ -19964,7 +19979,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "c5d1d12edd6863f9fb2d8071": {
@@ -19979,7 +19994,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "f7ed5116bc8e04fcafbf6f48": {
@@ -19994,7 +20009,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "57156689117e667d02568cbb": {
@@ -20009,7 +20024,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "eb06b1bdc7de72059374427a": {
@@ -20024,7 +20039,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "24860497a28589675f14c9eb": {
@@ -20039,7 +20054,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "bff0f661f4c932feef2d1b8e": {
@@ -20054,7 +20069,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "ee87bb51eb11c07aa80f7fa1": {
@@ -20067,10 +20082,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796296380
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796327662.446052,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "1a629024566a68a1b1979a16": {
       "at": 1796312285.5052655,
@@ -20122,7 +20141,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796324069.9314322,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "63b0393d5587bf47f79218dc": {
@@ -20137,7 +20156,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "f1ab7505098bb111c413ab48": {
@@ -20152,7 +20171,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "0da5c79cd530888b91a1fff4": {
@@ -20167,7 +20186,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "98d16dfe51ed16db20b8b0c3": {
@@ -20182,7 +20201,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796325813.9476001,
+      "last_attempt_at": 1796327662.446052,
       "media_status": "awaiting_verified_event_media"
     },
     "8f28eafdfcc4060a6c00ab87": {
@@ -20865,6 +20884,30 @@
       },
       "status": "queued",
       "queued_at": 1796325813.9476001
+    },
+    "4f3e21eddc9c9fd8115abc3c": {
+      "article": {
+        "id": "4f3e21eddc9c9fd8115abc3c",
+        "title_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ආදායම කෝටි 2876ක්",
+        "summary_si": "කොළඹ මහ නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත ආදායම රුපියල් මිලියන 28,765. 14 ක් බවත් එම නගර සභාවේ ලබන වසරේ ඇස්තමේතු සමස්ත වියදම රුපියල් මිලියන 28,764. 53 ක් බවත් නගරාධිපතිනී ව්‍රායි කැලී බල්තසාර් මහත්මිය අද (3) පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-මහ-නගර-සභාවේ-ලබන-වසරේ-ආදායම-කෝටි-2876ක්/1-701506",
+        "source": "Lankadeepa Latest",
+        "published": 1796287080
+      },
+      "status": "queued",
+      "queued_at": 1796327662.446052
+    },
+    "ee87bb51eb11c07aa80f7fa1": {
+      "article": {
+        "id": "ee87bb51eb11c07aa80f7fa1",
+        "title_si": "ජාජබට බලය හිමි දඹුල්ල අයවැයත් පරාදයි",
+        "summary_si": "දඹුල්ල ප්‍රාදේශීය සභාවේ 2027 අයවැය ලේඛනය දෙවන වරටත් අද දින වැඩි ඡන්දයෙන් පරාජයට පත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාජබට-බලය-හිමි-දඹුල්ල-අයවැයත්-පරාදයි/1-701519",
+        "source": "Lankadeepa Latest",
+        "published": 1796296380
+      },
+      "status": "queued",
+      "queued_at": 1796327662.446052
     }
   },
   "tiktok_started_at": 1795370479.455068,
