@@ -1,4 +1,6 @@
 import io
+import tempfile
+from pathlib import Path
 import unittest
 from unittest.mock import MagicMock, patch
 from PIL import Image
@@ -6,6 +8,13 @@ from real_photo import permitted, select_real_photo, discover_licensed_photo
 
 
 class RealPhotoTests(unittest.TestCase):
+    def setUp(self):
+        from real_photo import _SCAN_PHOTOS, _PHOTO_OWNERS
+        _SCAN_PHOTOS.clear()
+        _PHOTO_OWNERS.clear()
+        self.addCleanup(_SCAN_PHOTOS.clear)
+        self.addCleanup(_PHOTO_OWNERS.clear)
+
     def test_open_licenses_permitted_and_all_rights_reserved_blocked(self):
         for name in ("CC BY 4.0", "CC BY-SA 4.0", "CC0", "Public Domain"):
             info = {"extmetadata": {"LicenseShortName": {"value": name}}}
@@ -13,11 +22,25 @@ class RealPhotoTests(unittest.TestCase):
         self.assertFalse(permitted({"extmetadata": {"LicenseShortName": {"value": "Copyrighted"}}}))
 
     def test_verified_event_photo_has_priority(self):
-        with patch("real_photo.choose_photo", return_value="event.jpg"), \
-             patch("real_photo.discover_licensed_photo") as commons:
-            photo, kind, credit = select_real_photo({"id":"one"})
-            self.assertEqual((photo, kind, credit), ("event.jpg", "verified_event_photo", None))
-            commons.assert_not_called()
+        with tempfile.TemporaryDirectory() as folder:
+            event = str(Path(folder) / "event.jpg")
+            Image.new("RGB", (800, 600), "blue").save(event)
+            with patch("real_photo.choose_photo", return_value=event), \
+                 patch("real_photo.discover_licensed_photo") as commons:
+                photo, kind, credit = select_real_photo({"id":"one"})
+                self.assertEqual((photo, kind, credit), (event, "verified_event_photo", None))
+                commons.assert_not_called()
+
+    def test_duplicate_images_rejected_across_stories(self):
+        from real_photo import _claim_photo
+        with tempfile.TemporaryDirectory() as folder:
+            first = Path(folder) / "first.jpg"
+            second = Path(folder) / "second.jpg"
+            Image.new("RGB", (800, 600), "blue").save(first)
+            second.write_bytes(first.read_bytes())
+            self.assertTrue(_claim_photo((str(first), "verified_event_photo", None), "story-one"))
+            self.assertTrue(_claim_photo((str(first), "verified_event_photo", None), "story-one"))
+            self.assertFalse(_claim_photo((str(second), "verified_event_photo", None), "story-two"))
 
     def test_no_exact_event_photo_never_uses_contextual_image(self):
         article = {"id": "story", "title_si": "අස්ගිරි විහාරයේ උත්සවයක්"}
@@ -78,13 +101,16 @@ class RealPhotoTests(unittest.TestCase):
                   'source': 'https://commons.wikimedia.org/wiki/File:Sri_lanka2024.png',
                   'license': 'CC BY 4.0', 'creator': 'Zsastaba',
                   'license_url': 'https://creativecommons.org/licenses/by/4.0/'}
-        with patch('real_photo.choose_photo', return_value=None), \
-             patch('institution_photo.select_institution_photo',
-                   return_value=('bank-building.jpg', credit)):
-            photo, kind, actual_credit = select_real_photo(
-                {'title_si': 'ශ්‍රී ලංකා මහ බැංකුව පොලී අනුපාතය සංශෝධනය කරයි'})
-        self.assertEqual((photo, kind), ('bank-building.jpg', 'verified_institution_photo'))
-        self.assertEqual(actual_credit, credit)
+        with tempfile.TemporaryDirectory() as folder:
+            building = str(Path(folder) / "bank-building.jpg")
+            Image.new("RGB", (800, 600), "navy").save(building)
+            with patch('real_photo.choose_photo', return_value=None), \
+                 patch('institution_photo.select_institution_photo',
+                       return_value=(building, credit)):
+                photo, kind, actual_credit = select_real_photo(
+                    {'title_si': 'ශ්‍රී ලංකා මහ බැංකුව පොලී අනුපාතය සංශෝධනය කරයි'})
+            self.assertEqual((photo, kind), (building, 'verified_institution_photo'))
+            self.assertEqual(actual_credit, credit)
 
     def test_no_license_means_no_download(self):
         session = MagicMock()
