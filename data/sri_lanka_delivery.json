@@ -13376,7 +13376,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796264040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1428",
+          "at": 1796269752.999582,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129063571318605",
+          "at": 1796269752.999582,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "40ca9a25d683b03b666da297": {
       "article": {
@@ -13387,7 +13399,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796262960
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1429",
+          "at": 1796269752.999582,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129063667318605",
+          "at": 1796269752.999582,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13409,7 +13433,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796269656.9736428,
+  "last_scan_at": 1796269752.999582,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13929,6 +13953,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129063451318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "5fdd1ff98d2551cf164dcdeb": {
+      "telegram": {
+        "id": "1430",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129063781318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18084,7 +18118,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "61ab2be70e359cfe846cc891": {
@@ -18159,7 +18193,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "2c56bc28afd160ea610a55a6": {
@@ -18174,7 +18208,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "11860ec5b85cb9e40a8e2602": {
@@ -18189,7 +18223,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18204,7 +18238,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18219,7 +18253,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18234,7 +18268,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18249,7 +18283,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18264,7 +18298,37 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269656.9736428,
+      "last_attempt_at": 1796269752.999582,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "b6f1b539a6e8e643e9e775ce": {
+      "at": 1796269752.999582,
+      "article": {
+        "id": "b6f1b539a6e8e643e9e775ce",
+        "title_si": "ගිනිකොණ පැත්තේ පහළ වායුගෝලය කැළඹේ",
+        "summary_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහල වායුගෝලයේ කැළඹිලි ස්වභාවයක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගිනිකොණ-පැත්තේ-පහළ-වායුගෝලය--කැළඹේ/1-701462",
+        "source": "Lankadeepa Latest",
+        "published": 1796264040
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796269752.999582,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "40ca9a25d683b03b666da297": {
+      "at": 1796269752.999582,
+      "article": {
+        "id": "40ca9a25d683b03b666da297",
+        "title_si": "ව්‍යාජ දත්ත ඇතුළත් කළ සුපිරි රියක් සමග කෝටිපති ව්‍යාපාරිකයෙක් අත්අඩංගුවට",
+        "summary_si": "ව්‍යාජ ලෙස දත්ත ඇතුළත් කළ සුඛෝපභෝගී මෝටර් රථයක් සමග කෝටිපති ව්‍යාපාරිකයකු අත්අඩංගුවට ගත් බව මධ්‍යම අපරාධ විමර්ශන කාර්යාංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ව්‍යාජ-දත්ත-ඇතුළත්-කළ-සුපිරි-රියක්-සමග-කෝටිපති-ව්‍යාපාරිකයෙක්-අත්අඩංගුවට/1-701460",
+        "source": "Lankadeepa Latest",
+        "published": 1796262960
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796269752.999582,
       "media_status": "awaiting_verified_event_media"
     }
   },
