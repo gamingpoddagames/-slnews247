@@ -13412,6 +13412,29 @@
         }
       },
       "uncertain": {}
+    },
+    "b54708aaf22a2528a66e67bb": {
+      "article": {
+        "id": "b54708aaf22a2528a66e67bb",
+        "title_si": "2026 මේ දක්වා රු.බි. 80ක මත්ද්‍රව්‍ය නාවික හමුදාව අත්අඩංගුවට ගත්තා",
+        "summary_si": "මත්ද්‍රව්‍ය ජාවාරම මැඩපැවැත්වීම සඳහා නාවික හමුදාව ක්‍රියාත්මක කරන බුද්ධි තොරතුරු මත පදනම් වූ මෙහෙයුම් අනුව 2026 වර්ෂය තුළ මේ දක්වා රුපියල් බිලියන 80කට අධික දළ වීථි වටිනාකමකින් යුත් මත්ද්‍රව්‍ය අත්අඩංගුවට ගැනීමට නාවික හමුදාවට හැකිවූ බව නාවික හමුදාධිපති වයිස් අද්මිරාල් ඩේමියන් ප්‍රනාන්දු මහතා සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/2026-මේ-දක්වා-රු-බි--80ක-මත්ද්‍රව්‍ය-නාවික-හමුදාව-අත්අඩංගුවට-ගත්තා/1-701465",
+        "source": "Lankadeepa Latest",
+        "published": 1796271660
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1431",
+          "at": 1796273460.8189259,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129077161318605",
+          "at": 1796273460.8189259,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -13433,7 +13456,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796269752.999582,
+  "last_scan_at": 1796273460.8189259,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -13963,6 +13986,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129063781318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "c9002654608b2ea19b5c86b6": {
+      "telegram": {
+        "id": "1432",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129078043318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18193,7 +18226,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "2c56bc28afd160ea610a55a6": {
@@ -18208,7 +18241,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "11860ec5b85cb9e40a8e2602": {
@@ -18223,7 +18256,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18238,7 +18271,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18253,7 +18286,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18268,7 +18301,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18283,7 +18316,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18298,7 +18331,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18313,7 +18346,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18328,7 +18361,22 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796269752.999582,
+      "last_attempt_at": 1796273460.8189259,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "b54708aaf22a2528a66e67bb": {
+      "at": 1796273460.8189259,
+      "article": {
+        "id": "b54708aaf22a2528a66e67bb",
+        "title_si": "2026 මේ දක්වා රු.බි. 80ක මත්ද්‍රව්‍ය නාවික හමුදාව අත්අඩංගුවට ගත්තා",
+        "summary_si": "මත්ද්‍රව්‍ය ජාවාරම මැඩපැවැත්වීම සඳහා නාවික හමුදාව ක්‍රියාත්මක කරන බුද්ධි තොරතුරු මත පදනම් වූ මෙහෙයුම් අනුව 2026 වර්ෂය තුළ මේ දක්වා රුපියල් බිලියන 80කට අධික දළ වීථි වටිනාකමකින් යුත් මත්ද්‍රව්‍ය අත්අඩංගුවට ගැනීමට නාවික හමුදාවට හැකිවූ බව නාවික හමුදාධිපති වයිස් අද්මිරාල් ඩේමියන් ප්‍රනාන්දු මහතා සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/2026-මේ-දක්වා-රු-බි--80ක-මත්ද්‍රව්‍ය-නාවික-හමුදාව-අත්අඩංගුවට-ගත්තා/1-701465",
+        "source": "Lankadeepa Latest",
+        "published": 1796271660
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796273460.8189259,
       "media_status": "awaiting_verified_event_media"
     }
   },
