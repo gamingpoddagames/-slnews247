@@ -13771,7 +13771,18 @@
         "source": "Lankadeepa Business",
         "published": 1796281380
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1453",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129118105318605",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c5ce7b9398f0b86b0c8768e8": {
@@ -13783,7 +13794,18 @@
         "source": "Lankadeepa Business",
         "published": 1796281140
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1454",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129118213318605",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8f28eafdfcc4060a6c00ab87": {
@@ -13984,6 +14006,51 @@
         }
       },
       "uncertain": {}
+    },
+    "f255e6ae2ca314e4d35bd2e2": {
+      "article": {
+        "id": "f255e6ae2ca314e4d35bd2e2",
+        "title_si": "අලුත් ඡන්ද ක්‍රමය හදන්න හිටපු මැකෝලා මැතිසබයට",
+        "summary_si": "මැතිවරණ ක්‍රමය සම්බන්ධයෙන්, පළාත් පාලන මැතිවරණය සහ අනෙකුත් මැතිවරණයන්ට අදාළව, මැතිවරණ විශේෂඥයන්, විද්වතුන් සහ හිටපු මැතිවරණ නිලධාරීන්ගෙන් තාක්ෂණික හා විශේෂඥ අදහස් ලබා ගැනීම සිදු කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අලුත්-ඡන්ද-ක්‍රමය-හදන්න-හිටපු--මැකෝලා--මැතිසබයට/1-701508",
+        "source": "Lankadeepa Latest",
+        "published": 1796290620
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1452",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129117985318605",
+          "at": 1796291266.4538643,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "aab2538437101881b6648769": {
+      "article": {
+        "id": "aab2538437101881b6648769",
+        "title_si": "සුරාබදු දෙපාර්තමේන්තුවේ ආදායම් ඉලක්කය මාසයකට පෙර සපුරයි",
+        "summary_si": "2026 වර්ෂය සඳහා සුරාබදු දෙපාර්තමේන්තුවට ලබාදී තිබූ රුපියල් බිලියන 245ක ආදායම් ඉලක්කය නොවැම්බර් මස 30 වනවිට සම්පූර්ණ කරමින්, රුපියල් බිලියන 253. 7ක සමස්ත ආදායමක් උපයා ගැනීමට එම දෙපාර්තමේන්තුව සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/සුරාබදු-දෙපාර්තමේන්තුවේ-ආදායම්-ඉලක්කය-මාසයකට-පෙර-සපුරයි/9-701485",
+        "source": "Lankadeepa Business",
+        "published": 1796277720
+      },
+      "receipts": {}
+    },
+    "e16ca5aa86d372c8bcd2bb08": {
+      "article": {
+        "id": "e16ca5aa86d372c8bcd2bb08",
+        "title_si": "රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට 2028 දී විධිමත් ක්‍රමවේදයක්",
+        "summary_si": "ආර්ථිකය ප්‍රසාරණය වීමත් සමග 2028 වර්ෂයේදී දීමනා ප්‍රතිසංස්කරණ හෝ වෙනත් විධිමත් ක්‍රමවේදයක් මගින් රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට කටයුතු කිරීම රජයේ අපේක්ෂාව බව මුදල් සහ ක්‍රමසම්පාදන නියෝජ්‍ය අමාත්‍ය ආචාර්ය අනිල් ජයන්ත ප්‍රනාන්දු මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවකයන්ගේ-ශ්‍රමය-ඇගයීමට-2028-දී-විධිමත්-ක්‍රමවේදයක්/1-701483",
+        "source": "Lankadeepa Latest",
+        "published": 1796277540
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -14005,7 +14072,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796290187.8158555,
+  "last_scan_at": 1796291266.4538643,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -14585,6 +14652,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129116311318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f7fbe7eb5e7a575f45ae469b": {
+      "telegram": {
+        "id": "1455",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129118339318605",
         "format": "branded_news_graphic"
       }
     }
@@ -18845,7 +18922,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "5fdd1ff98d2551cf164dcdeb": {
@@ -18860,7 +18937,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "3c1044473eb56351418cabf4": {
@@ -18875,7 +18952,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "35abf92487e2470daaf4fa3b": {
@@ -18890,7 +18967,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "c9002654608b2ea19b5c86b6": {
@@ -18905,7 +18982,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "d33b2e6dff8ea5e5904f028c": {
@@ -18920,7 +18997,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "b6f1b539a6e8e643e9e775ce": {
@@ -18935,7 +19012,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "40ca9a25d683b03b666da297": {
@@ -18950,7 +19027,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "b54708aaf22a2528a66e67bb": {
@@ -18965,7 +19042,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "f94daecb7026e4b1bef88337": {
@@ -18980,7 +19057,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "3b094dbb51d9fcdebc0589d9": {
@@ -18995,7 +19072,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "b988411557cfaab1d79f8411": {
@@ -19010,7 +19087,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -19025,7 +19102,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "85f9b6af4f32bc70f282cc77": {
@@ -19040,7 +19117,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "197055250d47b75422ca8079": {
@@ -19055,7 +19132,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "9f25a246aed9eac218032130": {
@@ -19070,7 +19147,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "c294e77e63aa22c7416d53fc": {
@@ -19085,7 +19162,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "8faa9045cb22c447eca9875f": {
@@ -19100,7 +19177,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -19115,7 +19192,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "b5fbace6860fd5f2d84644f2": {
@@ -19130,7 +19207,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "0862ccee9fdeb45b749d3354": {
@@ -19145,7 +19222,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -19160,7 +19237,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "40e20d4185d96f1c223d56a7": {
@@ -19175,7 +19252,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     },
     "4f3e21eddc9c9fd8115abc3c": {
@@ -19190,7 +19267,52 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796290187.8158555,
+      "last_attempt_at": 1796291266.4538643,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "f255e6ae2ca314e4d35bd2e2": {
+      "at": 1796291266.4538643,
+      "article": {
+        "id": "f255e6ae2ca314e4d35bd2e2",
+        "title_si": "අලුත් ඡන්ද ක්‍රමය හදන්න හිටපු මැකෝලා මැතිසබයට",
+        "summary_si": "මැතිවරණ ක්‍රමය සම්බන්ධයෙන්, පළාත් පාලන මැතිවරණය සහ අනෙකුත් මැතිවරණයන්ට අදාළව, මැතිවරණ විශේෂඥයන්, විද්වතුන් සහ හිටපු මැතිවරණ නිලධාරීන්ගෙන් තාක්ෂණික හා විශේෂඥ අදහස් ලබා ගැනීම සිදු කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අලුත්-ඡන්ද-ක්‍රමය-හදන්න-හිටපු--මැකෝලා--මැතිසබයට/1-701508",
+        "source": "Lankadeepa Latest",
+        "published": 1796290620
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796291266.4538643,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "86663675ef2849f6146c1cae": {
+      "at": 1796291266.4538643,
+      "article": {
+        "id": "86663675ef2849f6146c1cae",
+        "title_si": "ගම්පහ British Council ශාඛාවෙන් IELTS on Computer සේවාව",
+        "summary_si": "British Council මගින් සිය ගම්පහ මධ්‍යස්ථානය හරහා IELTS on Computer සේවය ලබාදීමට පියවර ගෙන තිබේ. මෙමගින් ගම්පහ ප්‍රදේශයේ පදිංචි උසස් අධ්‍යාපනය ලැබීමට අපේක්ෂා කරන සිසුන්, වෘත්තිකයන් සහ විදේශගත වීමට බලාපොරොත්තු වන්නන් ඇතුළු විශාල පිරිසකට ජාත්‍යන්තරව පිළිගත් ඉංග්‍රීසි භාෂා පරීක්ෂණයක් වන IELTS සඳහා මුහුණ දීම වඩාත් පහසු වනු ඇත.",
+        "link": "https://www.lankadeepa.lk/business/ගම්පහ-British-Council-ශාඛාවෙන්-IELTS-on-Computer-සේවාව/9-701493",
+        "source": "Lankadeepa Business",
+        "published": 1796281380
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796291266.4538643,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "c5ce7b9398f0b86b0c8768e8": {
+      "at": 1796291266.4538643,
+      "article": {
+        "id": "c5ce7b9398f0b86b0c8768e8",
+        "title_si": "සෞඛ්‍ය අධ්‍යාපනයේ නව මංපෙත් විවර කරමින් ජාත්‍යන්තර අවස්ථා උදා කළ IIHS ආයතනය 25 වැනි සංවත්සරය සමරයි",
+        "summary_si": "ශ්‍රී ලංකාවේ සෞඛ්‍ය අධ්‍යාපන ක්ෂේත්‍රයේ ප්‍රමුඛ පෙළේ අධ්‍යාපන ආයතනයක් වන International Institute of Health Sciences – IIHS 2026දී සිය 25 වැනි සංවත්සරය සමරයි. මෙරට සෞඛ්‍ය වෘත්තිකයන්ගේ අධ්‍යාපන හා වෘත්තීය සුදුසුකම් ඉහළ නැංවීමටත්, ඔවුන්ට ජාත්‍යන්තර වෘත්තීය අවස්ථා උදා කර දීමටත් ආයතනය පසුගිය වසර 25 පුරා ඉටු කළ සුවිශේෂ මෙහෙවර මෙම රිදී ජුබිලියෙන් සනිටුහන් වේ.",
+        "link": "https://www.lankadeepa.lk/business/සෞඛ්‍ය-අධ්‍යාපනයේ-නව-මංපෙත්-විවර-කරමින්-ජාත්‍යන්තර-අවස්ථා-උදා-කළ-IIHS-ආයතනය-25-වැනි-සංවත්සරය-සමරයි/9-701492",
+        "source": "Lankadeepa Business",
+        "published": 1796281140
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796291266.4538643,
       "media_status": "awaiting_verified_event_media"
     }
   },

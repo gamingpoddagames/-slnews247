@@ -1,12 +1,12 @@
 {
-  "checked_at": 1796290187.8158555,
+  "checked_at": 1796291266.4538643,
   "configured_feeds": 25,
   "sources": [
     {
       "source": "Ada Derana Sinhala",
       "http": 200,
       "entries": 25,
-      "fresh_sinhala": 10,
+      "fresh_sinhala": 11,
       "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
@@ -73,7 +73,7 @@
       "source": "Lankadeepa Video News",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 1,
       "feed_url": "https://www.lankadeepa.lk/rss/videos/12"
     },
     {
