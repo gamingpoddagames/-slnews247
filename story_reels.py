@@ -151,7 +151,8 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
     if not preview:
         state.setdefault('reels_started_at', since)
     status = {'rendered': 0, 'sent': {'telegram': 0, 'facebook': 0},
-              'failed_or_uncertain': 0, 'pending': 0, 'stories': []}
+              'failed_or_uncertain': 0, 'pending': 0, 'stories': [],
+              'awaiting_verified_media': 0}
     queued = []
 
     for article in articles:
@@ -200,7 +201,8 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
     from fast_news import MAX_AGE
     pending = [(k, v) for k, v in pending
                if 0 <= now - v['article'].get('published', 0) <= MAX_AGE
-               and (os.getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() != 'true'
+               and ((os.getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() != 'true'
+                     and os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() != 'true')
                     or v.get('media_status') != 'awaiting_verified_event_media'
                     or now - v.get('last_attempt_at', 0) >= 900)]
     pending.sort(key=lambda item: (item[1]['article'].get('published', 0), item[0]),
@@ -229,6 +231,8 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
         if not has_media and (strict or real_required):
             entry['last_attempt_at'] = now
             entry['media_status'] = 'awaiting_verified_event_media'
+            status['awaiting_verified_media'] += 1
+            print('Reel awaiting verified media:', story_id)
             save(state)
             continue
         entry.pop('media_status', None)
