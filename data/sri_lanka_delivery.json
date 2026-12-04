@@ -15630,7 +15630,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796419558.1386068,
+  "last_scan_at": 1796424482.989887,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16510,6 +16510,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129414403318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "a278dd660c9ab635b319197e": {
+      "telegram": {
+        "id": "1639",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129420667318605",
         "format": "branded_news_graphic"
       }
     }
@@ -22224,8 +22234,13 @@
         "source": "Lankadeepa Business",
         "published": 1796275380
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796424482.989887
     },
     "16cbedff438c529d26f0965f": {
       "at": 1796413030.617503,
@@ -22237,8 +22252,13 @@
         "source": "Siyatha News",
         "published": 1796275273
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796424482.989887
     },
     "0a7be57f84ad91da6d47214b": {
       "at": 1796413030.617503,
@@ -22250,8 +22270,13 @@
         "source": "Lankadeepa Business",
         "published": 1796275260
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796424482.989887
     },
     "84a1541ffeef22b2911847ac": {
       "at": 1796413030.617503,
@@ -23693,6 +23718,42 @@
       },
       "status": "queued",
       "queued_at": 1796419558.1386068
+    },
+    "911f82f50c0fc14aee405e49": {
+      "article": {
+        "id": "911f82f50c0fc14aee405e49",
+        "title_si": "වැට් බදු ආපසු ගෙවීම් ප්‍රමාදය විසඳීමට ලංකා වාණිජ මණ්ඩලය මැදිහත් වුණා - ලංකා වාණිජ මණ්ඩලයේ සභාපති ක්‍රිෂාන් බාලේන්ද්‍ර",
+        "summary_si": "මෙරට ව්‍යාපාරික මෙහෙයුම්වලට බලපාන, අගය මත එකතු කළ බදු හෙවත් වැට් (VAT) බදු ආපසු ගෙවීමේ ප්‍රමාද සහ රේගු ක්‍රියාපටිපාටි ගැටලු‍ කඩිනමින් විසඳීම කටයුතු කළ බව ලංකා වාණිජ මණ්ඩලයේ (Ceylon Chamber of Commerce) සභාපති ක්‍රිෂාන් බාලේන්ද්‍ර මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වැට්-බදු-ආපසු-ගෙවීම්-ප්‍රමාදය-විසඳීමට-ලංකා-වාණිජ-මණ්ඩලය-මැදිහත්-වුණා---ලංකා-වාණිජ-මණ්ඩලයේ-සභාපති-ක්‍රිෂාන්-බාලේන්ද්‍ර/9-701478",
+        "source": "Lankadeepa Business",
+        "published": 1796275380
+      },
+      "status": "queued",
+      "queued_at": 1796424482.989887
+    },
+    "16cbedff438c529d26f0965f": {
+      "article": {
+        "id": "16cbedff438c529d26f0965f",
+        "title_si": "විද්‍යාත්මක පර්යේෂණ රැසකට දොරටු විවර කරමින් චීනයෙන් තවත් සාර්ථක අභ්‍යවකාශ මෙහෙයුමක්",
+        "summary_si": "Kuaizhou-11 රොකට්ටුව උපයෝගි කරගනිමින්, අභ්‍යවකාශ පර්යේෂණ සංකීර්ණයක් සාර්ථකව කක්ෂගත කිරීමට චීනය ඊයේ (2) සමත් විය. බෙයිජිං වේලාවෙන් රාත්‍රී 7:56ට වයඹදිග චීනයේ Jiuquan චන්ද්‍රිකා මධ්‍යස්ථානයේ සිට මෙම රොකට්ටුව අභ්‍යවකාශගත කර තිබේ. එහි ප්‍රතිඵලයක් ලෙස DEAR-6 සහ DEAR-11 යන කොටස් දෙකෙන් සමන්විත අභ්‍යවකාශ පර්යේෂණ සංකීර්ණය නියමිත පරිදි කක්ෂගත කිරීමට හැකි විය.",
+        "link": "https://siyathanews.lk/archives/175016",
+        "source": "Siyatha News",
+        "published": 1796275273
+      },
+      "status": "queued",
+      "queued_at": 1796424482.989887
+    },
+    "0a7be57f84ad91da6d47214b": {
+      "article": {
+        "id": "0a7be57f84ad91da6d47214b",
+        "title_si": "කොන්ටිනෙන්ටල් ඉන්ෂුවරන්ස් මිලට ගැනීමට ජනශක්ති-මෙල්ස්ටාකෝර්ප් එකඟතාව අවලංගුයි",
+        "summary_si": "මෙල්ස්ටාකෝර්ප් පීඑල්සී සමාගම සතු සාමාන්‍ය රක්ෂණ සමාගමක් වන කොන්ටිනෙන්ටල් ඉන්ෂුවරන්ස් ලංකා ලිමිටඞ් සමාගම මිලදී ගැනීම සඳහා ජනශක්ති පීඑල්සී සමූහය සමගින් ඇති කර ගෙන තිබූ ගිවිසුම අවලංගු වී ඇතැයි එම සමාගම් දෙකම පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කොන්ටිනෙන්ටල්-ඉන්ෂුවරන්ස්-මිලට-ගැනීමට-ජනශක්ති-මෙල්ස්ටාකෝර්ප්-එකඟතාව-අවලංගුයි/9-701476",
+        "source": "Lankadeepa Business",
+        "published": 1796275260
+      },
+      "status": "queued",
+      "queued_at": 1796424482.989887
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -24093,34 +24154,51 @@
       "thumbnail": "set"
     },
     "85ec9519e5437949fdbb9bba": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796419746.6344492,
+      "checked_at": 1796424614.138698,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "vaiT0_i_ZYE",
       "submitted_at": 1796419746.532867,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/vaiT0_i_ZYE",
+      "thumbnail": "set"
     },
     "a4e0d84719b885df70eb5a94": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796419775.5576777,
+      "checked_at": 1796424625.2161193,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "tWEBnZsyv7U",
       "submitted_at": 1796419775.3948073,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/tWEBnZsyv7U",
+      "thumbnail": "set"
     },
     "b11cf8f0c2851729e1f815bc": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796419815.2447965,
+      "checked_at": 1796424665.2529042,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "xuB5zw4r_-Q",
       "submitted_at": 1796419815.13434,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xuB5zw4r_-Q",
+      "thumbnail": "set"
+    },
+    "b2e7a866c26c2d43bfdc1f59": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796424719.0700839,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "F2604UGFT6o",
+      "submitted_at": 1796424718.965775,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
@@ -24132,6 +24210,12 @@
     "sha256:366b083af821d515eb60385c3c43f071c9943b63279e7884af6af377ca7a2602": "124eab253a0f65eb0806fc60",
     "source:https://www.pexels.com/photo/people-using-a-clamping-tools-in-work-4281605/": "124eab253a0f65eb0806fc60",
     "sha256:a3f803cf8e79539bc166488c1bba816a071e26baef7c9bae1e5cfbb889d6405f": "124eab253a0f65eb0806fc60",
-    "source:https://www.pexels.com/photo/modern-engineering-lab-with-training-equipment-33986511/": "124eab253a0f65eb0806fc60"
+    "source:https://www.pexels.com/photo/modern-engineering-lab-with-training-equipment-33986511/": "124eab253a0f65eb0806fc60",
+    "sha256:dcbf1f04c3dfdbbe1fab6251531e5ff44b9a99ac4648cedc6a0a19f5f9f7a470": "7ed3bb7102106154e9f87d43",
+    "source:https://www.pexels.com/photo/amateur-cricket-match-in-action-england-41133965/": "7ed3bb7102106154e9f87d43",
+    "sha256:d70d2d5058654a28b8d4bac6b2ceead8ee1a5543aa2e42d48d1689ab277f9730": "7ed3bb7102106154e9f87d43",
+    "source:https://www.pexels.com/photo/a-man-playing-cricket-on-the-grass-field-13509965/": "7ed3bb7102106154e9f87d43",
+    "sha256:832e96b3f547e9aaef429a3d9e415ff5e75d6ac5262fafe08598339d3f6eb7ad": "7ed3bb7102106154e9f87d43",
+    "source:https://www.pexels.com/photo/cricket-player-performing-a-dynamic-batting-shot-35903110/": "7ed3bb7102106154e9f87d43"
   }
 }
