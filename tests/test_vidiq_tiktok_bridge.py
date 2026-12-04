@@ -92,6 +92,30 @@ class DirectPublishingTests(unittest.TestCase):
         finally:
             os.chdir(old)
 
+    def test_pending_reel_is_not_replaced_by_photo(self):
+        article = self.article()
+        state = self.state(article)
+        state["reels"] = {ID: {"status": "queued", "destinations": {}}}
+        with patch.dict(os.environ, {"SLNEWS_VIDIQ_BRIDGE_URL": direct.BRIDGE, "SLNEWS_VIDIQ_PUBLISH_ENABLED": "true"}), \
+             patch.object(direct, "Publisher") as constructor:
+            result = direct.publish_tiktok(state, [article], time.time())
+        self.assertEqual(result["status"], "no_new_items")
+        constructor.assert_not_called()
+
+    def test_confirmed_telegram_video_precedes_newer_photo(self):
+        article = self.article()
+        other = dict(article, id="b"*24, published=time.time()-5, title_si="වෙනත් පුවතක්")
+        state = self.state(article)
+        state["stories"].update(self.state(other)["stories"])
+        state["reels"] = {ID: {"status": "delivered", "destinations": {"telegram": "accepted"}}}
+        publisher = FakePublisher(ID + ":reel")
+        with patch.dict(os.environ, {"SLNEWS_VIDIQ_BRIDGE_URL": direct.BRIDGE, "SLNEWS_VIDIQ_PUBLISH_ENABLED": "true"}), \
+             patch.object(direct, "Publisher", return_value=publisher), \
+             patch.object(direct, "recover_media", return_value=False) as recover:
+            result = direct.publish_tiktok(state, [other, article], time.time(), max_items=1)
+        self.assertEqual(recover.call_args.args[:2], (ID, "reel"))
+        self.assertEqual(result["pending"], 2)
+
     def test_blogger_receipt_is_eligible_without_facebook_or_telegram_receipt(self):
         article = self.article()
         state = {"blogger_posts": {ID: {"id": "blog-post"}}}
