@@ -15020,7 +15020,18 @@
         "source": "Lankadeepa Business",
         "published": 1796375340
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1542",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129358261318605",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "796735a9f28a16d1c257e5b1": {
@@ -15032,7 +15043,18 @@
         "source": "Lankadeepa Business",
         "published": 1796375220
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1541",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129358165318605",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "552bc14c453f661ead00e7e7": {
@@ -15044,7 +15066,18 @@
         "source": "Lankadeepa Business",
         "published": 1796374980
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1540",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129358081318605",
+          "at": 1796388989.0554976,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "df2ad401a743cd0330ea21ff": {
@@ -15240,7 +15273,8 @@
         "source": "Neth Politics",
         "published": 1796385693
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b11cf8f0c2851729e1f815bc": {
       "article": {
@@ -15251,7 +15285,8 @@
         "source": "Neth Sports",
         "published": 1796385582
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e3b87bc81203c44d2564407b": {
       "article": {
@@ -15262,7 +15297,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796380980
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -15284,7 +15320,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796388698.8861856,
+  "last_scan_at": 1796388989.0554976,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16074,6 +16110,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129356347318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "b2e7a866c26c2d43bfdc1f59": {
+      "telegram": {
+        "id": "1543",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129358357318605",
         "format": "branded_news_graphic"
       }
     }
@@ -21312,10 +21358,14 @@
         "source": "Lankadeepa Business",
         "published": 1796376900
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796384853.4519484,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796388989.0554976,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "abd497fd6d86905f550eee73": {
       "at": 1796378547.4612873,
@@ -21357,10 +21407,14 @@
         "source": "Neth Politics",
         "published": 1796380894
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796384853.4519484,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796388989.0554976,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "1efa9806c006b14a46378b4d": {
       "at": 1796381244.6403658,
@@ -21471,6 +21525,45 @@
         "link": "https://www.lankadeepa.lk/latest_news/කෘෂිකර්මය-කියන්නේ-වී-වගාව-විතරක්-නොවෙයි/1-701552",
         "source": "Lankadeepa Latest",
         "published": 1796372640
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6281bf2b36be52f3a06d105d": {
+      "at": 1796388989.0554976,
+      "article": {
+        "id": "6281bf2b36be52f3a06d105d",
+        "title_si": "ආර්ථික යථාවත්වීමත් සමග කොරියානු ආයෝජන යළි ලංකාවට පැමිණේවි",
+        "summary_si": "ශ්‍රී ලංකාවේ ආර්ථික යථාවත්විමත් සමගින් ඉදිරියේදී කොරියානු ආයෝජන යළි ලංකාවට පැමිණීමේ ඉඩක් පවතින බව ශ්‍රී ලංකාවේ කොරියානු තානාපතිනි යුන්-ජුන්ග් කිම් පවසා තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/ආර්ථික-යථාවත්වීමත්-සමග-කොරියානු-ආයෝජන-යළි-ලංකාවට-පැමිණේවි/9-701557",
+        "source": "Lankadeepa Business",
+        "published": 1796375340
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "796735a9f28a16d1c257e5b1": {
+      "at": 1796388989.0554976,
+      "article": {
+        "id": "796735a9f28a16d1c257e5b1",
+        "title_si": "ඒෂියා ඇසෙට් ෆිනෑන්ස් බිලියන 5ක ණයකරයට CSE අනුමැතිය",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවේ ලැයිස්තුගත බැංකු නොවන මූල්‍ය සමාගමක් වන ඒෂියා ඇසෙට් ෆිනෑන්ස් පීඑල්සී එහි සිදු කිරීමට යෝජනා කර තිබූ රුපියල් බිලියන 5ක් වටිනා ණයකර නිකුතුවට එම හුවමාරුව අනුමැතිය ලබාදී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/ඒෂියා-ඇසෙට්-ෆිනෑන්ස්-බිලියන-5ක-ණයකරයට-CSE-අනුමැතිය/9-701556",
+        "source": "Lankadeepa Business",
+        "published": 1796375220
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "552bc14c453f661ead00e7e7": {
+      "at": 1796388989.0554976,
+      "article": {
+        "id": "552bc14c453f661ead00e7e7",
+        "title_si": "CBC ෆිනෑන්ස් ණයකර නිකුතුවට CSE අනුමැතිය",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවෙහි ලැයිස්තුගත මූල්‍ය සමාගමක් වන CBC ෆිනෑන්ස් පීඑල්සී විසින් රුපියල් බිලියනයක ප්‍රාග්ධනයක් රැස් කරගැනීමට යෝජනා කර ඇති ණයකර නිකුතුව එහි ලැයිස්තුගත කිරීම සඳහා අනුමැතිය ලැබී ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/CBC-ෆිනෑන්ස්-ණයකර-නිකුතුවට-CSE-අනුමැතිය/9-701555",
+        "source": "Lankadeepa Business",
+        "published": 1796374980
       },
       "status": "queued",
       "destinations": {}
@@ -22269,6 +22362,30 @@
       },
       "status": "queued",
       "queued_at": 1796388698.8861856
+    },
+    "8325431fa7f1dfb8c4993877": {
+      "article": {
+        "id": "8325431fa7f1dfb8c4993877",
+        "title_si": "ඩො. මි. 340 ක IMF ණය වාරිකය හිමිවීම රජයේ වැඩපිළිවෙළ අගය කිරීමක්",
+        "summary_si": "ජාත්‍යන්තර මූල්‍ය අරමුදල සහ ශ්‍රී ලංකාව අතර ක්‍රියාත්මක විස්තීරණ අරමුදල් පහසුකම් වැඩසටහනේ හත්වන සමාලෝචනය අවසන් කරමින් එහි විධායක මණ්ඩලය ශ්‍රී ලංකාව සඳහා ඩොලර් මිලියන 340ක ණය පහසුකමක් නිදහස් කිරීම වත්මන් රජය ගෙන යන වැඩපිළිවෙළ එම අරමුදල විසින් අගය කිරීමේ අවස්ථාවක් ලෙස සැලකිය හැකි බව රජය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ඩො--මි--340-ක-IMF-ණය-වාරිකය-හිමිවීම-රජයේ-වැඩපිළිවෙළ-අගය-කිරීමක්/9-701564",
+        "source": "Lankadeepa Business",
+        "published": 1796376900
+      },
+      "status": "queued",
+      "queued_at": 1796388989.0554976
+    },
+    "7a87e3f2ec9d41c4b5321ab3": {
+      "article": {
+        "id": "7a87e3f2ec9d41c4b5321ab3",
+        "title_si": "අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව – නාමල් රාජපක්ෂ",
+        "summary_si": "මේ අවුරුද්දට විතරක් ඩොලර් මිලියන 88ක පළවෙනි මාස හයේ හාල් පිටරටින් ගෙනල්ලා තියෙනවා. දේශීය ගොවියා කුඹුරෙන් ඈත් කරනවා. ඩොලර් මිලියන 88ක් පළවෙනි මාස හයට විතරක් පිටරටින් හාල් ගේනවා. අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව යැයි ශ්‍රී ලංකා පොදුජන පෙරමුණේ ජාතික සංවිධායක පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා පැවසීය ඔහු ... අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%af-%e0%b7%80%e0%b7%93-%e0%b6%9a%e0%b7%92%e0%b6%bd%e0%b7%9d-%e0%b6%91%e0%b6%9a-90%e0%b6%ba%e0%b7%92-%e0%b6%b6%e0%b7%94%e0%b6%bd%e0%b6%ad%e0%b7%8a-%e0%b7%80%e0%b7%92%e0%b6%a7%e0%b6%9a/",
+        "source": "Neth Politics",
+        "published": 1796380894
+      },
+      "status": "queued",
+      "queued_at": 1796388989.0554976
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -22341,17 +22458,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7715414580112985365"
     },
     "b2e7a866c26c2d43bfdc1f59": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 40kmph ඉක්මවන විද්‍යුත් යතුරු පැදිවලට තහනමක් – නිව්යෝර්ක් නගර සභාව තීරණය කරයි\n\nවේගයෙන් ධාවනය වන විද්‍ය්ුත් යතුරුපැදි සඳහා දැඩි සීමා පැනවීමට නිව්යෝර්ක් නගර සභාව ඡන්දය ප්‍රකාශ කර තිබෙනවා. ගිම්හාන ඍතුවේ සිදු වූ මාරක අනතුරු මාලාවකින් පසුව එම තීරණය ගෙන ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ.\n\n🕒 2026-12-04 16:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796388796.8463368,
+      "checked_at": 1796389093.0807564,
       "post_id": "6b12b7b2420df43a5d666b3d",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7715431087308066054"
     },
     "e6fa29e69edbbd0183d9787b": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 හිටපු පා.මන්ත්‍රී බුද්ධික 18 තෙක් රිමාන්ඩ්\n\nමාතර සමූපාකාර සංගමයට අයත් මුදල් යොදවා උකසට තබා සින්න වූ ඉඩමක් නිදහස් කර ගැනීම සම්බන්ධයෙන් අත්අඩංගුවට ගත් හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ ලබන 18 වැනි දින දක්වා රිමාන්ඩ් බාරයේ තබන්නැයි මාතර ප්‍රධාන මහේස්ත්‍රාත් චතුර දිසානායක මහතා අද නියම කළේය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-04 16:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796388809.8886182,
+      "checked_at": 1796389093.3480356,
       "post_id": "6b12b7bf8e9e8584f2dbc03e",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7715431145395211541"
+    },
+    "7a87e3f2ec9d41c4b5321ab3": {
+      "status": "submitted",
+      "caption": "🇱🇰 අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව – නාමල් රාජපක්ෂ\n\nවී ගොවීන්ට ලැබෙන මිල සහ සහල් ආනයනය සඳහා වැය කරන මුදල ගැන පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ දෙසැම්බර් 4 වැනිදා පාර්ලිමේන්තුවේදී ප්‍රශ්න කළේය. කෘෂිකර්මය හා වාරිමාර්ග පිළිබඳ විවාදයට එක්වෙමින් ඔහු පැවසුවේ ගොවි ප්‍රදේශවල වී කිලෝවකට රුපියල් 90ක් ලැබෙද්දී බුලත් විටක මිල රුපියල් 100ක් වන බවයි. වසරේ මුල් මාස හය තුළ සහල් ආනයනයට ඩොලර් මිලියන 88ක් වැය කළ බවද ඔහු සඳහන් කළේය. ගොවීන්ට නියමිත වේලාවට පොහොර ලැබෙන්නේද, රජයේ වී මිලදී ගැනීමේ වැඩපිළිවෙළ ක්‍රියාත්මක වන්නේ කෙසේද යන්න පිළිබඳව මන්ත්‍රීවරයා කෘෂිකර්ම අමාත්‍යවරයාගෙන් පැහැදිලි කිරීමක් ඉල්ලා සිටියේය. ලබන වසරේ ආහාර සුරක්ෂිතතාව සඳහා සැලසුම් සකස් කිරීමේදී දේශීය ගොවියාගේ ආදායම ගැන වැඩි අවධානයක් යොමු කළ යුතු බව ඔහුගේ අදහස විය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 16:11\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1796389106.3824134,
+      "post_id": "6b12b8e7c8db71093f71e4a0",
+      "provider_status": "sending"
+    },
+    "8325431fa7f1dfb8c4993877": {
+      "status": "submitted",
+      "caption": "🇱🇰 ඩො. මි. 340 ක IMF ණය වාරිකය හිමිවීම රජයේ වැඩපිළිවෙළ අගය කිරීමක්\n\nජාත්‍යන්තර මූල්‍ය අරමුදල ශ්‍රී ලංකාවට ඇමෙරිකානු ඩොලර් මිලියන 340ක ණය වාරිකයක් අනුමත කිරීම පිළිබඳව මුදල් අමාත්‍යාංශය දෙසැම්බර් 3 වැනිදා සිය ඇගයීම ඉදිරිපත් කළේය. අමාත්‍යාංශය පවසන්නේ ණය ප්‍රතිව්‍යුහගත කිරීම, රාජ්‍ය ආදායම් හා වියදම් කළමනාකරණය සහ විදේශ සංචිත යළි ගොඩනැගීම සඳහා ගත් පියවරවල ප්‍රගතිය එම තීරණයෙන් පිළිබිඹු වන බවයි. මාස 48ක ණය වැඩසටහනේ හත්වැනි සමාලෝචනය අවසන් කිරීමෙන් පසු ඒ යටතේ ලැබුණු මුළු මූල්‍ය සහාය ඩොලර් බිලියන 2. 7ක් පමණ වන බව අමාත්‍යාංශය සඳහන් කළේය. අවසන් වාරිකය 2027 මාර්තු මාසයේදී ලබාගෙන වැඩසටහන අවසන් කිරීමට හැකි වනු ඇතැයි තමන් අපේක්ෂා කරන බව නියෝජ්‍ය අමාත්‍ය අනිල් ජයන්ත ප්‍රනාන්දු පැවසීය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 15:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1796389119.424043,
+      "post_id": "6b12b8f48e9e8584f2dc5a55",
       "provider_status": "sending"
     }
   },
