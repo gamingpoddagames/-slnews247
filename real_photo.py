@@ -202,6 +202,7 @@ def select_event_video_frame(article):
 
 # Named landmarks in the headline only; never substitute incident photography.
 NAMED_SUBJECTS = (
+    (('ජයවර්ධනපුර රෝහල', 'ජයවර්ධනපුර මහ රෝහල', 'ජයවර්ධනපුර රෝහලට'), 'Sri Jayewardenepura General Hospital', ('jayewardenepura', 'hospital'), 'ශ්‍රී ජයවර්ධනපුර මහ රෝහල'),
     (('කටුනායක ගුවන්තොටුපළ', 'කටුනායක ගුවන් තොටුපළ'), 'Bandaranaike International Airport', ('bandaranaike', 'airport'), 'කටුනායක ගුවන්තොටුපළ'),
     (('කොළඹ වරාය',), 'Port of Colombo', ('colombo', 'port'), 'කොළඹ වරාය'),
     (('දළදා මාලිගාව', 'දළදා මාළිගාව'), 'Temple of the Tooth Kandy', ('temple', 'tooth'), 'දළදා මාලිගාව'),
@@ -293,7 +294,7 @@ def _select_real_photo(article):
     for candidate in photos:
         if _claim_photo(candidate, _story_key(article)):
             return candidate
-    if event_only():
+    if event_only() and not reel_context_allowed(article):
         # Headline-named archive context only, explicitly labelled as archive.
         if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true':
             try:
@@ -314,7 +315,9 @@ def _select_real_photo(article):
         try:
             path, credit = selector(article)
             if path and credit:
-                return path, kind, credit
+                candidate = (path, kind, credit)
+                if _claim_photo(candidate, _story_key(article)):
+                    return candidate
         except (requests.RequestException, OSError, ValueError, KeyError):
             continue
     # Use the existing narrow, licensed subject search only as a last resort.
@@ -350,9 +353,15 @@ def bind_photo_history(state):
     _PHOTO_OWNERS.clear()
 
 
+def reel_context_allowed(article):
+    return (article.get('reel_context_media') is True and
+            os.getenv('REELS_ALLOW_LABELED_CONTEXT', 'false').lower() == 'true' and
+            not article.get('require_event_media'))
+
+
 def _story_key(article):
     return (article.get('id'), article.get('link'), article.get('title_si'),
-            article.get('summary_si'))
+            article.get('summary_si'), reel_context_allowed(article))
 
 
 def _photo_identity(candidate):
@@ -368,13 +377,17 @@ def _photo_identity(candidate):
 
 def _claim_photo(candidate, key):
     if event_only() and candidate[1] not in _EVENT_KINDS:
-        if not (candidate[1] == 'verified_named_subject_photo'
+        context_allowed = (isinstance(key, tuple) and len(key) == 5 and key[4] is True
+                           and candidate[1] in ('verified_institution_photo', 'verified_education_context_photo',
+                                                'verified_named_subject_photo', 'licensed_subject_stock')
+                           and bool((candidate[2] or {}).get('label_si')))
+        if not context_allowed and not (candidate[1] == 'verified_named_subject_photo'
                 and os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'):
             return False
     identities = _photo_identity(candidate)
     if not identities:
         return False
-    if any(identity in _PHOTO_OWNERS and _PHOTO_OWNERS[identity] != key
+    if any(identity in _PHOTO_OWNERS and (_PHOTO_OWNERS[identity][:4] if isinstance(_PHOTO_OWNERS[identity], tuple) else _PHOTO_OWNERS[identity]) != (key[:4] if isinstance(key, tuple) else key)
            for identity in identities):
         print('Repeated image rejected for different news story')
         return False
@@ -401,7 +414,7 @@ def select_real_photo(article):
             from subject_photos import subject_photo_set
             selected = (None, None, None)
             lookups = [lambda: source_photo_set(article.get('link', ''), article.get('title_si', ''))]
-            if not event_only():
+            if not event_only() or reel_context_allowed(article):
                 lookups.append(lambda: subject_photo_set(article.get('title_si', ''), article.get('id', ''),
                                                          article.get('summary_si', '')))
             for candidates in lookups:

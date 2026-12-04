@@ -32,10 +32,16 @@ def _approved_asset_attribution(article, kind):
             + ' ' + asset['license_url'])
 
 
+def _reel_article(article):
+    return dict(article, reel_context_media=True,
+                require_event_media=os.getenv('REELS_REQUIRE_EVENT_MEDIA','false').lower() == 'true')
+
+
 def _media_attribution(article):
     """Keep compulsory CC photo credit, omit optional source/about-image prose."""
     from real_photo import select_real_photo
     try:
+        article = _reel_article(article)
         _, kind, credit = select_real_photo(article)
     except Exception as exc:
         print('Reel media lookup:', type(exc).__name__)
@@ -98,7 +104,7 @@ def _render_reel(article, video_path):
     from animated_bulletin import render_bulletin, render_graphic_reel, narration_for
     strict = os.getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() == 'true'
     real_required = os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true'
-    article = dict(article, require_event_media=strict, require_real_photo=real_required)
+    article = dict(_reel_article(article), require_event_media=strict, require_real_photo=real_required)
     try:
         from media import choose_video
         clip = choose_video(article)
@@ -125,7 +131,14 @@ def _render_reel(article, video_path):
     if not exact and strict:
         raise ValueError('No verified event photo available for photo reel')
     try:
-        return render_bulletin(article, video_path), ('verified_event_photo_reel' if exact else 'original_news_reel')
+        format_name = 'verified_event_photo_reel' if exact else 'original_news_reel'
+        if not exact and os.getenv('REELS_ALLOW_LABELED_CONTEXT','false').lower() == 'true':
+            from real_photo import select_real_photo
+            photo, kind, _ = select_real_photo(article)
+            if photo:
+                format_name = 'photo_news_reel:' + str(kind)
+            print('Reel visual selection:', article.get('id'), format_name)
+        return render_bulletin(article, video_path), format_name
     except Exception as exc:
         if real_required and not fallback_allowed:
             raise  # Optional strict real-photo-only mode.
@@ -227,7 +240,7 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
         if not has_media and real_required and not strict:
             from real_photo import select_real_photo
             try:
-                has_media = bool(select_real_photo(article)[0])
+                has_media = bool(select_real_photo(_reel_article(article))[0])
             except Exception:
                 has_media = False
         if not has_media and (strict or (real_required and os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() != 'true')):

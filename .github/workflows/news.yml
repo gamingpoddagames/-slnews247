@@ -153,6 +153,7 @@ jobs:
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
           STORY_REELS_ENABLED: 'true'
           REELS_REQUIRE_EVENT_MEDIA: 'false'
+          REELS_ALLOW_LABELED_CONTEXT: 'true'
         run: python -u fast_news.py
       - name: Prepare offline news video previews
         if: success()

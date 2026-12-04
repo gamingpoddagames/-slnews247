@@ -17,6 +17,13 @@ from PIL import Image
 
 # Sinhala triggers, a narrow English query, acceptable caption subjects, label.
 RULES = (
+    (('කැරම්', 'කැරම් තරග'), 'carrom board game', ('carrom board', 'carrom game', 'carrom championship'), 'කැරම් ක්‍රීඩාව'),
+    (('උඩරට දුම්රිය', 'බදුල්ල දුම්රිය'), 'Sri Lanka railway train', ('railway', 'train'), 'ශ්‍රී ලංකා දුම්රිය'),
+    (('තේ අලෙවි', 'තේ වෙන්දේසි'), 'tea plantation tea leaves', ('tea leaves', 'tea plantation', 'tea field'), 'තේ නිෂ්පාදනය'),
+    (('ණයකර', 'ණය කළමනාකරණ'), 'financial documents calculator', ('financial documents', 'financial report', 'calculator'), 'මූල්‍ය තොරතුරු'),
+    (('කොළඹ වරාය', 'කොළඹ වරායේ'), 'Sri Lanka Colombo port', ('port', 'harbour', 'harbor'), 'කොළඹ වරාය'),
+    (('ධීවර කර්මාන්ත', 'ධීවර කටයුතු'), 'fishing boats harbour', ('fishing boat', 'fishing boats', 'fishing harbor'), 'ධීවර කර්මාන්තය'),
+    (('බස් ගාස්තු', 'බස් සේවා'), 'Sri Lanka bus transport', ('bus', 'buses'), 'බස් සේවා'),
     (('යුද අභ්‍යාස', 'යුද්ධ අභ්‍යාස', 'මිත්‍ර ශක්ති'), 'Sri Lanka flag', ('sri lanka flag', 'sri lankan flag', 'flag of sri lanka'), 'ශ්‍රී ලංකාව'),
     (('ණය ශ්‍රේණිගත', 'ණය ප්‍රතිව්‍යුහගත'), 'financial report chart', ('financial chart', 'financial report', 'financial graph', 'stock market'), 'ආර්ථිකය'),
     (('වැය ශීර්ෂ', 'අයවැය'), 'budget calculator documents', ('calculator', 'budget', 'financial report'), 'අයවැය'),
@@ -37,7 +44,7 @@ RULES = (
     (('දුම්රිය සේවා', 'දුම්රිය ගාස්තු', 'දුම්රිය ධාවන'), 'railway tracks train', ('railway', 'train tracks', 'railroad'), 'දුම්රිය සේවා'),
     (('කොටස් වෙළෙඳපොළ', 'කොටස් වෙළඳපොළ'), 'stock market financial chart screen', ('stock market', 'stock trading', 'financial chart'), 'කොටස් වෙළෙඳපොළ'),
 )
-SENSITIVE = ('මරණ', 'ඝාත', 'අනතුර', 'ප්‍රහාර', 'අත්අඩංගු', 'අල්ලයි', 'සැකකරු', 'අතවර', 'අපරාධ', 'තුවාල', 'සුළි කුණාටු', 'විපත', 'ගංවතුර', 'ගිනි', 'වංචා')
+SENSITIVE = ('මරණ', 'ඝාත', 'අනතුර', 'ප්‍රහාර', 'අත්අඩංගු', 'අල්ලයි', 'සැකකරු', 'අතවර', 'අපරාධ', 'තුවාල', 'සුළි කුණාටු', 'විපත', 'ගංවතුර', 'ගිනි', 'වංචා', 'රිමාන්ඩ්', 'මාට්ටු', 'මත්පෙති', 'මත්ද්‍රව්‍ය', 'සිරදඬුවම්')
 MAX_BYTES = 10_000_000
 COMMONS_LICENSES = re.compile(
     r'https://creativecommons\.org/(?:licenses/by/(?:2\.0|3\.0|4\.0)|publicdomain/(?:zero|mark)/1\.0)/?')
@@ -54,7 +61,7 @@ def _trigger_matches(text, trigger):
 
 def rule_for(title, summary=''):
     title = str(title or '')
-    if (any(w in title for w in SENSITIVE)
+    if (any(w in (title + ' ' + str(summary or '')) for w in SENSITIVE)
             or re.search(r'(?<![\u0d80-\u0dff])මරු', title)):
         return None
     # Prefer the headline's explicit subject; consult the actual story summary

@@ -127,7 +127,7 @@ def _slide(article, text, index, image_path, destination, photo_label=None):
 
 def build_scene_images(article, script, directory):
     """Create distinct slides; reuse one exact-event photo only if licensed."""
-    from real_photo import select_real_photo
+    from real_photo import select_real_photo, reel_context_allowed
     folder = Path(directory)
     folder.mkdir(parents=True, exist_ok=True)
     try:
@@ -137,7 +137,10 @@ def build_scene_images(article, script, directory):
               type(exc).__name__)
         image_path, image_kind, credit = None, None, None
     if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true' or article.get('require_real_photo'):
-        if not image_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo', 'verified_named_subject_photo'):
+        allowed = {'verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo', 'verified_named_subject_photo'}
+        if reel_context_allowed(article):
+            allowed.update(('licensed_subject_stock', 'verified_institution_photo', 'verified_education_context_photo'))
+        if not image_path or image_kind not in allowed:
             if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() != 'true':
                 raise ValueError('Exact event photograph required; no category or generic visual')
             image_path, image_kind, credit = None, None, None
@@ -145,8 +148,8 @@ def build_scene_images(article, script, directory):
     label = (credit.get('label_si') if image_kind in (
         'verified_institution_photo', 'verified_education_context_photo', 'verified_named_subject_photo')
         and credit else None)
-    if image_kind == 'licensed_subject_photo':
-        label = 'අදාළ විෂයයේ ඡායාරූපයක්'
+    if image_kind in ('licensed_subject_photo', 'licensed_subject_stock'):
+        label = 'අදාළ විෂයයේ ඡායාරූපයක් (Stock)'
     # Missing photography does not block an original factual bulletin.
     if image_kind in ('licensed_article_photo', 'licensed_subject_stock'):
         from real_photo import reel_photo_set
@@ -154,7 +157,7 @@ def build_scene_images(article, script, directory):
         if photos:
             facts = _story_facts(article, script)
             return [_slide(article, facts[i], i, photos[i % len(photos)][0],
-                       folder / f'scene_{i+1}.png', photo_label=photos[i % len(photos)][2]['label_si']) for i in range(3)]
+                       folder / f'scene_{i+1}.png', photo_label=(('අදාළ විෂයයේ ඡායාරූපයක් (Stock)' if photos[i % len(photos)][2].get('provider') == 'Pexels' else 'පැරණි / අදාළ ඡායාරූපයක්') if image_kind == 'licensed_subject_stock' else photos[i % len(photos)][2]['label_si'])) for i in range(3)]
     facts = _story_facts(article, script)
     return [_slide(article, facts[i], i, image_path,
                    folder / f'scene_{i+1}.png', photo_label=label) for i in range(3)]
