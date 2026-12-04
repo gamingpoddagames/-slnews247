@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796369824.9078674,
+  "checked_at": 1796370188.5859237,
   "configured_feeds": 25,
   "sources": [
     {
@@ -118,7 +118,7 @@
       "source": "Neth Politics",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 2,
+      "fresh_sinhala": 3,
       "feed_url": "https://www.nethnews.lk/politics/feed/"
     },
     {
