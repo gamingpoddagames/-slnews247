@@ -329,7 +329,12 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         if not any(r.get("id") for r in record.get("receipts", {}).values() if isinstance(r, dict)) and not blog.get("id"):
             continue
         reel = state.get("reels", {}).get(ident, {})
-        kind = "reel" if any(v == "accepted" for v in reel.get("destinations", {}).values()) else "photo"
+        destinations = reel.get("destinations", {})
+        kind = "reel" if any(v == "accepted" for v in destinations.values()) else "photo"
+        # The owner wants the actual Telegram video shared. Do not let a photo
+        # consume this story's single TikTok receipt while its reel is queued.
+        if kind == "photo" and reel.get("status") in ("queued", "render_failed"):
+            continue
         candidates[ident] = (article, kind)
     if not candidates:
         return dict(result, status="no_new_items")
@@ -343,7 +348,12 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         return dict(result, status="connection_unavailable")
     result["status"] = "ready"
     attempted = 0
-    for ident, (article, kind) in sorted(candidates.items(), key=lambda item: item[1][0]["published"], reverse=True):
+    def delivery_priority(item):
+        ident, (article, kind) = item
+        telegram_confirmed = state.get("reels", {}).get(ident, {}).get("destinations", {}).get("telegram") == "accepted"
+        return (kind == "reel" and telegram_confirmed, kind == "reel", article["published"])
+
+    for ident, (article, kind) in sorted(candidates.items(), key=delivery_priority, reverse=True):
         if ident in LEGACY:
             post, publication, url = LEGACY[ident]
             journal.setdefault(ident, dict(status="completed", postId=post, publicationId=publication, postUrl=url))
