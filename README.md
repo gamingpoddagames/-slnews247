@@ -1,5 +1,14 @@
 # SL News 247 — Sri Lankan Sinhala news automation
 
+## Oshadi V2 speech (owner selected)
+
+The current production voice is Oshadi V2, pinned to the successful sample
+model's repository revision, with native Sinhala input and loudness mastering.
+See https://huggingface.co/tharindumihi/tts-si-female-vits-v2 (MPL-2.0).
+The speech-only normalization expands amounts, digits, decimals, percentages,
+and ISO dates without changing published factual captions. The rejected
+multi-speaker voice is not used. Earlier F2 notes below are historical.
+
 ## Owner-selected SinhalaVITS F2 narration
 
 The production and preview renderers now use only the F2 (Sanuki) CPU model

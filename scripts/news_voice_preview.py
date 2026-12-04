@@ -13,6 +13,12 @@ def main():
     articles, _ = collect(time.time())
     output = Path('output/news_voice_preview')
     output.mkdir(parents=True, exist_ok=True)
+    # An explicitly synthetic number-reading check, separate from real news.
+    from voice import spoken_text
+    number_check = 'රුපියල් 2,500.50 ක මුදලක්. රුපියල් 150,000 ක වටිනාකමක්. 5.25% ක වර්ධනයක්.'
+    (output / 'number_test_script.txt').write_text(spoken_text(number_check), encoding='utf-8')
+    if not create_voice(number_check, str(output / 'number_test.mp3')):
+        raise RuntimeError('Oshadi numeric speech preview failed')
     for article in articles:
         if not publishable(article):
             continue
