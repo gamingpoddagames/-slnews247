@@ -1,0 +1,45 @@
+name: Extra Sinhala Voice Samples
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/extra_voice_preview.py'
+      - '.github/workflows/extra-sinhala-voices.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [Oshadi-V2, Multi16]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install CPU speech dependencies
+        run: |
+          python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          if [ "${{ matrix.model }}" = Multi16 ]; then
+            python -m pip install 'coqui-tts>=0.27,<0.28' 'huggingface_hub<1' safetensors soundfile imageio-ffmpeg
+          else
+            python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1' imageio-ffmpeg
+          fi
+      - name: Produce private audio previews
+        env:
+          HF_HUB_DISABLE_XET: '1'
+          OMP_NUM_THREADS: '4'
+        run: |
+          mkdir -p "$RUNNER_TEMP/newsbin"
+          ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/newsbin/ffmpeg"
+          export PATH="$RUNNER_TEMP/newsbin:$PATH"
+          python -m scripts.extra_voice_preview --model "${{ matrix.model }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-samples-${{ matrix.model }}
+          path: output/extra_voice/
+          if-no-files-found: warn
