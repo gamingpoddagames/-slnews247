@@ -8596,13 +8596,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "1215",
-          "at": 1795596433.7427492,
+          "id": "1525",
+          "at": 1796381244.6403658,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122127751743318605",
-          "at": 1795596433.7427492,
+          "id": "1020689164470492_122129318163318605",
+          "at": 1796381244.6403658,
           "format": "branded_news_graphic"
         }
       },
@@ -14972,7 +14972,8 @@
         "source": "Lankadeepa Business",
         "published": 1796376120
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "861e4fd8bfd3b639b0209ebe": {
       "article": {
@@ -14983,7 +14984,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796376000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "71e94455b1afeda51b06c483": {
       "article": {
@@ -14994,7 +14996,8 @@
         "source": "Lankadeepa Business",
         "published": 1796375880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8a6c0cb156807150709b70ca": {
       "article": {
@@ -15005,7 +15008,8 @@
         "source": "Lankadeepa Business",
         "published": 1796375640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6281bf2b36be52f3a06d105d": {
       "article": {
@@ -15016,7 +15020,8 @@
         "source": "Lankadeepa Business",
         "published": 1796375340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "796735a9f28a16d1c257e5b1": {
       "article": {
@@ -15027,7 +15032,8 @@
         "source": "Lankadeepa Business",
         "published": 1796375220
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "552bc14c453f661ead00e7e7": {
       "article": {
@@ -15038,7 +15044,8 @@
         "source": "Lankadeepa Business",
         "published": 1796374980
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "df2ad401a743cd0330ea21ff": {
       "article": {
@@ -15049,7 +15056,8 @@
         "source": "Lankadeepa Business",
         "published": 1796374380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "be7d9d125bfe25a7ad73a4dd": {
       "article": {
@@ -15060,7 +15068,54 @@
         "source": "Lankadeepa Latest",
         "published": 1796372640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "7a87e3f2ec9d41c4b5321ab3": {
+      "article": {
+        "id": "7a87e3f2ec9d41c4b5321ab3",
+        "title_si": "අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව – නාමල් රාජපක්ෂ",
+        "summary_si": "මේ අවුරුද්දට විතරක් ඩොලර් මිලියන 88ක පළවෙනි මාස හයේ හාල් පිටරටින් ගෙනල්ලා තියෙනවා. දේශීය ගොවියා කුඹුරෙන් ඈත් කරනවා. ඩොලර් මිලියන 88ක් පළවෙනි මාස හයට විතරක් පිටරටින් හාල් ගේනවා. අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව යැයි ශ්‍රී ලංකා පොදුජන පෙරමුණේ ජාතික සංවිධායක පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා පැවසීය ඔහු ... අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%af-%e0%b7%80%e0%b7%93-%e0%b6%9a%e0%b7%92%e0%b6%bd%e0%b7%9d-%e0%b6%91%e0%b6%9a-90%e0%b6%ba%e0%b7%92-%e0%b6%b6%e0%b7%94%e0%b6%bd%e0%b6%ad%e0%b7%8a-%e0%b7%80%e0%b7%92%e0%b6%a7%e0%b6%9a/",
+        "source": "Neth Politics",
+        "published": 1796380894
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1524",
+          "at": 1796381244.6403658,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129318085318605",
+          "at": 1796381244.6403658,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "1efa9806c006b14a46378b4d": {
+      "article": {
+        "id": "1efa9806c006b14a46378b4d",
+        "title_si": "තලවකැලේ වතු සමාගම සිලෝන් තේ සන්නාමය ගෝලීය ‘මාචා’ වෙළෙඳපොළට රැගෙන යයි",
+        "summary_si": "හේලීස් වැවිලි සමාගමට අයත් තලවකැලේ වතු සමාගම, නුවරඑළියේ පිහිටි සිය බෙයාර්වෙල් වතුයායේ නිෂ්පාදිත උසස් තත්වයේ සිලෝන් මාචා (Ceylon matcha) තේ නිෂ්පාදන පෙළක් වෙළෙඳපොළට හඳුන්වා දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/තලවකැලේ-වතු-සමාගම-සිලෝන්-තේ-සන්නාමය-ගෝලීය-‘මාචා’-වෙළෙඳපොළට-රැගෙන-යයි/9-701573",
+        "source": "Lankadeepa Business",
+        "published": 1796379660
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1526",
+          "at": 1796381244.6403658,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129318253318605",
+          "at": 1796381244.6403658,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -15082,7 +15137,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796378547.4612873,
+  "last_scan_at": 1796381244.6403658,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15842,6 +15897,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129298471318605",
+        "format": "licensed_subject_stock"
+      }
+    },
+    "8325431fa7f1dfb8c4993877": {
+      "telegram": {
+        "id": "1527",
+        "format": "licensed_subject_stock"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129318343318605",
         "format": "licensed_subject_stock"
       }
     }
@@ -20839,7 +20904,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "e07c42f70510807e2967f422": {
@@ -20854,7 +20919,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "5b2d9afc8814214f1938c2b5": {
@@ -20869,7 +20934,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "d3a9a0870065038c7efecd84": {
@@ -20956,7 +21021,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "a0c27f68d7ee2eb7fb2ff092": {
@@ -20989,7 +21054,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "033b8f64f44e624b3fc7f524": {
@@ -21022,7 +21087,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "d40b76af8a22af5e9e6b7bdf": {
@@ -21037,7 +21102,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "8e8b6085bc2e5ce928cb9414": {
@@ -21052,7 +21117,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "076daf6bbadb899de532fd8d": {
@@ -21067,7 +21132,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "8325431fa7f1dfb8c4993877": {
@@ -21082,7 +21147,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "abd497fd6d86905f550eee73": {
@@ -21097,7 +21162,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
     },
     "1614bdf9a1f82253073031b5": {
@@ -21112,8 +21177,41 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796378547.4612873,
+      "last_attempt_at": 1796381244.6403658,
       "media_status": "awaiting_verified_event_media"
+    },
+    "7a87e3f2ec9d41c4b5321ab3": {
+      "at": 1796381244.6403658,
+      "article": {
+        "id": "7a87e3f2ec9d41c4b5321ab3",
+        "title_si": "අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව – නාමල් රාජපක්ෂ",
+        "summary_si": "මේ අවුරුද්දට විතරක් ඩොලර් මිලියන 88ක පළවෙනි මාස හයේ හාල් පිටරටින් ගෙනල්ලා තියෙනවා. දේශීය ගොවියා කුඹුරෙන් ඈත් කරනවා. ඩොලර් මිලියන 88ක් පළවෙනි මාස හයට විතරක් පිටරටින් හාල් ගේනවා. අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි. මේක තමයි ඇත්ත කතාව යැයි ශ්‍රී ලංකා පොදුජන පෙරමුණේ ජාතික සංවිධායක පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා පැවසීය ඔහු ... අද වී කිලෝ එක 90යි, බුලත් විටක් 100යි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%af-%e0%b7%80%e0%b7%93-%e0%b6%9a%e0%b7%92%e0%b6%bd%e0%b7%9d-%e0%b6%91%e0%b6%9a-90%e0%b6%ba%e0%b7%92-%e0%b6%b6%e0%b7%94%e0%b6%bd%e0%b6%ad%e0%b7%8a-%e0%b7%80%e0%b7%92%e0%b6%a7%e0%b6%9a/",
+        "source": "Neth Politics",
+        "published": 1796380894
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796381244.6403658,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "1efa9806c006b14a46378b4d": {
+      "at": 1796381244.6403658,
+      "article": {
+        "id": "1efa9806c006b14a46378b4d",
+        "title_si": "තලවකැලේ වතු සමාගම සිලෝන් තේ සන්නාමය ගෝලීය ‘මාචා’ වෙළෙඳපොළට රැගෙන යයි",
+        "summary_si": "හේලීස් වැවිලි සමාගමට අයත් තලවකැලේ වතු සමාගම, නුවරඑළියේ පිහිටි සිය බෙයාර්වෙල් වතුයායේ නිෂ්පාදිත උසස් තත්වයේ සිලෝන් මාචා (Ceylon matcha) තේ නිෂ්පාදන පෙළක් වෙළෙඳපොළට හඳුන්වා දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/තලවකැලේ-වතු-සමාගම-සිලෝන්-තේ-සන්නාමය-ගෝලීය-‘මාචා’-වෙළෙඳපොළට-රැගෙන-යයි/9-701573",
+        "source": "Lankadeepa Business",
+        "published": 1796379660
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796381244.6403658
     }
   },
   "reels_started_at": 1795349700,
@@ -21861,6 +21959,18 @@
       },
       "status": "queued",
       "queued_at": 1796365854.6674316
+    },
+    "1efa9806c006b14a46378b4d": {
+      "article": {
+        "id": "1efa9806c006b14a46378b4d",
+        "title_si": "තලවකැලේ වතු සමාගම සිලෝන් තේ සන්නාමය ගෝලීය ‘මාචා’ වෙළෙඳපොළට රැගෙන යයි",
+        "summary_si": "හේලීස් වැවිලි සමාගමට අයත් තලවකැලේ වතු සමාගම, නුවරඑළියේ පිහිටි සිය බෙයාර්වෙල් වතුයායේ නිෂ්පාදිත උසස් තත්වයේ සිලෝන් මාචා (Ceylon matcha) තේ නිෂ්පාදන පෙළක් වෙළෙඳපොළට හඳුන්වා දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/තලවකැලේ-වතු-සමාගම-සිලෝන්-තේ-සන්නාමය-ගෝලීය-‘මාචා’-වෙළෙඳපොළට-රැගෙන-යයි/9-701573",
+        "source": "Lankadeepa Business",
+        "published": 1796379660
+      },
+      "status": "queued",
+      "queued_at": 1796381244.6403658
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -21915,6 +22025,13 @@
       "post_id": "6b126dd0cdf2d3a0413a4259",
       "provider_status": "sent",
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7715349785204526342"
+    },
+    "1efa9806c006b14a46378b4d": {
+      "status": "submitted",
+      "caption": "🇱🇰 තලවකැලේ වතු සමාගම සිලෝන් තේ සන්නාමය ගෝලීය ‘මාචා’ වෙළෙඳපොළට රැගෙන යයි\n\nහේලීස් වැවිලි සමාගමට අයත් තලවකැලේ වතු සමාගම, නුවරඑළියේ පිහිටි සිය බෙයාර්වෙල් වතුයායේ නිෂ්පාදිත උසස් තත්වයේ සිලෝන් මාචා (Ceylon matcha) තේ නිෂ්පාදන පෙළක් වෙළෙඳපොළට හඳුන්වා දී තිබේ.\n\n🕒 2026-12-04 15:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1796381327.245384,
+      "post_id": "6b129a846e4a4454e3b0002e",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {

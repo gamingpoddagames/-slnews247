@@ -1,12 +1,12 @@
 {
-  "checked_at": 1796378547.4612873,
+  "checked_at": 1796381244.6403658,
   "configured_feeds": 25,
   "sources": [
     {
       "source": "Ada Derana Sinhala",
       "http": 200,
       "entries": 25,
-      "fresh_sinhala": 12,
+      "fresh_sinhala": 13,
       "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
@@ -120,7 +120,7 @@
       "source": "Neth Politics",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 3,
+      "fresh_sinhala": 4,
       "feed_url": "https://www.nethnews.lk/politics/feed/"
     },
     {
