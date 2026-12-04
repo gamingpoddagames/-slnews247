@@ -38,6 +38,12 @@ jobs:
               token=r.json()['access_token']
               r=requests.get('https://www.googleapis.com/youtube/v3/channels',headers={'Authorization':'Bearer '+token},params={'part':'id','mine':'true','maxResults':50},timeout=30)
               if not r.ok:
+                  error=r.json().get('error',{})
+                  reasons=[x.get('reason','') for x in error.get('errors',[]) if isinstance(x,dict)]
+                  reasons += [x.get('reason','') for x in error.get('details',[]) if isinstance(x,dict)]
+                  known={'accessNotConfigured','SERVICE_DISABLED','insufficientPermissions','ACCESS_TOKEN_SCOPE_INSUFFICIENT','quotaExceeded','dailyLimitExceeded','channelForbidden','forbidden','authenticatedUserNotChannel','youtubeSignupRequired','accountDisabled','API_DISABLED','USER_PROJECT_DENIED','PERMISSION_DENIED'}
+                  safe=sorted(set(reasons)&known)
+                  print('DIRECT YOUTUBE: reason = '+(', '.join(safe) if safe else 'unclassified'))
                   sys.exit('DIRECT YOUTUBE: channel lookup rejected (HTTP '+str(r.status_code)+')')
               ids={c['id'] for c in r.json().get('items',[])}
               if ids != {'UCTIUUb859X_xoizWSif6YIA'}:
