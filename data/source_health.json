@@ -1,7 +1,12 @@
 {
-  "checked_at": 1796412758.9883988,
-  "configured_feeds": 25,
+  "checked_at": 1796413030.617503,
+  "configured_feeds": 26,
   "sources": [
+    {
+      "source": "Sri Lanka Meteorology Warnings (Sinhala)",
+      "error": "HTTPError",
+      "http": 429
+    },
     {
       "source": "Ada Derana Sinhala",
       "http": 200,

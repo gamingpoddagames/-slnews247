@@ -13514,7 +13514,18 @@
         "source": "Lankadeepa Business",
         "published": 1796275380
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1609",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403423318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "0210f75d24edaddb8793236f": {
@@ -13538,7 +13549,18 @@
         "source": "Siyatha News",
         "published": 1796275273
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1608",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403321318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "0a7be57f84ad91da6d47214b": {
@@ -13550,7 +13572,18 @@
         "source": "Lankadeepa Business",
         "published": 1796275260
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1607",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403255318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "84a1541ffeef22b2911847ac": {
@@ -13562,7 +13595,18 @@
         "source": "Lankadeepa Business",
         "published": 1796275200
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1606",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403141318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "716bdc8ed051b13f6b1c8316": {
@@ -13574,7 +13618,18 @@
         "source": "Lankadeepa Business",
         "published": 1796274960
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403021318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "124eab253a0f65eb0806fc60": {
@@ -13586,7 +13641,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796274660
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1604",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129402949318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "9ae3da7bd58c6a6a40a42ecd": {
@@ -13598,7 +13664,18 @@
         "source": "Lankadeepa Business",
         "published": 1796272560
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1603",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129402865318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3df2dc43fb1af5d44f991f30": {
@@ -14073,7 +14150,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796277540
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1610",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129403537318605",
+          "at": 1796413030.617503,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "91130a81049ecf5a021fd4d6": {
@@ -15443,7 +15531,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796412758.9883988,
+  "last_scan_at": 1796413030.617503,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16283,6 +16371,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129386509318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "b5fbace6860fd5f2d84644f2": {
+      "telegram": {
+        "id": "1611",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129403627318605",
         "format": "branded_news_graphic"
       }
     }
@@ -20541,10 +20639,14 @@
         "source": "Neth International",
         "published": 1796254973
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796291266.4538643,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796413030.617503,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "5fdd1ff98d2551cf164dcdeb": {
       "at": 1796262484.5650554,
@@ -20556,10 +20658,14 @@
         "source": "Neth International",
         "published": 1796260194
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796302249.3105958,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796413030.617503,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "3c1044473eb56351418cabf4": {
       "at": 1796262484.5650554,
@@ -20646,10 +20752,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796262960
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796413030.617503,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "b54708aaf22a2528a66e67bb": {
       "at": 1796273460.8189259,
@@ -21954,6 +22064,110 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1796408805.8438501
+    },
+    "911f82f50c0fc14aee405e49": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "911f82f50c0fc14aee405e49",
+        "title_si": "වැට් බදු ආපසු ගෙවීම් ප්‍රමාදය විසඳීමට ලංකා වාණිජ මණ්ඩලය මැදිහත් වුණා - ලංකා වාණිජ මණ්ඩලයේ සභාපති ක්‍රිෂාන් බාලේන්ද්‍ර",
+        "summary_si": "මෙරට ව්‍යාපාරික මෙහෙයුම්වලට බලපාන, අගය මත එකතු කළ බදු හෙවත් වැට් (VAT) බදු ආපසු ගෙවීමේ ප්‍රමාද සහ රේගු ක්‍රියාපටිපාටි ගැටලු‍ කඩිනමින් විසඳීම කටයුතු කළ බව ලංකා වාණිජ මණ්ඩලයේ (Ceylon Chamber of Commerce) සභාපති ක්‍රිෂාන් බාලේන්ද්‍ර මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වැට්-බදු-ආපසු-ගෙවීම්-ප්‍රමාදය-විසඳීමට-ලංකා-වාණිජ-මණ්ඩලය-මැදිහත්-වුණා---ලංකා-වාණිජ-මණ්ඩලයේ-සභාපති-ක්‍රිෂාන්-බාලේන්ද්‍ර/9-701478",
+        "source": "Lankadeepa Business",
+        "published": 1796275380
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "16cbedff438c529d26f0965f": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "16cbedff438c529d26f0965f",
+        "title_si": "විද්‍යාත්මක පර්යේෂණ රැසකට දොරටු විවර කරමින් චීනයෙන් තවත් සාර්ථක අභ්‍යවකාශ මෙහෙයුමක්",
+        "summary_si": "Kuaizhou-11 රොකට්ටුව උපයෝගි කරගනිමින්, අභ්‍යවකාශ පර්යේෂණ සංකීර්ණයක් සාර්ථකව කක්ෂගත කිරීමට චීනය ඊයේ (2) සමත් විය. බෙයිජිං වේලාවෙන් රාත්‍රී 7:56ට වයඹදිග චීනයේ Jiuquan චන්ද්‍රිකා මධ්‍යස්ථානයේ සිට මෙම රොකට්ටුව අභ්‍යවකාශගත කර තිබේ. එහි ප්‍රතිඵලයක් ලෙස DEAR-6 සහ DEAR-11 යන කොටස් දෙකෙන් සමන්විත අභ්‍යවකාශ පර්යේෂණ සංකීර්ණය නියමිත පරිදි කක්ෂගත කිරීමට හැකි විය.",
+        "link": "https://siyathanews.lk/archives/175016",
+        "source": "Siyatha News",
+        "published": 1796275273
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0a7be57f84ad91da6d47214b": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "0a7be57f84ad91da6d47214b",
+        "title_si": "කොන්ටිනෙන්ටල් ඉන්ෂුවරන්ස් මිලට ගැනීමට ජනශක්ති-මෙල්ස්ටාකෝර්ප් එකඟතාව අවලංගුයි",
+        "summary_si": "මෙල්ස්ටාකෝර්ප් පීඑල්සී සමාගම සතු සාමාන්‍ය රක්ෂණ සමාගමක් වන කොන්ටිනෙන්ටල් ඉන්ෂුවරන්ස් ලංකා ලිමිටඞ් සමාගම මිලදී ගැනීම සඳහා ජනශක්ති පීඑල්සී සමූහය සමගින් ඇති කර ගෙන තිබූ ගිවිසුම අවලංගු වී ඇතැයි එම සමාගම් දෙකම පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කොන්ටිනෙන්ටල්-ඉන්ෂුවරන්ස්-මිලට-ගැනීමට-ජනශක්ති-මෙල්ස්ටාකෝර්ප්-එකඟතාව-අවලංගුයි/9-701476",
+        "source": "Lankadeepa Business",
+        "published": 1796275260
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "84a1541ffeef22b2911847ac": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "84a1541ffeef22b2911847ac",
+        "title_si": "ටාජ් සමුද්‍රා හෝටලයේ හිමිකම් නිකුතුවට අධිදායකත්වයක්",
+        "summary_si": "ටාජ් සමුදා හෝටලය හිමි කොළඹ කොටස් හුවමාරුවේ ලැයිස්තුගත ටැල් ලංකා හොටේල්ස් පීඑල්සී සමාගම පසුගියදා එහි සිදුකළ සිය හිමිකම් නිකුතුව වෙත අධිදායකත්වයක් හිමිව ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ටාජ්-සමුද්‍රා-හෝටලයේ-හිමිකම්-නිකුතුවට-අධිදායකත්වයක්/9-701475",
+        "source": "Lankadeepa Business",
+        "published": 1796275200
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "716bdc8ed051b13f6b1c8316": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "716bdc8ed051b13f6b1c8316",
+        "title_si": "කප්රුක හෝල්ඩින්ග්ස් කප්රුක ප්‍රොඩක්ෂන්හි රුපියල් මිලියන 80 ක් ආයෝජනය කරයි",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවේ (CSE) ලැයිස්තුගත කප්රුක හෝල්ඩින්ග්ස් පීඑල්සී සමාගම, සිය පූර්ණ හිමිකාරිත්වය සහිත අනුබද්ධිත සමාගමක් වන කප්රුක ප්‍රොඩක්ෂන් (පුද්ගලික) සමාගමේ රුපියල් මිලියන 80 ක අතිරේක ප්‍රාග්ධන ආයෝජනයක් සිදු කිරීමට තීරණය කර ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කප්රුක-හෝල්ඩින්ග්ස්-කප්රුක-ප්‍රොඩක්ෂන්හි-රුපියල්-මිලියන-80-ක්-ආයෝජනය-කරයි/9-701474",
+        "source": "Lankadeepa Business",
+        "published": 1796274960
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "124eab253a0f65eb0806fc60": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "124eab253a0f65eb0806fc60",
+        "title_si": "2027 පාසල් ලිපි ද්‍රව්‍ය දීමනාව ගැන දැනුම් දීමක්",
+        "summary_si": "2027 වර්ෂය සඳහා පාසල් වයසේ ළමුන්ට ලිපිද්‍රව්‍ය මිලදී ගැනීම වෙනුවෙන් දීමනාවක් ලබාදීමේ වැඩසටහනට අදාළ ප්‍රතිලාභීන්ගේ තොරතුරු පද්ධතියට ඇතුළත් කිරීම සහ එම තොරතුරු තහවුරු කිරීම සඳහා ලබාදී තිබූ කාලසීමාව දීර්ඝ කර තිබේන බව අධ්‍යාපන, උසස් අධ්‍යාපන සහ වෘත්තීය අධ්‍යාපන අමාත්‍යාංශය නිවේදනය කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/2027-පාසල්-ලිපි-ද්‍රව්‍ය-දීමනාව-ගැන-දැනුම්-දීමක්/1-701467",
+        "source": "Lankadeepa Latest",
+        "published": 1796274660
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9ae3da7bd58c6a6a40a42ecd": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "9ae3da7bd58c6a6a40a42ecd",
+        "title_si": "සැබෑ ප්‍රතිලාභ හිමිකාරිත්වය ලියාපදිංචි කිරීම :අන්තර්ජාල පෝලිමට පසුව අපට පුරුදු පෝලිමට",
+        "summary_si": "දින කිහිපයකට පෙර මම කෝපිහලක සිටියදී එහි අන්තර්ජාල ඇණවුම් යෙදුමක් ප්‍රචාරය කරන දැන්වීමක් ඇසුණි. “ඒක අරගෙනම යන්න - Grab it and Go” පෝලිමේ නොසිට අන්තර්ජාලයෙන් ඇණවුම් කර, පැමිණි සැණින්ම ආහාර පාන රැගෙන යන්නැයි එම දැන්වීමෙන් කියැවිණි.",
+        "link": "https://www.lankadeepa.lk/business/සැබෑ--ප්‍රතිලාභ--හිමිකාරිත්වය--ලියාපදිංචි---කිරීම-:අන්තර්ජාල-පෝලිමට-පසුව-අපට-පුරුදු--පෝලිමට/9-701470",
+        "source": "Lankadeepa Business",
+        "published": 1796272560
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e16ca5aa86d372c8bcd2bb08": {
+      "at": 1796413030.617503,
+      "article": {
+        "id": "e16ca5aa86d372c8bcd2bb08",
+        "title_si": "රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට 2028 දී විධිමත් ක්‍රමවේදයක්",
+        "summary_si": "ආර්ථිකය ප්‍රසාරණය වීමත් සමග 2028 වර්ෂයේදී දීමනා ප්‍රතිසංස්කරණ හෝ වෙනත් විධිමත් ක්‍රමවේදයක් මගින් රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට කටයුතු කිරීම රජයේ අපේක්ෂාව බව මුදල් සහ ක්‍රමසම්පාදන නියෝජ්‍ය අමාත්‍ය ආචාර්ය අනිල් ජයන්ත ප්‍රනාන්දු මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවකයන්ගේ-ශ්‍රමය-ඇගයීමට-2028-දී-විධිමත්-ක්‍රමවේදයක්/1-701483",
+        "source": "Lankadeepa Latest",
+        "published": 1796277540
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -23049,6 +23263,42 @@
       },
       "status": "queued",
       "queued_at": 1796408805.8438501
+    },
+    "11860ec5b85cb9e40a8e2602": {
+      "article": {
+        "id": "11860ec5b85cb9e40a8e2602",
+        "title_si": "රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් යුක්‍රේනයේ පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට – කියෙව්හි ජර්මානු තානාපති කාර්යාලයටත් හානි",
+        "summary_si": "යුක්‍රේනය පුරා එල්ල වූ රුසියානු ඩ්‍රෝන ප්‍රහාරවලින් පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට පත්ව, 90කට වැඩි පිරිසක් තුවාල ලබා තිබෙනවා. මෙම ප්‍රහාරවලින් කියෙව් අගනුවර පිහිටි ජර්මානු තානාපති කාර්යාල ගොඩනැගිල්ලට ද හානි සිදුව ඇති බව ජර්මනිය පවසනවා. කෙසේවෙතත් ඉන් කිසිවෙකුටත් තුවාල සිදුව නැහැ. කියෙව් අගනුවරින් පමණක් මරණ 10ක් වාර්තා වී ඇති අතර, තවත් 50 දෙනෙකු තුවාල ලබා තිබෙනවා. ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%bb%e0%b7%94%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b6%a9%e0%b7%8a%e0%b6%bb%e0%b7%9d%e0%b6%b1-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%84%e0%b7%8f%e0%b6%bb%e0%b7%80/",
+        "source": "Neth International",
+        "published": 1796254973
+      },
+      "status": "queued",
+      "queued_at": 1796413030.617503
+    },
+    "5fdd1ff98d2551cf164dcdeb": {
+      "article": {
+        "id": "5fdd1ff98d2551cf164dcdeb",
+        "title_si": "7 වන සමාලෝචනය සම්පූර්ණයි – අමෙරිකානු ඩොලර් මිලියන 340ක මීළඟ වාරිකයට IMF විධායක මණ්ඩල අනුමැතිය",
+        "summary_si": "ජාත්‍යන්තර මූල්‍ය අරමුදලේ විධායක මණ්ඩලය විසින් ශ්‍රී ලංකාව සමඟ ක්‍රියාත්මක වන මාස 48ක විස්තීර්ණ ණය පහසුකම යටතේ වන 7 වන සමාලෝචනය සහ 2026 වර්ෂයට අදාළ 4 වන වගන්තිය යටතේ කෙරෙන උපදේශන අවසන් කර තිබෙනවා. ඒ අනුව, ශ්‍රී ලංකාවේ ආර්ථික ප්‍රතිපත්ති සහ ප්‍රතිසංස්කරණ සඳහා සහාය වීම වෙනුවෙන් අමෙරිකානු ඩොලර් මිලියන 340ක පමණ මුදලක් ක්ෂණිකව නිදහස් කිරීමටයි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/7-%e0%b7%80%e0%b6%b1-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%bd%e0%b7%9d%e0%b6%a0%e0%b6%b1%e0%b6%ba-%e0%b7%83%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b7%96%e0%b6%bb%e0%b7%8a%e0%b6%ab%e0%b6%ba%e0%b7%92-%e0%b6%85/",
+        "source": "Neth International",
+        "published": 1796260194
+      },
+      "status": "queued",
+      "queued_at": 1796413030.617503
+    },
+    "40ca9a25d683b03b666da297": {
+      "article": {
+        "id": "40ca9a25d683b03b666da297",
+        "title_si": "ව්‍යාජ දත්ත ඇතුළත් කළ සුපිරි රියක් සමග කෝටිපති ව්‍යාපාරිකයෙක් අත්අඩංගුවට",
+        "summary_si": "ව්‍යාජ ලෙස දත්ත ඇතුළත් කළ සුඛෝපභෝගී මෝටර් රථයක් සමග කෝටිපති ව්‍යාපාරිකයකු අත්අඩංගුවට ගත් බව මධ්‍යම අපරාධ විමර්ශන කාර්යාංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ව්‍යාජ-දත්ත-ඇතුළත්-කළ-සුපිරි-රියක්-සමග-කෝටිපති-ව්‍යාපාරිකයෙක්-අත්අඩංගුවට/1-701460",
+        "source": "Lankadeepa Latest",
+        "published": 1796262960
+      },
+      "status": "queued",
+      "queued_at": 1796413030.617503
     }
   },
   "tiktok_started_at": 1795370479.455068,
