@@ -73,7 +73,9 @@ jobs:
                   sys.exit('DIRECT YOUTUBE: configured channel variable missing or incorrect')
               if ids != {'UCixl1iZWPK-o8EWxwAz_xJg'}:
                   sys.exit('DIRECT YOUTUBE: authorized channel does not match news channel')
-              print('DIRECT YOUTUBE: exact news channel verified; no upload attempted')
+              if not {'https://www.googleapis.com/auth/youtube.readonly','https://www.googleapis.com/auth/youtube.upload'}.issubset(scope):
+                  sys.exit('DIRECT YOUTUBE: required OAuth scopes not confirmed')
+              print('DIRECT YOUTUBE: exact news channel and required OAuth scopes verified; no upload attempted')
           except (requests.RequestException, ValueError, KeyError):
               sys.exit('DIRECT YOUTUBE: connection failed')
           PY

@@ -8,7 +8,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import requests
-from slnews_youtube_buffer import TARGET_CHANNEL_ID, facebook_delivered, claim, publish_youtube, BufferError
+from slnews_youtube_buffer import facebook_delivered, claim, BufferError
+
+TARGET_CHANNEL_ID = 'UCixl1iZWPK-o8EWxwAz_xJg'
 from vidiq_tiktok_bridge import recover_media, caption_for
 from youtube_cta import render as render_youtube_cta
 
@@ -25,14 +27,17 @@ def get_token(raw):
         'refresh_token': info['refresh_token'], 'grant_type': 'refresh_token'
     }, timeout=(8, 30))
     response.raise_for_status()
-    return response.json()['access_token']
+    auth = response.json()
+    if not set(SCOPES).issubset(set(auth.get('scope', '').split())):
+        raise ValueError('Required YouTube permissions not confirmed')
+    return auth['access_token']
 
 def verify_channel(headers):
     response = requests.get(API+'channels', headers=headers,
                             params={'part':'id','mine':'true','maxResults':50}, timeout=(8,30))
     response.raise_for_status()
     ids = {c['id'] for c in response.json().get('items', [])}
-    expected = os.getenv('SLNEWS_YOUTUBE_CHANNEL_ID','').strip() or TARGET_CHANNEL_ID
+    expected = os.getenv('SLNEWS_YOUTUBE_CHANNEL_ID','').strip()
     if ids != {expected} or expected != TARGET_CHANNEL_ID:
         raise ValueError('Wrong or ambiguous YouTube channel')
     return expected
@@ -66,14 +71,13 @@ def check_video(headers, entry, channel):
     return False
 
 def publish_news_youtube(state, now, preview=False, save=None):
-    # Account suspension confirmed by YouTube. Never send or fall back while paused.
+    # Explicit pause is fail-closed; no alternative publishing route.
     if os.getenv('SLNEWS_YOUTUBE_UPLOAD_PAUSED', '').lower() == 'true':
         return {'mode':'preview_only','status':'account_authorization_required','sent':0,'submitted':0,'errors':[]}
     raw = os.getenv('SLNEWS_YOUTUBE_OAUTH_JSON','').strip()
-    # Until the owner connects the exact YouTube channel, preserve Buffer's
-    # existing working delivery route and its published daily limit.
+    # Never use the old account or an alternate publishing route.
     if not raw:
-        return publish_youtube(state,now,preview=preview,save=save)
+        return {'mode':'youtube_direct','status':'setup_required','sent':0,'submitted':0,'errors':[]}
     report = {'mode':'youtube_direct','status':'ready','sent':0,'submitted':0,'errors':[]}
     if preview:
         return dict(report,status='preview')
@@ -83,11 +87,9 @@ def publish_news_youtube(state, now, preview=False, save=None):
         channel = verify_channel(headers)
     except (requests.RequestException, ValueError, KeyError, TypeError):
         return dict(report,status='connection_required',errors=['youtube_oauth_or_channel_check_failed'])
-    # Reconcile prior Buffer receipts, never initiate new Buffer posts in direct mode.
-    publish_youtube(state,now,save=save,max_items=0)
     journal = state.setdefault('buffer_youtube',{})
     for entry in journal.values():
-        if entry.get('route')=='youtube_direct' and entry.get('status')=='submitted' and entry.get('post_id'):
+        if entry.get('channel_id')==channel and entry.get('route')=='youtube_direct' and entry.get('status')=='submitted' and entry.get('post_id'):
             try:
                 report['sent'] += int(check_video(headers,entry,channel))
                 save(state)
@@ -130,7 +132,7 @@ def publish_news_youtube(state, now, preview=False, save=None):
                     raise ValueError('Unexpected upload host')
                 claim(ident)
                 entry = journal[ident] = {'status':'uncertain','route':'youtube_direct',
-                                           'checked_at':now}
+                                           'checked_at':now,'channel_id':channel}
                 save(state)
                 with decorated.open('rb') as video:
                     uploaded = requests.put(location,headers={**headers,'Content-Type':'video/mp4',
