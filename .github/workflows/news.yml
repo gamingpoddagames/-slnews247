@@ -31,12 +31,12 @@ jobs:
   run:
     # Stable LTS image prevents slow / inconsistent development Ubuntu package mirrors.
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.10'
           cache: pip
       - name: Install portable renderer and Sinhala fonts
         timeout-minutes: 6
@@ -62,6 +62,16 @@ jobs:
           else
             echo "::warning::ffprobe unavailable; licensed video probing may be skipped"
           fi
+      - name: Cache SinhalaVITS F2 model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface/hub/models--dialoglk--SinhalaVITS-TTS-F2
+          key: sinhala-vits-f2-db11f51-v1
+      - name: Install F2 CPU speech engine
+        timeout-minutes: 12
+        run: |
+          python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
       - name: Verify feed parsing and delivery checkpoints
         run: |
           mkdir -p data

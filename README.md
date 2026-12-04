@@ -1,5 +1,14 @@
 # SL News 247 — Sri Lankan Sinhala news automation
 
+## Owner-selected SinhalaVITS F2 narration
+
+The production and preview renderers now use only the F2 (Sanuki) CPU model
+from https://huggingface.co/dialoglk/SinhalaVITS-TTS-F2 (MPL-2.0).
+Inference uses the same pinned checkpoint and Romanizer as the successful
+F2 comparison, with native rhythm and pitch, and loudness mastering only.
+Other speech engines are not used as automatic substitutes. Model weights
+are cached between runs when GitHub Actions cache is available.
+
 ## Newsroom narration
 
 Prefer Sri Lankan Sinhala female neural voice, with complete factual sentences,
