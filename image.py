@@ -414,8 +414,8 @@ def news_card(article, image_path=None, illustrative=False, photo_label=None, *,
     draw.text((748, 35), 'SL NEWS', font=latin_font(41, bold=True), fill='white')
     draw.text((884, 82), '24/7', font=latin_font(28, bold=True), fill='#ffe094')
 
-    if photo_label or illustrative:
-        label = photo_label or 'අදාළ විෂයයේ ඡායාරූපයක්'
+    if photo_label or illustrative or not image_path:
+        label = photo_label or ('පුවත් විස්තර සටහන' if not image_path else 'අදාළ විෂයයේ ඡායාරූපයක්')
         # Compact, readable photo context in the lower corner, not a banner.
         label_size = 20
         label_width = mixed_width(draw, label, label_size, bold=False)

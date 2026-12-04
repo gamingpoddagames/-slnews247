@@ -294,6 +294,16 @@ def _select_real_photo(article):
         if _claim_photo(candidate, _story_key(article)):
             return candidate
     if event_only():
+        # Headline-named archive context only, explicitly labelled as archive.
+        if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true':
+            try:
+                path, credit = select_named_subject_photo(dict(article, summary_si=''))
+                if path and credit:
+                    candidate = (path, 'verified_named_subject_photo', credit)
+                    if _claim_photo(candidate, _story_key(article)):
+                        return candidate
+            except (requests.RequestException, OSError, ValueError, KeyError):
+                pass
         return None, None, None
     # Named locations and institutions may be used as labelled context only.
     from institution_photo import select_institution_photo
@@ -358,7 +368,9 @@ def _photo_identity(candidate):
 
 def _claim_photo(candidate, key):
     if event_only() and candidate[1] not in _EVENT_KINDS:
-        return False
+        if not (candidate[1] == 'verified_named_subject_photo'
+                and os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'):
+            return False
     identities = _photo_identity(candidate)
     if not identities:
         return False

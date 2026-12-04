@@ -264,8 +264,8 @@ def send_text(platform, article):
         print('Photo lookup unavailable:', type(exc).__name__)
         photo_path, image_kind, credit = None, None, None
     if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true':
-        if not photo_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo'):
-            return {'error': 'exact_event_photo_required'}
+        if not photo_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo', 'verified_named_subject_photo'):
+            photo_path, image_kind, credit = None, None, None
     try:
         if photo_path and image_kind in ('verified_event_photo', 'licensed_subject_photo',
                                          'verified_event_video_frame'):
@@ -364,7 +364,8 @@ def deliver(state, articles, now, preview=False, sender=send_text):
     selected = []
     strict_media = os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true'
     scan_limit = max(limit, min(12, limit * 4)) if strict_media else limit
-    for article in articles:
+    for article in (sorted(articles, key=lambda a: a.get('published', 0))
+                    if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true' else articles):
         if not publishable(article):
             continue
         record = records.setdefault(article['id'], {'article': article, 'receipts': {}})
@@ -705,6 +706,8 @@ def share_editorial_update(state, articles, now, preview):
 
 
 def main():
+    # Real media first, but never hold verified news solely for missing images.
+    os.environ.setdefault('NEWS_ALLOW_FACTUAL_GRAPHICS', 'true')
     now = time.time()
     preview = os.getenv('PREVIEW_ONLY', 'false').lower() == 'true'
     Path('output').mkdir(exist_ok=True)
@@ -714,6 +717,16 @@ def main():
 
     # No demo/sample posts: only verified real stories with reviewed photos.
     articles, health = collect(now)
+    known = {a['id']: a for a in articles}
+    for record in state.get('stories', {}).values():
+        article = record.get('article') or {}
+        if (article.get('id') and 0 <= now - article.get('published', 0) <= MAX_AGE
+                and publishable(article)):
+            known.setdefault(article['id'], article)
+    articles = list(known.values())
+    for article in articles:
+        if publishable(article):
+            state.setdefault('stories', {}).setdefault(article['id'], {'article': article, 'receipts': {}})
     # Keep receipts long enough to suppress repeats after delayed schedules.
     state['stories'] = {key: val for key, val in state.get('stories', {}).items()
                         if now - val['article']['published'] < 7 * 24 * 3600}

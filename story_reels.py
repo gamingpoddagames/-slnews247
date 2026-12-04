@@ -117,7 +117,8 @@ def _render_reel(article, video_path):
     # A verified event photograph is a photo reel, never labelled as live footage.
     from media import choose_photo
     exact = choose_photo(article)
-    if real_required and not exact:
+    fallback_allowed = os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'
+    if real_required and not exact and not fallback_allowed:
         from real_photo import select_real_photo
         if not select_real_photo(article)[0]:
             raise ValueError('Relevant licensed photo required for reel')
@@ -126,8 +127,8 @@ def _render_reel(article, video_path):
     try:
         return render_bulletin(article, video_path), ('verified_event_photo_reel' if exact else 'original_news_reel')
     except Exception as exc:
-        if real_required:
-            raise  # Never publish a silent/graphic-only replacement in production.
+        if real_required and not fallback_allowed:
+            raise  # Optional strict real-photo-only mode.
         print('Voice reel unavailable; using original motion graphic:',
               type(exc).__name__)
     return render_graphic_reel(article, video_path), 'branded_graphic_reel'
@@ -203,6 +204,7 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
                if 0 <= now - v['article'].get('published', 0) <= MAX_AGE
                and ((os.getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() != 'true'
                      and os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() != 'true')
+                    or os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'
                     or v.get('media_status') != 'awaiting_verified_event_media'
                     or now - v.get('last_attempt_at', 0) >= 900)]
     pending.sort(key=lambda item: (item[1]['article'].get('published', 0), item[0]),
@@ -228,7 +230,7 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
                 has_media = bool(select_real_photo(article)[0])
             except Exception:
                 has_media = False
-        if not has_media and (strict or real_required):
+        if not has_media and (strict or (real_required and os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() != 'true')):
             entry['last_attempt_at'] = now
             entry['media_status'] = 'awaiting_verified_event_media'
             status['awaiting_verified_media'] += 1

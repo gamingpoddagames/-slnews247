@@ -129,9 +129,11 @@ def build_scene_images(article, script, directory):
               type(exc).__name__)
         image_path, image_kind, credit = None, None, None
     if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true' or article.get('require_real_photo'):
-        if not image_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo'):
-            raise ValueError('Exact event photograph required; no category or generic visual')
-    # Non-production preview may use original story-specific factual scenes.
+        if not image_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo', 'verified_named_subject_photo'):
+            if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() != 'true':
+                raise ValueError('Exact event photograph required; no category or generic visual')
+            image_path, image_kind, credit = None, None, None
+    # When real photos are unavailable, render original labelled factual scenes.
     label = (credit.get('label_si') if image_kind in (
         'verified_institution_photo', 'verified_education_context_photo', 'verified_named_subject_photo')
         and credit else None)

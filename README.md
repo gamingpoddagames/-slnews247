@@ -1,5 +1,16 @@
 # SL News 247 — Sri Lankan Sinhala news automation
 
+## Media-first, no media-only holds — 4 December 2026
+
+Production prioritizes licensed event photos/frames and article-specific photos.
+A verified headline-named archive subject is allowed only with an archive label
+and unique-image ownership. No category stock or unrelated images are used.
+When those sources fail, publish a labelled original fact-based news card and
+animated Sinhala bulletin instead of withholding a verified news story. A
+motion graphic can substitute if speech synthesis is unavailable. Fresh
+undelivered stories remain in the checkpoint within the existing freshness
+window. Existing platform receipts, schedules and licensing checks are retained.
+
 ## Related photo recovery — 27 November 2026
 
 Production keeps real media required. Subject photo lookup now reads both the
