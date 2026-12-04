@@ -1,0 +1,48 @@
+name: Verify direct news YouTube connection
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/youtube-connection-check.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTTP client
+        run: python -m pip install requests
+      - name: Verify OAuth and exact channel without publishing
+        env:
+          SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
+        run: |
+          python - <<'PY'
+          import os,json,requests,sys
+          raw=os.getenv('SLNEWS_YOUTUBE_OAUTH_JSON','').strip()
+          if not raw:
+              sys.exit('DIRECT YOUTUBE: secret missing or empty')
+          try:
+              info=json.loads(raw)
+              assert all(info.get(k) for k in ('client_id','client_secret','refresh_token'))
+          except Exception:
+              sys.exit('DIRECT YOUTUBE: invalid credential JSON')
+          try:
+              r=requests.post('https://oauth2.googleapis.com/token',data={**{k:info[k] for k in ('client_id','client_secret','refresh_token')},'grant_type':'refresh_token'},timeout=30)
+              if not r.ok:
+                  sys.exit('DIRECT YOUTUBE: token refresh rejected (HTTP '+str(r.status_code)+')')
+              token=r.json()['access_token']
+              r=requests.get('https://www.googleapis.com/youtube/v3/channels',headers={'Authorization':'Bearer '+token},params={'part':'id','mine':'true','maxResults':50},timeout=30)
+              if not r.ok:
+                  sys.exit('DIRECT YOUTUBE: channel lookup rejected (HTTP '+str(r.status_code)+')')
+              ids={c['id'] for c in r.json().get('items',[])}
+              if ids != {'UCTIUUb859X_xoizWSif6YIA'}:
+                  sys.exit('DIRECT YOUTUBE: authorized channel does not match news channel')
+              print('DIRECT YOUTUBE: exact news channel verified; no upload attempted')
+          except (requests.RequestException, ValueError, KeyError):
+              sys.exit('DIRECT YOUTUBE: connection failed')
+          PY
