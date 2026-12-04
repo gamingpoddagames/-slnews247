@@ -12,7 +12,8 @@ VOICE_REVISION = 'fb270541cc69e907857a5e9bf49a02996e897528'
 
 def spoken_text(text):
     from sinhala_speech import normalize
-    return normalize(clean_text(text))
+    from newsroom_speech import conversational
+    return normalize(conversational(clean_text(text)))
 
 def sentence_units(script):
     return [s.strip() for s in re.split(r'(?<=[.!?।])\s+', spoken_text(script)) if s.strip()]
@@ -38,13 +39,38 @@ def create_voice(script, output_file):
         synth = _load_oshadi()
         with tempfile.TemporaryDirectory() as tmp:
             raw = Path(tmp) / 'raw.wav'
-            # Use native Sinhala text, exactly as in the approved Oshadi comparison.
-            synth.save_wav(synth.tts(script), str(raw))
+            import numpy as np
+            import soundfile as sf
+            from newsroom_speech import phrasing
+            rate = int(synth.output_sample_rate)
+            segments = []
+            model = synth.tts_model
+            # Modest native duration control, not artificial pitch shifting.
+            if hasattr(model, 'length_scale'):
+                model.length_scale = 1.035
+            for unit, pause in phrasing(script):
+                waveform = np.asarray(synth.tts(unit), dtype=np.float32).reshape(-1)
+                if not len(waveform) or not np.isfinite(waveform).all():
+                    raise RuntimeError('Invalid Oshadi sentence audio')
+                peak = float(np.max(np.abs(waveform)))
+                if peak < 0.005:
+                    raise RuntimeError('Oshadi sentence is silent')
+                # Coqui appends silence to each synthesis. Trim only outer
+                # silence, retaining 90ms around quiet consonants.
+                active = np.flatnonzero(np.abs(waveform) > max(0.0015, peak * 0.008))
+                if not len(active):
+                    raise RuntimeError('Oshadi sentence has no active speech')
+                margin = int(rate * 0.09)
+                waveform = waveform[max(0, int(active[0])-margin):min(len(waveform), int(active[-1])+margin+1)]
+                segments.extend((waveform, np.zeros(int(rate*pause),dtype=np.float32)))
+            if not segments:
+                raise RuntimeError('Oshadi produced no phrases')
+            sf.write(str(raw), np.concatenate(segments), rate, subtype='PCM_16')
             if not raw.is_file() or raw.stat().st_size < 10000:
                 raise RuntimeError('Oshadi produced no audio')
             encoded = Path(tmp) / 'master.mp3'
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(raw),
-                            '-af', 'loudnorm=I=-16:TP=-1.5:LRA=7',
+                            '-af', 'highpass=f=65,equalizer=f=2600:t=q:w=1.1:g=1.0,loudnorm=I=-16:TP=-1.5:LRA=7',
                             '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k',
                             str(encoded)], check=True, timeout=60)
             if encoded.stat().st_size < 10000:

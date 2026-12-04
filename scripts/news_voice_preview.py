@@ -28,6 +28,7 @@ def main():
                 continue
             render_bulletin(article, str(output / 'sample.mp4'))
             (output / 'script.txt').write_text(script, encoding='utf-8')
+            (output / 'spoken_script.txt').write_text(spoken_text(script), encoding='utf-8')
             (output / 'source.json').write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding='utf-8')
             return
         except Exception as exc:

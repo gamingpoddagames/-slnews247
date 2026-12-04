@@ -29,7 +29,13 @@ def integer_words(n):
                 lead = {1:'එක් දහස්',2:'දෙදහස්',3:'තුන්දහස්',4:'හාරදහස්',5:'පන්දහස්',6:'හයදහස්',7:'හත්දහස්',8:'අටදහස්',9:'නවදහස්'}.get(q,integer_words(q)+' දහස්')
                 if not r and q==1:
                     return 'දහස'
+                if not r and q in PREFIX:
+                    return PREFIX[q]+' දහස'
                 return lead+(' '+integer_words(r) if r else '')
+            if scale==100000 and q==1 and r:
+                return 'එක් ලක්ෂ '+integer_words(r)
+            if q==1 and not r:
+                return {100000:'ලක්ෂයක්',10000000:'කෝටියක්',1000000000:'බිලියනයක්'}[scale]
             return label+' '+integer_words(q)+(' '+integer_words(r) if r else '')
     raise ValueError('Unsupported number')
 
@@ -69,6 +75,8 @@ def normalize(text):
                 ('කි.ග්‍රෑ.','කිලෝග්‍රෑම් '),('ඇ.ඩො.','ඇමරිකානු ඩොලර් ')]:
         text = text.replace(a,b)
     text = re.sub(r'(?<!\d)(\d{4})-(\d{2})-(\d{2})(?!\d)',iso_date,text)
+    text = re.sub(r'(අද|ඊයේ|හෙට)\s*\((0?[1-9]|[12]\d|3[01])\)',lambda m:m[1]+', '+integer_words(int(m[2]))+' වැනිදා,',text)
+    text = re.sub(r'සියයට\s*('+NUM+r')\s*%',lambda m:'සියයට '+number_words(m[1]),text)
     text = re.sub(r'(?:රුපියල්|රු\.?|LKR|Rs\.?)\s*('+NUM+r')(?![\d,])',currency,text,flags=re.I)
     text = re.sub(r'(?<!\d)('+NUM+r')\s*(?:LKR|රුපියල්|රු\.)(?!\w)',currency,text,flags=re.I)
     text = re.sub(r'('+NUM+r')\s*%',lambda m:'සියයට '+number_words(m[1]),text)
@@ -77,4 +85,6 @@ def normalize(text):
     text = re.sub(r'(?<!\d)('+NUM+r')(?!\d)',lambda m:number_words(m[1]),text)
     for a,b in [('LKR','රුපියල්'),('USD','ඇමරිකානු ඩොලර්'),('CBSL','ශ්‍රී ලංකා මහ බැංකුව')]:
         text = re.sub(r'\b'+a+r'\b',b,text)
+    # Number plus a separated Sinhala genitive suffix is a common publisher spelling.
+    text = re.sub(r'(?<=[\u0d80-\u0dff])\s+ක(?=\s+(?:මුදලක්|වටිනාකමක්|වර්ධනයක්|අඩුවීමක්|වැඩිවීමක්|ප්‍රමාණයක්|අගයක්))', 'ක', text)
     return re.sub(r'\s+',' ',text).strip()
