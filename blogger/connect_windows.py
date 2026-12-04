@@ -33,16 +33,27 @@ def main():
         raise SystemExit("No refresh token returned. No GitHub secrets changed.")
     credentials.refresh(Request())
     with AuthorizedSession(credentials) as session:
-        response = session.get("https://www.googleapis.com/blogger/v3/users/self/blogs", params={"role":"ADMIN","fetchUserInfo":"true"},timeout=30)
+        # fetchUserInfo=true can return blogUserInfos instead of plain items.
+        # Resolve the exact site and separately check this user's admin access.
+        api = "https://www.googleapis.com/blogger/v3"
+        response = session.get(api+"/blogs/byurl", params={"url":HOME}, timeout=30)
         if response.status_code != 200:
-            raise SystemExit("Blogger access check failed: HTTP "+str(response.status_code))
-        blogs = response.json().get("items",[])
-        match = next((b for b in blogs if urlsplit(b.get("url","")).hostname == urlsplit(HOME).hostname and "slnews" in "".join(c for c in b.get("name","").lower() if c.isalnum())),None)
-        if not match:
+            raise SystemExit("Blogger URL lookup failed: HTTP "+str(response.status_code))
+        match = response.json()
+        if (urlsplit(match.get("url","")).hostname != urlsplit(HOME).hostname
+                or "slnews" not in "".join(c for c in match.get("name","").lower() if c.isalnum())
+                or not match.get("id")):
+            raise SystemExit("Unexpected site identity. No GitHub secrets changed.")
+        response = session.get(api+"/users/self/blogs/"+str(match["id"]), timeout=30)
+        if response.status_code != 200 or response.json().get("blog_user_info",{}).get("hasAdminAccess") is not True:
+            print("Target blog found:",match.get("name"),match.get("url"))
+            print("Admin permission check: HTTP",response.status_code)
+            listing = session.get(api+"/users/self/blogs", params={"fetchUserInfo":"false"}, timeout=30)
             print("Authorized Blogger sites:")
-            for b in blogs:
-                print(b.get("name",""),b.get("url",""))
-            raise SystemExit("Expected SL NEWS blog was not found. No GitHub secrets changed. Confirm the correct blog URL/account.")
+            if listing.ok:
+                for blog in listing.json().get("items",[]):
+                    print(blog.get("name",""),blog.get("url",""))
+            raise SystemExit("Selected Google account lacks confirmed admin access to target blog. No GitHub secrets changed.")
         response = session.get("https://www.googleapis.com/blogger/v3/blogs/"+str(match["id"])+"/posts",params={"view":"ADMIN","maxResults":1,"fetchBodies":"false"},timeout=30)
         if response.status_code != 200:
             raise SystemExit("Blogger post access check failed: HTTP "+str(response.status_code))
