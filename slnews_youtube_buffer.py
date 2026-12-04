@@ -131,7 +131,13 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
             data = gql(key, CREATE, {"input": payload})["createPost"]
             post = data.get("post") or {}
             if not post.get("id") or post.get("channelId") != channel:
-                raise BufferError("youtube_create_unconfirmed")
+                kind = re.sub(r"[^A-Za-z0-9_]", "", str(data.get("__typename", "Unknown")))[:80]
+                message = str(data.get("message", "")).lower()
+                category = next((tag for tag, terms in [("limit", ("limit","quota","too many")), ("media", ("video","asset","media")), ("title", ("title",)), ("permission", ("permission","authoriz")), ("duplicate", ("duplicate","already"))] if any(t in message for t in terms)), "other")
+                entry["provider_error_type"] = kind
+                entry["provider_error_category"] = category
+                save(state)
+                raise BufferError("youtube_create_unconfirmed:" + kind + ":" + category)
             entry.update(status="submitted", post_id=post["id"])
             save(state)
             report["submitted"] += 1
