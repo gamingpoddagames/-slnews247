@@ -34,6 +34,19 @@ class YoutubeBufferTests(unittest.TestCase):
             self.assertEqual(yt.publish_youtube({},time.time(),preview=True)["status"],"preview")
             connect.assert_not_called()
 
+    def test_facebook_receipts_control_youtube_schedule(self):
+        self.assertTrue(yt.facebook_delivered({"destinations":{"facebook":"accepted"}}))
+        self.assertTrue(yt.facebook_delivered({"destinations":{"facebook":{"id":"fb-post"}}}))
+        self.assertFalse(yt.facebook_delivered({"destinations":{"telegram":"accepted"}}))
+        self.assertFalse(yt.facebook_delivered({"destinations":{"facebook":"failed"}}))
+
+    def test_capacity_uses_submission_not_last_poll(self):
+        now=time.time()
+        state={"buffer_youtube":{"a":{"status":"completed","submitted_at":now-90000,"checked_at":now-10},
+                                 "b":{"status":"completed","submitted_at":now-90000,"checked_at":now-5}}}
+        with patch.dict(os.environ, {"SLNEWS_BUFFER_API_KEY":"key"}), patch.object(yt,"channel_for",return_value=("org","ch")):
+            self.assertEqual(yt.publish_youtube(state,now)["status"],"ready")
+
     def test_separate_receipts(self):
         result=merge_state({"buffer_tiktok":{"id":{"status":"completed"}},"buffer_youtube":{"id":{"status":"completed","post_id":"yt"}}},
             {"buffer_youtube":{"id":{"status":"uncertain"}}})
