@@ -6,6 +6,7 @@ Context photos are explicitly labelled and credited, never claimed as event phot
 import hashlib
 import html
 import json
+import os
 import re
 from io import BytesIO
 from pathlib import Path
@@ -289,8 +290,11 @@ def _select_real_photo(article):
     # Only article-specific licensed photos; never reuse category/archive stock.
     from source_photos import source_photo_set
     photos = source_photo_set(article.get('link', ''), article.get('title_si', ''))
-    if photos:
-        return photos[0]
+    for candidate in photos:
+        if _claim_photo(candidate, _story_key(article)):
+            return candidate
+    if event_only():
+        return None, None, None
     # Named locations and institutions may be used as labelled context only.
     from institution_photo import select_institution_photo
     from education_photo import select_education_photo
@@ -319,6 +323,21 @@ _SCAN_PHOTOS = {}
 
 
 _PHOTO_OWNERS = {}
+_DURABLE_PHOTOS = {}
+_EVENT_KINDS = frozenset(('verified_event_photo', 'verified_event_video_frame',
+                          'licensed_article_photo'))
+
+
+def event_only():
+    return os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true'
+
+
+def bind_photo_history(state):
+    """Use the checkpoint journal across independent GitHub Actions runs."""
+    global _DURABLE_PHOTOS
+    _DURABLE_PHOTOS = state.setdefault('event_photo_owners', {})
+    _SCAN_PHOTOS.clear()
+    _PHOTO_OWNERS.clear()
 
 
 def _story_key(article):
@@ -331,13 +350,15 @@ def _photo_identity(candidate):
     if not path or not Path(path).is_file():
         return ()
     keys = ['sha256:' + hashlib.sha256(Path(path).read_bytes()).hexdigest()]
-    source = (credit or {}).get('source')
+    source = (credit or {}).get('url') or (credit or {}).get('source')
     if source:
         keys.append('source:' + str(source))
     return tuple(keys)
 
 
 def _claim_photo(candidate, key):
+    if event_only() and candidate[1] not in _EVENT_KINDS:
+        return False
     identities = _photo_identity(candidate)
     if not identities:
         return False
@@ -345,8 +366,15 @@ def _claim_photo(candidate, key):
            for identity in identities):
         print('Repeated image rejected for different news story')
         return False
+    owner = str(key[0] or key[1] or key[2])
+    if event_only() and any(identity in _DURABLE_PHOTOS and
+                            _DURABLE_PHOTOS[identity] != owner for identity in identities):
+        print('Previously used event image rejected for different news story')
+        return False
     for identity in identities:
         _PHOTO_OWNERS[identity] = key
+        if event_only():
+            _DURABLE_PHOTOS[identity] = owner
     return True
 
 
@@ -360,11 +388,11 @@ def select_real_photo(article):
             from source_photos import source_photo_set
             from subject_photos import subject_photo_set
             selected = (None, None, None)
-            for candidates in (
-                lambda: source_photo_set(article.get('link', ''), article.get('title_si', '')),
-                lambda: subject_photo_set(article.get('title_si', ''), article.get('id', ''),
-                                          article.get('summary_si', '')),
-            ):
+            lookups = [lambda: source_photo_set(article.get('link', ''), article.get('title_si', ''))]
+            if not event_only():
+                lookups.append(lambda: subject_photo_set(article.get('title_si', ''), article.get('id', ''),
+                                                         article.get('summary_si', '')))
+            for candidates in lookups:
                 for candidate in candidates():
                     if _claim_photo(candidate, key):
                         selected = candidate

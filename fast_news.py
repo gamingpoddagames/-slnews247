@@ -263,6 +263,9 @@ def send_text(platform, article):
     except Exception as exc:
         print('Photo lookup unavailable:', type(exc).__name__)
         photo_path, image_kind, credit = None, None, None
+    if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true':
+        if not photo_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo'):
+            return {'error': 'exact_event_photo_required'}
     try:
         if photo_path and image_kind in ('verified_event_photo', 'licensed_subject_photo',
                                          'verified_event_video_frame'):
@@ -706,6 +709,8 @@ def main():
     preview = os.getenv('PREVIEW_ONLY', 'false').lower() == 'true'
     Path('output').mkdir(exist_ok=True)
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
+    from real_photo import bind_photo_history
+    bind_photo_history(state)
 
     # No demo/sample posts: only verified real stories with reviewed photos.
     articles, health = collect(now)

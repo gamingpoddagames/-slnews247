@@ -3,6 +3,7 @@
 Uses verified news text, Sinhala TTS and our own graphic. It neither copies
 broadcast clips nor purports to show the actual incident.
 """
+import os
 import json
 import subprocess
 from pathlib import Path
@@ -127,7 +128,10 @@ def build_scene_images(article, script, directory):
         print('Bulletin photo unavailable, using original information scenes:',
               type(exc).__name__)
         image_path, image_kind, credit = None, None, None
-    # No matching media: render original story-specific factual scenes.
+    if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true' or article.get('require_real_photo'):
+        if not image_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo'):
+            raise ValueError('Exact event photograph required; no category or generic visual')
+    # Non-production preview may use original story-specific factual scenes.
     label = (credit.get('label_si') if image_kind in (
         'verified_institution_photo', 'verified_education_context_photo', 'verified_named_subject_photo')
         and credit else None)

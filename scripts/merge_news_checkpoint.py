@@ -48,6 +48,9 @@ def merge_state(remote, local):
             old.pop('photo_review', None)
         stories[key] = old
     result['stories'] = stories
+    # Existing ownership wins over stale concurrent scans; retain all hashes.
+    result['event_photo_owners'] = {**(local.get('event_photo_owners') or {}),
+                                    **(remote.get('event_photo_owners') or {})}
     # Preserve all non-headline production journals as well. Formerly only
     # 'stories' survived this merge, silently dropping video cooldowns,
     # official-video-link receipts and editorial history every run.
