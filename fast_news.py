@@ -808,11 +808,8 @@ def main():
         report['tiktok_buffer'] = publish_buffer(state, now, preview=preview, save=save)
     except Exception as exc:
         report['tiktok_buffer'] = {'status': 'integration_error', 'error': type(exc).__name__}
-    try:
-        from slnews_youtube_direct import publish_news_youtube
-        report['youtube_shorts'] = publish_news_youtube(state, now, preview=preview, save=save)
-    except Exception as exc:
-        report['youtube_shorts'] = {'status': 'integration_error', 'error': type(exc).__name__}
+    # Previous YouTube account disconnected; editorial previews remain offline.
+    report['youtube_shorts'] = {'status': 'disconnected', 'sent': 0, 'submitted': 0}
     report['unconfirmed_headline_requests'] = sum(len(r.get('uncertain', {})) for r in state.get('stories', {}).values())
     # Report independent video results, not just a green workflow status.
     video_result = report['video']
