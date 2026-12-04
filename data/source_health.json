@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796384853.4519484,
+  "checked_at": 1796388698.8861856,
   "configured_feeds": 25,
   "sources": [
     {
@@ -92,7 +92,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 3,
+      "fresh_sinhala": 4,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
@@ -106,7 +106,7 @@
       "source": "Neth Sports",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 2,
+      "fresh_sinhala": 3,
       "feed_url": "https://www.nethnews.lk/sports/feed/"
     },
     {
@@ -120,7 +120,7 @@
       "source": "Neth Politics",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 4,
+      "fresh_sinhala": 5,
       "feed_url": "https://www.nethnews.lk/politics/feed/"
     },
     {
