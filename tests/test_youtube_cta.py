@@ -21,7 +21,7 @@ class YoutubeCTATests(unittest.TestCase):
                 self.assertEqual(im.getpixel((20, 30))[:3], (231, 25, 43))
                 self.assertEqual(im.getpixel((0, 0))[3], 0)
 
-    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "video tools unavailable")
+    @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg unavailable")
     def test_render_preserves_original_and_audio(self):
         with tempfile.TemporaryDirectory() as d:
             source, target = Path(d)/"original.mp4", Path(d)/"youtube.mp4"
