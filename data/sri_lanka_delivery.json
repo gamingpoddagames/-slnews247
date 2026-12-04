@@ -14870,6 +14870,29 @@
         }
       },
       "uncertain": {}
+    },
+    "076daf6bbadb899de532fd8d": {
+      "article": {
+        "id": "076daf6bbadb899de532fd8d",
+        "title_si": "මිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීමට චීනයෙන් නව නීති",
+        "summary_si": "මිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීම සඳහා නව නීති ගෙන ඒමට චීනය යෝජනා කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මිනිසුන්--රොබෝවරුන්ට-ආදරය-කිරීම-නැවැත්වීමට-චීනයෙන්-නව-නීති/1-701551",
+        "source": "Lankadeepa Latest",
+        "published": 1796371200
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1520",
+          "at": 1796372190.827655,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129306943318605",
+          "at": 1796372190.827655,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14891,7 +14914,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796371311.7040825,
+  "last_scan_at": 1796372190.827655,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -20648,7 +20671,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "e07c42f70510807e2967f422": {
@@ -20663,7 +20686,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "5b2d9afc8814214f1938c2b5": {
@@ -20678,7 +20701,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "d3a9a0870065038c7efecd84": {
@@ -20765,7 +20788,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "a0c27f68d7ee2eb7fb2ff092": {
@@ -20798,7 +20821,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "033b8f64f44e624b3fc7f524": {
@@ -20831,7 +20854,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "d40b76af8a22af5e9e6b7bdf": {
@@ -20846,7 +20869,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370429.1702693,
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     },
     "8e8b6085bc2e5ce928cb9414": {
@@ -20861,7 +20884,22 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796371190.0320506,
+      "last_attempt_at": 1796372190.827655,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "076daf6bbadb899de532fd8d": {
+      "at": 1796372190.827655,
+      "article": {
+        "id": "076daf6bbadb899de532fd8d",
+        "title_si": "මිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීමට චීනයෙන් නව නීති",
+        "summary_si": "මිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීම සඳහා නව නීති ගෙන ඒමට චීනය යෝජනා කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මිනිසුන්--රොබෝවරුන්ට-ආදරය-කිරීම-නැවැත්වීමට-චීනයෙන්-නව-නීති/1-701551",
+        "source": "Lankadeepa Latest",
+        "published": 1796371200
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796372190.827655,
       "media_status": "awaiting_verified_event_media"
     }
   },
