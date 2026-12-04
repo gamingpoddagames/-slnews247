@@ -14627,7 +14627,19 @@
         "source": "Neth Politics",
         "published": 1796350424
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1498",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129288139318605",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     },
     "648e56cc5a9842ff28b7754c": {
       "article": {
@@ -14638,7 +14650,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796349480
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1499",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129288253318605",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     },
     "5fd40583f6a07e5fb43219ff": {
       "article": {
@@ -14649,7 +14673,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796349360
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "1500",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129288397318605",
+          "at": 1796359950.183479,
+          "format": "licensed_subject_stock"
+        }
+      },
+      "uncertain": {}
     },
     "033b8f64f44e624b3fc7f524": {
       "article": {
@@ -14660,7 +14696,8 @@
         "source": "Neth Politics",
         "published": 1796348870
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14682,7 +14719,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796359802.265631,
+  "last_scan_at": 1796359950.183479,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15392,6 +15429,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129214153318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "96d41f6c90b31462fca60ef2": {
+      "telegram": {
+        "id": "1501",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129288577318605",
         "format": "branded_news_graphic"
       }
     }
@@ -20421,6 +20468,55 @@
       "destinations": {},
       "last_attempt_at": 1796359802.265631,
       "media_status": "awaiting_verified_event_media"
+    },
+    "d3a9a0870065038c7efecd84": {
+      "at": 1796359950.183479,
+      "article": {
+        "id": "d3a9a0870065038c7efecd84",
+        "title_si": "කරූ ජයසූරිය යළි දේශපාලනයට – ඡන්දෙ ළංවෙලා ජනතාවට සහන මල්ලක්?",
+        "summary_si": "හිටපු කථානායක කරූ ජයසූරිය මහතාගේ නායකත්වයෙන් අලු‍ත් දේශපාලන සංසදයක් පිහිටුවා තිබෙනවා. එම සංසදය බොහෝ දේශපාලනඥයන් සම්බන්ධ බවයි වාර්තා වන්නේ. ඒ ඇතුළු දේශපාල ක්‍ෂේත්‍රයේ මෙතෙක් හෙළි නොවූ කතා ඇතුළත් කණින් කොනින් විශේෂංගයේ තොරතුරු පහතින් ”ආණ්ඩුවේ මන්ත්‍රීවරු මේ දවස්වල බොහොම උජාරුවෙන් ඉන්නේ. ඒකට හේතුව අයවැය විවාදය බොහොම සාර්ථකව යන හින්දා. හැබැයි ඊටත් වඩා මරු කෑල්ලක් එනවා. ඒ ... කරූ ජයසූරිය යළි දේශපාලනයට – ඡන්දෙ ළංවෙලා ජනතාවට සහන මල්ලක්?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b6%bb%e0%b7%96-%e0%b6%a2%e0%b6%ba%e0%b7%83%e0%b7%96%e0%b6%bb%e0%b7%92%e0%b6%ba-%e0%b6%ba%e0%b7%85%e0%b7%92-%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b6%b4%e0%b7%8f%e0%b6%bd%e0%b6%b1%e0%b6%ba/",
+        "source": "Neth Politics",
+        "published": 1796350424
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796359950.183479
+    },
+    "648e56cc5a9842ff28b7754c": {
+      "at": 1796359950.183479,
+      "article": {
+        "id": "648e56cc5a9842ff28b7754c",
+        "title_si": "ඊසාන දිග මෝසම් සක්‍රිය වේ",
+        "summary_si": "දිවයින හරහා ඊසානදිග මෝසම් තත්ත්වය ක්‍රමයෙන් ස්ථාපිත වෙමින් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊසාන-දිග-මෝසම්-සක්‍රිය-වේ/1-701534",
+        "source": "Lankadeepa Latest",
+        "published": 1796349480
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796359950.183479
+    },
+    "5fd40583f6a07e5fb43219ff": {
+      "at": 1796359950.183479,
+      "article": {
+        "id": "5fd40583f6a07e5fb43219ff",
+        "title_si": "පාසල් අද සිට නිවාරඩු:සාපෙල අට වැනි දා සිට",
+        "summary_si": "2026 වර්ෂයේ තෙවන පාසල් වාරය අද දිනයෙන් අවසන් වන බව අධ්‍යාපන අමාත්‍යාංශය නිවේදනය කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාසල්-අද-සිට-නිවාරඩු:සාපෙල-අට-වැනි-දා-සිට/1-701535",
+        "source": "Lankadeepa Latest",
+        "published": 1796349360
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -21096,6 +21192,30 @@
       },
       "status": "queued",
       "queued_at": 1796327662.446052
+    },
+    "d3a9a0870065038c7efecd84": {
+      "article": {
+        "id": "d3a9a0870065038c7efecd84",
+        "title_si": "කරූ ජයසූරිය යළි දේශපාලනයට – ඡන්දෙ ළංවෙලා ජනතාවට සහන මල්ලක්?",
+        "summary_si": "හිටපු කථානායක කරූ ජයසූරිය මහතාගේ නායකත්වයෙන් අලු‍ත් දේශපාලන සංසදයක් පිහිටුවා තිබෙනවා. එම සංසදය බොහෝ දේශපාලනඥයන් සම්බන්ධ බවයි වාර්තා වන්නේ. ඒ ඇතුළු දේශපාල ක්‍ෂේත්‍රයේ මෙතෙක් හෙළි නොවූ කතා ඇතුළත් කණින් කොනින් විශේෂංගයේ තොරතුරු පහතින් ”ආණ්ඩුවේ මන්ත්‍රීවරු මේ දවස්වල බොහොම උජාරුවෙන් ඉන්නේ. ඒකට හේතුව අයවැය විවාදය බොහොම සාර්ථකව යන හින්දා. හැබැයි ඊටත් වඩා මරු කෑල්ලක් එනවා. ඒ ... කරූ ජයසූරිය යළි දේශපාලනයට – ඡන්දෙ ළංවෙලා ජනතාවට සහන මල්ලක්?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b6%bb%e0%b7%96-%e0%b6%a2%e0%b6%ba%e0%b7%83%e0%b7%96%e0%b6%bb%e0%b7%92%e0%b6%ba-%e0%b6%ba%e0%b7%85%e0%b7%92-%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b6%b4%e0%b7%8f%e0%b6%bd%e0%b6%b1%e0%b6%ba/",
+        "source": "Neth Politics",
+        "published": 1796350424
+      },
+      "status": "queued",
+      "queued_at": 1796359950.183479
+    },
+    "648e56cc5a9842ff28b7754c": {
+      "article": {
+        "id": "648e56cc5a9842ff28b7754c",
+        "title_si": "ඊසාන දිග මෝසම් සක්‍රිය වේ",
+        "summary_si": "දිවයින හරහා ඊසානදිග මෝසම් තත්ත්වය ක්‍රමයෙන් ස්ථාපිත වෙමින් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊසාන-දිග-මෝසම්-සක්‍රිය-වේ/1-701534",
+        "source": "Lankadeepa Latest",
+        "published": 1796349480
+      },
+      "status": "queued",
+      "queued_at": 1796359950.183479
     }
   },
   "tiktok_started_at": 1795370479.455068,
