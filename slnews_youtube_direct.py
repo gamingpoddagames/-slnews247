@@ -66,6 +66,9 @@ def check_video(headers, entry, channel):
     return False
 
 def publish_news_youtube(state, now, preview=False, save=None):
+    # Account suspension confirmed by YouTube. Never send or fall back while paused.
+    if os.getenv('SLNEWS_YOUTUBE_UPLOAD_PAUSED', '').lower() == 'true':
+        return {'mode':'preview_only','status':'account_authorization_required','sent':0,'submitted':0,'errors':[]}
     raw = os.getenv('SLNEWS_YOUTUBE_OAUTH_JSON','').strip()
     # Until the owner connects the exact YouTube channel, preserve Buffer's
     # existing working delivery route and its published daily limit.
