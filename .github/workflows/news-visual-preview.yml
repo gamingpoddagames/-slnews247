@@ -1,0 +1,53 @@
+name: News photo video and colorful thumbnail preview
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'youtube_thumbnail.py'
+      - 'scripts/news_visual_preview.py'
+      - '.github/workflows/news-visual-preview.yml'
+permissions:
+  contents: read
+concurrency:
+  group: news-visual-offline-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      NEWS_REQUIRE_REAL_MEDIA: 'true'
+      NEWS_ALLOW_FACTUAL_GRAPHICS: 'false'
+      REELS_ALLOW_LABELED_CONTEXT: 'true'
+      REELS_REQUIRE_EVENT_MEDIA: 'false'
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install fonts and rendering dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          mkdir -p assets/sinhala_fonts "$RUNNER_TEMP/newsbin"
+          curl -fLsS --retry 3 --max-time 75 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
+          ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/newsbin/ffmpeg"
+          echo "$RUNNER_TEMP/newsbin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface/hub/models--tharindumihi--tts-si-female-vits-v2
+          key: oshadi-v2-fb27054-v1
+      - name: Install original Sinhala voice
+        run: |
+          python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
+      - name: Test thumbnail renderer
+        run: python -m unittest discover -s tests -p test_youtube_thumbnail.py -v
+      - name: Render genuine photo news preview
+        run: python -m scripts.news_visual_preview
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: real-news-video-and-colorful-thumbnails
+          path: output/news_visual_preview/
+          retention-days: 7
