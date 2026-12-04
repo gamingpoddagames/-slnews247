@@ -8596,13 +8596,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "1629",
-          "at": 1796419143.6984863,
+          "id": "1634",
+          "at": 1796419558.1386068,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122129413227318605",
-          "at": 1796419143.6984863,
+          "id": "1020689164470492_122129414301318605",
+          "at": 1796419558.1386068,
           "format": "branded_news_graphic"
         }
       },
@@ -15630,7 +15630,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796419143.6984863,
+  "last_scan_at": 1796419558.1386068,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16500,6 +16500,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129413329318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "91130a81049ecf5a021fd4d6": {
+      "telegram": {
+        "id": "1635",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129414403318605",
         "format": "branded_news_graphic"
       }
     }
@@ -22253,8 +22263,13 @@
         "source": "Lankadeepa Business",
         "published": 1796275200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796419558.1386068
     },
     "716bdc8ed051b13f6b1c8316": {
       "at": 1796413030.617503,
@@ -22266,8 +22281,13 @@
         "source": "Lankadeepa Business",
         "published": 1796274960
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796419558.1386068
     },
     "124eab253a0f65eb0806fc60": {
       "at": 1796413030.617503,
@@ -22279,8 +22299,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796274660
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "photo_news_reel:licensed_subject_stock",
+      "last_attempt_at": 1796419558.1386068
     },
     "9ae3da7bd58c6a6a40a42ecd": {
       "at": 1796413030.617503,
@@ -23632,6 +23657,42 @@
       },
       "status": "queued",
       "queued_at": 1796419143.6984863
+    },
+    "84a1541ffeef22b2911847ac": {
+      "article": {
+        "id": "84a1541ffeef22b2911847ac",
+        "title_si": "ටාජ් සමුද්‍රා හෝටලයේ හිමිකම් නිකුතුවට අධිදායකත්වයක්",
+        "summary_si": "ටාජ් සමුදා හෝටලය හිමි කොළඹ කොටස් හුවමාරුවේ ලැයිස්තුගත ටැල් ලංකා හොටේල්ස් පීඑල්සී සමාගම පසුගියදා එහි සිදුකළ සිය හිමිකම් නිකුතුව වෙත අධිදායකත්වයක් හිමිව ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ටාජ්-සමුද්‍රා-හෝටලයේ-හිමිකම්-නිකුතුවට-අධිදායකත්වයක්/9-701475",
+        "source": "Lankadeepa Business",
+        "published": 1796275200
+      },
+      "status": "queued",
+      "queued_at": 1796419558.1386068
+    },
+    "716bdc8ed051b13f6b1c8316": {
+      "article": {
+        "id": "716bdc8ed051b13f6b1c8316",
+        "title_si": "කප්රුක හෝල්ඩින්ග්ස් කප්රුක ප්‍රොඩක්ෂන්හි රුපියල් මිලියන 80 ක් ආයෝජනය කරයි",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවේ (CSE) ලැයිස්තුගත කප්රුක හෝල්ඩින්ග්ස් පීඑල්සී සමාගම, සිය පූර්ණ හිමිකාරිත්වය සහිත අනුබද්ධිත සමාගමක් වන කප්රුක ප්‍රොඩක්ෂන් (පුද්ගලික) සමාගමේ රුපියල් මිලියන 80 ක අතිරේක ප්‍රාග්ධන ආයෝජනයක් සිදු කිරීමට තීරණය කර ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කප්රුක-හෝල්ඩින්ග්ස්-කප්රුක-ප්‍රොඩක්ෂන්හි-රුපියල්-මිලියන-80-ක්-ආයෝජනය-කරයි/9-701474",
+        "source": "Lankadeepa Business",
+        "published": 1796274960
+      },
+      "status": "queued",
+      "queued_at": 1796419558.1386068
+    },
+    "124eab253a0f65eb0806fc60": {
+      "article": {
+        "id": "124eab253a0f65eb0806fc60",
+        "title_si": "2027 පාසල් ලිපි ද්‍රව්‍ය දීමනාව ගැන දැනුම් දීමක්",
+        "summary_si": "2027 වර්ෂය සඳහා පාසල් වයසේ ළමුන්ට ලිපිද්‍රව්‍ය මිලදී ගැනීම වෙනුවෙන් දීමනාවක් ලබාදීමේ වැඩසටහනට අදාළ ප්‍රතිලාභීන්ගේ තොරතුරු පද්ධතියට ඇතුළත් කිරීම සහ එම තොරතුරු තහවුරු කිරීම සඳහා ලබාදී තිබූ කාලසීමාව දීර්ඝ කර තිබේන බව අධ්‍යාපන, උසස් අධ්‍යාපන සහ වෘත්තීය අධ්‍යාපන අමාත්‍යාංශය නිවේදනය කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/2027-පාසල්-ලිපි-ද්‍රව්‍ය-දීමනාව-ගැන-දැනුම්-දීමක්/1-701467",
+        "source": "Lankadeepa Latest",
+        "published": 1796274660
+      },
+      "status": "queued",
+      "queued_at": 1796419558.1386068
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -24030,7 +24091,47 @@
       "processing_status": "succeeded",
       "post_url": "https://www.youtube.com/shorts/r_tpjLGz9RY",
       "thumbnail": "set"
+    },
+    "85ec9519e5437949fdbb9bba": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796419746.6344492,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "vaiT0_i_ZYE",
+      "submitted_at": 1796419746.532867,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "a4e0d84719b885df70eb5a94": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796419775.5576777,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "tWEBnZsyv7U",
+      "submitted_at": 1796419775.3948073,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "b11cf8f0c2851729e1f815bc": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796419815.2447965,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xuB5zw4r_-Q",
+      "submitted_at": 1796419815.13434,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
     }
   },
-  "event_photo_owners": {}
+  "event_photo_owners": {
+    "sha256:8fccaf28d9b3e12405378b80b322281a3744d12cb8c6401b5a816cf10401828a": "124eab253a0f65eb0806fc60",
+    "source:https://www.pexels.com/photo/weldewrs-in-work-clothes-12965141/": "124eab253a0f65eb0806fc60",
+    "sha256:366b083af821d515eb60385c3c43f071c9943b63279e7884af6af377ca7a2602": "124eab253a0f65eb0806fc60",
+    "source:https://www.pexels.com/photo/people-using-a-clamping-tools-in-work-4281605/": "124eab253a0f65eb0806fc60",
+    "sha256:a3f803cf8e79539bc166488c1bba816a071e26baef7c9bae1e5cfbb889d6405f": "124eab253a0f65eb0806fc60",
+    "source:https://www.pexels.com/photo/modern-engineering-lab-with-training-equipment-33986511/": "124eab253a0f65eb0806fc60"
+  }
 }
