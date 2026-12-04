@@ -89,6 +89,26 @@ jobs:
           print('Fresh production state: {} article receipts, {} video bulletin journals'.format(
               len(state.get('stories', {})), len(state.get('bulletins', {}))))
           PY
+      - name: Verify Buffer news connection without exposing API key
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
+        env:
+          SLNEWS_BUFFER_API_KEY: ${{ secrets.SLNEWS_BUFFER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          from slnews_buffer import channel_for, BufferError
+          key = os.getenv('SLNEWS_BUFFER_API_KEY', '').strip()
+          if not key:
+              print('BUFFER: setup_required (secret missing)')
+          else:
+              try:
+                  channel_for(key)
+                  print('BUFFER: verified automatic SL NEWS 24/7 TikTok channel')
+              except BufferError as exc:
+                  print('BUFFER: connection error:', str(exc))
+              except Exception as exc:
+                  print('BUFFER: connection error:', type(exc).__name__)
+          PY
       - name: Run news pipeline
         env:
           PREVIEW_ONLY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
