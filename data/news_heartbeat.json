@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T04:49:32Z",
-  "reason": "stale_production_run",
-  "last_success_run_id": 47231077067,
-  "note": "Last successful production run finished at 2026-12-03T23:51:55Z."
+  "reason": "owner_requested_new_video_after_production_oauth_refresh",
+  "last_success_run_id": 47409867388,
+  "oauth_verification_run_id": 47424519168,
+  "note": "Request fresh normal production news scan using current verified YouTube OAuth and updated media pipeline."
 }
