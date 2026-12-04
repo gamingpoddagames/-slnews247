@@ -13940,7 +13940,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796280000
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1620",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409885318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "adc22afe564e4bddbfe0f477": {
@@ -13952,7 +13963,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796279700
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1619",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409789318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fb0f79d2cc30ad95e7fce96e": {
@@ -13964,7 +13986,18 @@
         "source": "Neth International",
         "published": 1796279095
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1618",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409675318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "38f0567b8ac7b560ea233ab7": {
@@ -13976,7 +14009,18 @@
         "source": "Lankadeepa Business",
         "published": 1796278200
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1617",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409603318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3b5ab29fb89d8223e91690ed": {
@@ -14034,7 +14078,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796278080
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1616",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409489318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f7fbe7eb5e7a575f45ae469b": {
@@ -14138,7 +14193,18 @@
         "source": "Lankadeepa Business",
         "published": 1796277720
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1615",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409363318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e16ca5aa86d372c8bcd2bb08": {
@@ -14369,7 +14435,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796293740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1622",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129410077318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e844f4001fc174bd099677c0": {
@@ -14381,7 +14458,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796293020
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1621",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129409981318605",
+          "at": 1796418447.9600384,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b76df89da85e7e714965c619": {
@@ -15531,7 +15619,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796413030.617503,
+  "last_scan_at": 1796418447.9600384,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16381,6 +16469,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129403627318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "4f3e21eddc9c9fd8115abc3c": {
+      "telegram": {
+        "id": "1623",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129410167318605",
         "format": "branded_news_graphic"
       }
     }
@@ -20707,10 +20805,14 @@
         "source": "Neth Politics",
         "published": 1796265380
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796418447.9600384,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "d33b2e6dff8ea5e5904f028c": {
       "at": 1796269656.9736428,
@@ -20722,10 +20824,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796264220
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796418447.9600384,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "b6f1b539a6e8e643e9e775ce": {
       "at": 1796269752.999582,
@@ -20737,10 +20843,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796264040
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796306039.0581326,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796418447.9600384,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "40ca9a25d683b03b666da297": {
       "at": 1796269752.999582,
@@ -22168,6 +22278,110 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "d71e3bda0ef346bb0ecb293a": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "d71e3bda0ef346bb0ecb293a",
+        "title_si": "රුසියානු ප්‍රහාරවලින් යුක්රේනයේ 25ක් මරුට",
+        "summary_si": "යුක්රේනයේ ස්ථාන කිහිපයකට රුසියාව එල්ල කළ ඩ්‍රෝන ප්‍රහාරවලින් අවම වශයෙන් පුද්ගලයින් 25 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බවත් කියෙව්හි ජර්මානු තානාපති කාර්යාලයටද හානි සිදුවී ඇති බවත් යුක්රේන නිලධාරින් උපුටා දක්වමින් ජාත්‍යන්තර මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රුසියානු-ප්‍රහාරවලින්-යුක්රේනයේ-25ක්-මරුට/1-701481",
+        "source": "Lankadeepa Latest",
+        "published": 1796280000
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "adc22afe564e4bddbfe0f477": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "adc22afe564e4bddbfe0f477",
+        "title_si": "ආබාධිත අයට අද මෙට්‍රෝ නොමිලේ",
+        "summary_si": "ජාත්‍යන්තර ආබාධ සහිත පුද්ගලයින්ගේ දිනය නිමිත්තෙන් ආබාධ සහිත පුද්ගලයින් වෙනුවෙන් අද (03) නොමිලේ ප්‍රවාහන පහසුකම් සැලසීමට ලංකා මෙට්‍රෝ ට්‍රාන්සිට් සමාගම තීරණය කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආබාධිත-අයට-අද-මෙට්‍රෝ-නොමිලේ/1-701491",
+        "source": "Lankadeepa Latest",
+        "published": 1796279700
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "fb0f79d2cc30ad95e7fce96e": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "fb0f79d2cc30ad95e7fce96e",
+        "title_si": "බොරතෙල් මිල තවදුරටත් ඉහළට",
+        "summary_si": "ලෝක වෙළඳපොළේ බොරතෙල් මිල තවදුරටත් ඉහළ යමින් ඇති බව විදෙස් මාධ්‍ය වාර්තා කරනවා. ඒ අනුව බ්‍රෙන්ට් වර්ගයේ බොරතෙල් බැරලයක මිල ශත 20කින් ඉහළ ගොස් ඇමරිකානු ඩොලර් 95. 53ක් ලෙස සටහන්ව තිබෙනවා. ඇමරිකානු WTI බොරතෙල් බැරලයක මිල ද ශත 17කින්ඉහළ ගොස් ඩොලර් 87. 16ක් ලෙස වාර්තා වන බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. ගල්ෆ් කලාපයේ ඉන්ධන ප්‍රවාහන නෞකා වෙත ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%9c%e0%b6%bb%e0%b6%ad%e0%b7%99%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%bd-%e0%b6%ad%e0%b7%80%e0%b6%af%e0%b7%94%e0%b6%bb%e0%b6%a7%e0%b6%ad%e0%b7%8a-%e0%b6%89%e0%b7%84%e0%b7%85-2/",
+        "source": "Neth International",
+        "published": 1796279095
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "38f0567b8ac7b560ea233ab7": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "38f0567b8ac7b560ea233ab7",
+        "title_si": "2027 දී බිලියන 3800 ක ණය ගන්න වෙනවා",
+        "summary_si": "2027 වසර සඳහා ඉදිරිපත් කර ඇති අයවැය ලේඛනයේ ප්‍රධානතම වැය ශීර්ෂ හතර වෙනුවෙන් ප්‍රමාණවත් මුදල් රජය සතු නොමැති බවත්, ඒ අනුව එම මුදල්පි යවා ගැනීමට රජයට ලබන වසරේදී රුපියල් බිලියන 3,800ක් ණයට ගැනීමට සිදුව තිබෙන බවත් ජනාධිපති අනුර කුමාර දිසානායක මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/2027-දී-බිලියන-3800-ක-ණය--ගන්න-වෙනවා/9-701488",
+        "source": "Lankadeepa Business",
+        "published": 1796278200
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a2efd0ede4b5a620e561b957": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "a2efd0ede4b5a620e561b957",
+        "title_si": "ජීවත්වීමට අවශ්‍ය අවම මුදල රුපියල් 17,814 ක් වෙයි",
+        "summary_si": "මෙරට ජීවත් වන පුද්ගලයකුට සිය මූලික අවශ්‍යතා සපුරාගැනීම සඳහා මාසිකව වැය වන අවම වියදම පසුගිය ඔක්තෝබර් මාසයේ දී රුපියල් 17,814ක් ලෙසින් ගණනය කර ඇතැයි ජන ලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජීවත්වීමට-අවශ්‍ය-අවම-මුදල-රුපියල්-17-814-ක්-වෙයි/1-701486",
+        "source": "Lankadeepa Latest",
+        "published": 1796278080
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "aab2538437101881b6648769": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "aab2538437101881b6648769",
+        "title_si": "සුරාබදු දෙපාර්තමේන්තුවේ ආදායම් ඉලක්කය මාසයකට පෙර සපුරයි",
+        "summary_si": "2026 වර්ෂය සඳහා සුරාබදු දෙපාර්තමේන්තුවට ලබාදී තිබූ රුපියල් බිලියන 245ක ආදායම් ඉලක්කය නොවැම්බර් මස 30 වනවිට සම්පූර්ණ කරමින්, රුපියල් බිලියන 253. 7ක සමස්ත ආදායමක් උපයා ගැනීමට එම දෙපාර්තමේන්තුව සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/සුරාබදු-දෙපාර්තමේන්තුවේ-ආදායම්-ඉලක්කය-මාසයකට-පෙර-සපුරයි/9-701485",
+        "source": "Lankadeepa Business",
+        "published": 1796277720
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "d81923c6f031cb3903e3f59d": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "d81923c6f031cb3903e3f59d",
+        "title_si": "ජන සංඛ්‍යා ලේඛන දෙපාර්තමේන්තුව බොරු කියනවා",
+        "summary_si": "තනි පුද්ගලයකුට දින තිහක් ජීවත්වීම සඳහා 17814ක් ප්‍රමාණවත් බවට ජන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව බොරු දත්ත ඉදිරිපත් කර ඇතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පාර්ලිමේන්තුවේදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජන-සංඛ්‍යා-ලේඛන-දෙපාර්තමේන්තුව-බොරු-කියනවා/1-701511",
+        "source": "Lankadeepa Latest",
+        "published": 1796293740
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e844f4001fc174bd099677c0": {
+      "at": 1796418447.9600384,
+      "article": {
+        "id": "e844f4001fc174bd099677c0",
+        "title_si": "උතුරු පළාත් ප්‍රධාන ලේකම් ධුරයට උමා මහේස්වරන් පත් කරයි",
+        "summary_si": "ජනාධිපති අනුර කුමාර දිසානායක මහතා විසින් උතුරු පළාත් ප්‍රධාන ලේකම් ධුරයට මුලතිව් දිස්ත්‍රික් ලේකම් ඒ. උමාමහේස්වරන් මහතා පත් කරනු ලැබ තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/උතුරු-පළාත්-ප්‍රධාන-ලේකම්-ධුරයට-උමා-මහේස්වරන්-පත්-කරයි/1-701510",
+        "source": "Lankadeepa Latest",
+        "published": 1796293020
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -23299,6 +23513,42 @@
       },
       "status": "queued",
       "queued_at": 1796413030.617503
+    },
+    "c9002654608b2ea19b5c86b6": {
+      "article": {
+        "id": "c9002654608b2ea19b5c86b6",
+        "title_si": "යළිත් වරක් ආණ්ඩුව ගුරුවරුන් රැවටූ බවට ගුරු සංගමයකින් චෝදනා",
+        "summary_si": "විපක්ෂයේ සිටියදී නිදහස් අධ්‍යාපනය වෙනුවෙන් පෙනී සිටි වත්මන් ආණ්ඩුවේ පිරිස් මේ වන විට අධ්‍යාපනය පෞද්ගලිකරණයට ලක්කරමින් කටයුතු කරන බවට ලංකා ගුරු සංගමයේ ප්‍රධාන ලේකම් ජෝෂප් ස්ටාර්ලින් මහතා චෝදනා කරනවා. ඔහු මේ බව ප්‍රකාශ කළේ නෙත් නිවුස් යූ ටියුබ් නාලිකාව වෙනුවෙන් සචිනි සීලවර්ධන සමග රතු කට්ට දේශපාලන සංවාදයට සහභාගි වෙමින්.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%ba%e0%b7%85%e0%b7%92%e0%b6%ad%e0%b7%8a-%e0%b7%80%e0%b6%bb%e0%b6%9a%e0%b7%8a-%e0%b6%86%e0%b6%ab%e0%b7%8a%e0%b6%a9%e0%b7%94%e0%b7%80-%e0%b6%9c%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b7%80%e0%b6%bb/",
+        "source": "Neth Politics",
+        "published": 1796265380
+      },
+      "status": "queued",
+      "queued_at": 1796418447.9600384
+    },
+    "d33b2e6dff8ea5e5904f028c": {
+      "article": {
+        "id": "d33b2e6dff8ea5e5904f028c",
+        "title_si": "IMF හත්වන වාරිකයට අනුමැතිය",
+        "summary_si": "ශ්‍රී ලංකාවේ සම්බන්ධයෙන් ජාත්‍යන්තර මූල්‍ය අරමුදල විසින් ක්‍රියාත්මක කරන මාස 48 ක විස්තීර්ණ අරමුදල් පහසුකම (EFF)වැඩසටහනේ හත්වන සමාලෝචනය සාර්ථකව නිම කිරීමට ජාත්‍යන්තර මූල්‍ය අරමුදල (IMF)ශ්‍රී ලංකාවට ඇමරිකානු ඩොලර් මිලියන 340 ක් පමණ ලබා දීමට අනුමැතිය ලබා දී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/IMF-හත්වන-වාරිකයට-අනුමැතිය/1-701463",
+        "source": "Lankadeepa Latest",
+        "published": 1796264220
+      },
+      "status": "queued",
+      "queued_at": 1796418447.9600384
+    },
+    "b6f1b539a6e8e643e9e775ce": {
+      "article": {
+        "id": "b6f1b539a6e8e643e9e775ce",
+        "title_si": "ගිනිකොණ පැත්තේ පහළ වායුගෝලය කැළඹේ",
+        "summary_si": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහල වායුගෝලයේ කැළඹිලි ස්වභාවයක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගිනිකොණ-පැත්තේ-පහළ-වායුගෝලය--කැළඹේ/1-701462",
+        "source": "Lankadeepa Latest",
+        "published": 1796264040
+      },
+      "status": "queued",
+      "queued_at": 1796418447.9600384
     }
   },
   "tiktok_started_at": 1795370479.455068,
