@@ -14801,6 +14801,52 @@
         }
       },
       "uncertain": {}
+    },
+    "ef72bda422df373e49a618dc": {
+      "article": {
+        "id": "ef72bda422df373e49a618dc",
+        "title_si": "කසල පොහොර නඩුවේ විමර්ශන අවසන් - අල්ලස අධිකරණයට කියයි",
+        "summary_si": "ව්‍යාධිජනක ශුද්‍රජීවීන් හා අහිතකර බැක්ටීරියා අඩංගු කාබනික පොහොර නැවක් ආනයනයට නීත්‍යානුකූල අනුමැතිය ලැබීමට පෙර ණයවර ලිපි විවෘත කිරීමෙන් රජයට රුපියල් කෝටි 130කට අධික පාඩුවක් සිදු කලේ යැයි කියන සිද්ධිය සම්බන්ධයෙන් හිටපු ඇමති මහින්දා නන්ද අලුත්ගමගේ හා මහේෂ් ලසන්ත ගම්මන්පිල සැකකරුවන්ට එරෙහි විමර්ශනය අවසන් කර ඇති බව අල්ලස් කොමිසම කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා හමුවේ කරුණු දක්වමින් පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කසල-පොහොර-නඩුවේ-විමර්ශන-අවසන්---අල්ලස-අධිකරණයට-කියයි/1-701550",
+        "source": "Lankadeepa Latest",
+        "published": 1796366220
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1517",
+          "at": 1796367614.5041382,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129300511318605",
+          "at": 1796367614.5041382,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "d40b76af8a22af5e9e6b7bdf": {
+      "article": {
+        "id": "d40b76af8a22af5e9e6b7bdf",
+        "title_si": "පළාත් තුනක වෛද්‍ය වර්ජනයෙන් රෝහල් කටයුතු අඩාලයි",
+        "summary_si": "ඌවපලාත, මධ්‍යම සහ නැගෙනහිර පලාත් වල වෛද්‍යවරුන් අද (4) සංකේත වැඩ වර්ජනයක නිරතවීම නිසාවෙන් රෝහල් වැඩකටයුතු අඩාල වී රෝගීන් දැඩි අපහසුතාවට පත්වූහ .",
+        "link": "https://www.lankadeepa.lk/latest_news/පළාත්-තුනක-වෛද්‍ය-වර්ජනයෙන්-රෝහල්-කටයුතු-අඩාලයි/1-701548",
+        "source": "Lankadeepa Latest",
+        "published": 1796365860
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1518",
+          "at": 1796367614.5041382,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129300589318605",
+          "at": 1796367614.5041382,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14822,7 +14868,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796366399.549701,
+  "last_scan_at": 1796367614.5041382,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -20579,7 +20625,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796365854.6674316,
+      "last_attempt_at": 1796367614.5041382,
       "media_status": "awaiting_verified_event_media"
     },
     "e07c42f70510807e2967f422": {
@@ -20594,7 +20640,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796365854.6674316,
+      "last_attempt_at": 1796367614.5041382,
       "media_status": "awaiting_verified_event_media"
     },
     "5b2d9afc8814214f1938c2b5": {
@@ -20609,7 +20655,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796365854.6674316,
+      "last_attempt_at": 1796367614.5041382,
       "media_status": "awaiting_verified_event_media"
     },
     "d3a9a0870065038c7efecd84": {
@@ -20696,7 +20742,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796365854.6674316,
+      "last_attempt_at": 1796367614.5041382,
       "media_status": "awaiting_verified_event_media"
     },
     "a0c27f68d7ee2eb7fb2ff092": {
@@ -20729,7 +20775,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796365854.6674316,
+      "last_attempt_at": 1796367614.5041382,
       "media_status": "awaiting_verified_event_media"
     },
     "033b8f64f44e624b3fc7f524": {
@@ -20749,6 +20795,36 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1796365854.6674316
+    },
+    "ef72bda422df373e49a618dc": {
+      "at": 1796367614.5041382,
+      "article": {
+        "id": "ef72bda422df373e49a618dc",
+        "title_si": "කසල පොහොර නඩුවේ විමර්ශන අවසන් - අල්ලස අධිකරණයට කියයි",
+        "summary_si": "ව්‍යාධිජනක ශුද්‍රජීවීන් හා අහිතකර බැක්ටීරියා අඩංගු කාබනික පොහොර නැවක් ආනයනයට නීත්‍යානුකූල අනුමැතිය ලැබීමට පෙර ණයවර ලිපි විවෘත කිරීමෙන් රජයට රුපියල් කෝටි 130කට අධික පාඩුවක් සිදු කලේ යැයි කියන සිද්ධිය සම්බන්ධයෙන් හිටපු ඇමති මහින්දා නන්ද අලුත්ගමගේ හා මහේෂ් ලසන්ත ගම්මන්පිල සැකකරුවන්ට එරෙහි විමර්ශනය අවසන් කර ඇති බව අල්ලස් කොමිසම කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා හමුවේ කරුණු දක්වමින් පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කසල-පොහොර-නඩුවේ-විමර්ශන-අවසන්---අල්ලස-අධිකරණයට-කියයි/1-701550",
+        "source": "Lankadeepa Latest",
+        "published": 1796366220
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796367614.5041382,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "d40b76af8a22af5e9e6b7bdf": {
+      "at": 1796367614.5041382,
+      "article": {
+        "id": "d40b76af8a22af5e9e6b7bdf",
+        "title_si": "පළාත් තුනක වෛද්‍ය වර්ජනයෙන් රෝහල් කටයුතු අඩාලයි",
+        "summary_si": "ඌවපලාත, මධ්‍යම සහ නැගෙනහිර පලාත් වල වෛද්‍යවරුන් අද (4) සංකේත වැඩ වර්ජනයක නිරතවීම නිසාවෙන් රෝහල් වැඩකටයුතු අඩාල වී රෝගීන් දැඩි අපහසුතාවට පත්වූහ .",
+        "link": "https://www.lankadeepa.lk/latest_news/පළාත්-තුනක-වෛද්‍ය-වර්ජනයෙන්-රෝහල්-කටයුතු-අඩාලයි/1-701548",
+        "source": "Lankadeepa Latest",
+        "published": 1796365860
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796367614.5041382,
+      "media_status": "awaiting_verified_event_media"
     }
   },
   "reels_started_at": 1795349700,
