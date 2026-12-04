@@ -8596,13 +8596,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "1602",
-          "at": 1796412370.3111641,
+          "id": "1629",
+          "at": 1796419143.6984863,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122129401419318605",
-          "at": 1796412370.3111641,
+          "id": "1020689164470492_122129413227318605",
+          "at": 1796419143.6984863,
           "format": "branded_news_graphic"
         }
       },
@@ -14423,7 +14423,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796294880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1628",
+          "at": 1796419143.6984863,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129413167318605",
+          "at": 1796419143.6984863,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d81923c6f031cb3903e3f59d": {
@@ -15619,7 +15630,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796418447.9600384,
+  "last_scan_at": 1796419143.6984863,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -16479,6 +16490,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129410167318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f255e6ae2ca314e4d35bd2e2": {
+      "telegram": {
+        "id": "1630",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129413329318605",
         "format": "branded_news_graphic"
       }
     }
@@ -20790,10 +20811,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796269200
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796419143.6984863,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "c9002654608b2ea19b5c86b6": {
       "at": 1796269656.9736428,
@@ -20881,10 +20906,14 @@
         "source": "Lankadeepa Latest",
         "published": 1796271660
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796419143.6984863,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "f94daecb7026e4b1bef88337": {
       "at": 1796277234.5453472,
@@ -22263,8 +22292,13 @@
         "source": "Lankadeepa Business",
         "published": 1796272560
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796419143.6984863
     },
     "e16ca5aa86d372c8bcd2bb08": {
       "at": 1796413030.617503,
@@ -22379,6 +22413,19 @@
         "link": "https://www.lankadeepa.lk/latest_news/උතුරු-පළාත්-ප්‍රධාන-ලේකම්-ධුරයට-උමා-මහේස්වරන්-පත්-කරයි/1-701510",
         "source": "Lankadeepa Latest",
         "published": 1796293020
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "10aff403430dace100fdb661": {
+      "at": 1796419143.6984863,
+      "article": {
+        "id": "10aff403430dace100fdb661",
+        "title_si": "ඉන්දීය සංචාරයට සංචිතය නම් කරයි",
+        "summary_si": "ඉන්දියාවේදී මෙම මස 13 වැනිදා ආරම්භ වීමට නියමිත එක්දින සහ විසස්යි20 තරගාවලි දෙකකින් සමන්විත සංචාරයට සහභාගීවීම සඳහා ශ්‍රී ලංකා ක්‍රිකට් තේරීම් කමිටුව ක්‍රීඩකයන් 15 බැගින් සංචිත දෙකක් නම් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉන්දීය-සංචාරයට-සංචිතය-නම්-කරයි/1-701512",
+        "source": "Lankadeepa Latest",
+        "published": 1796294880
       },
       "status": "queued",
       "destinations": {}
@@ -23549,6 +23596,42 @@
       },
       "status": "queued",
       "queued_at": 1796418447.9600384
+    },
+    "35abf92487e2470daaf4fa3b": {
+      "article": {
+        "id": "35abf92487e2470daaf4fa3b",
+        "title_si": "ත්‍රීරෝද රථයක් ටිපර් රථයක ගැටී දෙදෙනෙක් මරුට",
+        "summary_si": "ත්‍රීරෝද රථයක ටිපර් රථයක් ගැටී ත්‍රීරෝද රථයේ රියැදුරු හා පිටුපස ගමන් කළ කාන්තාවක් ජීවිතක්ෂයට - වරකාපොල පොලිස් වසම.",
+        "link": "https://www.lankadeepa.lk/latest_news/ත්‍රීරෝද-රථයක්-ටිපර්-රථයක-ගැටී-දෙදෙනෙක්-මරුට/1-701464",
+        "source": "Lankadeepa Latest",
+        "published": 1796269200
+      },
+      "status": "queued",
+      "queued_at": 1796419143.6984863
+    },
+    "b54708aaf22a2528a66e67bb": {
+      "article": {
+        "id": "b54708aaf22a2528a66e67bb",
+        "title_si": "2026 මේ දක්වා රු.බි. 80ක මත්ද්‍රව්‍ය නාවික හමුදාව අත්අඩංගුවට ගත්තා",
+        "summary_si": "මත්ද්‍රව්‍ය ජාවාරම මැඩපැවැත්වීම සඳහා නාවික හමුදාව ක්‍රියාත්මක කරන බුද්ධි තොරතුරු මත පදනම් වූ මෙහෙයුම් අනුව 2026 වර්ෂය තුළ මේ දක්වා රුපියල් බිලියන 80කට අධික දළ වීථි වටිනාකමකින් යුත් මත්ද්‍රව්‍ය අත්අඩංගුවට ගැනීමට නාවික හමුදාවට හැකිවූ බව නාවික හමුදාධිපති වයිස් අද්මිරාල් ඩේමියන් ප්‍රනාන්දු මහතා සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/2026-මේ-දක්වා-රු-බි--80ක-මත්ද්‍රව්‍ය-නාවික-හමුදාව-අත්අඩංගුවට-ගත්තා/1-701465",
+        "source": "Lankadeepa Latest",
+        "published": 1796271660
+      },
+      "status": "queued",
+      "queued_at": 1796419143.6984863
+    },
+    "9ae3da7bd58c6a6a40a42ecd": {
+      "article": {
+        "id": "9ae3da7bd58c6a6a40a42ecd",
+        "title_si": "සැබෑ ප්‍රතිලාභ හිමිකාරිත්වය ලියාපදිංචි කිරීම :අන්තර්ජාල පෝලිමට පසුව අපට පුරුදු පෝලිමට",
+        "summary_si": "දින කිහිපයකට පෙර මම කෝපිහලක සිටියදී එහි අන්තර්ජාල ඇණවුම් යෙදුමක් ප්‍රචාරය කරන දැන්වීමක් ඇසුණි. “ඒක අරගෙනම යන්න - Grab it and Go” පෝලිමේ නොසිට අන්තර්ජාලයෙන් ඇණවුම් කර, පැමිණි සැණින්ම ආහාර පාන රැගෙන යන්නැයි එම දැන්වීමෙන් කියැවිණි.",
+        "link": "https://www.lankadeepa.lk/business/සැබෑ--ප්‍රතිලාභ--හිමිකාරිත්වය--ලියාපදිංචි---කිරීම-:අන්තර්ජාල-පෝලිමට-පසුව-අපට-පුරුදු--පෝලිමට/9-701470",
+        "source": "Lankadeepa Business",
+        "published": 1796272560
+      },
+      "status": "queued",
+      "queued_at": 1796419143.6984863
     }
   },
   "tiktok_started_at": 1795370479.455068,
