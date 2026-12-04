@@ -14696,7 +14696,18 @@
         "source": "Neth Politics",
         "published": 1796348870
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1511",
+          "at": 1796365854.6674316,
+          "format": "licensed_subject_stock"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129297085318605",
+          "at": 1796365854.6674316,
+          "format": "licensed_subject_stock"
+        }
+      },
       "uncertain": {}
     },
     "f19efc5d2f5a57c9768d6704": {
@@ -14767,6 +14778,29 @@
         }
       },
       "uncertain": {}
+    },
+    "fce1c816cdebaf165d731ee4": {
+      "article": {
+        "id": "fce1c816cdebaf165d731ee4",
+        "title_si": "“සමනොළ සිරි - හරිත වන්දනා”",
+        "summary_si": "එළඹෙන උඳුවප් පොහොය දිනයෙන් ආරම්භ වීමට නියමිත 2026 - 2027 සිරිපා වන්දනා සමය තුළ පොලිතින් හා ප්ලාස්ටික් භාවිතයෙන් තොර පරිසර හිතකාමී වැඩපිළිවෙළක් යටතේ බැතිමතුන්ට පහසුවෙන් වන්දනාවේ නිරත වීමට අවශ්‍ය පහසුකම් සැලසීම සහ ඊට අදාළ ක්‍රියාමාර්ග පිළිබඳව දීර්ඝ වශයෙන් සාකච්ඡා කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/“සමනොළ-සිරි---හරිත-වන්දනා”/1-701546",
+        "source": "Lankadeepa Latest",
+        "published": 1796364540
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1510",
+          "at": 1796365854.6674316,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129296983318605",
+          "at": 1796365854.6674316,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -14788,7 +14822,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796363664.9775832,
+  "last_scan_at": 1796365854.6674316,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15519,6 +15553,16 @@
       "facebook": {
         "id": "1020689164470492_122129293335318605",
         "format": "branded_news_graphic"
+      }
+    },
+    "5b2d9afc8814214f1938c2b5": {
+      "telegram": {
+        "id": "1512",
+        "format": "licensed_subject_stock"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129297169318605",
+        "format": "licensed_subject_stock"
       }
     }
   },
@@ -20515,7 +20559,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796359802.265631,
+      "last_attempt_at": 1796365854.6674316,
       "media_status": "awaiting_verified_event_media"
     },
     "e07c42f70510807e2967f422": {
@@ -20530,7 +20574,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796359802.265631,
+      "last_attempt_at": 1796365854.6674316,
       "media_status": "awaiting_verified_event_media"
     },
     "5b2d9afc8814214f1938c2b5": {
@@ -20545,7 +20589,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796359802.265631,
+      "last_attempt_at": 1796365854.6674316,
       "media_status": "awaiting_verified_event_media"
     },
     "d3a9a0870065038c7efecd84": {
@@ -20594,8 +20638,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796349360
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796365854.6674316
     },
     "f19efc5d2f5a57c9768d6704": {
       "at": 1796363664.9775832,
@@ -20627,7 +20676,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796363664.9775832,
+      "last_attempt_at": 1796365854.6674316,
       "media_status": "awaiting_verified_event_media"
     },
     "a0c27f68d7ee2eb7fb2ff092": {
@@ -20647,6 +20696,39 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1796363664.9775832
+    },
+    "fce1c816cdebaf165d731ee4": {
+      "at": 1796365854.6674316,
+      "article": {
+        "id": "fce1c816cdebaf165d731ee4",
+        "title_si": "“සමනොළ සිරි - හරිත වන්දනා”",
+        "summary_si": "එළඹෙන උඳුවප් පොහොය දිනයෙන් ආරම්භ වීමට නියමිත 2026 - 2027 සිරිපා වන්දනා සමය තුළ පොලිතින් හා ප්ලාස්ටික් භාවිතයෙන් තොර පරිසර හිතකාමී වැඩපිළිවෙළක් යටතේ බැතිමතුන්ට පහසුවෙන් වන්දනාවේ නිරත වීමට අවශ්‍ය පහසුකම් සැලසීම සහ ඊට අදාළ ක්‍රියාමාර්ග පිළිබඳව දීර්ඝ වශයෙන් සාකච්ඡා කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/“සමනොළ-සිරි---හරිත-වන්දනා”/1-701546",
+        "source": "Lankadeepa Latest",
+        "published": 1796364540
+      },
+      "status": "queued",
+      "destinations": {},
+      "last_attempt_at": 1796365854.6674316,
+      "media_status": "awaiting_verified_event_media"
+    },
+    "033b8f64f44e624b3fc7f524": {
+      "at": 1796365854.6674316,
+      "article": {
+        "id": "033b8f64f44e624b3fc7f524",
+        "title_si": "ලබන වසරේ ඉන්ධන සහනාධාර නෑ – සහනාධාර දෙද්දී මිල අඩු කරන්නෙත් නෑ – ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදලට දැනුම් දී ඇතැයි වාර්තා",
+        "summary_si": "ඉන්ධන සහනාධාර ක්‍රියාත්මක කරන කාලසීමාව තුළ ඉන්ධන මිල අඩු නොකරන බවට ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදල වෙත දැනුම් දී ඇතැයි වාර්තා වනවා. ලබන වසරේදී ඉන්ධන සහනාධාර ලබාදීමට කිසිදු සැලසුමක් ද නොමැති බවට ද ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදල වෙත දැනුම් දී ඇති බවයි වාර්තා වුණේ. කෙසේ වෙතත් මැද පෙරදිග කලාපයේ පවතින යුදමය තත්ත්වය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%bd%e0%b6%b6%e0%b6%b1-%e0%b7%80%e0%b7%83%e0%b6%bb%e0%b7%9a-%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%b0%e0%b6%b1-%e0%b7%83%e0%b7%84%e0%b6%b1%e0%b7%8f%e0%b6%b0%e0%b7%8f%e0%b6%bb-%e0%b6%b1%e0%b7%91/",
+        "source": "Neth Politics",
+        "published": 1796348870
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796365854.6674316
     }
   },
   "reels_started_at": 1795349700,
@@ -21370,6 +21452,30 @@
       },
       "status": "queued",
       "queued_at": 1796363664.9775832
+    },
+    "5fd40583f6a07e5fb43219ff": {
+      "article": {
+        "id": "5fd40583f6a07e5fb43219ff",
+        "title_si": "පාසල් අද සිට නිවාරඩු:සාපෙල අට වැනි දා සිට",
+        "summary_si": "2026 වර්ෂයේ තෙවන පාසල් වාරය අද දිනයෙන් අවසන් වන බව අධ්‍යාපන අමාත්‍යාංශය නිවේදනය කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාසල්-අද-සිට-නිවාරඩු:සාපෙල-අට-වැනි-දා-සිට/1-701535",
+        "source": "Lankadeepa Latest",
+        "published": 1796349360
+      },
+      "status": "queued",
+      "queued_at": 1796365854.6674316
+    },
+    "033b8f64f44e624b3fc7f524": {
+      "article": {
+        "id": "033b8f64f44e624b3fc7f524",
+        "title_si": "ලබන වසරේ ඉන්ධන සහනාධාර නෑ – සහනාධාර දෙද්දී මිල අඩු කරන්නෙත් නෑ – ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදලට දැනුම් දී ඇතැයි වාර්තා",
+        "summary_si": "ඉන්ධන සහනාධාර ක්‍රියාත්මක කරන කාලසීමාව තුළ ඉන්ධන මිල අඩු නොකරන බවට ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදල වෙත දැනුම් දී ඇතැයි වාර්තා වනවා. ලබන වසරේදී ඉන්ධන සහනාධාර ලබාදීමට කිසිදු සැලසුමක් ද නොමැති බවට ද ශ්‍රී ලංකා රජය ජාත්‍යන්තර මූල්‍ය අරමුදල වෙත දැනුම් දී ඇති බවයි වාර්තා වුණේ. කෙසේ වෙතත් මැද පෙරදිග කලාපයේ පවතින යුදමය තත්ත්වය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%bd%e0%b6%b6%e0%b6%b1-%e0%b7%80%e0%b7%83%e0%b6%bb%e0%b7%9a-%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%b0%e0%b6%b1-%e0%b7%83%e0%b7%84%e0%b6%b1%e0%b7%8f%e0%b6%b0%e0%b7%8f%e0%b6%bb-%e0%b6%b1%e0%b7%91/",
+        "source": "Neth Politics",
+        "published": 1796348870
+      },
+      "status": "queued",
+      "queued_at": 1796365854.6674316
     }
   },
   "tiktok_started_at": 1795370479.455068,
