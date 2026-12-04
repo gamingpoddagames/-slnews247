@@ -1,4 +1,4 @@
-"""Send the original confirmed Telegram news videos to the owner's YouTube Shorts via Buffer."""
+"""Mirror confirmed Facebook news reels on the same production scan through Buffer."""
 import os
 import re
 import time
@@ -83,6 +83,11 @@ def status_for(key, channel, entry):
     return confirmed
 
 
+def facebook_delivered(reel):
+    receipt = reel.get("destinations", {}).get("facebook")
+    return receipt == "accepted" or receipt is True or (isinstance(receipt, dict) and bool(receipt.get("id")))
+
+
 def publish_youtube(state, now, preview=False, save=None, max_items=2):
     report = {"mode": "buffer_youtube", "status": "setup_required", "sent": 0, "submitted": 0, "errors": []}
     if preview:
@@ -108,7 +113,7 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
     # Buffer Free currently allows two YouTube Shorts per rolling 24 hours.
     # Keep receipts and respect provider capacity before rendering or claiming.
     recent = sum(1 for entry in journal.values() if entry.get("status") in ("completed", "submitted")
-                 and 0 <= now - entry.get("checked_at", 0) < 86400)
+                 and 0 <= now - entry.get("submitted_at", entry.get("checked_at", 0)) < 86400)
     capacity = max(0, 2 - recent)
     if not capacity:
         return dict(report, status="daily_limit", recent_posts=recent)
@@ -118,7 +123,7 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
         article = reel.get("article", {})
         if not re.fullmatch(r"[a-f0-9]{24}", ident) or article.get("id") != ident or ident in journal:
             continue
-        if reel.get("destinations", {}).get("telegram") != "accepted" or not 0 <= now-article.get("published", 0) <= 43200:
+        if not facebook_delivered(reel) or not 0 <= now-article.get("published", 0) <= 43200:
             continue
         if attempts >= max_items:
             break
@@ -150,7 +155,7 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
                     report["errors"].append("youtube_provider_limit")
                     break
                 raise BufferError("youtube_create_unconfirmed:" + kind + ":" + category)
-            entry.update(status="submitted", post_id=post["id"])
+            entry.update(status="submitted", post_id=post["id"], submitted_at=time.time())
             save(state)
             report["submitted"] += 1
             if status_for(key, channel, entry):
