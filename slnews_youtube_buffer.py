@@ -1,0 +1,134 @@
+"""Send the original confirmed Telegram news videos to the owner's YouTube Shorts via Buffer."""
+import os
+import re
+import time
+import base64
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import requests
+from slnews_buffer import gql, upload, BufferError, FIELDS, REPO
+from vidiq_tiktok_bridge import recover_media, caption_for
+
+TARGET = "worldnewsinsinhsla"
+CHANNEL_QUERY = """query($org:OrganizationId!){channels(input:{organizationId:$org}){id name service externalLink isDisconnected isLocked}}"""
+CREATE = """mutation($input:CreatePostInput!){createPost(input:$input){__typename ... on PostActionSuccess {post {id text channelId status externalLink sentAt}} ... on MutationError {message}}}"""
+
+
+def channel_for(key):
+    orgs = gql(key, "query { account { organizations { id } } }")["account"]["organizations"]
+    matches = []
+    for org in orgs:
+        for channel in gql(key, CHANNEL_QUERY, {"org": org["id"]})["channels"]:
+            if str(channel.get("service", "")).lower() != "youtube":
+                continue
+            link = urlsplit(channel.get("externalLink") or "")
+            expected_id = os.getenv("SLNEWS_YOUTUBE_CHANNEL_ID", "").strip()
+            if link.scheme != "https" or link.hostname not in ("youtube.com", "www.youtube.com"):
+                continue
+            path = link.path.rstrip("/")
+            exact = path.lower() == "/@" + TARGET
+            if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", expected_id):
+                exact = exact or path == "/channel/" + expected_id
+            if not exact:
+                continue
+            if channel.get("isDisconnected") or channel.get("isLocked"):
+                raise BufferError("youtube_channel_disconnected_or_locked")
+            matches.append((org["id"], channel["id"]))
+    if len(matches) != 1:
+        raise BufferError("exact_news_youtube_channel_required")
+    return matches[0]
+
+
+def claim(ident):
+    token = os.getenv("SLNEWS_ARTIFACT_READ_TOKEN", "")
+    if not token:
+        raise BufferError("github_checkpoint_token_missing")
+    marker = base64.b64encode(json.dumps({"article_id": ident, "route": "buffer_youtube"}).encode()).decode()
+    response = requests.put("https://api.github.com/repos/" + REPO + "/contents/data/youtube_attempts/" + ident + ".json",
+        headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"},
+        json={"message": "Reserve YouTube news delivery " + ident, "content": marker, "branch": "main"},
+        timeout=(8, 35), allow_redirects=False)
+    if response.status_code != 201:
+        raise BufferError("youtube_attempt_not_reserved")
+
+
+def post_input(article, caption, channel, asset):
+    clean = lambda text: text.replace("<", "").replace(">", "")
+    return {"text": clean(caption) + "\n\n#Shorts #SLNEWS247", "channelId": channel,
+        "schedulingType": "automatic", "mode": "shareNow", "assets": [{"video": {"id": asset}}],
+        "metadata": {"youtube": {"title": clean(article["title_si"])[:100], "categoryId": "25",
+            "madeForKids": False, "privacy": "public", "type": "short", "isAiGenerated": True}}}
+
+
+def status_for(key, channel, entry):
+    post = gql(key, "query($id:PostId!){post(input:{id:$id}){" + FIELDS + "}}",
+               {"id": entry["post_id"]})["post"]
+    if post.get("channelId") != channel or post.get("text") != entry["caption"]:
+        raise BufferError("youtube_receipt_identity_mismatch")
+    link = urlsplit(post.get("externalLink") or "")
+    confirmed = (post.get("status") == "sent" and link.scheme == "https"
+        and ((link.hostname in ("youtube.com", "www.youtube.com") and (link.path == "/watch" or link.path.startswith("/shorts/")))
+             or (link.hostname == "youtu.be" and bool(link.path.strip("/")))))
+    entry.update(status="completed" if confirmed else "submitted", provider_status=post.get("status"), checked_at=time.time())
+    if confirmed:
+        entry["post_url"] = post["externalLink"]
+    return confirmed
+
+
+def publish_youtube(state, now, preview=False, save=None, max_items=2):
+    report = {"mode": "buffer_youtube", "status": "setup_required", "sent": 0, "submitted": 0, "errors": []}
+    if preview:
+        return dict(report, status="preview")
+    key = os.getenv("SLNEWS_BUFFER_API_KEY", "").strip()
+    if not key:
+        return report
+    save = save or (lambda _: None)
+    try:
+        org, channel = channel_for(key)
+    except (BufferError, requests.RequestException, KeyError, ValueError) as exc:
+        return dict(report, status="connection_required", errors=[str(exc) if isinstance(exc, BufferError) else type(exc).__name__])
+    report["status"] = "ready"
+    journal = state.setdefault("buffer_youtube", {})
+    for entry in journal.values():
+        if entry.get("status") == "submitted" and entry.get("post_id"):
+            try:
+                if status_for(key, channel, entry):
+                    report["sent"] += 1
+                save(state)
+            except (BufferError, requests.RequestException, KeyError, ValueError):
+                continue
+    attempts = 0
+    for ident, reel in sorted(state.get("reels", {}).items(), key=lambda item: item[1].get("at", 0), reverse=True):
+        article = reel.get("article", {})
+        if not re.fullmatch(r"[a-f0-9]{24}", ident) or article.get("id") != ident or ident in journal:
+            continue
+        if reel.get("destinations", {}).get("telegram") != "accepted" or not 0 <= now-article.get("published", 0) <= 43200:
+            continue
+        if attempts >= max_items:
+            break
+        path = Path("output/reels/" + ident + ".mp4")
+        try:
+            if not path.is_file() and not recover_media(ident, "reel", path):
+                continue
+            caption = caption_for(article, path)
+            attempts += 1
+            asset = upload(key, org, path)
+            payload = post_input(article, caption, channel, asset)
+            claim(ident)
+            entry = journal[ident] = {"status": "uncertain", "caption": payload["text"], "checked_at": now}
+            save(state)
+            data = gql(key, CREATE, {"input": payload})["createPost"]
+            post = data.get("post") or {}
+            if not post.get("id") or post.get("channelId") != channel:
+                raise BufferError("youtube_create_unconfirmed")
+            entry.update(status="submitted", post_id=post["id"])
+            save(state)
+            report["submitted"] += 1
+            if status_for(key, channel, entry):
+                report["sent"] += 1
+            save(state)
+        except (BufferError, requests.RequestException, OSError, ValueError, KeyError) as exc:
+            report["errors"].append(str(exc) if isinstance(exc, BufferError) else type(exc).__name__)
+    return report
