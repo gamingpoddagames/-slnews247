@@ -19,6 +19,8 @@ from slnews_youtube_buffer import claim, facebook_delivered
 from slnews_buffer import REPO, BufferError
 from scripts.export_news_previews import landscape, source_info
 from vidiq_tiktok_bridge import recover_media
+from youtube_cta import render as render_cta
+from youtube_thumbnail import make_thumbnail, set_thumbnail, INVITE
 
 def delivery_id(kind, date):
     return hashlib.sha256((TARGET_CHANNEL_ID+':'+kind+':'+date).encode()).hexdigest()[:24]
@@ -54,7 +56,7 @@ def build_metadata(title, description):
     def clean(s):
         return str(s).replace('<','').replace('>','')
     return {'snippet':{'title':clean(title)[:100],
-        'description':clean(description)[:4900]+'\n\n#SLNEWS247 #SinhalaNews',
+        'description':clean(description)[:4650]+'\n\n'+INVITE+'\n\n#SLNEWS247 #SinhalaNews',
         'categoryId':'25','defaultLanguage':'si'},
         'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False,'containsSyntheticMedia':True}}
 
@@ -83,6 +85,14 @@ def publish_once(headers, key, path, title, description, kind, date):
             return current
         # Do not retry an uncertain transfer or a reserved upload.
         return {'status':'reserved_or_uncertain','kind':kind}
+    branded=path.with_name(path.stem+'-youtube.mp4')
+    render_cta(path,branded)
+    thumbnail=Path('output/youtube_thumbnails')/(key+'.jpg')
+    try:
+        make_thumbnail(path,title,thumbnail,daily=kind=='daily')
+    except (OSError,ValueError,RuntimeError):
+        thumbnail=None
+    path=branded
     size=path.stat().st_size
     if size<20000:
         raise ValueError('Video incomplete')
@@ -107,6 +117,12 @@ def publish_once(headers, key, path, title, description, kind, date):
     receipt={'kind':kind,'date':date,'channel_id':TARGET_CHANNEL_ID,'video_id':video_id,
              'status':'submitted','url':'https://www.youtube.com/watch?v='+video_id}
     store_receipt(key,receipt)
+    if thumbnail:
+        try:
+            receipt['thumbnail']=set_thumbnail(headers,video_id,thumbnail)
+        except (OSError,ValueError,requests.RequestException) as exc:
+            receipt['thumbnail']='thumbnail_error_'+type(exc).__name__
+        store_receipt(key,receipt)
     try:
         receipt=status_for(headers,receipt)
         store_receipt(key,receipt)

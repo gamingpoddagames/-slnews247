@@ -13,6 +13,7 @@ from slnews_youtube_buffer import facebook_delivered, claim, BufferError
 TARGET_CHANNEL_ID = 'UCixl1iZWPK-o8EWxwAz_xJg'
 from vidiq_tiktok_bridge import recover_media, caption_for
 from youtube_cta import render as render_youtube_cta
+from youtube_thumbnail import apply_thumbnail, INVITE
 
 API = 'https://www.googleapis.com/youtube/v3/'
 UPLOAD = 'https://www.googleapis.com/upload/youtube/v3/videos'
@@ -45,14 +46,14 @@ def verify_channel(headers):
 def metadata(article, caption):
     clean = lambda s: str(s).replace('<','').replace('>','')
     return {'snippet': {'title': clean(article['title_si'])[:100],
-                        'description': clean(caption)[:4900]+'\n\n#Shorts #SLNEWS247',
+                        'description': clean(caption)[:4650]+'\n\n'+INVITE+'\n\n#Shorts #SLNEWS247',
                         'categoryId':'25','defaultLanguage':'si'},
             'status': {'privacyStatus':'public','selfDeclaredMadeForKids':False,
                        'containsSyntheticMedia':True}}
 
 def check_video(headers, entry, channel):
     response = requests.get(API+'videos', headers=headers, params={
-        'part':'status,snippet','id':entry['post_id']}, timeout=(8,30))
+        'part':'status,snippet,processingDetails','id':entry['post_id']}, timeout=(8,30))
     response.raise_for_status()
     items = response.json().get('items', [])
     if not items:
@@ -63,6 +64,7 @@ def check_video(headers, entry, channel):
     status = item.get('status',{})
     entry['provider_status'] = status.get('uploadStatus')
     entry['privacy'] = status.get('privacyStatus')
+    entry['processing_status'] = item.get('processingDetails',{}).get('processingStatus')
     entry['checked_at'] = time.time()
     if status.get('uploadStatus') == 'processed' and status.get('privacyStatus') == 'public':
         entry['status'] = 'completed'
@@ -88,10 +90,16 @@ def publish_news_youtube(state, now, preview=False, save=None):
     except (requests.RequestException, ValueError, KeyError, TypeError):
         return dict(report,status='connection_required',errors=['youtube_oauth_or_channel_check_failed'])
     journal = state.setdefault('buffer_youtube',{})
-    for entry in journal.values():
-        if entry.get('channel_id')==channel and entry.get('route')=='youtube_direct' and entry.get('status')=='submitted' and entry.get('post_id'):
+    for ident, entry in journal.items():
+        if entry.get('channel_id')==channel and entry.get('route')=='youtube_direct' and (entry.get('status')=='submitted' or (entry.get('status')=='completed' and not entry.get('thumbnail'))) and entry.get('post_id'):
             try:
                 report['sent'] += int(check_video(headers,entry,channel))
+                if entry.get('processing_status')=='succeeded' and not entry.get('thumbnail'):
+                    article=state.get('reels',{}).get(ident,{}).get('article',{})
+                    if re.fullmatch(r'[a-f0-9]{24}',ident) and article.get('id')==ident:
+                        media=Path('output/reels')/(ident+'.mp4')
+                        if media.is_file() or recover_media(ident,'reel',media):
+                            entry['thumbnail']=apply_thumbnail(headers,entry['post_id'],media,article['title_si'],Path('output/youtube_thumbnails')/(ident+'.jpg'),short=True)
                 save(state)
             except (requests.RequestException,ValueError,KeyError):
                 continue

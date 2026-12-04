@@ -46,8 +46,8 @@ def render(source, output):
     badge = output.with_suffix(".cta.png")
     panel(badge)
     # Keep away from the right-hand Shorts controls and lower description area.
-    overlay_width = int(width * .76) // 2 * 2
-    y = int(height * .69)
+    overlay_width = int(width * (.76 if height>width else .52)) // 2 * 2
+    y = int(height * (.69 if height>width else .79))
     x = int(width * .045)
     start = max(0.0,duration-3.8)
     # Slide in smoothly over 0.45 seconds and remain for the final moments.
