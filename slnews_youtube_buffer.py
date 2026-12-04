@@ -105,6 +105,14 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
                 save(state)
             except (BufferError, requests.RequestException, KeyError, ValueError):
                 continue
+    # Buffer Free currently allows two YouTube Shorts per rolling 24 hours.
+    # Keep receipts and respect provider capacity before rendering or claiming.
+    recent = sum(1 for entry in journal.values() if entry.get("status") in ("completed", "submitted")
+                 and 0 <= now - entry.get("checked_at", 0) < 86400)
+    capacity = max(0, 2 - recent)
+    if not capacity:
+        return dict(report, status="daily_limit", recent_posts=recent)
+    max_items = min(max_items, capacity)
     attempts = 0
     for ident, reel in sorted(state.get("reels", {}).items(), key=lambda item: item[1].get("at", 0), reverse=True):
         article = reel.get("article", {})
@@ -137,6 +145,10 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
                 entry["provider_error_type"] = kind
                 entry["provider_error_category"] = category
                 save(state)
+                if category == "limit":
+                    report["status"] = "daily_limit"
+                    report["errors"].append("youtube_provider_limit")
+                    break
                 raise BufferError("youtube_create_unconfirmed:" + kind + ":" + category)
             entry.update(status="submitted", post_id=post["id"])
             save(state)
