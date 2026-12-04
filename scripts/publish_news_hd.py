@@ -8,6 +8,7 @@ import json
 import os
 import re
 import time
+import subprocess
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -86,11 +87,14 @@ def publish_once(headers, key, path, title, description, kind, date):
         # Do not retry an uncertain transfer or a reserved upload.
         return {'status':'reserved_or_uncertain','kind':kind}
     branded=path.with_name(path.stem+'-youtube.mp4')
-    render_cta(path,branded)
+    try:
+        render_cta(path,branded)
+    except (OSError,ValueError,RuntimeError,subprocess.SubprocessError):
+        branded=path
     thumbnail=Path('output/youtube_thumbnails')/(key+'.jpg')
     try:
         make_thumbnail(path,title,thumbnail,daily=kind=='daily')
-    except (OSError,ValueError,RuntimeError):
+    except (OSError,ValueError,RuntimeError,subprocess.SubprocessError):
         thumbnail=None
     path=branded
     size=path.stat().st_size
