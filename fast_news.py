@@ -785,6 +785,11 @@ def main():
             state, list(tiktok_articles.values()), now, preview=preview, save=save)
     except Exception as exc:
         report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
+    try:
+        from slnews_buffer import publish_buffer
+        report['tiktok_buffer'] = publish_buffer(state, now, preview=preview, save=save)
+    except Exception as exc:
+        report['tiktok_buffer'] = {'status': 'integration_error', 'error': type(exc).__name__}
     report['unconfirmed_headline_requests'] = sum(len(r.get('uncertain', {})) for r in state.get('stories', {}).values())
     # Report independent video results, not just a green workflow status.
     video_result = report['video']
