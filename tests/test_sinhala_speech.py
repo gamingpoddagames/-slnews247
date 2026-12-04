@@ -14,3 +14,13 @@ class SinhalaSpeechTests(unittest.TestCase):
         self.assertIn('දෙසැම්බර් හතර වැනිදා',normalize('2026-12-04'))
     def test_existing_sinhala(self):
         self.assertEqual(normalize('අද පුවතක් නිකුත් කෙරුණා.'),'අද පුවතක් නිකුත් කෙරුණා.')
+
+    def test_preserve_sinhala_conjuncts(self):
+        script = 'ශ්‍රී ජයවර්ධනපුර මහ රෝහලේ විශේෂඥ වෛද්‍ය කුමාර වික්‍රමසිංහ මහතා. සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍යාංශයේදී ප්‍රදානය කෙරුණා.'
+        self.assertIn('\u200d', script)
+        self.assertEqual(normalize(script), script)
+        self.assertEqual(normalize(script.replace('\u200d','')), script)
+    def test_preserve_explicit_nonjoiner(self):
+        self.assertEqual(normalize('ක්\u200cර'), 'ක්\u200cර')
+    def test_numbers_preserve_conjuncts(self):
+        self.assertEqual(normalize('ශ්‍රී ලංකාවේ රු. 2,500'), 'ශ්‍රී ලංකාවේ රුපියල් දෙදහස් පන්සියය')

@@ -68,8 +68,34 @@ def iso_date(m):
         return m.group(0)
     return integer_words(y)+' වසරේ '+MONTHS[mo-1]+' '+integer_words(d)+' වැනිදා'
 
+# Restore only reviewed, unambiguous spellings when upstream text already
+# lacks a conjunct joiner. Never insert ZWJ between arbitrary consonants.
+_KNOWN_WORDS = {
+    'ශ්රී': 'ශ්‍රී',
+    'වෛද්ය': 'වෛද්‍ය',
+    'වික්රමසිංහ': 'වික්‍රමසිංහ',
+    'ප්රදානය': 'ප්‍රදානය',
+    'ජනමාධ්ය': 'ජනමාධ්‍ය',
+    'අමාත්යාංශ': 'අමාත්‍යාංශ',
+    'ප්රකාශ': 'ප්‍රකාශ',
+    'ප්රවෘත්ති': 'ප්‍රවෘත්ති',
+    'ප්රතිශත': 'ප්‍රතිශත',
+    'ප්රධාන': 'ප්‍රධාන',
+    'ක්රීඩා': 'ක්‍රීඩා',
+    'ක්රියාත්මක': 'ක්‍රියාත්මක',
+    'සෞඛ්ය': 'සෞඛ්‍ය',
+    'විද්යා': 'විද්‍යා',
+    'රාජ්ය': 'රාජ්‍ය',
+}
+def repair_known_spellings(text):
+    for wrong, correct in _KNOWN_WORDS.items():
+        text = re.sub(r'(?<![\u0d80-\u0dff\u200d\u200c])'+re.escape(wrong), correct, text)
+    return text
+
 def normalize(text):
-    text = unicodedata.normalize('NFC',text).replace('\u200d','').replace('\u200c','')
+    # ZWJ is part of Sinhala conjunct spelling. Do not remove either joiner.
+    text = unicodedata.normalize('NFC', text)
+    text = repair_known_spellings(text)
     text = ''.join(str(unicodedata.decimal(c)) if c.isdecimal() else c for c in text)
     for a,b in [('පෙ.ව.','පෙරවරු '),('ප.ව.','පස්වරු '),('කි.මී.','කිලෝමීටර් '),
                 ('කි.ග්‍රෑ.','කිලෝග්‍රෑම් '),('ඇ.ඩො.','ඇමරිකානු ඩොලර් ')]:

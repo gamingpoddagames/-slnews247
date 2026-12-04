@@ -19,6 +19,15 @@ def main():
     (output / 'number_test_script.txt').write_text(spoken_text(number_check), encoding='utf-8')
     if not create_voice(number_check, str(output / 'number_test.mp3')):
         raise RuntimeError('Oshadi numeric speech preview failed')
+    # Regression sample: exactly the same story the owner reviewed earlier.
+    # This is a private pronunciation test, not a new news publication.
+    spelling_check = ('ශ්‍රී ජයවර්ධනපුර මහ රෝහලේ නව සභාපතිවරයා ලෙස විශේෂඥ වෛද්‍ය කුමාර වික්‍රමසිංහ මහතා පත් කර තිබෙනවා. '
+                      'ඒ මහතාට අදාළ පත්වීම් ලිපිය අද, හතර වැනිදා පස්වරුවේ, සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍යාංශයේදී ප්‍රදානය කෙරුණා.')
+    spoken = spoken_text(spelling_check)
+    assert spoken == spelling_check, 'Correct Sinhala spelling changed'
+    (output / 'corrected_script.txt').write_text(spoken, encoding='utf-8')
+    if not create_voice(spelling_check, str(output / 'corrected_script.mp3')):
+        raise RuntimeError('Corrected Sinhala pronunciation sample failed')
     for article in articles:
         if not publishable(article):
             continue
