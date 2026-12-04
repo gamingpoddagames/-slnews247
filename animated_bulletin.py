@@ -111,7 +111,8 @@ def _slide(article, text, index, image_path, destination, photo_label=None):
     except ValueError:
         # The full fact is still narrated and in the post text.
         pass
-    label = photo_label or ('පුවත් විස්තර සටහන' if not image_path else '')
+    from news_priority import tier
+    label = photo_label or (('කාලගුණ තොරතුරු සටහන' if tier(article) in (0,2) else 'පුවත් විස්තර සටහන') if not image_path else '')
     if label:
         label_size = 18
         label_width = mixed_width(draw, label, label_size, bold=False)

@@ -142,27 +142,28 @@ jobs:
           SLNEWS_TIKTOK_APP_AUDITED: ${{ vars.SLNEWS_TIKTOK_APP_AUDITED || 'false' }}
           SLNEWS_TIKTOK_MAX_PER_DAY: '2'
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
-          MAX_NEWS_PER_RUN: '3'
+          MAX_NEWS_PER_RUN: '8'
+          SLNEWS_PRIORITY_NEWS: 'true'
           ALLOW_HEADLINE_CARD_FALLBACK: 'false'
           NEWS_REQUIRE_REAL_MEDIA: 'true'
           ARTICLE_PREVIEW_FALLBACK: 'false'
           EXTERNAL_NEWS_LINK_POSTS: 'false'
-          MAX_REELS_PER_RUN: '2'
+          MAX_REELS_PER_RUN: '3'
           SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
           SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
           STORY_REELS_ENABLED: 'true'
-          REELS_REQUIRE_EVENT_MEDIA: 'true'
-          REELS_ALLOW_LABELED_CONTEXT: 'false'
-          SLNEWS_EXACT_EVENT_ONLY: 'true'
-          NEWS_ALLOW_FACTUAL_GRAPHICS: 'false'
+          REELS_REQUIRE_EVENT_MEDIA: 'false'
+          REELS_ALLOW_LABELED_CONTEXT: 'true'
+          SLNEWS_EXACT_EVENT_ONLY: 'false'
+          NEWS_ALLOW_FACTUAL_GRAPHICS: 'true'
         run: python -u fast_news.py
       - name: Prepare offline news video previews
         if: success()
         continue-on-error: true
         timeout-minutes: 8
         env:
-          SLNEWS_EXACT_EVENT_ONLY: 'true'
+          SLNEWS_EXACT_EVENT_ONLY: 'false'
         run: python -m scripts.export_news_previews
       - name: Deliver one HD news report per Sri Lanka day
         if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
@@ -172,7 +173,7 @@ jobs:
           SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
           SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
-          SLNEWS_EXACT_EVENT_ONLY: 'true'
+          SLNEWS_EXACT_EVENT_ONLY: 'false'
         run: python -m scripts.publish_news_hd hd
       - name: Preserve delivery checkpoints and translation cache
         if: always() && (github.event_name != 'workflow_dispatch' || inputs.publish)

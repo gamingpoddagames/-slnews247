@@ -123,7 +123,11 @@ def _render_reel(article, video_path):
     # A verified event photograph is a photo reel, never labelled as live footage.
     from media import choose_photo
     from event_media_policy import required, EXACT_KINDS
-    exact = choose_photo(article)
+    try:
+        exact = choose_photo(article)
+    except Exception as exc:
+        print('Event photo lookup unavailable:',type(exc).__name__)
+        exact = None
     if required():
         from real_photo import select_real_photo
         photo, kind, _ = select_real_photo(article)
@@ -219,16 +223,20 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
                if not preview else queued)
     # Prioritize current news and avoid rechecking unavailable media every scan.
     # Keep older records for audit; never replay stale stories automatically.
-    from fast_news import MAX_AGE
+    from fast_news import MAX_AGE, BACKLOG_AGE
+    from news_priority import still_eligible, queue_order
+    priority = os.getenv('SLNEWS_PRIORITY_NEWS','false').lower() == 'true'
     pending = [(k, v) for k, v in pending
-               if 0 <= now - v['article'].get('published', 0) <= MAX_AGE
+               if still_eligible(v['article'],now,MAX_AGE,BACKLOG_AGE if priority else MAX_AGE)
                and ((os.getenv('REELS_REQUIRE_EVENT_MEDIA', 'false').lower() != 'true'
                      and os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() != 'true')
                     or os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'
                     or v.get('media_status') != 'awaiting_verified_event_media'
                     or now - v.get('last_attempt_at', 0) >= 900)]
-    pending.sort(key=lambda item: (item[1]['article'].get('published', 0), item[0]),
-                 reverse=True)
+    if priority:
+        pending = queue_order(pending)
+    else:
+        pending.sort(key=lambda item: (item[1]['article'].get('published', 0), item[0]), reverse=True)
     status['pending'] = len(pending)
     if preview:
         return status

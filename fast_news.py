@@ -13,7 +13,10 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 
+from news_priority import OFFICIAL_WEATHER_SOURCE, OFFICIAL_WEATHER_FEED, ordered, still_eligible, tier
+
 SOURCES = [
+    (OFFICIAL_WEATHER_SOURCE, OFFICIAL_WEATHER_FEED),
     ('Ada Derana Sinhala', 'https://sinhala.adaderana.lk/rss.php'),
     ('Dinamina', 'https://www.dinamina.lk/feed/'),
     ('Divaina', 'https://divaina.lk/feed/'),
@@ -44,6 +47,7 @@ SOURCES = [
 STATE_FILE = Path('data/sri_lanka_delivery.json')
 # Fresh news only; delayed schedules must not reintroduce yesterday's queue.
 MAX_AGE = 12 * 3600
+BACKLOG_AGE = 48 * 3600
 
 
 def clean(text):
@@ -163,13 +167,13 @@ def collect(now):
                         and urgent.get('title_si') and urgent.get('link', '').startswith('https://')
                         and isinstance(urgent.get('published'), (int, float))
                         and 0 <= now - urgent['published'] <= MAX_AGE):
-                    articles.append(urgent)
+                    articles.append(dict(urgent, urgent_reviewed=True))
         except (ValueError, OSError, TypeError, KeyError) as exc:
             print('Urgent newsroom source invalid:', type(exc).__name__)
     unique = {}
     for article in sorted(articles, key=lambda a: a['published'], reverse=True):
         unique.setdefault(article['id'], article)
-    return list(unique.values()), health
+    return ordered(unique.values()), health
 
 
 def save(state):
@@ -367,8 +371,9 @@ def deliver(state, articles, now, preview=False, sender=send_text):
     selected = []
     strict_media = os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true'
     scan_limit = max(limit, min(12, limit * 4)) if strict_media else limit
-    for article in (sorted(articles, key=lambda a: a.get('published', 0))
-                    if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true' else articles):
+    priority = os.getenv('SLNEWS_PRIORITY_NEWS','false').lower() == 'true'
+    sequence = ordered(articles) if priority else (sorted(articles, key=lambda a:a.get('published',0)) if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS','false').lower()=='true' else articles)
+    for article in sequence:
         if not publishable(article):
             continue
         record = records.setdefault(article['id'], {'article': article, 'receipts': {}})
@@ -727,7 +732,7 @@ def main():
     known = {a['id']: a for a in articles}
     for record in state.get('stories', {}).values():
         article = record.get('article') or {}
-        if (article.get('id') and 0 <= now - article.get('published', 0) <= MAX_AGE
+        if (article.get('id') and still_eligible(article,now,MAX_AGE,BACKLOG_AGE)
                 and publishable(article)):
             known.setdefault(article['id'], article)
     articles = list(known.values())
