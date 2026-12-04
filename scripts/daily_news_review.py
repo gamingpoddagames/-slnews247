@@ -14,6 +14,9 @@ def eligible(state, now, limit=6):
     end=now.timestamp()
     candidates=[]
     for ident,entry in state.get('reels',{}).items():
+        from event_media_policy import eligible
+        if not eligible(entry):
+            continue
         a=entry.get('article',{})
         if not re.fullmatch('[a-f0-9]{24}',ident) or a.get('id')!=ident:
             continue

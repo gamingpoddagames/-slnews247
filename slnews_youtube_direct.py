@@ -106,6 +106,9 @@ def publish_news_youtube(state, now, preview=False, save=None):
     max_items = max(1,min(3,int(os.getenv('MAX_REELS_PER_RUN','2'))))
     attempts = 0
     for ident,reel in sorted(state.get('reels',{}).items(),key=lambda item:item[1].get('at',0),reverse=True):
+        from event_media_policy import eligible, verified_asset
+        if not eligible(reel):
+            continue
         article = reel.get('article',{})
         if ident in journal or not re.fullmatch(r'[a-f0-9]{24}',ident) or article.get('id')!=ident:
             continue

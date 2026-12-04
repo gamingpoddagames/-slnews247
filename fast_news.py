@@ -263,6 +263,9 @@ def send_text(platform, article):
     except Exception as exc:
         print('Photo lookup unavailable:', type(exc).__name__)
         photo_path, image_kind, credit = None, None, None
+    from event_media_policy import required, EXACT_KINDS
+    if required() and (not photo_path or image_kind not in EXACT_KINDS):
+        return {'error':'exact_event_photo_required'}
     if os.getenv('NEWS_REQUIRE_REAL_MEDIA', 'false').lower() == 'true':
         if not photo_path or image_kind not in ('verified_event_photo', 'verified_event_video_frame', 'licensed_article_photo', 'verified_named_subject_photo'):
             photo_path, image_kind, credit = None, None, None
@@ -707,7 +710,11 @@ def share_editorial_update(state, articles, now, preview):
 
 def main():
     # Real media first, but never hold verified news solely for missing images.
-    os.environ.setdefault('NEWS_ALLOW_FACTUAL_GRAPHICS', 'true')
+    from event_media_policy import required
+    if required():
+        os.environ['NEWS_ALLOW_FACTUAL_GRAPHICS']='false'
+    else:
+        os.environ.setdefault('NEWS_ALLOW_FACTUAL_GRAPHICS', 'true')
     now = time.time()
     preview = os.getenv('PREVIEW_ONLY', 'false').lower() == 'true'
     Path('output').mkdir(exist_ok=True)

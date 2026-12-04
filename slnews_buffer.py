@@ -136,6 +136,9 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
     # Fresh, original videos already accepted by the intended Telegram channel.
     for ident, reel in sorted(state.get("reels", {}).items(),
                              key=lambda item: item[1].get("at", 0), reverse=True):
+        from event_media_policy import eligible, verified_asset
+        if not eligible(reel):
+            continue
         article = reel.get("article", {})
         if not re.fullmatch(r"[a-f0-9]{24}", ident) or article.get("id") != ident:
             continue
@@ -156,6 +159,8 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
         path = Path("output/reels/" + ident + ".mp4")
         try:
             if not path.is_file() and not recover_media(ident, "reel", path):
+                continue
+            if not verified_asset(path,ident):
                 continue
             caption = caption_for(article, path)
             attempts += 1

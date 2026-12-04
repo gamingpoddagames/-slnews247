@@ -17,6 +17,8 @@ jobs:
   review:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    env:
+      SLNEWS_EXACT_EVENT_ONLY: 'true'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

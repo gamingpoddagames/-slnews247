@@ -144,6 +144,9 @@ def build_scene_images(article, script, directory):
             if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() != 'true':
                 raise ValueError('Exact event photograph required; no category or generic visual')
             image_path, image_kind, credit = None, None, None
+    from event_media_policy import required, EXACT_KINDS
+    if required() and (not image_path or image_kind not in EXACT_KINDS):
+        raise ValueError('Exact event photo required')
     # When real photos are unavailable, render original labelled factual scenes.
     label = (credit.get('label_si') if image_kind in (
         'verified_institution_photo', 'verified_education_context_photo', 'verified_named_subject_photo')

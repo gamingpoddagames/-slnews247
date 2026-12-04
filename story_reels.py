@@ -122,7 +122,14 @@ def _render_reel(article, video_path):
               type(exc).__name__)
     # A verified event photograph is a photo reel, never labelled as live footage.
     from media import choose_photo
+    from event_media_policy import required, EXACT_KINDS
     exact = choose_photo(article)
+    if required():
+        from real_photo import select_real_photo
+        photo, kind, _ = select_real_photo(article)
+        if not photo or kind not in EXACT_KINDS:
+            raise ValueError('Exact event photo or footage required')
+        return render_bulletin(article, video_path), 'photo_news_reel:' + kind
     fallback_allowed = os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true'
     if real_required and not exact and not fallback_allowed:
         from real_photo import select_real_photo
@@ -237,7 +244,8 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
             has_media = bool(choose_video(article) or choose_photo(article))
         except Exception:
             has_media = False
-        if not has_media and real_required and not strict:
+        from event_media_policy import required
+        if not has_media and real_required and (not strict or required()):
             from real_photo import select_real_photo
             try:
                 has_media = bool(select_real_photo(_reel_article(article))[0])
@@ -263,6 +271,12 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
             status['failed_or_uncertain'] += 1
             save(state)
             continue
+        from event_media_policy import approved_format
+        if required() and not approved_format(format_name):
+            entry.update(status='queued',media_status='awaiting_verified_event_media',last_attempt_at=now)
+            status['awaiting_verified_media'] += 1
+            save(state)
+            continue
         status['rendered'] += 1
         entry.update(status='upload_started', format=format_name,
                      last_attempt_at=now)
@@ -271,11 +285,14 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
                        if format_name == 'approved_exact_event_clip'
                        else _media_attribution(article))
         try:
-            import json
-            Path(str(path) + '.attribution.json').write_text(json.dumps({
-                'article_id': story_id, 'attribution': attribution}, ensure_ascii=False), encoding='utf-8')
-        except OSError:
-            pass
+            from event_media_policy import write_receipt
+            write_receipt(path,story_id,format_name,attribution)
+        except (OSError,ValueError):
+            if required():
+                entry.update(status='render_failed',last_error='media_receipt_failed')
+                save(state)
+                status['failed_or_uncertain'] += 1
+                continue
         normal = caption(article)
         # Telegram video captions have a 1024-character limit. Do not cut
         # off the mandatory licence details; shorten the news summary instead.

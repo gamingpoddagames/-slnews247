@@ -331,6 +331,9 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         reel = state.get("reels", {}).get(ident, {})
         destinations = reel.get("destinations", {})
         kind = "reel" if any(v == "accepted" for v in destinations.values()) else "photo"
+        from event_media_policy import required, eligible
+        if required() and (kind != 'reel' or not eligible(reel)):
+            continue
         # The owner wants the actual Telegram video shared. Do not let a photo
         # consume this story's single TikTok receipt while its reel is queued.
         if kind == "photo" and reel.get("status") in ("queued", "render_failed"):

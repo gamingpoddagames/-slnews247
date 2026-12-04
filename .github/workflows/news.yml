@@ -152,13 +152,17 @@ jobs:
           SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
           STORY_REELS_ENABLED: 'true'
-          REELS_REQUIRE_EVENT_MEDIA: 'false'
-          REELS_ALLOW_LABELED_CONTEXT: 'true'
+          REELS_REQUIRE_EVENT_MEDIA: 'true'
+          REELS_ALLOW_LABELED_CONTEXT: 'false'
+          SLNEWS_EXACT_EVENT_ONLY: 'true'
+          NEWS_ALLOW_FACTUAL_GRAPHICS: 'false'
         run: python -u fast_news.py
       - name: Prepare offline news video previews
         if: success()
         continue-on-error: true
         timeout-minutes: 8
+        env:
+          SLNEWS_EXACT_EVENT_ONLY: 'true'
         run: python -m scripts.export_news_previews
       - name: Deliver one HD news report per Sri Lanka day
         if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
@@ -168,6 +172,7 @@ jobs:
           SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
           SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
+          SLNEWS_EXACT_EVENT_ONLY: 'true'
         run: python -m scripts.publish_news_hd hd
       - name: Preserve delivery checkpoints and translation cache
         if: always() && (github.event_name != 'workflow_dispatch' || inputs.publish)

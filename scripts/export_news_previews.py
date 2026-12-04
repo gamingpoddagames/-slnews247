@@ -41,7 +41,11 @@ def landscape(source, title, target):
     return target
 
 def source_info(state, video):
-    article=(state.get('reels',{}).get(video.stem) or {}).get('article',{})
+    from event_media_policy import eligible, verified_asset
+    entry=state.get('reels',{}).get(video.stem) or {}
+    if not eligible(entry) or not verified_asset(video,video.stem):
+        return None
+    article=entry.get('article',{})
     if article.get('id')!=video.stem or not article.get('title_si'):
         return None
     sidecar=Path(str(video)+'.attribution.json')
@@ -52,7 +56,7 @@ def source_info(state, video):
         return None
     return {'id':video.stem,'title':article['title_si'],'summary':article.get('summary_si',''),
         'source':article.get('link',''),'attribution':credit.get('attribution',''),
-        'published':article.get('published',0)}
+        'published':article.get('published',0),'exact_event_media':credit.get('exact_event_media') is True}
 
 def main():
     source=Path('output/reels')

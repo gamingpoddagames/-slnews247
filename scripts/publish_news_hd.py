@@ -139,6 +139,9 @@ def hd_source(now):
     folder=Path('output/news_landscape')
     # Select just one fresh, source-attributed story. Never use arbitrary media.
     for ident,entry in sorted(state.get('reels',{}).items(),key=lambda kv:kv[1].get('article',{}).get('published',0),reverse=True)[:8]:
+        from event_media_policy import eligible
+        if not eligible(entry):
+            continue
         article=entry.get('article',{})
         if not re.fullmatch(r'[a-f0-9]{24}',ident) or article.get('id')!=ident or not facebook_delivered(entry):
             continue
@@ -172,6 +175,9 @@ def bulletin_source(date):
     if data.get('status')!='offline_preview' or data.get('date')!=date:
         return None
     items=data.get('stories',[])
+    from event_media_policy import required
+    if required() and not all(x.get('exact_event_media') is True for x in items):
+        return None
     if len({x.get('id') for x in items})<2:
         return None
     path=folder/(date+'-daily-news.mp4')

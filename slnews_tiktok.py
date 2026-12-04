@@ -310,6 +310,9 @@ def process_tiktok_queue(state, now, preview=False, render=None,
     Path(target).parent.mkdir(parents=True, exist_ok=True)
     try:
         video, style = render(article, target)
+        from event_media_policy import required, approved_format
+        if required() and not approved_format(style):
+            raise ValueError('Exact event media required')
         size = _file_info(video)
         if mode == "direct":
             duration = _duration(video)

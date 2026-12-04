@@ -18,8 +18,9 @@ jobs:
     env:
       NEWS_REQUIRE_REAL_MEDIA: 'true'
       NEWS_ALLOW_FACTUAL_GRAPHICS: 'false'
-      REELS_ALLOW_LABELED_CONTEXT: 'true'
-      REELS_REQUIRE_EVENT_MEDIA: 'false'
+      REELS_ALLOW_LABELED_CONTEXT: 'false'
+      REELS_REQUIRE_EVENT_MEDIA: 'true'
+      SLNEWS_EXACT_EVENT_ONLY: 'true'
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
     steps:
       - uses: actions/checkout@v4

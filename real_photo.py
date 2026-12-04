@@ -294,6 +294,9 @@ def _select_real_photo(article):
     for candidate in photos:
         if _claim_photo(candidate, _story_key(article)):
             return candidate
+    from event_media_policy import required
+    if required():
+        return None, None, None
     if event_only() and not reel_context_allowed(article):
         # Headline-named archive context only, explicitly labelled as archive.
         if os.getenv('NEWS_ALLOW_FACTUAL_GRAPHICS', 'false').lower() == 'true':
@@ -354,7 +357,8 @@ def bind_photo_history(state):
 
 
 def reel_context_allowed(article):
-    return (article.get('reel_context_media') is True and
+    from event_media_policy import required
+    return (not required() and article.get('reel_context_media') is True and
             os.getenv('REELS_ALLOW_LABELED_CONTEXT', 'false').lower() == 'true' and
             not article.get('require_event_media'))
 
@@ -376,6 +380,9 @@ def _photo_identity(candidate):
 
 
 def _claim_photo(candidate, key):
+    from event_media_policy import required, EXACT_KINDS
+    if required() and candidate[1] not in EXACT_KINDS:
+        return False
     if event_only() and candidate[1] not in _EVENT_KINDS:
         context_allowed = (isinstance(key, tuple) and len(key) == 5 and key[4] is True
                            and candidate[1] in ('verified_institution_photo', 'verified_education_context_photo',
