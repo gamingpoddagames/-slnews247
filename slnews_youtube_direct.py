@@ -105,7 +105,10 @@ def publish_news_youtube(state, now, preview=False, save=None):
                 continue
     max_items = max(1,min(3,int(os.getenv('MAX_REELS_PER_RUN','2'))))
     attempts = 0
-    for ident,reel in sorted(state.get('reels',{}).items(),key=lambda item:item[1].get('at',0),reverse=True):
+    rebuilt = 0
+    report.update(eligible_candidates=0, rebuilt=0, media_unavailable=0)
+    # Newest eligible news first, independent of prior Facebook delivery time.
+    for ident,reel in sorted(state.get('reels',{}).items(),key=lambda item:item[1].get('article',{}).get('published',0),reverse=True):
         from event_media_policy import eligible, verified_asset
         if not eligible(reel):
             continue
@@ -117,8 +120,31 @@ def publish_news_youtube(state, now, preview=False, save=None):
         if attempts>=max_items:
             break
         path = Path('output/reels')/(ident+'.mp4')
+        report['eligible_candidates'] += 1
         try:
-            if not path.is_file() and not recover_media(ident,'reel',path):
+            # Old Facebook receipts often outlive their downloadable artifacts.
+            # Rebuild a bounded number of fresh, already verified stories using
+            # today's renderer, without sending them to Facebook again.
+            manifest = Path(str(path)+'.attribution.json')
+            if not path.is_file() or not manifest.is_file() or not verified_asset(path, ident):
+                if rebuilt >= max_items:
+                    report['media_unavailable'] += 1
+                    continue
+                rebuilt += 1
+                from story_reels import _render_reel, _media_attribution, _approved_asset_attribution
+                from event_media_policy import write_receipt, required, approved_format
+                path.parent.mkdir(parents=True, exist_ok=True)
+                rendered, fmt = _render_reel(article, str(path))
+                path = Path(rendered)
+                if required() and not approved_format(fmt):
+                    report['media_unavailable'] += 1
+                    continue
+                credit = (_approved_asset_attribution(article, 'video') if fmt == 'approved_exact_event_clip' else _media_attribution(article))
+                write_receipt(path, ident, fmt, credit)
+                report['rebuilt'] += 1
+                print('YouTube fresh reel rebuilt:', ident, fmt)
+            if not verified_asset(path, ident):
+                report['media_unavailable'] += 1
                 continue
             caption = caption_for(article,path)
             with tempfile.TemporaryDirectory(prefix='youtube-direct-') as tmp:
