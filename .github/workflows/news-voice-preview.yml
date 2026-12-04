@@ -1,0 +1,33 @@
+name: Sinhala News Voice Preview
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/news_voice_preview.py'
+      - '.github/workflows/news-voice-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install renderer
+        run: |
+          python -m pip install -r requirements.txt
+          mkdir -p assets/sinhala_fonts "$RUNNER_TEMP/newsbin"
+          curl -fLsS --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
+          ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/newsbin/ffmpeg"
+          echo "$RUNNER_TEMP/newsbin" >> "$GITHUB_PATH"
+      - name: Generate real news sample without publishing
+        run: python -m scripts.news_voice_preview
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sinhala-news-voice-preview
+          path: output/news_voice_preview/
+          if-no-files-found: warn

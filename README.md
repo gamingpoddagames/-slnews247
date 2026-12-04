@@ -1,5 +1,13 @@
 # SL News 247 — Sri Lankan Sinhala news automation
 
+## Newsroom narration
+
+Prefer Sri Lankan Sinhala female neural voice, with complete factual sentences,
+no headline repetition, measured sentence gaps and normalized audio. Google
+Sinhala speech is a service-availability fallback. Online speech availability
+and pronunciation are not guaranteed. The Sinhala News Voice Preview workflow
+renders a fresh verified story as an MP4 artifact without posting it.
+
 ## Media-first, no media-only holds — 4 December 2026
 
 Production prioritizes licensed event photos/frames and article-specific photos.

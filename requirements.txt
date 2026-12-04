@@ -6,3 +6,5 @@ gTTS==2.5.4
 imageio-ffmpeg==0.6.0
 mutagen==1.47.0
 yt-dlp>=2025.10.14,<2027
+
+edge-tts>=7.2,<8

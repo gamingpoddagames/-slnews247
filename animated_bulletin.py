@@ -22,14 +22,22 @@ def narration_for(article):
     summary = complete_sentences(source_text, 1250)
     if not summary or not relevant_summary(title, summary):
         raise ValueError('Factual, matching Sinhala narration required')
+    # The lead is a complete reported fact, not a headline read aloud twice.
+    # Keep attribution and uncertainty exactly as supplied by the reviewed text.
+    import re
     clauses = []
-    for sentence in __import__('re').findall(r'[^.!?।]+[.!?।]+', summary):
-        if len(' '.join(clauses + [sentence])) > 580:
+    for sentence in re.split(r'(?<=[.!?।])\s+', summary):
+        sentence = sentence.strip()
+        if not sentence or sentence[-1:] not in '.!?।':
+            continue
+        if sentence.rstrip('.!?।') in {s.rstrip('.!?।') for s in clauses}:
+            continue
+        if clauses and (len(' '.join(clauses + [sentence])) > 580 or len(clauses) >= 4):
             break
-        clauses.append(sentence.strip())
+        clauses.append(sentence)
     if not clauses:
         raise ValueError('No complete, suitably short narration sentence')
-    return title + '. ' + ' '.join(clauses)
+    return ' '.join(clauses)
 
 
 def _story_facts(article, narration):
