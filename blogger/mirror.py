@@ -87,7 +87,7 @@ def main():
     apply=os.getenv("SLNEWS_BLOGGER_PUBLISH_ENABLED","").lower()=="true"
     total=0
     for record in candidates:
-        if total>=12:break
+        if total>=3:break
         a=record.get("article",{}); title=a.get("title_si",""); ident=str(a.get("id",""))
         if not title or not re.fullmatch("[a-f0-9]{24}",ident) or ident in known or norm(title) in titles:continue
         if not 0<=time.time()-a.get("published",0)<=7*86400:continue
@@ -114,7 +114,16 @@ def main():
         parts.append('<p><a href="https://t.me/slnews247">තවත් පුවත් සඳහා Telegram</a></p>')
         total+=1
         if not apply:continue
-        result=api(path,{"isDraft":"false"},"POST",{"title":title,"content":"\n".join(parts),"labels":labels})
+        # Space writes and stop on quota/rate limits; the next scheduled run
+        # reconciles existing posts before attempting any outstanding story.
+        if total>1:time.sleep(15)
+        try:
+            result=api(path,{"isDraft":"false"},"POST",{"title":title,"content":"\n".join(parts),"labels":labels})
+        except RuntimeError as exc:
+            if str(exc)=="Remote HTTP 429":
+                print("Blogger rate limit: remaining posts retained for scheduled reconciliation.")
+                break
+            raise
         if not result.get("id"):raise RuntimeError("Unconfirmed Blogger response; stop run")
         known.add(ident);titles.add(norm(title))
         state.setdefault("blogger_posts", {})[ident] = {
