@@ -27,6 +27,9 @@ def oshadi(output):
     master(raw, output / 'Oshadi-V2.mp3')
 
 def multi(output):
+    import re
+    import TTS.tts.utils.text.cleaners as cleaners
+    cleaners.sinhala_cleaners = lambda text: re.sub(r'\s+', ' ', re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', text)).strip()
     import torch
     import soundfile as sf
     from huggingface_hub import hf_hub_download
@@ -42,8 +45,11 @@ def multi(output):
     config.load_json(hf_hub_download(repo, 'config.json'))
     ap = AudioProcessor.init_from_config(config)
     tokenizer, config = TTSTokenizer.init_from_config(config)
-    manager = SpeakerManager()
-    manager.load_ids_from_file(hf_hub_download(repo, 'speakers.json'))
+    config.speakers_file = hf_hub_download(repo, 'speakers.json')
+    manager = SpeakerManager.init_from_config(config)
+    if manager is None or not manager.num_speakers:
+        manager = SpeakerManager()
+        manager.load_ids_from_file(config.speakers_file)
     model = Vits(config, ap, tokenizer, manager)
     model.load_state_dict(load_file(hf_hub_download(repo, 'sinhala_tts_vits_model.safetensors')), strict=False)
     model.eval()
