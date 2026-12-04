@@ -39,3 +39,15 @@ class DirectYoutubeTests(unittest.TestCase):
         with patch.dict(os.environ,{'SLNEWS_YOUTUBE_CHANNEL_ID':''}),patch.object(yt.requests,'get',return_value=response):
             with self.assertRaises(ValueError):
                 yt.verify_channel({})
+
+    def test_required_scopes_are_checked_before_upload(self):
+        import json
+        raw=json.dumps({'client_id':'test','client_secret':'test','refresh_token':'test'})
+        response=Mock()
+        response.json.return_value={'access_token':'fake','scope':yt.SCOPES[1]}
+        with patch.object(yt.requests,'post',return_value=response):
+            with self.assertRaises(ValueError):
+                yt.get_token(raw)
+        response.json.return_value={'access_token':'fake','scope':' '.join(yt.SCOPES)}
+        with patch.object(yt.requests,'post',return_value=response):
+            self.assertEqual(yt.get_token(raw),'fake')
