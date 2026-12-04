@@ -1,5 +1,5 @@
 """YouTube-only call-to-action overlay: preserve news video/audio, animate final seconds."""
-import json
+import imageio_ffmpeg
 import shutil
 import subprocess
 from pathlib import Path
@@ -32,16 +32,14 @@ def render(source, output):
     source, output = Path(source), Path(output)
     if source.resolve() == output.resolve():
         raise ValueError("CTA output must not overwrite original")
-    ffprobe = shutil.which("ffprobe")
-    ffmpeg = shutil.which("ffmpeg")
-    if not ffprobe or not ffmpeg:
-        raise RuntimeError("video tools missing")
-    probe = subprocess.run([ffprobe,"-v","error","-show_streams","-show_format","-of","json",str(source)],
-                           capture_output=True,text=True,check=True,timeout=30)
-    meta = json.loads(probe.stdout)
-    video = next(s for s in meta["streams"] if s["codec_type"] == "video")
-    width, height = int(video["width"]), int(video["height"])
-    duration = float(meta["format"]["duration"])
+    ffmpeg = shutil.which("ffmpeg") or imageio_ffmpeg.get_ffmpeg_exe()
+    reader = imageio_ffmpeg.read_frames(str(source))
+    try:
+        meta = next(reader)
+    finally:
+        reader.close()
+    width, height = meta["size"]
+    duration = float(meta["duration"])
     if duration <= 0 or width < 200 or height < 200:
         raise ValueError("invalid video")
     output.parent.mkdir(parents=True,exist_ok=True)
