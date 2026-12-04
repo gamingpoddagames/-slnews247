@@ -159,6 +159,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 8
         run: python -m scripts.export_news_previews
+      - name: Deliver one HD news report per Sri Lanka day
+        if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
+        timeout-minutes: 10
+        env:
+          SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
+          SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
+          SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
+          SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
+        run: python -m scripts.publish_news_hd hd
       - name: Preserve delivery checkpoints and translation cache
         if: always() && (github.event_name != 'workflow_dispatch' || inputs.publish)
         run: |

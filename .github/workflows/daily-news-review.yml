@@ -1,4 +1,4 @@
-name: Daily news bulletin editorial preview
+name: Daily news bulletin and YouTube delivery
 on:
   schedule:
     - cron: '0 14 * * *' # 19:30 Sri Lanka
@@ -8,10 +8,10 @@ on:
       - 'scripts/daily_news_review.py'
       - '.github/workflows/daily-news-review.yml'
 permissions:
-  contents: read
+  contents: write
   actions: read
 concurrency:
-  group: slnews-daily-editorial-review
+  group: sinhala-news-production
   cancel-in-progress: false
 jobs:
   review:
@@ -29,13 +29,27 @@ jobs:
           curl -fLsS --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
           ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/newsbin/ffmpeg"
           echo "$RUNNER_TEMP/newsbin" >> "$GITHUB_PATH"
+      - name: Refresh checkpoint for current bulletin
+        run: |
+          git fetch --quiet origin main
+          git show origin/main:data/sri_lanka_delivery.json > data/sri_lanka_delivery.json
       - name: Build private editorial review bulletin
         env:
           SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
         run: python -m scripts.daily_news_review
+      - name: Publish daily bulletin on scheduled or manual run
+        if: ${{ success() && github.event_name != 'push' }}
+        env:
+          SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
+          SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
+          SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
+          SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
+        run: python -m scripts.publish_news_hd daily
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: daily-news-editorial-preview
-          path: output/daily_bulletin/
+          path: |
+            output/daily_bulletin/
+            output/youtube_daily_delivery.json
           retention-days: 7
