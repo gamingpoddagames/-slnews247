@@ -1,4 +1,4 @@
-name: YouTube connection status (disconnected)
+name: Verify news account identity (read only)
 on:
   workflow_dispatch:
   push:
@@ -7,8 +7,73 @@ on:
 permissions:
   contents: read
 jobs:
-  status:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Confirm offline status
-        run: echo 'YouTube disconnected. No account ID, OAuth secret, or upload is used by this workflow.'
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTTP client
+        run: python -m pip install requests
+      - name: Verify OAuth and exact channel without publishing
+        env:
+          SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
+          SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,requests,sys
+          raw=os.getenv('SLNEWS_YOUTUBE_OAUTH_JSON','').strip()
+          if not raw:
+              sys.exit('DIRECT YOUTUBE: secret missing or empty')
+          try:
+              info=json.loads(raw)
+              assert all(info.get(k) for k in ('client_id','client_secret','refresh_token'))
+          except Exception:
+              sys.exit('DIRECT YOUTUBE: invalid credential JSON')
+          try:
+              r=requests.post('https://oauth2.googleapis.com/token',data={**{k:info[k] for k in ('client_id','client_secret','refresh_token')},'grant_type':'refresh_token'},timeout=30)
+              if not r.ok:
+                  sys.exit('DIRECT YOUTUBE: token refresh rejected (HTTP '+str(r.status_code)+')')
+              auth=r.json()
+              token=auth['access_token']
+              scope=set(auth.get('scope','').split())
+              print('DIRECT YOUTUBE: readonly scope = '+str('https://www.googleapis.com/auth/youtube.readonly' in scope))
+              print('DIRECT YOUTUBE: upload scope = '+str('https://www.googleapis.com/auth/youtube.upload' in scope))
+              r=requests.get('https://www.googleapis.com/youtube/v3/channels',headers={'Authorization':'Bearer '+token},params={'part':'id','mine':'true','maxResults':50},timeout=30)
+              if not r.ok:
+                  try:
+                      error=r.json().get('error',{})
+                  except ValueError:
+                      sys.exit('DIRECT YOUTUBE: non-JSON response; HTTP '+str(r.status_code))
+                  reasons=[x.get('reason','') for x in error.get('errors',[]) if isinstance(x,dict)]
+                  reasons += [x.get('reason','') for x in error.get('details',[]) if isinstance(x,dict)]
+                  import re
+                  # Only log short reason codes, not full response objects or headers.
+                  safe_codes=[x for x in reasons if isinstance(x,str) and re.fullmatch(r'[A-Za-z][A-Za-z0-9_.-]{0,79}',x)]
+                  print('DIRECT YOUTUBE: provider codes = '+(', '.join(safe_codes) or 'none'))
+                  status=error.get('status','')
+                  if isinstance(status,str) and re.fullmatch(r'[A-Z_]{1,60}',status):
+                      print('DIRECT YOUTUBE: provider status = '+status)
+                  msg=str(error.get('message',''))[:1200]
+                  for secret in (token,info['client_id'],info['client_secret'],info['refresh_token']):
+                      if secret: msg=msg.replace(secret,'[redacted]')
+                  msg=re.sub(r'https?://[^\s]+','[link]',msg)
+                  msg=re.sub(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}','[email]',msg)
+                  msg=re.sub(r'[A-Za-z0-9_-]{32,}','[redacted]',msg)
+                  print('DIRECT YOUTUBE: message = '+repr(msg))
+                  known={'accessNotConfigured','SERVICE_DISABLED','insufficientPermissions','ACCESS_TOKEN_SCOPE_INSUFFICIENT','quotaExceeded','dailyLimitExceeded','channelForbidden','forbidden','authenticatedUserNotChannel','youtubeSignupRequired','accountDisabled','authenticatedUserAccountSuspended','API_DISABLED','USER_PROJECT_DENIED','PERMISSION_DENIED'}
+                  safe=sorted(set(reasons)&known)
+                  print('DIRECT YOUTUBE: reason = '+(', '.join(safe) if safe else 'unclassified'))
+                  sys.exit('DIRECT YOUTUBE: channel lookup rejected (HTTP '+str(r.status_code)+')')
+              ids={c['id'] for c in r.json().get('items',[])}
+              # Read-only check of the owner-provided channel; never enables upload.
+              if os.getenv('SLNEWS_YOUTUBE_CHANNEL_ID','').strip() != 'UCixl1iZWPK-o8EWxwAz_xJg':
+                  sys.exit('DIRECT YOUTUBE: configured channel variable missing or incorrect')
+              if ids != {'UCixl1iZWPK-o8EWxwAz_xJg'}:
+                  sys.exit('DIRECT YOUTUBE: authorized channel does not match news channel')
+              print('DIRECT YOUTUBE: exact news channel verified; no upload attempted')
+          except (requests.RequestException, ValueError, KeyError):
+              sys.exit('DIRECT YOUTUBE: connection failed')
+          PY
