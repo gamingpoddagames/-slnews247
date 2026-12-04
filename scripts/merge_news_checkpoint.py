@@ -115,6 +115,17 @@ def merge_state(remote, local):
         else:
             direct[article_id] = {**old, **incoming}
     result['vidiq_tiktok'] = direct
+    buffer = dict(remote.get('buffer_tiktok') or {})
+    for ident, incoming in (local.get('buffer_tiktok') or {}).items():
+        old = buffer.get(ident, {})
+        ranks_buffer = {'uncertain': 1, 'submitted': 2, 'completed': 3}
+        if old.get('post_id') and incoming.get('post_id') and old['post_id'] != incoming['post_id']:
+            buffer[ident] = {**old, 'merge_conflict': True}
+        elif ranks_buffer.get(old.get('status'), 0) > ranks_buffer.get(incoming.get('status'), 0):
+            buffer[ident] = {**incoming, **old}
+        else:
+            buffer[ident] = {**old, **incoming}
+    result['buffer_tiktok'] = buffer
     times = [v for v in (remote.get('tiktok_started_at'),
                          local.get('tiktok_started_at')) if v is not None]
     if times:
