@@ -11,6 +11,11 @@ class YoutubeBufferTests(unittest.TestCase):
             {"channels":[{"id":"good","service":"youtube","externalLink":"https://www.youtube.com/@worldnewsinsinhsla"}]}]):
             self.assertEqual(yt.channel_for("key"), ("org","good"))
 
+    def test_exact_buffer_channel_id(self):
+        with patch.dict(os.environ, {"SLNEWS_YOUTUBE_CHANNEL_ID":""}), patch.object(yt, "gql", side_effect=[{"account":{"organizations":[{"id":"org"}]}},
+            {"channels":[{"id":"good","service":"youtube","externalLink":"https://www.youtube.com/channel/UCTIUUb859X_xoizWSif6YIA"}]}]):
+            self.assertEqual(yt.channel_for("key"), ("org","good"))
+
     def test_other_channel_not_used(self):
         with patch.dict(os.environ, {"SLNEWS_YOUTUBE_CHANNEL_ID":""}), patch.object(yt, "gql", side_effect=[{"account":{"organizations":[{"id":"org"}]}},
             {"channels":[{"id":"bad","service":"youtube","externalLink":"https://www.youtube.com/@punchinanamaga"}]}]):
