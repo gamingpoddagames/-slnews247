@@ -1,0 +1,148 @@
+"""Mirror Facebook reels via the official YouTube Data API after owner OAuth."""
+import json
+import os
+import re
+import tempfile
+import time
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import requests
+from slnews_youtube_buffer import TARGET_CHANNEL_ID, facebook_delivered, claim, publish_youtube
+from vidiq_tiktok_bridge import recover_media, caption_for
+from youtube_cta import render as render_youtube_cta
+
+API = 'https://www.googleapis.com/youtube/v3/'
+UPLOAD = 'https://www.googleapis.com/upload/youtube/v3/videos'
+TOKEN = 'https://oauth2.googleapis.com/token'
+SCOPES = ('https://www.googleapis.com/auth/youtube.upload',
+          'https://www.googleapis.com/auth/youtube.readonly')
+
+def get_token(raw):
+    info = json.loads(raw)
+    response = requests.post(TOKEN, data={
+        'client_id': info['client_id'], 'client_secret': info['client_secret'],
+        'refresh_token': info['refresh_token'], 'grant_type': 'refresh_token'
+    }, timeout=(8, 30))
+    response.raise_for_status()
+    return response.json()['access_token']
+
+def verify_channel(headers):
+    response = requests.get(API+'channels', headers=headers,
+                            params={'part':'id','mine':'true','maxResults':50}, timeout=(8,30))
+    response.raise_for_status()
+    ids = {c['id'] for c in response.json().get('items', [])}
+    expected = os.getenv('SLNEWS_YOUTUBE_CHANNEL_ID','').strip() or TARGET_CHANNEL_ID
+    if ids != {expected} or expected != TARGET_CHANNEL_ID:
+        raise ValueError('Wrong or ambiguous YouTube channel')
+    return expected
+
+def metadata(article, caption):
+    clean = lambda s: str(s).replace('<','').replace('>','')
+    return {'snippet': {'title': clean(article['title_si'])[:100],
+                        'description': clean(caption)[:4900]+'\n\n#Shorts #SLNEWS247',
+                        'categoryId':'25','defaultLanguage':'si'},
+            'status': {'privacyStatus':'public','selfDeclaredMadeForKids':False,
+                       'containsSyntheticMedia':True}}
+
+def check_video(headers, entry, channel):
+    response = requests.get(API+'videos', headers=headers, params={
+        'part':'status,snippet','id':entry['post_id']}, timeout=(8,30))
+    response.raise_for_status()
+    items = response.json().get('items', [])
+    if not items:
+        return False
+    item = items[0]
+    if item.get('snippet',{}).get('channelId') != channel:
+        raise ValueError('YouTube video channel mismatch')
+    status = item.get('status',{})
+    entry['provider_status'] = status.get('uploadStatus')
+    entry['privacy'] = status.get('privacyStatus')
+    entry['checked_at'] = time.time()
+    if status.get('uploadStatus') == 'processed' and status.get('privacyStatus') == 'public':
+        entry['status'] = 'completed'
+        entry['post_url'] = 'https://www.youtube.com/shorts/'+entry['post_id']
+        return True
+    return False
+
+def publish_news_youtube(state, now, preview=False, save=None):
+    raw = os.getenv('SLNEWS_YOUTUBE_OAUTH_JSON','').strip()
+    # Until the owner connects the exact YouTube channel, preserve Buffer's
+    # existing working delivery route and its published daily limit.
+    if not raw:
+        return publish_youtube(state,now,preview=preview,save=save)
+    report = {'mode':'youtube_direct','status':'ready','sent':0,'submitted':0,'errors':[]}
+    if preview:
+        return dict(report,status='preview')
+    save = save or (lambda _:None)
+    try:
+        headers = {'Authorization':'Bearer '+get_token(raw)}
+        channel = verify_channel(headers)
+    except (requests.RequestException, ValueError, KeyError, TypeError):
+        return dict(report,status='connection_required',errors=['youtube_oauth_or_channel_check_failed'])
+    # Reconcile prior Buffer receipts, never initiate new Buffer posts in direct mode.
+    publish_youtube(state,now,save=save,max_items=0)
+    journal = state.setdefault('buffer_youtube',{})
+    for entry in journal.values():
+        if entry.get('route')=='youtube_direct' and entry.get('status')=='submitted' and entry.get('post_id'):
+            try:
+                report['sent'] += int(check_video(headers,entry,channel))
+                save(state)
+            except (requests.RequestException,ValueError,KeyError):
+                continue
+    max_items = max(1,min(3,int(os.getenv('MAX_REELS_PER_RUN','2'))))
+    attempts = 0
+    for ident,reel in sorted(state.get('reels',{}).items(),key=lambda item:item[1].get('at',0),reverse=True):
+        article = reel.get('article',{})
+        if ident in journal or not re.fullmatch(r'[a-f0-9]{24}',ident) or article.get('id')!=ident:
+            continue
+        if not facebook_delivered(reel) or not 0<=now-article.get('published',0)<=43200:
+            continue
+        if attempts>=max_items:
+            break
+        path = Path('output/reels')/(ident+'.mp4')
+        try:
+            if not path.is_file() and not recover_media(ident,'reel',path):
+                continue
+            caption = caption_for(article,path)
+            with tempfile.TemporaryDirectory(prefix='youtube-direct-') as tmp:
+                decorated = Path(render_youtube_cta(path,Path(tmp)/path.name))
+                size = decorated.stat().st_size
+                if size<=0:
+                    raise ValueError('Empty video')
+                attempts += 1
+                # Initialize a resumable upload, then reserve the shared story
+                # marker before sending video bytes. No blind retries on ambiguity.
+                response = requests.post(UPLOAD,headers={**headers,
+                    'X-Upload-Content-Length':str(size),'X-Upload-Content-Type':'video/mp4'},
+                    params={'uploadType':'resumable','part':'snippet,status'},
+                    json=metadata(article,caption),timeout=(10,45))
+                if response.status_code in (403,429):
+                    report['status']='provider_limit_or_permission'
+                    break
+                response.raise_for_status()
+                location = response.headers['Location']
+                parsed = urlsplit(location)
+                if parsed.scheme!='https' or parsed.hostname not in ('www.googleapis.com','youtube.googleapis.com'):
+                    raise ValueError('Unexpected upload host')
+                claim(ident)
+                entry = journal[ident] = {'status':'uncertain','route':'youtube_direct',
+                                           'checked_at':now}
+                save(state)
+                with decorated.open('rb') as video:
+                    uploaded = requests.put(location,headers={**headers,'Content-Type':'video/mp4',
+                        'Content-Length':str(size)},data=video,timeout=(15,180))
+                uploaded.raise_for_status()
+                item = uploaded.json()
+                video_id = item.get('id','')
+                if not re.fullmatch(r'[A-Za-z0-9_-]{11}',video_id):
+                    raise ValueError('Upload not confirmed')
+                entry.update(status='submitted',post_id=video_id,submitted_at=time.time())
+                save(state)
+                report['submitted'] += 1
+                report['sent'] += int(check_video(headers,entry,channel))
+                save(state)
+        except (requests.RequestException, OSError, ValueError, KeyError, RuntimeError):
+            report['errors'].append('youtube_upload_or_receipt_error')
+            # Uncertain reservations are retained to prevent duplicate uploads.
+    return report

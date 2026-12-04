@@ -297,3 +297,9 @@ delivery as operational. Setup instructions are in
 [the bridge README](https://github.com/gamingpoddagames/telegram-to-social/blob/main/youtube_bridge/README.md).
 
 
+
+## YouTube: match Facebook schedule via official API
+
+Production checks every five minutes (GitHub scheduling is best effort), with up to MAX_REELS_PER_RUN confirmed Facebook reels per scan. When the owner connects the exact news channel, the official YouTube Data API is used, respecting its own quotas; no Buffer daily cap applies to the direct route. Existing Buffer receipts and duplicate reservations are retained. Until connected, Buffer continues under its free plan limit of two Shorts per rolling 24 hours.
+
+Create a desktop OAuth client in Google Cloud with YouTube Data API v3 enabled, download it as client_secret.json locally, install google-auth-oauthlib and project requirements, then run python -m scripts.connect_news_youtube. Select the exact news channel. Store the output JSON privately as repository Actions secret SLNEWS_YOUTUBE_OAUTH_JSON. Never commit credential files. For long-running OAuth access configure the consent screen appropriately; testing-mode refresh tokens can expire. Public upload remains subject to YouTube account limits.

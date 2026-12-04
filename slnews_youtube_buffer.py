@@ -103,7 +103,7 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
     report["status"] = "ready"
     journal = state.setdefault("buffer_youtube", {})
     for entry in journal.values():
-        if entry.get("status") == "submitted" and entry.get("post_id"):
+        if entry.get("status") == "submitted" and entry.get("post_id") and entry.get("route") != "youtube_direct":
             try:
                 if status_for(key, channel, entry):
                     report["sent"] += 1
