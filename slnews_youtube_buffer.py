@@ -2,6 +2,8 @@
 import os
 import re
 import time
+import tempfile
+import subprocess
 import base64
 import json
 from pathlib import Path
@@ -10,6 +12,7 @@ from urllib.parse import urlsplit
 import requests
 from slnews_buffer import gql, upload, BufferError, FIELDS, REPO
 from vidiq_tiktok_bridge import recover_media, caption_for
+from youtube_cta import render as render_youtube_cta
 
 TARGET = "worldnewsinsinhsla"
 # The sole WORLD NEWS YouTube channel returned by the owner-authorized Buffer
@@ -117,7 +120,10 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
                 continue
             caption = caption_for(article, path)
             attempts += 1
-            asset = upload(key, org, path)
+            # Render a separate YouTube version; never modify FB/TG/TikTok media.
+            with tempfile.TemporaryDirectory(prefix='youtube-cta-') as directory:
+                decorated = render_youtube_cta(path, Path(directory) / path.name)
+                asset = upload(key, org, decorated)
             payload = post_input(article, caption, channel, asset)
             claim(ident)
             entry = journal[ident] = {"status": "uncertain", "caption": payload["text"], "checked_at": now}
@@ -132,6 +138,6 @@ def publish_youtube(state, now, preview=False, save=None, max_items=2):
             if status_for(key, channel, entry):
                 report["sent"] += 1
             save(state)
-        except (BufferError, requests.RequestException, OSError, ValueError, KeyError) as exc:
+        except (BufferError, requests.RequestException, OSError, ValueError, KeyError, RuntimeError, subprocess.SubprocessError) as exc:
             report["errors"].append(str(exc) if isinstance(exc, BufferError) else type(exc).__name__)
     return report
