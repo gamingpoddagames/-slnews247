@@ -234,7 +234,12 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
                     or v.get('media_status') != 'awaiting_verified_event_media'
                     or now - v.get('last_attempt_at', 0) >= 900)]
     if priority:
-        pending = queue_order(pending)
+        # The direct YouTube route accepts stories up to MAX_AGE. Render
+        # fresh stories first, then drain the ordinary backlog with spare slots.
+        # Preserve weather/breaking priority within each freshness band.
+        fresh = [(k, v) for k, v in pending if 0 <= now - v['article'].get('published', 0) <= MAX_AGE]
+        backlog = [(k, v) for k, v in pending if now - v['article'].get('published', 0) > MAX_AGE]
+        pending = queue_order(fresh) + queue_order(backlog)
     else:
         pending.sort(key=lambda item: (item[1]['article'].get('published', 0), item[0]), reverse=True)
     status['pending'] = len(pending)
