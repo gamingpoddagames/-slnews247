@@ -14822,7 +14822,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796365978.6185222,
+  "last_scan_at": 1796366340.469525,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -15572,6 +15572,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122129297709318605",
+        "format": "licensed_subject_stock"
+      }
+    },
+    "5fd40583f6a07e5fb43219ff": {
+      "telegram": {
+        "id": "1516",
+        "format": "licensed_subject_stock"
+      },
+      "facebook": {
+        "id": "1020689164470492_122129298471318605",
         "format": "licensed_subject_stock"
       }
     }
@@ -21491,5 +21501,6 @@
   "tiktok_started_at": 1795370479.455068,
   "blogger_posts": {},
   "vidiq_tiktok": {},
-  "vidiq_tiktok_limit_at": 0
+  "vidiq_tiktok_limit_at": 0,
+  "buffer_tiktok": {}
 }
