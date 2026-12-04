@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import requests
-from slnews_youtube_buffer import TARGET_CHANNEL_ID, facebook_delivered, claim, publish_youtube
+from slnews_youtube_buffer import TARGET_CHANNEL_ID, facebook_delivered, claim, publish_youtube, BufferError
 from vidiq_tiktok_bridge import recover_media, caption_for
 from youtube_cta import render as render_youtube_cta
 
@@ -142,7 +142,7 @@ def publish_news_youtube(state, now, preview=False, save=None):
                 report['submitted'] += 1
                 report['sent'] += int(check_video(headers,entry,channel))
                 save(state)
-        except (requests.RequestException, OSError, ValueError, KeyError, RuntimeError):
+        except (BufferError, requests.RequestException, OSError, ValueError, KeyError, RuntimeError):
             report['errors'].append('youtube_upload_or_receipt_error')
             # Uncertain reservations are retained to prevent duplicate uploads.
     return report

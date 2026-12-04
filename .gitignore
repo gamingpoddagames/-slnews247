@@ -1,0 +1,4 @@
+
+# Keep local YouTube OAuth credentials outside version control
+client_secret.json
+news_youtube_oauth.private.json
