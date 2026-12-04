@@ -12,7 +12,10 @@ from slnews_buffer import gql, upload, BufferError, FIELDS, REPO
 from vidiq_tiktok_bridge import recover_media, caption_for
 
 TARGET = "worldnewsinsinhsla"
-CHANNEL_QUERY = """query($org:OrganizationId!){channels(input:{organizationId:$org}){id name service externalLink isDisconnected isLocked}}"""
+# The sole WORLD NEWS YouTube channel returned by the owner-authorized Buffer
+# account after the owner confirmed connecting the requested channel.
+TARGET_CHANNEL_ID = "UCTIUUb859X_xoizWSif6YIA"
+CHANNEL_QUERY = """query($org:OrganizationId!){channels(input:{organizationId:$org}){id name service externalLink isDisconnected isLocked metadata {... on YoutubeMetadata {defaultToReminders}}}}"""
 CREATE = """mutation($input:CreatePostInput!){createPost(input:$input){__typename ... on PostActionSuccess {post {id text channelId status externalLink sentAt}} ... on MutationError {message}}}"""
 
 
@@ -24,7 +27,7 @@ def channel_for(key):
             if str(channel.get("service", "")).lower() != "youtube":
                 continue
             link = urlsplit(channel.get("externalLink") or "")
-            expected_id = os.getenv("SLNEWS_YOUTUBE_CHANNEL_ID", "").strip()
+            expected_id = (os.getenv("SLNEWS_YOUTUBE_CHANNEL_ID", "").strip() or TARGET_CHANNEL_ID)
             if link.scheme != "https" or link.hostname not in ("youtube.com", "www.youtube.com"):
                 continue
             path = link.path.rstrip("/")
@@ -33,7 +36,7 @@ def channel_for(key):
                 exact = exact or path == "/channel/" + expected_id
             if not exact:
                 continue
-            if channel.get("isDisconnected") or channel.get("isLocked"):
+            if channel.get("isDisconnected") or channel.get("isLocked") or (channel.get("metadata") or {}).get("defaultToReminders") is True:
                 raise BufferError("youtube_channel_disconnected_or_locked")
             matches.append((org["id"], channel["id"]))
     if len(matches) != 1:
