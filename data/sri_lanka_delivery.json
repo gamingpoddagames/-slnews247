@@ -14891,7 +14891,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796370842.2540073,
+  "last_scan_at": 1796371190.0320506,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -20861,7 +20861,7 @@
       },
       "status": "queued",
       "destinations": {},
-      "last_attempt_at": 1796370188.5859237,
+      "last_attempt_at": 1796371190.0320506,
       "media_status": "awaiting_verified_event_media"
     }
   },
