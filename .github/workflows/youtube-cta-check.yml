@@ -1,0 +1,44 @@
+name: Glossy YouTube CTA animation test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'youtube_cta.py'
+      - 'assets/youtube_cta_glossy.webp'
+      - 'tests/test_youtube_cta.py'
+      - '.github/workflows/youtube-cta-check.yml'
+permissions:
+  contents: read
+concurrency:
+  group: youtube-cta-offline-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install renderer
+        run: |
+          python -m pip install Pillow==11.3.0 imageio-ffmpeg==0.6.0
+          mkdir -p "$RUNNER_TEMP/cta-bin"
+          ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$RUNNER_TEMP/cta-bin/ffmpeg"
+          echo "$RUNNER_TEMP/cta-bin" >> "$GITHUB_PATH"
+      - name: Test animation and audio preservation
+        run: python -m unittest discover -s tests -p test_youtube_cta.py -v
+      - name: Render offline portrait and landscape previews
+        run: |
+          mkdir -p output/cta_preview
+          for size in 720x1280 1280x720; do
+            ffmpeg -v error -y -f lavfi -i "color=c=0x142644:s=$size:r=30:d=6" -f lavfi -i "anullsrc=r=44100:cl=stereo" -t 6 -c:v libx264 -pix_fmt yuv420p -c:a aac "output/cta_preview/source-$size.mp4"
+            python -c "from youtube_cta import render; render('output/cta_preview/source-$size.mp4','output/cta_preview/glossy-$size.mp4')"
+            rm "output/cta_preview/source-$size.mp4"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: glossy-cta-animation-previews
+          path: output/cta_preview/
+          retention-days: 7
