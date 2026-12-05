@@ -15987,7 +15987,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1796456080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4d27eb21c9c31ac3a4547e73": {
       "article": {
@@ -15998,7 +15999,8 @@
         "source": "Neth International",
         "published": 1796456412
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7d68802a74910bd3bb85a70a": {
       "article": {
@@ -16009,7 +16011,8 @@
         "source": "Neth Politics",
         "published": 1796457242
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "58da182758ba5f854769d639": {
       "article": {
@@ -16020,7 +16023,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796458080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5bfc26c0e939f545b318a8f5": {
       "article": {
@@ -16031,7 +16035,8 @@
         "source": "Neth International",
         "published": 1796460178
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "76a3a53ae19fe6f90b8f1560": {
       "article": {
@@ -16042,7 +16047,8 @@
         "source": "Neth Sports",
         "published": 1796461188
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -24754,6 +24760,21 @@
       "id": "2435666364999355752",
       "url": "https://slnews247live.blogspot.com/2026/12/blog-post_822.html",
       "at": 1796435228.8440397
+    },
+    "8f856d834aa0f7c08a16ac02": {
+      "id": "6871039681037472158",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_05.html",
+      "at": 1796467175.3459992
+    },
+    "98df90f1b78d759b391098e1": {
+      "id": "8030699343689748268",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_477.html",
+      "at": 1796467191.2304325
+    },
+    "44cf2d17d3b60356a52bf453": {
+      "id": "4537445462246546822",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_429.html",
+      "at": 1796467207.320535
     }
   },
   "vidiq_tiktok": {},
