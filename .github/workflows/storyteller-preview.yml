@@ -3,30 +3,91 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'scripts/storyteller_preview.py'
       - '.github/workflows/storyteller-preview.yml'
 permissions:
   contents: read
 jobs:
   preview:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - voice: oshadi
+            portrait: 'image-gen-1(6).png'
+          - voice: m1
+            portrait: 'image-gen-2(6).png'
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 150
+    env:
+      SLNEWS_VOICE: ${{ matrix.voice }}
+      PORTRAIT: ${{ matrix.portrait }}
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - run: |
+      - name: Prepare Sinhala narration
+        run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg libsndfile1 espeak-ng
-          python -m pip install -r requirements.txt
-          python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
-      - name: Render both voices without publishing
-        run: python -m scripts.storyteller_preview
+          sudo apt-get install -y ffmpeg libsndfile1 espeak-ng libgl1
+          python -m venv "$RUNNER_TEMP/voiceenv"
+          source "$RUNNER_TEMP/voiceenv/bin/activate"
+          pip install -r requirements.txt
+          pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
+          mkdir -p output/storyteller_preview
+          python - <<'PY'
+          from voice import create_voice
+          from pathlib import Path
+          from PIL import Image
+          import os
+          out=Path("output/storyteller_preview")
+          assert create_voice("එදා මහ වැසි වැටුණු රාත්‍රියක්. මම ගෙදර තනියම හිටියේ. එකපාරටම කවුරුහරි දොරට තට්ටු කළා. මම හෙමින් දොර ළඟට ගිහින් ඇහුවා, කවුද කියලා. ඒත් කිසිම උත්තරයක් ලැබුණේ නැහැ. මම දොර ඇරියා. එතන හිටපු කෙනා දැක්කම මට මගේ ඇස් අදහාගන්න බැරි වුණා.", out/"narration.mp3")
+          image=Image.open(os.environ["PORTRAIT"]).convert("RGB")
+          image.thumbnail((1080,1440))
+          image.save(out/"portrait.png")
+          PY
+          ffmpeg -v error -y -i output/storyteller_preview/narration.mp3 -ar 16000 -ac 1 output/storyteller_preview/narration.wav
+          deactivate
+          rm -rf "$RUNNER_TEMP/voiceenv"
+      - name: Install isolated SadTalker engine
+        run: |
+          git clone --depth 1 https://github.com/OpenTalker/SadTalker.git "$RUNNER_TEMP/SadTalker"
+          python -m venv "$RUNNER_TEMP/animenv"
+          source "$RUNNER_TEMP/animenv/bin/activate"
+          pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cpu
+          cd "$RUNNER_TEMP/SadTalker"
+          printf 'numpy==1.23.4\nnumba==0.57.1\nopencv-python<4.12\nopencv-python-headless<4.12\n' > constraints.txt
+          grep -v '^gradio' requirements.txt > inference-requirements.txt
+          pip install -c constraints.txt -r inference-requirements.txt
+      - name: Cache face animation weights
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ runner.temp }}/SadTalker/checkpoints
+            ${{ runner.temp }}/SadTalker/gfpgan/weights
+          key: storyteller-sadtalker-v002-512
+      - name: Download official model weights
+        run: |
+          cd "$RUNNER_TEMP/SadTalker"
+          if [ ! -s checkpoints/SadTalker_V0.0.2_512.safetensors ]; then
+            bash scripts/download_models.sh
+          fi
+          test -s checkpoints/SadTalker_V0.0.2_512.safetensors
+      - name: Render AI talking portrait
+        run: |
+          source "$RUNNER_TEMP/animenv/bin/activate"
+          cd "$RUNNER_TEMP/SadTalker"
+          python inference.py --cpu --driven_audio "$GITHUB_WORKSPACE/output/storyteller_preview/narration.wav" --source_image "$GITHUB_WORKSPACE/output/storyteller_preview/portrait.png" --result_dir "$RUNNER_TEMP/talking-results" --size 512 --preprocess full --still --expression_scale 0.9 --enhancer gfpgan
+          video="$(find "$RUNNER_TEMP/talking-results" -maxdepth 1 -name '*.mp4' -print -quit)"
+          test -n "$video"
+          ffmpeg -v error -y -i "$video" -map 0:v:0 -map 0:a:0 -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$GITHUB_WORKSPACE/output/storyteller_preview/$SLNEWS_VOICE.mp4"
+          ffprobe -v error -show_streams "$GITHUB_WORKSPACE/output/storyteller_preview/$SLNEWS_VOICE.mp4"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: storyteller-preview
+          name: storyteller-realistic-${{ matrix.voice }}
           path: output/storyteller_preview/
           if-no-files-found: error
