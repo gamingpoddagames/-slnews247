@@ -1,19 +1,19 @@
 {
-  "checked_at": 1796474590.3436394,
+  "checked_at": 1796495061.4795203,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "http": 200,
-      "entries": 3,
-      "fresh_sinhala": 3,
+      "entries": 2,
+      "fresh_sinhala": 1,
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml"
     },
     {
       "source": "Ada Derana Sinhala",
       "http": 200,
       "entries": 25,
-      "fresh_sinhala": 11,
+      "fresh_sinhala": 8,
       "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
@@ -113,7 +113,7 @@
       "source": "Neth Sports",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 4,
+      "fresh_sinhala": 2,
       "feed_url": "https://www.nethnews.lk/sports/feed/"
     },
     {
