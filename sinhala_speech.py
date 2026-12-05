@@ -40,6 +40,17 @@ def integer_words(n):
     raise ValueError('Unsupported number')
 
 # Large-scale amounts are spoken from largest to smallest, with local lakh/crore units.
+def ordinal_words(n):
+    if n == 1:
+        return 'පළමු'
+    if n in (2, 3, 4):
+        return {2:'දෙවන',3:'තුන්වන',4:'සිව්වන'}[n]
+    if 20 <= n < 100 and n % 10 == 0:
+        return PREFIX[n]+' වන'
+    if n >= 100 and n % 100 and n % 100 in PREFIX:
+        return integer_words(n - n % 100).removesuffix('ය')+' '+PREFIX[n % 100]+' වන'
+    return integer_words(n)+' වන'
+
 def number_words(raw):
     raw = raw.replace(',','')
     if raw.startswith('-'):
@@ -71,6 +82,7 @@ def iso_date(m):
 # Restore only reviewed, unambiguous spellings when upstream text already
 # lacks a conjunct joiner. Never insert ZWJ between arbitrary consonants.
 _KNOWN_WORDS = {
+    'මංගල්ය': 'මංගල්‍ය',
     'ශ්රී': 'ශ්‍රී',
     'වෛද්ය': 'වෛද්‍ය',
     'වික්රමසිංහ': 'වික්‍රමසිංහ',
@@ -108,6 +120,7 @@ def normalize(text):
     text = re.sub(r'('+NUM+r')\s*%',lambda m:'සියයට '+number_words(m[1]),text)
     text = re.sub(r'(?<!\d)([01]?\d|2[0-3]):([0-5]\d)(?!\d)',lambda m:integer_words(int(m[1]))+('ට' if int(m[2]) == 0 else ' පසු වී විනාඩි '+integer_words(int(m[2]))+'ට'),text)
     text = re.sub(r'\b(?:USD|US\$)\s*('+NUM+r')',lambda m:'ඇමරිකානු ඩොලර් '+number_words(m[1]),text,flags=re.I)
+    text = re.sub(r'(?<![\d.,])([0-9]+)\s*(?:වැනි|වන)(?![\u0d80-\u0dff])', lambda m: ordinal_words(int(m[1])), text)
     text = re.sub(r'(?<!\d)('+NUM+r')(?!\d)',lambda m:number_words(m[1]),text)
     for a,b in [('LKR','රුපියල්'),('USD','ඇමරිකානු ඩොලර්'),('CBSL','ශ්‍රී ලංකා මහ බැංකුව')]:
         text = re.sub(r'\b'+a+r'\b',b,text)
