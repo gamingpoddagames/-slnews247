@@ -27,3 +27,12 @@ class SinhalaSpeechTests(unittest.TestCase):
         self.assertEqual(normalize('ක්\u200cර'), 'ක්\u200cර')
     def test_numbers_preserve_conjuncts(self):
         self.assertEqual(normalize('ශ්‍රී ලංකාවේ රු. 2,500'), 'ශ්‍රී ලංකාවේ රුපියල් දෙදහස් පන්සියය')
+
+    def test_news_ordinals(self):
+        for raw, expected in [('50 වන වරට','පනස් වන වරට'),('20 වන','විසි වන'),('30 වැනි','තිස් වන'),('1 වන','පළමු'),('2වන','දෙවන'),('51 වන','පනස් එක වන'),('50%','සියයට පනහ'),('රු. 50','රුපියල් පනහ')]:
+            with self.subTest(raw=raw):
+                self.assertEqual(normalize(raw), expected)
+
+    def test_mangalya_spelling(self):
+        self.assertEqual(normalize('මහා මංගල්යය'), 'මහා මංගල්‍යය')
+        self.assertEqual(normalize('මහා මංගල්‍යය'), 'මහා මංගල්‍යය')
