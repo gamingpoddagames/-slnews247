@@ -27,6 +27,6 @@ def conversational(text):
 
 def phrasing(text):
     # Keep punctuation-driven pauses and avoid arbitrary word-count slicing.
-    pieces = re.split(r'(?<=[.!?।])\s+|(?<=[;])\s+', text)
-    return [(p.strip(), 0.32 if p.rstrip().endswith(('.', '!', '?','।')) else 0.18)
+    pieces = re.split(r'(?<=[.!?।;,])\s+', text)
+    return [(p.strip(), 0.48 if p.rstrip().endswith(('.', '!', '?','।')) else (0.28 if p.rstrip().endswith(';') else 0.19))
             for p in pieces if p.strip()]
