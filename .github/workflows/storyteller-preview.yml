@@ -34,10 +34,11 @@ jobs:
           sudo apt-get install -y ffmpeg libsndfile1 espeak-ng libgl1
           python -m venv "$RUNNER_TEMP/voiceenv"
           source "$RUNNER_TEMP/voiceenv/bin/activate"
-          pip install -r requirements.txt
-          python -m pip install --upgrade pip setuptools wheel 'flit_core>=3.11,<4'
+          python -m pip install --upgrade 'pip==25.3' 'setuptools==69.5.1' 'wheel==0.45.1' 'flit_core>=3.11,<4'
           python -m pip install --only-binary=:all: --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu 'torch==2.5.1+cpu' 'torchaudio==2.5.1+cpu'
-          pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
+          pip install 'TTS==0.21.1' 'numpy==1.22.0' 'numba==0.57.1' 'huggingface_hub==0.36.2' 'setuptools==69.5.1' 'click==8.1.8' 'transformers==4.40.2' 'python-dateutil==2.9.0.post0' 'Pillow==11.3.0' 'requests==2.32.4' 'beautifulsoup4==4.13.4'
+          python -m pip check
+          python -c 'import pkg_resources; from TTS.utils.synthesizer import Synthesizer; import torch, numba, librosa; print(torch.__version__)'
           mkdir -p output/storyteller_preview
           python - <<'PY'
           from voice import create_voice
@@ -58,12 +59,15 @@ jobs:
           git clone --depth 1 https://github.com/OpenTalker/SadTalker.git "$RUNNER_TEMP/SadTalker"
           python -m venv "$RUNNER_TEMP/animenv"
           source "$RUNNER_TEMP/animenv/bin/activate"
-          python -m pip install --upgrade pip setuptools wheel 'flit_core>=3.11,<4'
+          python -m pip install --upgrade 'pip==25.3' 'setuptools==69.5.1' 'wheel==0.45.1' 'flit_core>=3.11,<4'
           python -m pip install --only-binary=:all: --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu 'torch==2.1.2+cpu' 'torchvision==0.16.2+cpu'
           cd "$RUNNER_TEMP/SadTalker"
-          printf 'numpy==1.23.4\nnumba==0.57.1\nopencv-python<4.12\nopencv-python-headless<4.12\n' > constraints.txt
+          printf 'numpy==1.23.4\nnumba==0.57.1\nopencv-python==4.10.0.84\nopencv-python-headless==4.10.0.84\nsetuptools==69.5.1\ngfpgan==1.3.8\nav==12.3.0\nsafetensors==0.4.5\n' > constraints.txt
           grep -v '^gradio' requirements.txt > inference-requirements.txt
           pip install -c constraints.txt -r inference-requirements.txt
+          python -m pip check
+          python -c 'import pkg_resources, torch, torchvision, cv2, librosa, gfpgan, basicsr, face_alignment; print(torch.__version__)'
+          python inference.py --help
       - name: Cache face animation weights
         uses: actions/cache@v4
         with:
@@ -78,6 +82,9 @@ jobs:
             bash scripts/download_models.sh
           fi
           test -s checkpoints/SadTalker_V0.0.2_512.safetensors
+          test -s checkpoints/mapping_00109-model.pth.tar
+          test -s checkpoints/mapping_00229-model.pth.tar
+          test -s gfpgan/weights/GFPGANv1.4.pth
       - name: Render AI talking portrait
         run: |
           source "$RUNNER_TEMP/animenv/bin/activate"
