@@ -15814,7 +15814,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796441247.6729462,
+  "last_scan_at": 1796442050.5472493,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -22589,8 +22589,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796279700
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796442050.5472493
     },
     "fb0f79d2cc30ad95e7fce96e": {
       "at": 1796418447.9600384,
@@ -22602,8 +22607,13 @@
         "source": "Neth International",
         "published": 1796279095
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796442050.5472493
     },
     "38f0567b8ac7b560ea233ab7": {
       "at": 1796418447.9600384,
@@ -22615,8 +22625,13 @@
         "source": "Lankadeepa Business",
         "published": 1796278200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "photo_news_reel:licensed_subject_stock",
+      "last_attempt_at": 1796442050.5472493
     },
     "a2efd0ede4b5a620e561b957": {
       "at": 1796418447.9600384,
@@ -24255,6 +24270,42 @@
       },
       "status": "queued",
       "queued_at": 1796441247.6729462
+    },
+    "adc22afe564e4bddbfe0f477": {
+      "article": {
+        "id": "adc22afe564e4bddbfe0f477",
+        "title_si": "ආබාධිත අයට අද මෙට්‍රෝ නොමිලේ",
+        "summary_si": "ජාත්‍යන්තර ආබාධ සහිත පුද්ගලයින්ගේ දිනය නිමිත්තෙන් ආබාධ සහිත පුද්ගලයින් වෙනුවෙන් අද (03) නොමිලේ ප්‍රවාහන පහසුකම් සැලසීමට ලංකා මෙට්‍රෝ ට්‍රාන්සිට් සමාගම තීරණය කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආබාධිත-අයට-අද-මෙට්‍රෝ-නොමිලේ/1-701491",
+        "source": "Lankadeepa Latest",
+        "published": 1796279700
+      },
+      "status": "queued",
+      "queued_at": 1796442050.5472493
+    },
+    "fb0f79d2cc30ad95e7fce96e": {
+      "article": {
+        "id": "fb0f79d2cc30ad95e7fce96e",
+        "title_si": "බොරතෙල් මිල තවදුරටත් ඉහළට",
+        "summary_si": "ලෝක වෙළඳපොළේ බොරතෙල් මිල තවදුරටත් ඉහළ යමින් ඇති බව විදෙස් මාධ්‍ය වාර්තා කරනවා. ඒ අනුව බ්‍රෙන්ට් වර්ගයේ බොරතෙල් බැරලයක මිල ශත 20කින් ඉහළ ගොස් ඇමරිකානු ඩොලර් 95. 53ක් ලෙස සටහන්ව තිබෙනවා. ඇමරිකානු WTI බොරතෙල් බැරලයක මිල ද ශත 17කින්ඉහළ ගොස් ඩොලර් 87. 16ක් ලෙස වාර්තා වන බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. ගල්ෆ් කලාපයේ ඉන්ධන ප්‍රවාහන නෞකා වෙත ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%9c%e0%b6%bb%e0%b6%ad%e0%b7%99%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%bd-%e0%b6%ad%e0%b7%80%e0%b6%af%e0%b7%94%e0%b6%bb%e0%b6%a7%e0%b6%ad%e0%b7%8a-%e0%b6%89%e0%b7%84%e0%b7%85-2/",
+        "source": "Neth International",
+        "published": 1796279095
+      },
+      "status": "queued",
+      "queued_at": 1796442050.5472493
+    },
+    "38f0567b8ac7b560ea233ab7": {
+      "article": {
+        "id": "38f0567b8ac7b560ea233ab7",
+        "title_si": "2027 දී බිලියන 3800 ක ණය ගන්න වෙනවා",
+        "summary_si": "2027 වසර සඳහා ඉදිරිපත් කර ඇති අයවැය ලේඛනයේ ප්‍රධානතම වැය ශීර්ෂ හතර වෙනුවෙන් ප්‍රමාණවත් මුදල් රජය සතු නොමැති බවත්, ඒ අනුව එම මුදල්පි යවා ගැනීමට රජයට ලබන වසරේදී රුපියල් බිලියන 3,800ක් ණයට ගැනීමට සිදුව තිබෙන බවත් ජනාධිපති අනුර කුමාර දිසානායක මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/2027-දී-බිලියන-3800-ක-ණය--ගන්න-වෙනවා/9-701488",
+        "source": "Lankadeepa Business",
+        "published": 1796278200
+      },
+      "status": "queued",
+      "queued_at": 1796442050.5472493
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -24711,7 +24762,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796441386.3627756,
+      "checked_at": 1796442196.7222703,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -24745,6 +24796,12 @@
     "sha256:af6465d103f33bc0777e952188b985a886552ba3002646502ed815a4a229d833": "4b1872ee0a89d7d7f6fd5936",
     "source:https://www.pexels.com/photo/3d-render-of-calculator-and-coins-12198531/": "4b1872ee0a89d7d7f6fd5936",
     "sha256:b25a17d6bfd1a026fb3426a350a9ba9ee119025d6f1d5cba78abf5276377f1d9": "4b1872ee0a89d7d7f6fd5936",
-    "source:https://www.pexels.com/photo/close-up-view-of-loose-change-and-calculator-on-wooden-surface-6927350/": "4b1872ee0a89d7d7f6fd5936"
+    "source:https://www.pexels.com/photo/close-up-view-of-loose-change-and-calculator-on-wooden-surface-6927350/": "4b1872ee0a89d7d7f6fd5936",
+    "sha256:8f2a8a5c5ad47a809a4fb326527ee8e4a4897f82fb6d319d3d221700910cbcc1": "38f0567b8ac7b560ea233ab7",
+    "source:https://www.pexels.com/photo/financial-analysis-with-calculator-and-report-33175667/": "38f0567b8ac7b560ea233ab7",
+    "sha256:3d01aaac04f29971b33f4c7334a3940999dac2c66f615ee0554beb28205ac107": "38f0567b8ac7b560ea233ab7",
+    "source:https://www.pexels.com/photo/black-calculator-near-ballpoint-pen-on-white-printed-paper-53621/": "38f0567b8ac7b560ea233ab7",
+    "sha256:99882ae76c178683684eac1b1bc65532afce07d2c3788ee27cc811982d4c0a91": "38f0567b8ac7b560ea233ab7",
+    "source:https://www.pexels.com/photo/monthly-budget-planning-7054399/": "38f0567b8ac7b560ea233ab7"
   }
 }
