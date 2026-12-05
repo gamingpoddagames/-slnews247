@@ -15770,6 +15770,29 @@
         }
       },
       "uncertain": {}
+    },
+    "de4268ff2cbc01fcc4bfabf4": {
+      "article": {
+        "id": "de4268ff2cbc01fcc4bfabf4",
+        "title_si": "ගල්අඟුරු වාර්තාව මේ මස අග ජනපතිට",
+        "summary_si": "ගල් අඟුරු ගනුදෙනු සම්බන්ධයෙන් විමර්ශන පැවැත්වූ ජනාධිපති විමර්ශන කොමිෂන් සභාවේ අවසන් වාර්තාව මේ මස අග ජනාධිපතිවරයාට බාරදීමට නියමිතය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගල්අඟුරු-වාර්තාව-මේ-මස-අග-ජනපතිට/1-701588",
+        "source": "Lankadeepa Latest",
+        "published": 1796440020
+      },
+      "receipts": {
+        "telegram": {
+          "id": "1657",
+          "at": 1796440885.5456865,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129459733318605",
+          "at": 1796440885.5456865,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -15791,7 +15814,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796440182.795344,
+  "last_scan_at": 1796440885.5456865,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -21146,10 +21169,14 @@
         "source": "Siyatha News",
         "published": 1796276078
       },
-      "status": "queued",
-      "destinations": {},
-      "last_attempt_at": 1796312285.5052655,
-      "media_status": "awaiting_verified_event_media"
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "last_attempt_at": 1796440885.5456865,
+      "media_status": "awaiting_verified_event_media",
+      "format": "original_news_reel"
     },
     "3df2dc43fb1af5d44f991f30": {
       "at": 1796284063.4791212,
@@ -22769,8 +22796,31 @@
         "source": "Lankadeepa Latest",
         "published": 1796439720
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796440885.5456865
+    },
+    "de4268ff2cbc01fcc4bfabf4": {
+      "at": 1796440885.5456865,
+      "article": {
+        "id": "de4268ff2cbc01fcc4bfabf4",
+        "title_si": "ගල්අඟුරු වාර්තාව මේ මස අග ජනපතිට",
+        "summary_si": "ගල් අඟුරු ගනුදෙනු සම්බන්ධයෙන් විමර්ශන පැවැත්වූ ජනාධිපති විමර්ශන කොමිෂන් සභාවේ අවසන් වාර්තාව මේ මස අග ජනාධිපතිවරයාට බාරදීමට නියමිතය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගල්අඟුරු-වාර්තාව-මේ-මස-අග-ජනපතිට/1-701588",
+        "source": "Lankadeepa Latest",
+        "published": 1796440020
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796440885.5456865
     }
   },
   "reels_started_at": 1795349700,
@@ -24118,6 +24168,42 @@
       },
       "status": "queued",
       "queued_at": 1796440182.795344
+    },
+    "b988411557cfaab1d79f8411": {
+      "article": {
+        "id": "b988411557cfaab1d79f8411",
+        "title_si": "හැරී කුමරු සහ Meghan Markleට අමතර පොලිස් ආරක්ෂාව ලබාදීම ප්‍රතික්ෂේප කෙරේ",
+        "summary_si": "හැරී කුමරු සහ ඔහුගේ බිරිඳ Meghan Markleට එක්සත් රාජධානියේදී අමතර පොලිස් ආරක්ෂාව ලබාදීම රජය විසින් ප්‍රතික්ෂේප කර ඇති බව BBC වාර්තා කරයි. ඔවුන්ගේ වත්මන් ආරක්ෂක විධිවිධාන ප්‍රමාණවත් බවට තීරණය කර ඇති අතර, අමතර මහජන මුදල් වැය කර ආරක්ෂාව වැඩි කිරීමට සැලසුමක් නොමැත.",
+        "link": "https://siyathanews.lk/archives/175025",
+        "source": "Siyatha News",
+        "published": 1796276078
+      },
+      "status": "queued",
+      "queued_at": 1796440885.5456865
+    },
+    "265cf5d71da8fe753c722140": {
+      "article": {
+        "id": "265cf5d71da8fe753c722140",
+        "title_si": "මහනුවර - මහියංගන පාරට ගල් පෙරළේ",
+        "summary_si": "අධික වර්ෂාවත් සමග මහනුවර මහියංගන ප්‍රධාන මහා මාර්ගයේ ,උඩදුම්බර කහටගොල්ල පාළම අසළින් ,මාර්ගයට ගල් පෙරළී පස් කඳු කඩා වැටී අවහිර වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහනුවර---මහියංගන-පාරට-ගල්-පෙරළේ/1-701587",
+        "source": "Lankadeepa Latest",
+        "published": 1796439720
+      },
+      "status": "queued",
+      "queued_at": 1796440885.5456865
+    },
+    "de4268ff2cbc01fcc4bfabf4": {
+      "article": {
+        "id": "de4268ff2cbc01fcc4bfabf4",
+        "title_si": "ගල්අඟුරු වාර්තාව මේ මස අග ජනපතිට",
+        "summary_si": "ගල් අඟුරු ගනුදෙනු සම්බන්ධයෙන් විමර්ශන පැවැත්වූ ජනාධිපති විමර්ශන කොමිෂන් සභාවේ අවසන් වාර්තාව මේ මස අග ජනාධිපතිවරයාට බාරදීමට නියමිතය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගල්අඟුරු-වාර්තාව-මේ-මස-අග-ජනපතිට/1-701588",
+        "source": "Lankadeepa Latest",
+        "published": 1796440020
+      },
+      "status": "queued",
+      "queued_at": 1796440885.5456865
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -24574,7 +24660,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796440345.890653,
+      "checked_at": 1796441030.0109625,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
