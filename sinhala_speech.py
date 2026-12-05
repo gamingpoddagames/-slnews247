@@ -57,7 +57,7 @@ def currency(match):
     whole, dot, fraction = raw.partition('.')
     if dot and len(fraction)<=2:
         cents = int(fraction.ljust(2,'0'))
-        return 'රුපියල් '+integer_words(int(whole))+('යි ශත '+integer_words(cents) if cents else '')
+        return 'රුපියල් '+integer_words(int(whole))+(' සහ ශත '+integer_words(cents) if cents else '')
     return 'රුපියල් '+number_words(raw)
 
 def iso_date(m):
@@ -106,7 +106,7 @@ def normalize(text):
     text = re.sub(r'(?:රුපියල්|රු\.?|LKR|Rs\.?)\s*('+NUM+r')(?![\d,])',currency,text,flags=re.I)
     text = re.sub(r'(?<!\d)('+NUM+r')\s*(?:LKR|රුපියල්|රු\.)(?!\w)',currency,text,flags=re.I)
     text = re.sub(r'('+NUM+r')\s*%',lambda m:'සියයට '+number_words(m[1]),text)
-    text = re.sub(r'(?<!\d)([01]?\d|2[0-3]):([0-5]\d)(?!\d)',lambda m:integer_words(int(m[1]))+'යි '+integer_words(int(m[2]))+'ට',text)
+    text = re.sub(r'(?<!\d)([01]?\d|2[0-3]):([0-5]\d)(?!\d)',lambda m:integer_words(int(m[1]))+('ට' if int(m[2]) == 0 else ' පසු වී විනාඩි '+integer_words(int(m[2]))+'ට'),text)
     text = re.sub(r'\b(?:USD|US\$)\s*('+NUM+r')',lambda m:'ඇමරිකානු ඩොලර් '+number_words(m[1]),text,flags=re.I)
     text = re.sub(r'(?<!\d)('+NUM+r')(?!\d)',lambda m:number_words(m[1]),text)
     for a,b in [('LKR','රුපියල්'),('USD','ඇමරිකානු ඩොලර්'),('CBSL','ශ්‍රී ලංකා මහ බැංකුව')]:
