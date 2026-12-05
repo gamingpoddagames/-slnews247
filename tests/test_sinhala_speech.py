@@ -4,8 +4,11 @@ from sinhala_speech import normalize, integer_words
 
 class SinhalaSpeechTests(unittest.TestCase):
     def test_currency(self):
-        self.assertEqual(normalize('රු. 2,500.50'), 'රුපියල් දෙදහස් පන්සියයයි ශත පනහ')
+        self.assertEqual(normalize('රු. 2,500.50'), 'රුපියල් දෙදහස් පන්සියය සහ ශත පනහ')
         self.assertEqual(normalize('LKR 1500'), 'රුපියල් එක් දහස් පන්සියය')
+    def test_clock(self):
+        self.assertEqual(normalize('06:00'), 'හයට')
+        self.assertEqual(normalize('06:30'), 'හය පසු වී විනාඩි තිහට')
     def test_decimal_percent(self):
         self.assertEqual(normalize('5.25%'), 'සියයට පහ දශම දෙක පහ')
     def test_preserve_large_value(self):
