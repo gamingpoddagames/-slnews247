@@ -46,6 +46,11 @@ def _load_m1():
     spec.loader.exec_module(module)
     return Synthesizer(tts_checkpoint=model, tts_config_path=config, use_cuda=False), module.sinhala_to_roman
 
+def m1_pronunciation(text, romanize):
+    # Speech-only spelling for the reported conjunct. Preserve public text.
+    text = re.sub(r'මංගල්‍ය', 'මංගල්ය', text)
+    return romanize(text)
+
 def create_voice(script, output_file):
     script = spoken_text(script)
     if not script:
@@ -67,7 +72,7 @@ def create_voice(script, output_file):
             if hasattr(model, 'length_scale'):
                 model.length_scale = 1.035
             for unit, pause in phrasing(script):
-                waveform = np.asarray(synth.tts(convert(unit)), dtype=np.float32).reshape(-1)
+                waveform = np.asarray(synth.tts(m1_pronunciation(unit, convert) if male else convert(unit)), dtype=np.float32).reshape(-1)
                 if not len(waveform) or not np.isfinite(waveform).all():
                     raise RuntimeError('Invalid Narration sentence audio')
                 peak = float(np.max(np.abs(waveform)))
