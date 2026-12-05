@@ -35,7 +35,8 @@ jobs:
           python -m venv "$RUNNER_TEMP/voiceenv"
           source "$RUNNER_TEMP/voiceenv/bin/activate"
           pip install -r requirements.txt
-          pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --upgrade pip setuptools wheel 'flit_core>=3.11,<4'
+          python -m pip install --only-binary=:all: --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu 'torch==2.5.1+cpu' 'torchaudio==2.5.1+cpu'
           pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
           mkdir -p output/storyteller_preview
           python - <<'PY'
@@ -57,7 +58,8 @@ jobs:
           git clone --depth 1 https://github.com/OpenTalker/SadTalker.git "$RUNNER_TEMP/SadTalker"
           python -m venv "$RUNNER_TEMP/animenv"
           source "$RUNNER_TEMP/animenv/bin/activate"
-          pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --upgrade pip setuptools wheel 'flit_core>=3.11,<4'
+          python -m pip install --only-binary=:all: --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu 'torch==2.1.2+cpu' 'torchvision==0.16.2+cpu'
           cd "$RUNNER_TEMP/SadTalker"
           printf 'numpy==1.23.4\nnumba==0.57.1\nopencv-python<4.12\nopencv-python-headless<4.12\n' > constraints.txt
           grep -v '^gradio' requirements.txt > inference-requirements.txt
