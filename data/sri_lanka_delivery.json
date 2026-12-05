@@ -15814,7 +15814,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796440885.5456865,
+  "last_scan_at": 1796441247.6729462,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -22558,8 +22558,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796277540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796441247.6729462
     },
     "d71e3bda0ef346bb0ecb293a": {
       "at": 1796418447.9600384,
@@ -22623,8 +22628,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796278080
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796441247.6729462
     },
     "aab2538437101881b6648769": {
       "at": 1796418447.9600384,
@@ -22636,8 +22646,13 @@
         "source": "Lankadeepa Business",
         "published": 1796277720
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796441247.6729462
     },
     "d81923c6f031cb3903e3f59d": {
       "at": 1796418447.9600384,
@@ -24204,6 +24219,42 @@
       },
       "status": "queued",
       "queued_at": 1796440885.5456865
+    },
+    "e16ca5aa86d372c8bcd2bb08": {
+      "article": {
+        "id": "e16ca5aa86d372c8bcd2bb08",
+        "title_si": "රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට 2028 දී විධිමත් ක්‍රමවේදයක්",
+        "summary_si": "ආර්ථිකය ප්‍රසාරණය වීමත් සමග 2028 වර්ෂයේදී දීමනා ප්‍රතිසංස්කරණ හෝ වෙනත් විධිමත් ක්‍රමවේදයක් මගින් රාජ්‍ය සේවකයන්ගේ ශ්‍රමය ඇගයීමට කටයුතු කිරීම රජයේ අපේක්ෂාව බව මුදල් සහ ක්‍රමසම්පාදන නියෝජ්‍ය අමාත්‍ය ආචාර්ය අනිල් ජයන්ත ප්‍රනාන්දු මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවකයන්ගේ-ශ්‍රමය-ඇගයීමට-2028-දී-විධිමත්-ක්‍රමවේදයක්/1-701483",
+        "source": "Lankadeepa Latest",
+        "published": 1796277540
+      },
+      "status": "queued",
+      "queued_at": 1796441247.6729462
+    },
+    "a2efd0ede4b5a620e561b957": {
+      "article": {
+        "id": "a2efd0ede4b5a620e561b957",
+        "title_si": "ජීවත්වීමට අවශ්‍ය අවම මුදල රුපියල් 17,814 ක් වෙයි",
+        "summary_si": "මෙරට ජීවත් වන පුද්ගලයකුට සිය මූලික අවශ්‍යතා සපුරාගැනීම සඳහා මාසිකව වැය වන අවම වියදම පසුගිය ඔක්තෝබර් මාසයේ දී රුපියල් 17,814ක් ලෙසින් ගණනය කර ඇතැයි ජන ලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජීවත්වීමට-අවශ්‍ය-අවම-මුදල-රුපියල්-17-814-ක්-වෙයි/1-701486",
+        "source": "Lankadeepa Latest",
+        "published": 1796278080
+      },
+      "status": "queued",
+      "queued_at": 1796441247.6729462
+    },
+    "aab2538437101881b6648769": {
+      "article": {
+        "id": "aab2538437101881b6648769",
+        "title_si": "සුරාබදු දෙපාර්තමේන්තුවේ ආදායම් ඉලක්කය මාසයකට පෙර සපුරයි",
+        "summary_si": "2026 වර්ෂය සඳහා සුරාබදු දෙපාර්තමේන්තුවට ලබාදී තිබූ රුපියල් බිලියන 245ක ආදායම් ඉලක්කය නොවැම්බර් මස 30 වනවිට සම්පූර්ණ කරමින්, රුපියල් බිලියන 253. 7ක සමස්ත ආදායමක් උපයා ගැනීමට එම දෙපාර්තමේන්තුව සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/සුරාබදු-දෙපාර්තමේන්තුවේ-ආදායම්-ඉලක්කය-මාසයකට-පෙර-සපුරයි/9-701485",
+        "source": "Lankadeepa Business",
+        "published": 1796277720
+      },
+      "status": "queued",
+      "queued_at": 1796441247.6729462
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -24660,7 +24711,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796441030.0109625,
+      "checked_at": 1796441386.3627756,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
