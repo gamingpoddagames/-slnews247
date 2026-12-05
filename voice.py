@@ -1,4 +1,4 @@
-"""Production Sinhala narration: owner-selected Oshadi V2 only."""
+"""Production Sinhala narration: M1 trial with selectable Oshadi V2."""
 import os
 import re
 import subprocess
@@ -29,6 +29,23 @@ def _load_oshadi():
     config = hf_hub_download(VOICE_NAME, 'config.json', revision=VOICE_REVISION)
     return Synthesizer(tts_checkpoint=model, tts_config_path=config, use_cuda=False)
 
+@lru_cache(maxsize=1)
+def _load_m1():
+    from huggingface_hub import hf_hub_download
+    from TTS.utils.synthesizer import Synthesizer
+    import importlib.util
+    import torch
+    torch.set_num_threads(min(4, os.cpu_count() or 1))
+    repo = 'dialoglk/SinhalaVITS-TTS-M1'
+    revision = '033d0ed'
+    model = hf_hub_download(repo, 'Sanjaya_170000.pth', revision=revision)
+    config = hf_hub_download(repo, 'Sanjaya_config.json', revision=revision)
+    romanizer = hf_hub_download(repo, 'romanizer.py', revision=revision)
+    spec = importlib.util.spec_from_file_location('m1_romanizer', romanizer)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return Synthesizer(tts_checkpoint=model, tts_config_path=config, use_cuda=False), module.sinhala_to_roman
+
 def create_voice(script, output_file):
     script = spoken_text(script)
     if not script:
@@ -36,7 +53,8 @@ def create_voice(script, output_file):
     output = Path(output_file)
     output.parent.mkdir(parents=True, exist_ok=True)
     try:
-        synth = _load_oshadi()
+        male = os.getenv('SLNEWS_VOICE', 'm1').lower() == 'm1'
+        synth, convert = _load_m1() if male else (_load_oshadi(), lambda s: s)
         with tempfile.TemporaryDirectory() as tmp:
             raw = Path(tmp) / 'raw.wav'
             import numpy as np
@@ -49,37 +67,37 @@ def create_voice(script, output_file):
             if hasattr(model, 'length_scale'):
                 model.length_scale = 1.035
             for unit, pause in phrasing(script):
-                waveform = np.asarray(synth.tts(unit), dtype=np.float32).reshape(-1)
+                waveform = np.asarray(synth.tts(convert(unit)), dtype=np.float32).reshape(-1)
                 if not len(waveform) or not np.isfinite(waveform).all():
-                    raise RuntimeError('Invalid Oshadi sentence audio')
+                    raise RuntimeError('Invalid Narration sentence audio')
                 peak = float(np.max(np.abs(waveform)))
                 if peak < 0.005:
-                    raise RuntimeError('Oshadi sentence is silent')
+                    raise RuntimeError('Narration sentence is silent')
                 # Coqui appends silence to each synthesis. Trim only outer
                 # silence, retaining 90ms around quiet consonants.
                 active = np.flatnonzero(np.abs(waveform) > max(0.0015, peak * 0.008))
                 if not len(active):
-                    raise RuntimeError('Oshadi sentence has no active speech')
-                margin = int(rate * 0.09)
+                    raise RuntimeError('Narration sentence has no active speech')
+                margin = int(rate * 0.14)
                 waveform = waveform[max(0, int(active[0])-margin):min(len(waveform), int(active[-1])+margin+1)]
                 segments.extend((waveform, np.zeros(int(rate*pause),dtype=np.float32)))
             if not segments:
-                raise RuntimeError('Oshadi produced no phrases')
+                raise RuntimeError('Narration produced no phrases')
             sf.write(str(raw), np.concatenate(segments), rate, subtype='PCM_16')
             if not raw.is_file() or raw.stat().st_size < 10000:
-                raise RuntimeError('Oshadi produced no audio')
+                raise RuntimeError('Narration produced no audio')
             encoded = Path(tmp) / 'master.mp3'
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(raw),
                             '-af', 'highpass=f=65,equalizer=f=2600:t=q:w=1.1:g=1.0,loudnorm=I=-16:TP=-1.5:LRA=7',
                             '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k',
                             str(encoded)], check=True, timeout=60)
             if encoded.stat().st_size < 10000:
-                raise RuntimeError('Oshadi output too short')
+                raise RuntimeError('Narration output too short')
             output.write_bytes(encoded.read_bytes())
-        print('Sinhala narration engine: Oshadi V2')
+        print('Sinhala narration engine:', 'M1 Sanjaya' if male else 'Oshadi V2')
         return True
     except Exception as exc:
-        print('Oshadi narration failed:', type(exc).__name__, str(exc)[:300])
+        print('Sinhala narration failed:', type(exc).__name__, str(exc)[:300])
         return False  # Never silently substitute a rejected voice.
 
 if __name__ == '__main__':
