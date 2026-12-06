@@ -1,13 +1,11 @@
 {
-  "checked_at": 1796553163.0380564,
+  "checked_at": 1796575186.3272316,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
-      "http": 200,
-      "entries": 2,
-      "fresh_sinhala": 2,
-      "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml"
+      "error": "HTTPError",
+      "http": 429
     },
     {
       "source": "Ada Derana Sinhala",
@@ -97,7 +95,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 3,
+      "fresh_sinhala": 5,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
@@ -111,7 +109,7 @@
       "source": "Neth Sports",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 2,
       "feed_url": "https://www.nethnews.lk/sports/feed/"
     },
     {
@@ -125,7 +123,7 @@
       "source": "Neth Politics",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 1,
       "feed_url": "https://www.nethnews.lk/politics/feed/"
     },
     {
@@ -167,7 +165,7 @@
       "source": "Lanka Truth Sport",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 1,
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6"
     }
   ]
