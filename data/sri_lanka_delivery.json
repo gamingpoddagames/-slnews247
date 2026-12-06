@@ -16884,7 +16884,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796568660
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "59917f5c8a794ef965fe0288": {
       "article": {
@@ -16895,7 +16896,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796570640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f73a18851d06107ccbdd2677": {
       "article": {
@@ -16906,7 +16908,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1796571401
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -26593,6 +26596,21 @@
       "id": "6530163126714767328",
       "url": "https://slnews247live.blogspot.com/2026/12/blog-post_917.html",
       "at": 1796547078.6453729
+    },
+    "8b2bcd1d892a460981f75248": {
+      "id": "8456514767285768655",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_873.html",
+      "at": 1796579484.9205887
+    },
+    "4980f884a490c920f5a4d0fb": {
+      "id": "8573033780784048954",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_480.html",
+      "at": 1796579502.2555864
+    },
+    "78e6c6036fc9afc4424e86fc": {
+      "id": "5930137873443333483",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_136.html",
+      "at": 1796579518.8738313
     }
   },
   "vidiq_tiktok": {},
