@@ -1,11 +1,13 @@
 {
-  "checked_at": 1796575186.3272316,
+  "checked_at": 1796583135.2486935,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
-      "error": "HTTPError",
-      "http": 429
+      "http": 200,
+      "entries": 1,
+      "fresh_sinhala": 0,
+      "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml"
     },
     {
       "source": "Ada Derana Sinhala",
