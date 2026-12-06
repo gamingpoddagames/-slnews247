@@ -1,12 +1,12 @@
 {
-  "checked_at": 1796523338.0809126,
+  "checked_at": 1796543412.675236,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "http": 200,
       "entries": 2,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 2,
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml"
     },
     {
@@ -28,7 +28,7 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 9,
+      "fresh_sinhala": 10,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
@@ -97,7 +97,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 4,
+      "fresh_sinhala": 3,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
