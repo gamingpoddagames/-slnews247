@@ -17804,7 +17804,18 @@
         "source": "Lankadeepa Business",
         "published": 1796637960
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1814",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129965755318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "826f252e1522c51827ae1ee6": {
@@ -17816,7 +17827,18 @@
         "source": "Lankadeepa Business",
         "published": 1796638080
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1815",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129965833318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4a5123966a76204cc25c3559": {
@@ -17828,7 +17850,18 @@
         "source": "Lankadeepa Business",
         "published": 1796638440
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1816",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129965935318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bfc38a84f18d9381663229cc": {
@@ -17840,7 +17873,18 @@
         "source": "Lankadeepa Business",
         "published": 1796638620
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1817",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129966061318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "90f8e40c489e8aa9572c31d6": {
@@ -17852,7 +17896,18 @@
         "source": "Lankadeepa Business",
         "published": 1796638800
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1818",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129966139318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "51fb732f020a7fc08c6fe2ae": {
@@ -17864,7 +17919,18 @@
         "source": "Lankadeepa Latest",
         "published": 1796639100
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1819",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129966247318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4d5c55bb0d4b9172399f1ce4": {
@@ -17876,7 +17942,18 @@
         "source": "Lankadeepa Business",
         "published": 1796639160
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1820",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129966319318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "04b5fb98d18c7eaa5c6cb971": {
@@ -17888,7 +17965,18 @@
         "source": "Lankadeepa Business",
         "published": 1796639280
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "1821",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122129966451318605",
+          "at": 1796683576.4519217,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5d4c2c7b0465f3ed7f2e6259": {
@@ -18172,7 +18260,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796668229.7439876,
+  "last_scan_at": 1796683576.4519217,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -25828,8 +25916,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796551980
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796683576.4519217
     },
     "11e044c7d8f8e92a544bcc6f": {
       "at": 1796553163.0380564,
@@ -25841,8 +25934,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796552160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796683576.4519217
     },
     "c681211c250341e37a7c7192": {
       "at": 1796553163.0380564,
@@ -25854,8 +25952,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796552520
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796683576.4519217
     },
     "478132d08a685cb2052cd49c": {
       "at": 1796575186.3272316,
@@ -26631,6 +26734,110 @@
         "link": "https://www.lankadeepa.lk/business/සහන-මිලට-ආදේශක-මත්පැන්-නිෂ්පාදනය-කිරීමට-අවධානය/9-701684",
         "source": "Lankadeepa Business",
         "published": 1796637900
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e50ed559ad68fe185190daa1": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "e50ed559ad68fe185190daa1",
+        "title_si": "කොටගල ප්ලාන්ටේෂන්ස් පාලන කොටස් අත්පත් කර ගැනීමට ලංකෙම් ඩිවලොප්මන්ට්ස් සැරසෙයි",
+        "summary_si": "ලංකෙම් ඩිවලොප්මන්ට්ස් පීඑල්සී සමාගම (LDPLC) විසින් කොටගල ප්ලාන්ටේෂන්ස් පීඑල්සී සමාගමේ සියයට 51. 43ක පාලන කොටස් අයිතිය අත්පත් කර ගැනීමට තීරණය කර ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කොටගල-ප්ලාන්ටේෂන්ස්-පාලන-කොටස්-අත්පත්-කර-ගැනීමට-ලංකෙම්-ඩිවලොප්මන්ට්ස්-සැරසෙයි/9-701685",
+        "source": "Lankadeepa Business",
+        "published": 1796637960
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "826f252e1522c51827ae1ee6": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "826f252e1522c51827ae1ee6",
+        "title_si": "ලංකෙම් ඩිවලොප්මන්ට්ස් වෙතින් රු. බි. 2.9 ක හිමිකම් නිකුතුවක්",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවේ ලැයිස්තුගත ලංකෙම් ඩිවලොප්මන්ට්ස් පීඑල්සී සමාගම සිය සාමාන්‍ය කොටස් මිලියන 320ක හිමිකම් නිකුතුවක් සිදු කිරීමට සූදානමින් සිටින බව පවසයි. පසුගියදා ඊට එම සමාගමේ අධ්‍යක්ෂ මණ්ඩල අනුමැතිය හිමිව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/ලංකෙම්-ඩිවලොප්මන්ට්ස්-වෙතින්-රු--බි--2-9-ක-හිමිකම්-නිකුතුවක්/9-701686",
+        "source": "Lankadeepa Business",
+        "published": 1796638080
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4a5123966a76204cc25c3559": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "4a5123966a76204cc25c3559",
+        "title_si": "ආසිරි සමූහය ආසිරි සර්ජිකල් හොස්පිටල්ස් සියයට 17.98ක් විකුණයි",
+        "summary_si": "කොළඹ කොටස් හුවමාරුවේ (CSE) ලැයිස්තුගත ආසිරි සර්ජිකල් හොස්පිටල් පීඑල්සී සමාගමේ වැඩිම කොටස් හිමිකාරීත්වයක් සහිත ආසිරි හොස්පිටල් හෝල්ඩින්ග්ස් පීඑල්සී සමාගම ඒ අතරින් කොටස් 95,000,000ක් අලෙවි කළ බව පවසයි. මෙය සමස්ත කොටස් අතරින් සියයට 17. 98 ක ප්‍රතිශතයකි.",
+        "link": "https://www.lankadeepa.lk/business/ආසිරි-සමූහය-ආසිරි-සර්ජිකල්-හොස්පිටල්ස්-සියයට-17-98ක්-විකුණයි/9-701687",
+        "source": "Lankadeepa Business",
+        "published": 1796638440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "bfc38a84f18d9381663229cc": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "bfc38a84f18d9381663229cc",
+        "title_si": "නැගෙනහිර පර්යන්තය සියයට 50ක ධාරිතාවකින් ක්‍රියාත්මක කරනවා - නියෝජ්‍ය අමාත්‍ය ජනිත",
+        "summary_si": "කොළඹ වරාය නැගෙනහිර පර්යන්තය ස්වකීය අංගණයේ මෙහෙයුම් ක්‍රියාවලිය කඩිනමින් ක්‍රියාත්මක කර එහි මෙහෙයුම් කටයුතු සියයට 50ක ධාරිතාවකින් ක්‍රියාත්මක කරන බව වරාය සහ සිවිල් ගුවන්සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/business/නැගෙනහිර-පර්යන්තය-සියයට-50ක-ධාරිතාවකින්-ක්‍රියාත්මක-කරනවා----නියෝජ්‍ය-අමාත්‍ය-ජනිත/9-701688",
+        "source": "Lankadeepa Business",
+        "published": 1796638620
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "90f8e40c489e8aa9572c31d6": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "90f8e40c489e8aa9572c31d6",
+        "title_si": "වාණිජ බැංකු පෞද්ගලික අංශයට දුන් ණය බිලියන 128 කින් ඉහළට",
+        "summary_si": "ඔක්තෝබර් මාසයේදී වාණිජ බැංකු හරහා මෙරට පෞද්ගලික අංශය වෙත ලබාදුන් ණය ප්‍රමාණය රුපියල් බිලියන 11,896. 8ක් ලෙස සටහන්ව තිබේ. ඒ අනුව මෙය සැප්තැම්බර් මාසයේදී ලබාදුන් රුපියල් බිලියන 11,768. 7ක ණය හා සැසඳීමේදී රුපියල් බිලියන 128. 1ක ඉහළ යෑමකි.",
+        "link": "https://www.lankadeepa.lk/business/වාණිජ-බැංකු-පෞද්ගලික-අංශයට-දුන්-ණය-බිලියන-128-කින්-ඉහළට/9-701690",
+        "source": "Lankadeepa Business",
+        "published": 1796638800
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "51fb732f020a7fc08c6fe2ae": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "51fb732f020a7fc08c6fe2ae",
+        "title_si": "වරුණ රාජපක්ෂ ඇප ඉල්ලයි",
+        "summary_si": "වැරදි සහගත ඡායාරූපයක් සමාජ මාධ්‍යයේ පළ කළේ යැයි කියන සිද්ධියක් සම්බන්ධයෙන් ප්‍රසිද්ධියේ සමාව අයැද සිටි සමගි ජන බලවේගයේ ගම්පහ ආසන සංවිධායක වරුණ දීප්ත රාජපක්ෂ මහතා අපේක්ෂිත ඇප අයදුම් පත්‍රයත් කොටුව මහේස්ත්‍රාත් පසන් අමරසේන මහතා හමුවේ අද ගොනු කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/වරුණ-රාජපක්ෂ-ඇප-ඉල්ලයි/1-701691",
+        "source": "Lankadeepa Latest",
+        "published": 1796639100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4d5c55bb0d4b9172399f1ce4": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "4d5c55bb0d4b9172399f1ce4",
+        "title_si": "නොවැම්බරයේදී මහ බැංකුව ඩොලර් මිලියන 336ක් මිලට අරන්",
+        "summary_si": "නොවැම්බර් මාසයේදී මහ බැංකුව වෙළෙඳපොළ හරහා එක්සත් ජනපද ඩොලර් මිලියන 336 ක ශුද්ධ මිලදී ගැනීමක් සිදු කර ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/නොවැම්බරයේදී-මහ-බැංකුව-ඩොලර්-මිලියන-336ක්-මිලට-අරන්/9-701693",
+        "source": "Lankadeepa Business",
+        "published": 1796639160
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "04b5fb98d18c7eaa5c6cb971": {
+      "at": 1796683576.4519217,
+      "article": {
+        "id": "04b5fb98d18c7eaa5c6cb971",
+        "title_si": "වාණිජ බැංකු රජයට දුන් ණය රුපියල් බිලියන 29.1 කින් ඉහළට",
+        "summary_si": "ඔක්තෝබර් මාසයේදී වාණිජ බැංකු හරහා රජය වෙත ලබාදුන් ශුද්ධ ණය රුපියල් බිලියන 7,681. 3ක් ලෙස සටහන්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/වාණිජ-බැංකු-රජයට-දුන්-ණය-රුපියල්-බිලියන-29-1-කින්-ඉහළට/9-701694",
+        "source": "Lankadeepa Business",
+        "published": 1796639280
       },
       "status": "queued",
       "destinations": {}
@@ -28701,6 +28908,42 @@
       },
       "status": "queued",
       "queued_at": 1796668229.7439876
+    },
+    "21cb8ec047c06683be117aeb": {
+      "article": {
+        "id": "21cb8ec047c06683be117aeb",
+        "title_si": "දෙදරු පියා කපා කොටා දමා පැන යති",
+        "summary_si": "කොස්ගම කඩුගොඩ වෙරළුපිටිය ප්‍රදේශයේ පදිංචි 36 හැවිරිදි දෙදරු පියෙකු සිය නිවසේ නිදා සිටියදී කළු පැහැති ඇදුම් ඇද මුහුණු ආවරණ සහිත හෙල්මට් පැලද සිටි බව පැවසෙන පුද්ගලයන් දෙදෙනකු නිවසට ඇතුළු වී තියුණු ආයුධ වලින් කපා කොටා පැන ගොස් ඇතැයි කොස්ගම පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙදරු-පියා-කපා-කොටා-දමා-පැන-යති/1-701620",
+        "source": "Lankadeepa Latest",
+        "published": 1796551980
+      },
+      "status": "queued",
+      "queued_at": 1796683576.4519217
+    },
+    "11e044c7d8f8e92a544bcc6f": {
+      "article": {
+        "id": "11e044c7d8f8e92a544bcc6f",
+        "title_si": "බෝවතැන්න ජලාශය උතුරයි",
+        "summary_si": "බෝවතැන්න ජලාශයේ වාන් දොරටු විවෘත කිරීමත් සමඟ පහළ ප්‍රදේශවල ගංවතුර අවදානමක් පවතින බැවින් දැඩි විමසිලිමත්ව සිටින ලෙස බෝවතැන්න ජලාශ භාර ඉන්ජිනේරු බුද්ධික මහේෂ් නවරත්න මහතා ජනතාවට දැනුම් දෙයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බෝවතැන්න-ජලාශය-උතුරයි/1-701621",
+        "source": "Lankadeepa Latest",
+        "published": 1796552160
+      },
+      "status": "queued",
+      "queued_at": 1796683576.4519217
+    },
+    "c681211c250341e37a7c7192": {
+      "article": {
+        "id": "c681211c250341e37a7c7192",
+        "title_si": "බන්ධනාගාර නියාමකගේ නිවෙසට පෙට්‍රල් බෝම්බ ප්‍රහාරයක්",
+        "summary_si": "මහර බන්ධනාගාරයේ සේවයේ නිරත නියාමකවරයකුගේ නවගමුව සුමනතිස්ස මාවතේ පිහිටි නිවසට පෙට්‍රල් බෝම්බ ප්‍රහාරයක් එල්ල කර ඇතැයි නවගමුව පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බන්ධනාගාර-නියාමකගේ-නිවෙසට-පෙට්‍රල්-බෝම්බ-ප්‍රහාරයක්/1-701622",
+        "source": "Lankadeepa Latest",
+        "published": 1796552520
+      },
+      "status": "queued",
+      "queued_at": 1796683576.4519217
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -28977,140 +29220,140 @@
     "ba910cf84a6f2aa063267495": {
       "status": "submitted",
       "caption": "🇱🇰 රාජ්‍ය ණය කළමනාකරණ කාර්යාලය දෙවැනි සංවත්සරය සමරයි\n\nමුදල්, ක්‍රමසම්පාදන සහ ආර්ථික සංවර්ධන අමාත්‍යාංශය යටතේ ක්‍රියාත්මක රාජ්‍ය ණය කළමනාකරණ කාර්යාලය (PDMO ) පසුගියදා සිය දෙවැනි සංවත්සරය සැමරීය. මේ නිමිත්තෙන් සංවිධානය කරන ලද සැමරුම් උත්සවය 2026 දෙසැම්බර් 02 වැනි දින පෙරවරුවේ මුදල් අමාත්‍යාංශ පරිශ්‍රයේදී පැවැත්වී තිබේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668396.6138258,
+      "checked_at": 1796683755.3513694,
       "post_id": "6b12bd80b4aacbb2205b14e4",
       "provider_status": "error"
     },
     "a4e0d84719b885df70eb5a94": {
       "status": "submitted",
       "caption": "🇱🇰 හිටපු මන්ත්‍රී බුද්ධික පතිරණ රිමාන්ඩ්\n\nඅපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව විසින් අත්අඩංගුවට ගත් හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ මහතා එළැඹෙන 18 වැනි දින දක්වා රක්ෂිත බන්ධනාගාරගත කර තිබෙනවා. ඒ, ඔහු මාතර මහේස්ත්‍රාත් අධිකරණයට ඉදිරිපත් කිරීමෙන් අනතුරුවයි. බුද්ධික පතිරණ මහතා අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව විසින් ඊයේ අත්අඩංගුවට ගනු ලැබුවා.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 17:31\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668396.8430753,
+      "checked_at": 1796683755.50843,
       "post_id": "6b12c09ab4aacbb2205ccca5",
       "provider_status": "error"
     },
     "b11cf8f0c2851729e1f815bc": {
       "status": "submitted",
       "caption": "🇱🇰 වසර 14කට පසු ශ්‍රී ලංකා ක්‍රිඩකයෙකු කැරම් ලෝක ශූරතාවලියේ අවසන් මහා තරගයට\n\nලෝක ශූරතා කැරම් කරගාවලියේ පිරිමි කේවල අවසන් මහා තරගයට සුදුසුකම් ලබා ගැනීමට ශ්‍රී ලංකාවේ අනාස් අහමඩ් අද සමත් වුණා. ශ්‍රී ලංකා ක්‍රිඩකයෙකු මෙලෙස ලෝක ශුරතා කැරම් තරගාවලියක අවසන් මහා තරගයක සුදුසුකම් ලබා ගත්තේ වසර 14කට පසුවයි.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-04 17:29\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668397.0102396,
+      "checked_at": 1796683755.6762033,
       "post_id": "6b12c09e52f78f3bb223a8d6",
       "provider_status": "error"
     },
     "85ec9519e5437949fdbb9bba": {
       "status": "submitted",
       "caption": "🇱🇰 ජයවර්ධනපුර රෝහලට නව සභාපතිවරයෙක්\n\nශ්‍රී ජයවර්ධනපුර මහ රෝහලේ නව සභාපතිවරයා ලෙස පත් කරනු ලැබූ විශේෂඥ වෛද්‍ය කුමාර වික්‍රමසිංහ මහතා වෙත ඊට අදාළ පත්වීම් ලිපිය ප්‍රදානය කිරීම අද (04) පස්වරුවේ සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍යාංශයේදී සිදු කෙරිණි.\n\n🕒 2026-12-04 18:31\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668397.1859105,
+      "checked_at": 1796683755.814077,
       "post_id": "6b12c38eb4aacbb2205e3e10",
       "provider_status": "error"
     },
     "861e4fd8bfd3b639b0209ebe": {
       "status": "submitted",
       "caption": "🇱🇰 උඩරට දුම්රිය ජනවාරියේ බදුල්ලට\n\nආපදා තත්ත්වය හේතුවෙන් හානි වූ උඩරට දුම්රිය මාර්ගය පිළිසකර කර ලබන වසරේ ජනවාරි 15 වන විට බදුල්ල දක්වා දුම්රිය ධාවනය යථා තත්ත්වයට පත් කිරීමට සැලසුම් කර ඇති බව අනාවරණය විය.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-04 14:50\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668397.396866,
+      "checked_at": 1796683755.9832644,
       "post_id": "6b12c39260279ccfc2a30078",
       "provider_status": "error"
     },
     "71e94455b1afeda51b06c483": {
       "status": "submitted",
       "caption": "🇱🇰 නොවැම්බරයේ ජාතික තේ අලෙවි සාමාන්‍යය රු.27.50 කින් පහළට\n\n2026 නොවැම්බර් මාසය සඳහා වන ජාතික තේ අලෙවි සාමාන්‍යය කිලෝවකට රුපියල් 1,189. 96 (එක්සත් ජනපද ඩොලර් 3. 58ක්) ලෙස වාර්තා වී තිබේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:48\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668397.5736783,
+      "checked_at": 1796683756.1373112,
       "post_id": "6b12c98d52f78f3bb228e9a7",
       "provider_status": "error"
     },
     "8a6c0cb156807150709b70ca": {
       "status": "submitted",
       "caption": "🇱🇰 ඇමරිකානු දූත පිරිසක් කොළඹ වරායේ නිරීක්ෂණ චාරිකාවක\n\nකොළඹ වරායේ ඉදිරි සංවර්ධන කටයුතු සහ ද්විපාර්ශ්වික සහයෝගීතාව පිළිබඳව සාකච්ඡා කිරීම සඳහා ඇමරිකා එක්සත් ජනපදයේ ඉහළ පෙළේ දූත පිරිසක් පෙරේදා (02) කොළඹ වරායේ සංචාරයක නිරත වී තිබේ.\n\n🕒 2026-12-04 14:44\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668397.8381305,
+      "checked_at": 1796683756.3030968,
       "post_id": "6b12c9919968a0dd869dc014",
       "provider_status": "error"
     },
     "6281bf2b36be52f3a06d105d": {
       "status": "submitted",
       "caption": "🇱🇰 ආර්ථික යථාවත්වීමත් සමග කොරියානු ආයෝජන යළි ලංකාවට පැමිණේවි\n\nශ්‍රී ලංකාවේ ආර්ථික යථාවත්විමත් සමගින් ඉදිරියේදී කොරියානු ආයෝජන යළි ලංකාවට පැමිණීමේ ඉඩක් පවතින බව ශ්‍රී ලංකාවේ කොරියානු තානාපතිනි යුන්-ජුන්ග් කිම් පවසා තිබේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.00696,
+      "checked_at": 1796683756.494199,
       "post_id": "6b12cc4052f78f3bb22a9d2b",
       "provider_status": "error"
     },
     "796735a9f28a16d1c257e5b1": {
       "status": "submitted",
       "caption": "🇱🇰 ඒෂියා ඇසෙට් ෆිනෑන්ස් බිලියන 5ක ණයකරයට CSE අනුමැතිය\n\nකොළඹ කොටස් හුවමාරුවේ ලැයිස්තුගත බැංකු නොවන මූල්‍ය සමාගමක් වන ඒෂියා ඇසෙට් ෆිනෑන්ස් පීඑල්සී එහි සිදු කිරීමට යෝජනා කර තිබූ රුපියල් බිලියන 5ක් වටිනා ණයකර නිකුතුවට එම හුවමාරුව අනුමැතිය ලබාදී තිබේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:37\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.1867762,
+      "checked_at": 1796683756.634417,
       "post_id": "6b12cc439968a0dd869f7b60",
       "provider_status": "error"
     },
     "552bc14c453f661ead00e7e7": {
       "status": "submitted",
       "caption": "🇱🇰 CBC ෆිනෑන්ස් ණයකර නිකුතුවට CSE අනුමැතිය\n\nකොළඹ කොටස් හුවමාරුවෙහි ලැයිස්තුගත මූල්‍ය සමාගමක් වන CBC ෆිනෑන්ස් පීඑල්සී විසින් රුපියල් බිලියනයක ප්‍රාග්ධනයක් රැස් කරගැනීමට යෝජනා කර ඇති ණයකර නිකුතුව එහි ලැයිස්තුගත කිරීම සඳහා අනුමැතිය ලැබී ඇතැයි පවසයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:33\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.3678024,
+      "checked_at": 1796683756.7869718,
       "post_id": "6b12cf8b27b613328e97d034",
       "provider_status": "error"
     },
     "df2ad401a743cd0330ea21ff": {
       "status": "submitted",
       "caption": "🇱🇰 2027 අයවැය බදු වෙනස්කම් : ජනතාවට ව්‍යාපාරවලට ඇති බලපෑම\n\n2027 අයවැයේ බදු යෝජනාවල පුද්ගලයන්ට සහන ලබා දීම, ආයෝජන දිරිගැන්වීම සහ බදු පරිපාලනය සරල කිරීම යන අරමුණු දැකගත හැකිය. එහෙත් සියලු‍ වෙනස්කම් බදු අඩු කිරීම් නොවේ. ඇතැම් යෝජනා බදු පරාසය පුළුල් කරන අතර තවත් යෝජනා පවතින නීතිවල අපැහැදිලි තැන් නිවැරදි කිරීමට අදහස් කරයි. එබැවින් අයවැය ඇගයීමේදී සහනය කාටද, කොන්දේසි මොනවාද සහ එය ක්‍රියාත්මක වන්නේ කවදාද යන්න විමසීම වැදගත්ය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:23\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.5377948,
+      "checked_at": 1796683756.9370637,
       "post_id": "6b12cf8e22b303247919b91e",
       "provider_status": "error"
     },
     "1afb3b1a275245704cd8698b": {
       "status": "submitted",
       "caption": "🇱🇰 කෘෂිකර්මය කියන්නේ වී වගාවම නොවෙයි\n\nකෘෂිකර්මය කියන්නේ වී වගාව පමණක් නොවන බව කෘෂිකර්ම පශු සම්පත් හා වාරිමාර්ග හා ඉඩම් අමාත්‍ය කේ. ඩී ලාල් කාන්ත මහතා පාර්ලිමේන්තුවේදී අද (04) පැවසීය.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-04 13:54\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.697899,
+      "checked_at": 1796683757.0916753,
       "post_id": "6b12d24e97aa6e49f0774f7c",
       "provider_status": "error"
     },
     "be7d9d125bfe25a7ad73a4dd": {
       "status": "submitted",
       "caption": "🇱🇰 කෘෂිකර්මය කියන්නේ වී වගාව විතරක් නොවෙයි\n\nකෘෂිකර්මය කියන්නේ වී වගාව පමණක් නොවන බව කෘෂිකර්ම පශු සම්පත් හා වාරිමාර්ග හා ඉඩම් අමාත්‍ය කේ. ඩී ලාල් කාන්ත මහතා පාර්ලිමේන්තුවේදී අද (04) පැවසීය.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-04 13:54\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668398.8821797,
+      "checked_at": 1796683757.2439253,
       "post_id": "6b12d25222b30324791b488c",
       "provider_status": "error"
     },
     "076daf6bbadb899de532fd8d": {
       "status": "submitted",
       "caption": "🇱🇰 මිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීමට චීනයෙන් නව නීති\n\nමිනිසුන් රොබෝවරුන්ට ආදරය කිරීම නැවැත්වීම සඳහා නව නීති ගෙන ඒමට චීනය යෝජනා කර ඇත.\n\n🕒 2026-12-04 13:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668399.0736642,
+      "checked_at": 1796683757.3926628,
       "post_id": "6b12d74c22b30324791f1933",
       "provider_status": "error"
     },
     "8e8b6085bc2e5ce928cb9414": {
       "status": "submitted",
       "caption": "🇱🇰 රංජන් ජයලාල්ට තියුණු ආයුධයකින් පහරදුන් කාන්තාව යළි රිමාන්ඩ්\n\nකඩුවෙල නගරාධිපති රංජන් ජයලාල් මහතාට ඉකුත්දා තියුණු ආයුධයකින් පහරදුන් කාන්තාව මනෝ වෛද්‍යවරයෙකු වෙත ඉදිරිපත් කරන්නැයි කඩුවෙල මහේස්ත්‍රාත් අධිකරණය අද නියෝග කළා. ලබන 11 වනදා දක්වා ඇය තවදුරටත් රක්‍ෂිත බන්ධනාගාරගත කරන ලෙසයි එහිදී වැඩිදුරටත් නියෝග කෙරුණේ. සැකකාර කාන්තාව විසින් කඩුවෙල නගරාධිපති රන්ජන් ජයලාල් මහතාට තියුණු ආයුධයකින් පහරදුන්නේ ඉකුත් පළමු වනදායි.\n\n🕒 2026-12-04 13:10\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668399.2725074,
+      "checked_at": 1796683757.5650492,
       "post_id": "6b12d75197aa6e49f07ab0a4",
       "provider_status": "error"
     },
     "ef72bda422df373e49a618dc": {
       "status": "submitted",
       "caption": "🇱🇰 කසල පොහොර නඩුවේ විමර්ශන අවසන් - අල්ලස අධිකරණයට කියයි\n\nව්‍යාධිජනක ශුද්‍රජීවීන් හා අහිතකර බැක්ටීරියා අඩංගු කාබනික පොහොර නැවක් ආනයනයට නීත්‍යානුකූල අනුමැතිය ලැබීමට පෙර ණයවර ලිපි විවෘත කිරීමෙන් රජයට රුපියල් කෝටි 130කට අධික පාඩුවක් සිදු කලේ යැයි කියන සිද්ධිය සම්බන්ධයෙන් හිටපු ඇමති මහින්දා නන්ද අලුත්ගමගේ හා මහේෂ් ලසන්ත ගම්මන්පිල සැකකරුවන්ට එරෙහි විමර්ශනය අවසන් කර ඇති බව අල්ලස් කොමිසම කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා හමුවේ කරුණු දක්වමින් පැවසීය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 12:07\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668399.4547822,
+      "checked_at": 1796683757.7343946,
       "post_id": "6b12d82ee4daf1cde2d9e841",
       "provider_status": "error"
     },
     "d40b76af8a22af5e9e6b7bdf": {
       "status": "submitted",
       "caption": "🇱🇰 පළාත් තුනක වෛද්‍ය වර්ජනයෙන් රෝහල් කටයුතු අඩාලයි\n\nඌවපලාත, මධ්‍යම සහ නැගෙනහිර පලාත් වල වෛද්‍යවරුන් අද (4) සංකේත වැඩ වර්ජනයක නිරතවීම නිසාවෙන් රෝහල් වැඩකටයුතු අඩාල වී රෝගීන් දැඩි අපහසුතාවට පත්වූහ .\n\n🕒 2026-12-04 12:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668399.6348522,
+      "checked_at": 1796683757.8759623,
       "post_id": "6b12d83227b613328e9d7765",
       "provider_status": "error"
     },
     "fce1c816cdebaf165d731ee4": {
       "status": "submitted",
       "caption": "🇱🇰 “සමනොළ සිරි - හරිත වන්දනා”\n\nඑළඹෙන උඳුවප් පොහොය දිනයෙන් ආරම්භ වීමට නියමිත 2026 - 2027 සිරිපා වන්දනා සමය තුළ පොලිතින් හා ප්ලාස්ටික් භාවිතයෙන් තොර පරිසර හිතකාමී වැඩපිළිවෙළක් යටතේ බැතිමතුන්ට පහසුවෙන් වන්දනාවේ නිරත වීමට අවශ්‍ය පහසුකම් සැලසීම සහ ඊට අදාළ ක්‍රියාමාර්ග පිළිබඳව දීර්ඝ වශයෙන් සාකච්ඡා කෙරිණි.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-04 11:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668399.8257024,
+      "checked_at": 1796683758.0260854,
       "post_id": "6b12e21e955a075d98a7671d",
       "provider_status": "error"
     },
     "7e0511dffda75630824003d1": {
       "status": "submitted",
       "caption": "🇱🇰 ඉබ්බගෙ වත්තතේ වෙඩි තැබීමට සැක තිදෙනෙක් අල්ලයි\n\nබ්ලූමැන්ඩල් ඉබ්බගෙ වත්ත ප්‍රදේශයේදී පුද්ගලයකුට වෙඩි තබා ඝාතනය කිරීමට තැත් කිරීමේ සිද්ධිය සම්බන්ධයෙන් ආධාර අනුබල දුන් සැකකරුවන් හතර දෙනකු අත්අඩංගුවට ගත් බව බ්ලූ මැන්ඩල් පොලිසිය පවසයි.\n\n🕒 2026-12-04 11:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668400.0514457,
+      "checked_at": 1796683758.1837752,
       "post_id": "6b12e221955a075d98a7686f",
       "provider_status": "error"
     },
     "205a4af1ef1745b77547ae6b": {
       "status": "submitted",
       "caption": "🇱🇰 විශ්‍රාමික දිස්ත්‍රික් වෛද්‍ය නිලධාරියා මත්පෙති සමග මාට්ටු\n\nසිය නිවසේ වෛද්‍ය මධ්‍යස්ථානයක් පවත්වාගෙන යමින් කොළඹ සහ තදාසන්න ප්‍රදේශවල මත්ද්‍රව්‍ය ජාවාරම්කරුවන් වෙත තොග පිටින් මත් පෙති අලෙවි කළ විශ්‍රාමික දිස්ත්‍රික් වෛද්‍ය නිලධාරීවරයකු රුපියල් ලක්ෂ 10 කට අධික මත් පෙති තොගයක් සමග අත්අඩංගුවට ගත් බව ගල්කිස්ස කොට්ඨාස අපරාධ විමර්ශන කාර්යාංශය සඳහන් කරයි.\n\n🕒 2026-12-04 23:19\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668400.2465622,
+      "checked_at": 1796683758.3311431,
       "post_id": "6b130642d295acd3382a15fa",
       "provider_status": "error"
     },
@@ -29371,16 +29614,17 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7716630837072121096"
     },
     "c0576c7f7e3c061a363d274c": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අයහපත් කාලගුණය හමුවේ පටු දේශපාලන අරමුණු වෙනුවෙන් රෝගීන් බිල්ලට ගන්න එපා – සෞඛ්‍ය නි. ඇමති\n\nඅයහපත් කාලගුණය හමුවේ පටු දේශපාලන අරමුණු වෙනුවෙන් රෝගීන් බිල්ලට ගන්න එපා – සෞඛ්‍ය නි.\n\n🕒 2026-12-07 22:20\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668414.6269841,
+      "checked_at": 1796683758.4927924,
       "post_id": "6b16fbf4d77e45e9d1b247ab",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7716632041818836242"
     },
     "4ebf53fe4640d4406fa0dc0f": {
       "status": "submitted",
       "caption": "🇱🇰 මාතර සමූපෙ මුදල් වංචාව: දේශපාලඥයන්ට නිලධාරීන්ට වාහන 14ක් බෙදලා\n\nමාතර සමුපකාර සමිතියේ වංචා කළ මුදල්වලින් විවිධ දේශපාලඥයන්ට සහ නිලධාරීන්ට වටිනා වාහන 14ක් බෙදාදී අැතැයි මහජන අාරක්ෂක සහ පාර්ලිමේන්තු කටයුතු අමාත්‍ය ආනන්ද විජේපාල මහතා පාර්ලිමේන්තුවේදී පැවැසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-07 12:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796668418.7779517,
+      "checked_at": 1796683758.6351912,
       "post_id": "6b16fc01b7b5a4d8d64ef65b",
       "provider_status": "error"
     }
@@ -29532,7 +29776,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796668419.1287332,
+      "checked_at": 1796683759.1180956,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -29774,6 +30018,39 @@
       "processing_status": "succeeded",
       "post_url": "https://www.youtube.com/shorts/M_sFzhPXwAY",
       "thumbnail": "set"
+    },
+    "c0576c7f7e3c061a363d274c": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796683791.2359807,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dU5njFZSs2Q",
+      "submitted_at": 1796683790.9910862,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "6b8499ee6987e302023c09c5": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796683826.4026773,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "A9mDJ7mpUNA",
+      "submitted_at": 1796683826.2600083,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "873ef25cea25da73a2e93123": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796683842.4432328,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "7ySl9pZa6gI",
+      "submitted_at": 1796683842.30841,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
     }
   },
   "event_photo_owners": {
