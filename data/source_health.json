@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796604244.926692,
+  "checked_at": 1796615950.7288854,
   "configured_feeds": 26,
   "sources": [
     {
@@ -11,10 +11,8 @@
     },
     {
       "source": "Ada Derana Sinhala",
-      "http": 200,
-      "entries": 25,
-      "fresh_sinhala": 5,
-      "feed_url": "https://sinhala.adaderana.lk/rss.php"
+      "error": "HTTPError",
+      "http": 403
     },
     {
       "source": "Dinamina",
@@ -120,7 +118,7 @@
       "source": "Neth International",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 1,
       "feed_url": "https://www.nethnews.lk/international-news/feed/"
     },
     {
@@ -169,7 +167,7 @@
       "source": "Lanka Truth Sport",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 0,
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6"
     }
   ]
