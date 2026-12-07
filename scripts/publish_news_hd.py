@@ -1,4 +1,4 @@
-"""Publish one HD report per local day and one distinct daily roundup.
+"""Publish fresh individual HD reports and one distinct daily roundup.
 Uses the same verified OAuth account as Shorts, with persistent upload reservations.
 """
 import argparse
@@ -134,30 +134,99 @@ def publish_once(headers, key, path, title, description, kind, date):
         pass
     return receipt
 
-def hd_source(now):
-    state=json.loads(Path('data/sri_lanka_delivery.json').read_text(encoding='utf-8'))
-    folder=Path('output/news_landscape')
-    # Select just one fresh, source-attributed story. Never use arbitrary media.
-    for ident,entry in sorted(state.get('reels',{}).items(),key=lambda kv:kv[1].get('article',{}).get('published',0),reverse=True)[:8]:
-        from event_media_policy import eligible
-        if not eligible(entry):
-            continue
-        article=entry.get('article',{})
-        if not re.fullmatch(r'[a-f0-9]{24}',ident) or article.get('id')!=ident or not facebook_delivered(entry):
-            continue
-        if not 0<=now.timestamp()-article.get('published',0)<=21600 or not article.get('link'):
-            continue
-        source=Path('output/reels')/(ident+'.mp4')
-        if not source.is_file() and not recover_media(ident,'reel',source):
-            continue
-        info=source_info(state,source)
-        if not info:
-            continue
-        target=folder/(ident+'.mp4')
-        if not target.is_file():
-            landscape(source,info['title'],target)
-        return target,info['title']+' | SL NEWS 24/7',description_for([info])
+def hd_candidates(state, now):
+    """Same freshness and primary-delivery gates as the Shorts queue."""
+    from event_media_policy import eligible
+    for ident, entry in sorted(state.get('reels', {}).items(),
+                               key=lambda kv: kv[1].get('article', {}).get('published', 0),
+                               reverse=True):
+        article = entry.get('article', {})
+        if (eligible(entry) and re.fullmatch(r'[a-f0-9]{24}', ident)
+                and article.get('id') == ident and facebook_delivered(entry)
+                and 0 <= now.timestamp()-article.get('published', 0) <= 43200
+                and article.get('link')):
+            yield ident, article
+
+def hd_story_source(state, ident, article):
+    from event_media_policy import verified_asset
+    source = Path('output/reels')/(ident+'.mp4')
+    if not source.is_file() and not recover_media(ident, 'reel', source):
+        return None
+    if not verified_asset(source, ident):
+        return None
+    info = source_info(state, source)
+    if not info:
+        return None
+    target = Path('output/news_landscape')/(ident+'.mp4')
+    if not target.is_file():
+        landscape(source, info['title'], target)
+    return target, info['title']+' | SL NEWS 24/7', description_for([info])
+
+def existing_legacy_title(headers, date):
+    # The former day-level marker has no article ID. Match its verified
+    # YouTube title instead of uploading the same old report a second time.
+    old = read_marker(delivery_id('hd', date))
+    if not old or not old[1].get('video_id') or old[1].get('channel_id') != TARGET_CHANNEL_ID:
+        return None
+    response = requests.get(API+'videos', headers=headers,
+        params={'part':'snippet','id':old[1]['video_id']}, timeout=(8,30))
+    response.raise_for_status()
+    items = response.json().get('items', [])
+    if items and items[0].get('snippet', {}).get('channelId') == TARGET_CHANNEL_ID:
+        return items[0]['snippet'].get('title')
     return None
+
+def publish_hd_queue(headers, now):
+    state = json.loads(Path('data/sri_lanka_delivery.json').read_text(encoding='utf-8'))
+    date = now.date().isoformat()
+    limit = max(1, min(3, int(os.getenv('SLNEWS_YOUTUBE_HD_PER_RUN', '3'))))
+    report = {'kind':'hd', 'date':date, 'status':'ready', 'completed':0,
+              'submitted':0, 'pending':0, 'attempts':0, 'results':[]}
+    legacy_titles = {existing_legacy_title(headers, date)}
+    from datetime import timedelta
+    legacy_titles.add(existing_legacy_title(headers, (now-timedelta(days=1)).date().isoformat()))
+    for ident, article in hd_candidates(state, now):
+        key = delivery_id('hd_story', ident)
+        title = article['title_si']+' | SL NEWS 24/7'
+        if build_metadata(title, '')['snippet']['title'] in legacy_titles:
+            continue
+        prior = read_marker(key)
+        if prior:
+            entry = prior[1]
+            if entry.get('status') == 'completed':
+                continue
+            if entry.get('video_id') and entry.get('channel_id') == TARGET_CHANNEL_ID:
+                try:
+                    updated = status_for(headers, entry)
+                    if updated != entry:
+                        store_receipt(key, updated)
+                    report['results'].append(updated)
+                    if updated.get('status') in ('completed','submitted'):
+                        report[updated['status']] += 1
+                except (requests.RequestException, ValueError, KeyError):
+                    report['results'].append({'article_id':ident,'status':'receipt_check_failed'})
+            else:
+                report['results'].append({'article_id':ident,'status':'reserved_or_uncertain'})
+            continue
+        if report['attempts'] >= limit:
+            report['pending'] += 1
+            continue
+        report['attempts'] += 1
+        try:
+            source = hd_story_source(state, ident, article)
+            if not source:
+                report['results'].append({'article_id':ident,'status':'media_unavailable'})
+                continue
+            entry = publish_once(headers, key, *source, 'hd_story', date)
+            report['results'].append(dict(entry, article_id=ident))
+            if entry.get('status') in ('completed','submitted'):
+                report[entry['status']] += 1
+            elif entry.get('status') == 'provider_limit_or_permission':
+                report['status'] = entry['status']
+                break
+        except (requests.RequestException, ValueError, KeyError, OSError, RuntimeError, BufferError, subprocess.SubprocessError) as exc:
+            report['results'].append({'article_id':ident,'status':'delivery_error','error':type(exc).__name__})
+    return report
 
 def description_for(items):
     # Keep the original publisher link and any required media licence credit.
@@ -203,15 +272,18 @@ def main():
             if raw:
                 headers={'Authorization':'Bearer '+get_token(raw)}
                 verify_channel(headers)
-                prior=read_marker(key)
-                if prior:
-                    receipt=prior[1]
-                    result=status_for(headers,receipt) if receipt.get('video_id') and receipt.get('channel_id')==TARGET_CHANNEL_ID else {'status':'reserved_or_uncertain','kind':kind}
-                    if result!=receipt and result.get('video_id'):
-                        store_receipt(key,result)
+                if kind == 'hd':
+                    result = publish_hd_queue(headers, now)
                 else:
-                    source=hd_source(now) if kind=='hd' else bulletin_source(date)
-                    result=publish_once(headers,key,*source,kind,date) if source else {'status':'no_eligible_video','kind':kind}
+                    prior=read_marker(key)
+                    if prior:
+                        receipt=prior[1]
+                        result=status_for(headers,receipt) if receipt.get('video_id') and receipt.get('channel_id')==TARGET_CHANNEL_ID else {'status':'reserved_or_uncertain','kind':kind}
+                        if result!=receipt and result.get('video_id'):
+                            store_receipt(key,result)
+                    else:
+                        source=bulletin_source(date)
+                        result=publish_once(headers,key,*source,kind,date) if source else {'status':'no_eligible_video','kind':kind}
     except (requests.RequestException,ValueError,KeyError,OSError,RuntimeError,BufferError) as exc:
         result={'status':'delivery_error','kind':kind,'error':type(exc).__name__}
     out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
