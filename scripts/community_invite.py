@@ -12,6 +12,7 @@ from image import broadcast_background, crimson_panel, latin_font, draw_mixed, m
 STATE = Path('data/community_invite_delivery.json')
 PAGE = 'https://www.facebook.com/1020689164470492'
 GROUP = 'https://www.facebook.com/share/g/1Mfe9tJaMa/'
+YOUTUBE = 'https://www.youtube.com/channel/UCixl1iZWPK-o8EWxwAz_xJg?sub_confirmation=1'
 MESSAGES = [
     'නවතම පුවත් මඟ නොහැර දැනගන්න SL NEWS 24/7 සමඟ එක්වන්න.',
     'ශ්‍රී ලංකාවේ සහ ලෝකයේ වැදගත් පුවත් එකම තැනකින්.',
@@ -45,9 +46,9 @@ def render(day):
     center('නවතම පුවත් සඳහා', 690, 53, 'white')
     center('අප සමඟ එක්වන්න!', 780, 64, '#ffe24a')
     draw.rounded_rectangle((125, 850, 955, 1030), radius=35, fill='#18324e', outline='#ffe24a', width=4)
-    draw.text((540, 900), 'FOLLOW  •  LIKE', font=latin_font(54, bold=True), fill='white', anchor='mm')
+    draw.text((540, 900), 'SUBSCRIBE  •  LIKE', font=latin_font(54, bold=True), fill='white', anchor='mm')
     draw.text((540, 972), 'COMMENT  •  SHARE', font=latin_font(48, bold=True), fill='#ffe24a', anchor='mm')
-    center('ඔබේ අදහස් අපට කියන්න', 1130, 40, 'white')
+    center('YouTube නාලිකාව සමඟ එක්වන්න', 1130, 40, 'white')
     draw.text((540, 1215), day.strftime('%d.%m.%Y'), font=latin_font(29, bold=True), fill='white', anchor='mm')
     path = Path('output/community_invite.png')
     path.parent.mkdir(exist_ok=True)
@@ -56,9 +57,9 @@ def render(day):
 
 def main():
     day = datetime.now(ZoneInfo('Asia/Colombo')).date()
-    key = day.isoformat()
+    key = 'youtube-invite:' + day.isoformat()
     text = ('SL NEWS 24/7\n\n' + MESSAGES[day.weekday()] +
-            '\n\nඅපේ පිටුව Follow කරන්න. ප්‍රයෝජනවත් පුවත් Like කරන්න, ඔබේ අදහස් Comment කරන්න සහ මිතුරන් සමඟ Share කරන්න.\n\n' + PAGE)
+            '\n\nඅලුත්ම දේශීය හා විදේශීය පුවත්, සම්පූර්ණ පුවත් වාර්තා සහ කෙටි වීඩියෝ සිංහලෙන් නරඹන්න. අපගේ YouTube නාලිකාව Subscribe කර සීනුව සක්‍රිය කරන්න. මිතුරන් සමඟත් බෙදාගන්න.\n\n' + YOUTUBE)
     path = render(day)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     record = state.setdefault(key, {})
@@ -88,7 +89,8 @@ def main():
             else:
                 post = record.get('facebook',{}).get('url') or PAGE
                 share = 'https://www.facebook.com/sharer/sharer.php?' + urlencode({'u':post})
-                buttons = {'inline_keyboard':[[{'text':'Follow SL NEWS 24/7','url':PAGE}],
+                buttons = {'inline_keyboard':[[{'text':'🔴 Subscribe on YouTube','url':YOUTUBE}],
+                                              [{'text':'Follow SL NEWS 24/7','url':PAGE}],
                                               [{'text':'Share to Facebook (choose group)','url':share}],
                                               [{'text':'Open our Facebook group','url':GROUP}]]}
                 with path.open('rb') as photo:
