@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import subprocess
 import tempfile
 import time
 from pathlib import Path
@@ -121,6 +122,7 @@ def publish_news_youtube(state, now, preview=False, save=None):
             break
         path = Path('output/reels')/(ident+'.mp4')
         report['eligible_candidates'] += 1
+        stage = 'prepare_media'
         try:
             # Old Facebook receipts often outlive their downloadable artifacts.
             # Rebuild a bounded number of fresh, already verified stories using
@@ -146,15 +148,24 @@ def publish_news_youtube(state, now, preview=False, save=None):
             if not verified_asset(path, ident):
                 report['media_unavailable'] += 1
                 continue
+            stage = 'caption'
             caption = caption_for(article,path)
             with tempfile.TemporaryDirectory(prefix='youtube-direct-') as tmp:
-                decorated = Path(render_youtube_cta(path,Path(tmp)/path.name))
+                stage = 'cta_render'
+                try:
+                    decorated = Path(render_youtube_cta(path,Path(tmp)/path.name))
+                except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+                    # A cosmetic overlay must not block the verified original news video.
+                    decorated = path
+                    report['cta_fallbacks'] = report.get('cta_fallbacks', 0) + 1
+                    print('YouTube Shorts CTA fallback:', type(exc).__name__)
                 size = decorated.stat().st_size
                 if size<=0:
                     raise ValueError('Empty video')
                 attempts += 1
                 # Initialize a resumable upload, then reserve the shared story
                 # marker before sending video bytes. No blind retries on ambiguity.
+                stage = 'upload_initialize'
                 response = requests.post(UPLOAD,headers={**headers,
                     'X-Upload-Content-Length':str(size),'X-Upload-Content-Type':'video/mp4'},
                     params={'uploadType':'resumable','part':'snippet,status'},
@@ -167,10 +178,12 @@ def publish_news_youtube(state, now, preview=False, save=None):
                 parsed = urlsplit(location)
                 if parsed.scheme!='https' or parsed.hostname not in ('www.googleapis.com','youtube.googleapis.com'):
                     raise ValueError('Unexpected upload host')
+                stage = 'reserve'
                 claim(ident)
                 entry = journal[ident] = {'status':'uncertain','route':'youtube_direct',
                                            'checked_at':now,'channel_id':channel}
                 save(state)
+                stage = 'upload_transfer'
                 with decorated.open('rb') as video:
                     uploaded = requests.put(location,headers={**headers,'Content-Type':'video/mp4',
                         'Content-Length':str(size)},data=video,timeout=(15,180))
@@ -179,12 +192,26 @@ def publish_news_youtube(state, now, preview=False, save=None):
                 video_id = item.get('id','')
                 if not re.fullmatch(r'[A-Za-z0-9_-]{11}',video_id):
                     raise ValueError('Upload not confirmed')
+                stage = 'save_receipt'
                 entry.update(status='submitted',post_id=video_id,submitted_at=time.time())
                 save(state)
                 report['submitted'] += 1
+                stage = 'verify_receipt'
                 report['sent'] += int(check_video(headers,entry,channel))
                 save(state)
-        except (BufferError, requests.RequestException, OSError, ValueError, KeyError, RuntimeError):
-            report['errors'].append('youtube_upload_or_receipt_error')
+        except (BufferError, requests.RequestException, OSError, ValueError, KeyError, RuntimeError, subprocess.SubprocessError) as exc:
+            # Never log credentials, upload session URLs or raw provider messages.
+            detail = stage + ':' + type(exc).__name__
+            response = getattr(exc, 'response', None)
+            if response is not None:
+                detail += ':http_' + str(response.status_code)
+                try:
+                    reason = response.json().get('error', {}).get('errors', [{}])[0].get('reason', '')
+                    if re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{0,60}', reason):
+                        detail += ':' + reason
+                except (ValueError, TypeError, KeyError, AttributeError, IndexError):
+                    pass
+            report['errors'].append(detail)
+            print('YouTube Shorts upload issue:', detail)
             # Uncertain reservations are retained to prevent duplicate uploads.
     return report
