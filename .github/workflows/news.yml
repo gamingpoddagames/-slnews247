@@ -31,7 +31,7 @@ jobs:
   run:
     # Stable LTS image prevents slow / inconsistent development Ubuntu package mirrors.
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -165,10 +165,11 @@ jobs:
         env:
           SLNEWS_EXACT_EVENT_ONLY: 'false'
         run: python -m scripts.export_news_previews
-      - name: Deliver one HD news report per Sri Lanka day
+      - name: Deliver fresh individual HD news reports
         if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
-        timeout-minutes: 10
+        timeout-minutes: 20
         env:
+          SLNEWS_YOUTUBE_HD_PER_RUN: '3'
           SLNEWS_YOUTUBE_OAUTH_JSON: ${{ secrets.SLNEWS_YOUTUBE_OAUTH_JSON }}
           SLNEWS_YOUTUBE_CHANNEL_ID: ${{ vars.SLNEWS_YOUTUBE_CHANNEL_ID }}
           SLNEWS_YOUTUBE_UPLOAD_PAUSED: ${{ vars.SLNEWS_YOUTUBE_UPLOAD_PAUSED || 'false' }}
