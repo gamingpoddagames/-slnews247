@@ -19069,7 +19069,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796742660
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4ca292c7d4767c68de60174d": {
       "article": {
@@ -19080,7 +19081,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796742900
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c427ad14f8f12adcd94e4450": {
       "article": {
@@ -19091,7 +19093,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796743920
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "62e6a0083ed9a7e7e198626e": {
       "article": {
@@ -19102,7 +19105,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796746860
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -30606,6 +30610,21 @@
       "id": "4328164492182109282",
       "url": "https://slnews247live.blogspot.com/2026/12/11.html",
       "at": 1796717530.9879107
+    },
+    "d31249197c3699c20393c993": {
+      "id": "5333519063544730525",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_930.html",
+      "at": 1796763155.520443
+    },
+    "a2f83909d5b576407ed7a129": {
+      "id": "1855426961678380330",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_7319.html",
+      "at": 1796763171.4119668
+    },
+    "0368dc6a393a65f17be09e14": {
+      "id": "6046746230177362526",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_403.html",
+      "at": 1796763187.0919766
     }
   },
   "vidiq_tiktok": {},
