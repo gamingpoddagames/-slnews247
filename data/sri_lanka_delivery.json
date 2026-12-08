@@ -18521,7 +18521,8 @@
         "source": "Siyatha News",
         "published": 1796704110
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "57fa6623d86a926f6a3a4689": {
       "article": {
@@ -18532,7 +18533,8 @@
         "source": "Siyatha News",
         "published": 1796704209
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a2434620630dd9fa46114108": {
       "article": {
@@ -18543,7 +18545,8 @@
         "source": "Siyatha News",
         "published": 1796704287
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7a90e8065d265a8d9c48d047": {
       "article": {
@@ -18554,7 +18557,8 @@
         "source": "Siyatha News",
         "published": 1796704338
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f78d3bcc4609d8cbaaea15f2": {
       "article": {
@@ -18565,7 +18569,8 @@
         "source": "Siyatha News",
         "published": 1796704404
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "2b8a601f7a0e48c81e315504": {
       "article": {
@@ -18576,7 +18581,8 @@
         "source": "Siyatha News",
         "published": 1796704495
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "72296c12ff94f8b561f6ae36": {
       "article": {
@@ -18587,7 +18593,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796705520
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b46095cbf80714e93fb06e2d": {
       "article": {
@@ -18598,7 +18605,8 @@
         "source": "Siyatha News",
         "published": 1796710045
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "98d646e719b1460338ef5a1f": {
       "article": {
@@ -18609,7 +18617,8 @@
         "source": "Siyatha News",
         "published": 1796710640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "18978b24b8b333391f827848": {
       "article": {
@@ -18620,7 +18629,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796711340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a6924cfe419a36823a248328": {
       "article": {
@@ -18631,7 +18641,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796714880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "baf3043971bc61b7bab4ffb5": {
       "article": {
@@ -18642,7 +18653,8 @@
         "source": "Neth International",
         "published": 1796715186
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -29821,6 +29833,21 @@
       "id": "4158090266946425064",
       "url": "https://slnews247live.blogspot.com/2026/12/15.html",
       "at": 1796684004.0474823
+    },
+    "5ca993f73cf0f3e536f52a2e": {
+      "id": "5907950371306018038",
+      "url": "https://slnews247live.blogspot.com/2026/12/blog-post_08.html",
+      "at": 1796717497.89804
+    },
+    "072db19b531be516a29d3759": {
+      "id": "7289486090289602585",
+      "url": "https://slnews247live.blogspot.com/2026/12/210.html",
+      "at": 1796717514.8060484
+    },
+    "8e7cacc290b4077da95af5d0": {
+      "id": "4328164492182109282",
+      "url": "https://slnews247live.blogspot.com/2026/12/11.html",
+      "at": 1796717530.9879107
     }
   },
   "vidiq_tiktok": {},
