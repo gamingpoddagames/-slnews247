@@ -20021,7 +20021,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796820540
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a78e5a47f468eb4e22a15656": {
       "article": {
@@ -20032,7 +20033,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796821380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "23aa8ef5f2a77004202f2dcd": {
       "article": {
@@ -20043,7 +20045,8 @@
         "source": "Neth Politics",
         "published": 1796829740
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8b39510f3b6282095b84b757": {
       "article": {
@@ -20054,7 +20057,8 @@
         "source": "Ada Derana Sinhala",
         "published": 1796834632
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6c3158845eff79b0b15a9839": {
       "article": {
@@ -20065,7 +20069,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796835300
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "627c89ae2724584f5c1e4ffd": {
       "article": {
@@ -20076,7 +20081,8 @@
         "source": "Lankadeepa Latest",
         "published": 1796835840
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -32230,6 +32236,21 @@
       "id": "899437934601552173",
       "url": "https://slnews247live.blogspot.com/2026/12/blog-post_872.html",
       "at": 1796794909.872764
+    },
+    "11860ec5b85cb9e40a8e2602": {
+      "id": "7218751428974562815",
+      "url": "https://slnews247live.blogspot.com/2026/12/25.html",
+      "at": 1796844522.4039834
+    },
+    "3c1044473eb56351418cabf4": {
+      "id": "6347522252952806269",
+      "url": "https://slnews247live.blogspot.com/2026/12/100_01978245747.html",
+      "at": 1796844538.4897022
+    },
+    "5fdd1ff98d2551cf164dcdeb": {
+      "id": "4629784124113231357",
+      "url": "https://slnews247live.blogspot.com/2026/12/7-340-imf.html",
+      "at": 1796844554.4862735
     }
   },
   "vidiq_tiktok": {},
