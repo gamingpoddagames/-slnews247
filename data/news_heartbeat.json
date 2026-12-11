@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T06:51:48Z",
+  "timestamp": "2026-12-11T12:51:22Z",
   "reason": "stale_production_run",
-  "last_success_run_id": 48708623549,
-  "note": "Last success at 04:05:14 UTC. No active workflow on recheck."
+  "last_success_run_id": 48755213013,
+  "note": "Last success at 09:39:49 UTC. No queued or running job on recheck."
 }
