@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2158",
-          "at": 1797000546.4220576,
+          "id": "2164",
+          "at": 1797004427.501853,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130612345318605",
-          "at": 1797000546.4220576,
+          "id": "1020689164470492_122130617343318605",
+          "at": 1797004427.501853,
           "format": "branded_news_graphic"
         }
       },
@@ -22507,7 +22507,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797000546.4220576,
+  "last_scan_at": 1797004427.501853,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23657,6 +23657,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130612507318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "2d3e1b44f14e643a96629767": {
+      "telegram": {
+        "id": "2165",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130617433318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34203,8 +34213,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796977440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797004427.501853
     },
     "3db0bfb74ea695bbb3dfa328": {
       "at": 1796981696.9314013,
@@ -34216,8 +34231,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796978460
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797004427.501853
     },
     "94283572a7c017f078cf10a5": {
       "at": 1796993605.5365763,
@@ -34229,8 +34249,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796979060
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797004427.501853
     },
     "f8281cf9a0aea625cea9caec": {
       "at": 1796993605.5365763,
@@ -37750,6 +37775,42 @@
       },
       "status": "queued",
       "queued_at": 1797000546.4220576
+    },
+    "4b2f1d4844ba125dcccf1a82": {
+      "article": {
+        "id": "4b2f1d4844ba125dcccf1a82",
+        "title_si": "ජනාධිපති කාර්යාලයට රන් සම්මානයක්",
+        "summary_si": "8වන IEEE පරිගණක තාක්ෂණයේ අභිවර්ධනයන් පිළිබඳ ජාත්‍යන්තර සමුළුවේ (ICAC 2026) කර්මාන්ත පර්යේෂණ සහ නවෝත්පාදන සම්මාන උලෙළෙහිදී, ඩිජිටල් රාජ්‍ය පාලනය සහ රාජ්‍ය අංශයේ නවෝත්පාදන අංශයේ රන් සම්මානය දිනා ගැනීමට ජනාධිපති කාර්යාලය සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනාධිපති-කාර්යාලයට-රන්-සම්මානයක්/1-701951",
+        "source": "Lankadeepa Latest",
+        "published": 1796977440
+      },
+      "status": "queued",
+      "queued_at": 1797004427.501853
+    },
+    "3db0bfb74ea695bbb3dfa328": {
+      "article": {
+        "id": "3db0bfb74ea695bbb3dfa328",
+        "title_si": "කෞෂල්‍යාගේ පෞද්ගලික ලේකම්, රියදුරු අර්චුනා",
+        "summary_si": "නව පාර්ලිමේන්තු මන්ත්‍රීනී නීතිඥ කෞෂල්‍යා නරේන්ද්‍රන් මෙනවිය හිටපු පාර්ලිමේන්තු මන්ත්‍රී වෛද්‍ය රාමනාදන් අර්චුනා සිය පෞද්ගලික ලේකම්වරයා, පෞද්ගලික රියදුරු සහ නිල සම්බන්ධීකරණ නිලධාරියා ලෙස නම් කරමින් කතානායකවරයා සහ පාර්ලිමේන්තු මහ ලේකම්වරිය වෙත අද (11) ලිපියක් යොමු කර අැත.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෞෂල්‍යාගේ-පෞද්ගලික-ලේකම්--රියදුරු-අර්චුනා/1-701952",
+        "source": "Lankadeepa Latest",
+        "published": 1796978460
+      },
+      "status": "queued",
+      "queued_at": 1797004427.501853
+    },
+    "94283572a7c017f078cf10a5": {
+      "article": {
+        "id": "94283572a7c017f078cf10a5",
+        "title_si": "ශ්‍රී ලංකාවේ සාගර පරිසර පද්ධති අනතුරේ",
+        "summary_si": "දේශගුණික විපර්යාස, සාගර උෂ්ණත්වය ඉහළ යෑම, වෙරළ ඛාදනය සහ ජල විද්‍යාත්මක වෙනස්කම් හේතුවෙන් ශ්‍රී ලංකාවේ සාගර හා වෙරළබඩ පරිසර පද්ධති දැඩි අවදානමකට ලක්ව ඇති බව ශ්‍රී ලංකා දේශගුණය පිළිබඳ පාර්ලිමේන්තු සංසදයේදී තොරතුරැ අනාවරණය විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාවේ-සාගර-පරිසර-පද්ධති-අනතුරේ/1-701934",
+        "source": "Lankadeepa Latest",
+        "published": 1796979060
+      },
+      "status": "queued",
+      "queued_at": 1797004427.501853
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -38974,7 +39035,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797000762.5065272,
+      "checked_at": 1797004616.976372,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
