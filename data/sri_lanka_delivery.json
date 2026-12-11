@@ -22507,7 +22507,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797014893.9817867,
+  "last_scan_at": 1797015271.3373044,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23677,6 +23677,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130628323318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "282dca88d9b43f1a9d79b279": {
+      "telegram": {
+        "id": "2173",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130629151318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34331,8 +34341,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796985540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797015271.3373044
     },
     "a17559b5470875ac50494cf2": {
       "at": 1796993605.5365763,
@@ -34344,8 +34359,10 @@
         "source": "Siyatha News",
         "published": 1796987147
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "render_failed",
+      "destinations": {},
+      "last_attempt_at": 1797015271.3373044,
+      "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
       "at": 1796993605.5365763,
@@ -34357,8 +34374,10 @@
         "source": "Lankadeepa Latest",
         "published": 1796987520
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "render_failed",
+      "destinations": {},
+      "last_attempt_at": 1797015271.3373044,
+      "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
       "at": 1796994061.7963452,
@@ -34370,8 +34389,13 @@
         "source": "Siyatha News",
         "published": 1796988148
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797015271.3373044
     },
     "b4a53691d30de5c39fee9c13": {
       "at": 1796994061.7963452,
@@ -34383,8 +34407,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796989200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797015271.3373044
     },
     "a6c0acdb9d5f9b9cbb59800f": {
       "at": 1796994061.7963452,
@@ -37872,6 +37901,42 @@
       },
       "status": "queued",
       "queued_at": 1797014893.9817867
+    },
+    "282dca88d9b43f1a9d79b279": {
+      "article": {
+        "id": "282dca88d9b43f1a9d79b279",
+        "title_si": "වි අලෙවි මණ්ඩලයේ වි ටොන් ලක්ෂයක් කුකුළු කර්මාන්තයට",
+        "summary_si": "වී අලෙවි මණ්ඩලය සතුව පවතින වී තොගයෙන් මෙට්‍රික් ටොන් ලක්ෂයක් පමණ කුකුළු කර්මාන්තයේ සත්ව ආහාර නිෂ්පාදනය සඳහා ලබාදීමේ වැඩපිළිවෙළක් පිළිබඳව විශේෂ අවධානය යොමුව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/වි-අලෙවි-මණ්ඩලයේ-වි-ටොන්-ලක්ෂයක්-කුකුළු-කර්මාන්තයට/1-701959",
+        "source": "Lankadeepa Latest",
+        "published": 1796985540
+      },
+      "status": "queued",
+      "queued_at": 1797015271.3373044
+    },
+    "4939647a43a5766ec31cb730": {
+      "article": {
+        "id": "4939647a43a5766ec31cb730",
+        "title_si": "ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වෙයි",
+        "summary_si": "ශ්‍රී ලංකා රූපවාහිනි සංස්ථාවේ ජ්‍යේෂ්ඨ නිර්මාණවේදියෙකු වූ ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175241",
+        "source": "Siyatha News",
+        "published": 1796988148
+      },
+      "status": "queued",
+      "queued_at": 1797015271.3373044
+    },
+    "b4a53691d30de5c39fee9c13": {
+      "article": {
+        "id": "b4a53691d30de5c39fee9c13",
+        "title_si": "නීතිවිරෝධීව රැදී සිටි චීන ජාතිකයන් 15ක් අත්අඩංගුවට",
+        "summary_si": "නීති විරෝධී අයුරින් මෙරට රැඳී සිටි චීන ජාතිකයන් 15 කු අත්අඩංගුවට ගත් බව මරදාන පොලිසිය සඳහන් කරයි. අත්අඩංගුවට ගත් සියලුම චින ජාතික සැකකරුවන්ට විදෙස් ගමන් බලපත්‍ර හෝ මෙරට රැඳී සිටීමට වීසා බලපත්‍ර සන්තකයේ නොවු බව පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නීතිවිරෝධීව-රැදී-සිටි-චීන-ජාතිකයන්-15ක්-අත්අඩංගුවට/1-701960",
+        "source": "Lankadeepa Latest",
+        "published": 1796989200
+      },
+      "status": "queued",
+      "queued_at": 1797015271.3373044
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -39111,7 +39176,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797015055.1377583,
+      "checked_at": 1797015433.8149428,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
