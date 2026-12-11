@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796972472.2095404,
+  "checked_at": 1796975297.0354676,
   "configured_feeds": 26,
   "sources": [
     {
@@ -11,8 +11,10 @@
     },
     {
       "source": "Ada Derana Sinhala",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 8,
+      "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
       "source": "Dinamina",
@@ -28,14 +30,14 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 11,
+      "fresh_sinhala": 12,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
       "source": "Lankadeepa Business",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 9,
+      "fresh_sinhala": 10,
       "feed_url": "https://www.lankadeepa.lk/rss/business/9"
     },
     {
@@ -97,7 +99,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 3,
+      "fresh_sinhala": 5,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
