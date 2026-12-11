@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2151",
-          "at": 1796997336.2286482,
+          "id": "2158",
+          "at": 1797000546.4220576,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130607095318605",
-          "at": 1796997336.2286482,
+          "id": "1020689164470492_122130612345318605",
+          "at": 1797000546.4220576,
           "format": "branded_news_graphic"
         }
       },
@@ -22463,6 +22463,29 @@
         }
       },
       "uncertain": {}
+    },
+    "a3432296544a4bc1f8fe5f44": {
+      "article": {
+        "id": "a3432296544a4bc1f8fe5f44",
+        "title_si": "කුඩා තේ වතු ගොවීන්ට පොහොර සහනාධාර දෙන්න රුපියල් කෝටි 600 ක්",
+        "summary_si": "ලබන වසරේ සිට කුඩා තේ වතු ගොවීන් සදහා පොහොර සහනාධාර ලබාදීමට රුපියල් කෝටි 600 ක් වෙන් කිරීමට සැලසුම් කර ඇති බව වැවිල සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩා-තේ-වතු-ගොවීන්ට-පොහොර-සහනාධාර-දෙන්න-රුපියල්-කෝටි-600-ක්/1-701963",
+        "source": "Lankadeepa Latest",
+        "published": 1796999160
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2159",
+          "at": 1797000546.4220576,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130612429318605",
+          "at": 1797000546.4220576,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22484,7 +22507,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796997336.2286482,
+  "last_scan_at": 1797000546.4220576,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23624,6 +23647,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130607347318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "3db0bfb74ea695bbb3dfa328": {
+      "telegram": {
+        "id": "2160",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130612507318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34116,8 +34149,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796972760
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797000546.4220576
     },
     "96a302c2c633a49d3d217d0e": {
       "at": 1796979124.090301,
@@ -34129,8 +34167,13 @@
         "source": "Neth Politics",
         "published": 1796976513
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797000546.4220576
     },
     "4e12af26a186ff9fd9c7a29e": {
       "at": 1796979124.090301,
@@ -34142,8 +34185,13 @@
         "source": "Neth Politics",
         "published": 1796976646
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797000546.4220576
     },
     "4b2f1d4844ba125dcccf1a82": {
       "at": 1796979124.090301,
@@ -34323,6 +34371,19 @@
         "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට-සාත්තු-සේවක-පුහුණුවේ-ජාත්‍යන්තර-අත්දැකීමක්/1-701962",
         "source": "Lankadeepa Latest",
         "published": 1796996400
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a3432296544a4bc1f8fe5f44": {
+      "at": 1797000546.4220576,
+      "article": {
+        "id": "a3432296544a4bc1f8fe5f44",
+        "title_si": "කුඩා තේ වතු ගොවීන්ට පොහොර සහනාධාර දෙන්න රුපියල් කෝටි 600 ක්",
+        "summary_si": "ලබන වසරේ සිට කුඩා තේ වතු ගොවීන් සදහා පොහොර සහනාධාර ලබාදීමට රුපියල් කෝටි 600 ක් වෙන් කිරීමට සැලසුම් කර ඇති බව වැවිල සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩා-තේ-වතු-ගොවීන්ට-පොහොර-සහනාධාර-දෙන්න-රුපියල්-කෝටි-600-ක්/1-701963",
+        "source": "Lankadeepa Latest",
+        "published": 1796999160
       },
       "status": "queued",
       "destinations": {}
@@ -37653,6 +37714,42 @@
       },
       "status": "queued",
       "queued_at": 1796997336.2286482
+    },
+    "f5e5a77e882ac3c03c87d655": {
+      "article": {
+        "id": "f5e5a77e882ac3c03c87d655",
+        "title_si": "යටියන්තොට ප්‍රා ස අයවැය දෙවැනි වරටත් මාලිමාව පරදියි",
+        "summary_si": "යටියන්තොට ප්‍රාදේශීය සභාවේ 2027 වර්ෂය සඳහා වූ අයවැය දෙවනවරට යළිත් අද (11) පැවැති මහා සභාවේදී ඡන්ද හතරකින් පරාජයට පත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/යටියන්තොට-ප්‍රා-ස-අයවැය-දෙවැනි-වරටත්-මාලිමාව-පරදියි/1-701929",
+        "source": "Lankadeepa Latest",
+        "published": 1796972760
+      },
+      "status": "queued",
+      "queued_at": 1797000546.4220576
+    },
+    "96a302c2c633a49d3d217d0e": {
+      "article": {
+        "id": "96a302c2c633a49d3d217d0e",
+        "title_si": "රිමාන්ඩ් කර සිටි චාමර සම්පත්ට ඇප",
+        "summary_si": "අල්ලස් ලබා ගැනීමේ සිද්ධියක් සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටි පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් දසනායක මහතා ඇප මත මුදා හරින ලෙස කොළඹ මහේස්ත්‍රාත් අධිකරණය නියම කළා. ඒ අනුව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා නියෝග කළේ සැකකාර මන්ත්‍රීවරයා රුපියල් ලක්ෂ 10 බැගින් වූ ශරීර ඇප දෙකක් මත මුදා හැරීමටයි. එමෙන්ම පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b7%8f%e0%b6%b1%e0%b7%8a%e0%b6%a9%e0%b7%8a-%e0%b6%9a%e0%b6%bb-%e0%b7%83%e0%b7%92%e0%b6%a7%e0%b7%92-%e0%b6%a0%e0%b7%8f%e0%b6%b8%e0%b6%bb-%e0%b7%83%e0%b6%b8%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1796976513
+      },
+      "status": "queued",
+      "queued_at": 1797000546.4220576
+    },
+    "4e12af26a186ff9fd9c7a29e": {
+      "article": {
+        "id": "4e12af26a186ff9fd9c7a29e",
+        "title_si": "සිරිලිය නඩුවට ශිරන්ති අධිකරණයට නොඑයි",
+        "summary_si": "සිරිලිය සවිය සංවිධානයේ ගිණුම් සම්බන්ධයෙන් සිදු කරන විමර්ශනය තවදුරටත් පැවැත්වෙන බව අල්ලස් හෝ දුෂණ චෝදනා විමර්ශන කොමිෂන් සභාව අද කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දුන්නා. මෙම නඩුකරය අද කැඳවූ අවස්ථාවේදී ඇපමත මුදාහැර සිටින සැකකාර හිටපු ජනාධිපති ආර්යා ශිරන්ති රාජපක්ෂ මහත්මිය අධිකරණයේ පෙනී නොසිටි අතර සැකකාර ප්‍රදීප් කාරියවසම් මහතා අධිකරණය හමුවේ පෙනී සිටියා. සැකකාර ශිරන්ති රාජපක්ෂ මහත්මිය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b1%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%85%e0%b6%b0/",
+        "source": "Neth Politics",
+        "published": 1796976646
+      },
+      "status": "queued",
+      "queued_at": 1797000546.4220576
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -38877,7 +38974,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796997509.8316944,
+      "checked_at": 1797000762.5065272,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
