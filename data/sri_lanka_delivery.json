@@ -22507,7 +22507,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797004427.501853,
+  "last_scan_at": 1797014893.9817867,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23667,6 +23667,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130617433318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "4939647a43a5766ec31cb730": {
+      "telegram": {
+        "id": "2169",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130628323318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34267,8 +34277,13 @@
         "source": "Siyatha News",
         "published": 1796982619
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797014893.9817867
     },
     "0ee2f6f99d2cf1e0ba8400b7": {
       "at": 1796993605.5365763,
@@ -34280,8 +34295,13 @@
         "source": "Siyatha News",
         "published": 1796982932
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797014893.9817867
     },
     "4443874ce9b62c8a305b25a9": {
       "at": 1796993605.5365763,
@@ -34293,8 +34313,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796983260
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797014893.9817867
     },
     "282dca88d9b43f1a9d79b279": {
       "at": 1796993605.5365763,
@@ -37811,6 +37836,42 @@
       },
       "status": "queued",
       "queued_at": 1797004427.501853
+    },
+    "f8281cf9a0aea625cea9caec": {
+      "article": {
+        "id": "f8281cf9a0aea625cea9caec",
+        "title_si": "ඊශ්‍රායලයේ නව අගමැති ගාඩි – නෙතන්යාහු විපක්ෂයට (VIDEO)",
+        "summary_si": "ඊශ්‍රායල, දේශපාලන ඉතිහාසයේ තීරණාත්මක බල පෙරළියක් සනිටුහන් කරමින් බෙන්ජමින් නෙතන්යාහුගේ පාලනය ඊයේ අවසන් වුණා. ඒ හිටපු හමුදා ප්‍රධානියෙකු වන ගාඩ් අයිසන්කොට් ඊශ්‍රායලයේ නව අග්‍රාමාත්‍ය ලෙස දිවුරුම් දීමත් සමගයි.",
+        "link": "https://siyathanews.lk/archives/175228",
+        "source": "Siyatha News",
+        "published": 1796982619
+      },
+      "status": "queued",
+      "queued_at": 1797014893.9817867
+    },
+    "0ee2f6f99d2cf1e0ba8400b7": {
+      "article": {
+        "id": "0ee2f6f99d2cf1e0ba8400b7",
+        "title_si": "2026 නොබෙල් ත්‍යාග ප්‍රදානෝත්සවය ඊයේ උත්කර්ෂවත්ව පැවැත්වුණා (VIDEO)",
+        "summary_si": "ලොව පුරා අවධානය දිනාගත් විශිෂ්ටයන්ගේ කැපවීම, දක්ෂතාව සහ මානව මෙහෙවර ඇගයීමට ලක් කෙරෙන 2026 නොබෙල් ප්‍රදානෝත්සවයන් ඊයේ උත්කර්ෂවත් අයුරින් පැවැත්වුණා. රටවල් දෙකක් කේන්ද්‍ර කර ගනිමින් සම්මාන උලෙළ දෙකක් සංවිධාන කර තිබූ අතර, එහිදී කාගෙත් අවධානය දිනාගත් නොබෙල් සාම ත්‍යාග පිරිනැමීමේ උත්සවය පැවැත්වුණේ නෝර්වේ ඔස්ලෝ නුවරදීයි.",
+        "link": "https://siyathanews.lk/archives/175232",
+        "source": "Siyatha News",
+        "published": 1796982932
+      },
+      "status": "queued",
+      "queued_at": 1797014893.9817867
+    },
+    "4443874ce9b62c8a305b25a9": {
+      "article": {
+        "id": "4443874ce9b62c8a305b25a9",
+        "title_si": "සිරිපුර පොළව හෙල්ලෙයි",
+        "summary_si": "දිඹුලාගල සිරිපුර ප්‍රදේශයේ 11 වෙනිදා 1. 11 ට පමණ, විශාල ශබ්දයක් සමඟ භූ චලනයක් සිදුව ඇති බව ප්‍රදේශවාසීන් කියති.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිරිපුර-පොළව-හෙල්ලෙයි/1-701955",
+        "source": "Lankadeepa Latest",
+        "published": 1796983260
+      },
+      "status": "queued",
+      "queued_at": 1797014893.9817867
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -39050,7 +39111,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797004616.976372,
+      "checked_at": 1797015055.1377583,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
