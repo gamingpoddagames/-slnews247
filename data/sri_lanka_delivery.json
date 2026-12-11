@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2131",
-          "at": 1796993605.5365763,
+          "id": "2143",
+          "at": 1796994061.7963452,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130600855318605",
-          "at": 1796993605.5365763,
+          "id": "1020689164470492_122130603123318605",
+          "at": 1796994061.7963452,
           "format": "branded_news_graphic"
         }
       },
@@ -22358,7 +22358,19 @@
         "source": "Siyatha News",
         "published": 1796988148
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2144",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130603201318605",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "b4a53691d30de5c39fee9c13": {
       "article": {
@@ -22369,7 +22381,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796989200
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2145",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130603267318605",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "a6c0acdb9d5f9b9cbb59800f": {
       "article": {
@@ -22380,7 +22404,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796991660
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2146",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130603363318605",
+          "at": 1796994061.7963452,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22402,7 +22438,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796993605.5365763,
+  "last_scan_at": 1796994061.7963452,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23522,6 +23558,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130601683318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "4e12af26a186ff9fd9c7a29e": {
+      "telegram": {
+        "id": "2147",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130603477318605",
         "format": "branded_news_graphic"
       }
     }
@@ -33906,8 +33952,13 @@
         "source": "Lankadeepa Business",
         "published": 1796971020
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796994061.7963452
     },
     "27d8d0f055772c662a6c698d": {
       "at": 1796975297.0354676,
@@ -33919,8 +33970,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796971200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796994061.7963452
     },
     "6e05a38f27305f7696e3c3ea": {
       "at": 1796975297.0354676,
@@ -33932,8 +33988,13 @@
         "source": "Lankadeepa Business",
         "published": 1796971200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796994061.7963452
     },
     "a6250a11fe5d60c64b6bee5f": {
       "at": 1796975297.0354676,
@@ -34126,6 +34187,45 @@
         "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට---යුරෝපා-අප්‍රිකා-අලුත්-අපනයන-වෙළෙඳපොළක්/1-701957",
         "source": "Lankadeepa Latest",
         "published": 1796987520
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4939647a43a5766ec31cb730": {
+      "at": 1796994061.7963452,
+      "article": {
+        "id": "4939647a43a5766ec31cb730",
+        "title_si": "ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වෙයි",
+        "summary_si": "ශ්‍රී ලංකා රූපවාහිනි සංස්ථාවේ ජ්‍යේෂ්ඨ නිර්මාණවේදියෙකු වූ ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175241",
+        "source": "Siyatha News",
+        "published": 1796988148
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b4a53691d30de5c39fee9c13": {
+      "at": 1796994061.7963452,
+      "article": {
+        "id": "b4a53691d30de5c39fee9c13",
+        "title_si": "නීතිවිරෝධීව රැදී සිටි චීන ජාතිකයන් 15ක් අත්අඩංගුවට",
+        "summary_si": "නීති විරෝධී අයුරින් මෙරට රැඳී සිටි චීන ජාතිකයන් 15 කු අත්අඩංගුවට ගත් බව මරදාන පොලිසිය සඳහන් කරයි. අත්අඩංගුවට ගත් සියලුම චින ජාතික සැකකරුවන්ට විදෙස් ගමන් බලපත්‍ර හෝ මෙරට රැඳී සිටීමට වීසා බලපත්‍ර සන්තකයේ නොවු බව පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නීතිවිරෝධීව-රැදී-සිටි-චීන-ජාතිකයන්-15ක්-අත්අඩංගුවට/1-701960",
+        "source": "Lankadeepa Latest",
+        "published": 1796989200
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a6c0acdb9d5f9b9cbb59800f": {
+      "at": 1796994061.7963452,
+      "article": {
+        "id": "a6c0acdb9d5f9b9cbb59800f",
+        "title_si": "අපේ අමාත්‍යාංශය ගැන මැති ඇමැතිලා කවුරැවත් මගෙන් ප්‍රශ්න අහලා නෑ",
+        "summary_si": "ජාතික අභ්‍යවකාශ ප්‍රතිපත්තිය සකස් කර අවසන් අතර, ඉදිරියේදී එය කැබිනට් අනුමැතිය සඳහා යොමු කිරීමට නියමිත බව විද්‍යා හා තාක්ෂණ අමාත්‍ය මහාචාර්ය ක්‍රිෂාන්ත අබේසේන මහතා පාර්ලිමේන්තුවේදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අපේ-අමාත්‍යාංශය-ගැන-මැති-ඇමැතිලා-කවුරැවත්-මගෙන්-ප්‍රශ්න-අහලා-නෑ/1-701958",
+        "source": "Lankadeepa Latest",
+        "published": 1796991660
       },
       "status": "queued",
       "destinations": {}
@@ -37384,6 +37484,42 @@
       },
       "status": "queued",
       "queued_at": 1796993605.5365763
+    },
+    "fad5858c995ee8652980c9a4": {
+      "article": {
+        "id": "fad5858c995ee8652980c9a4",
+        "title_si": "ONYX Nutrition වෙතින් Fermented Yeast Protein ලංකාවට හඳුන්වා දෙයි",
+        "summary_si": "අභිමානවත් ලාංකේය සන්නාමයක් වන ONYX Nutrition විසින් මුහුන් එක්කළ යීස්ට් ප්‍රෝටීන් (Fermented Yeast Protein) ලංකාවට හඳුන්වා දී ඇත. එක හැන්දකින් ශක්තිය සහ ෆයිබර් ලබා දෙන මෙම සුවිශේෂී පෝෂණ අතිරේකය, ප්‍රෝටීන් ජීර්ණය වීමේ සහ ඇමයිනෝ අම්ලවල ගුණාත්මකභාවය මනිනු ලබන PDCAAS අගයේ උපරිම ලකුණු ප්‍රමාණය වන 1ක අගයක් හිමි නිෂ්පාදනයකි.",
+        "link": "https://www.lankadeepa.lk/business/ONYX-Nutrition-වෙතින්-Fermented-Yeast-Protein--ලංකාවට-හඳුන්වා-දෙයි/9-701943",
+        "source": "Lankadeepa Business",
+        "published": 1796971020
+      },
+      "status": "queued",
+      "queued_at": 1796994061.7963452
+    },
+    "27d8d0f055772c662a6c698d": {
+      "article": {
+        "id": "27d8d0f055772c662a6c698d",
+        "title_si": "ආනන්ද පාලිතට ඇප",
+        "summary_si": "ලංකා ඛනිජ තෙල් නීතිගත සංස්ථාවේ අතිකාල දීමනා වංචා චෝදනාවක් යටතේ ඒ මහතා පසුගිය මස 16 වැනි දින මධ්‍යම අපරාධ විමර්ශන කාර්යාංශය විසින් අත්අඩංගුවට ගෙන රක්ෂිත බන්ධනාගාර ගත කර සිටි සමගි ඒකාබද්ධ වෘත්තිය සමිති සන්ධානයේ කැඳවුම්කරු ආනන්ද පාලිත මහතා ඇප මත මුදා හැර තිබේ. ඒ මහතාව අද (11) අධිකරණයට ඉදිරිපත් කිරීමෙන් අනතුරුව ඇප මත මුදා හැරීමට මහේස්ත්‍රාත්වරයා නියෝග කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආනන්ද-පාලිතට-ඇප/1-701945",
+        "source": "Lankadeepa Latest",
+        "published": 1796971200
+      },
+      "status": "queued",
+      "queued_at": 1796994061.7963452
+    },
+    "6e05a38f27305f7696e3c3ea": {
+      "article": {
+        "id": "6e05a38f27305f7696e3c3ea",
+        "title_si": "එක්සත් රාජධානියේ The Banker සඟරාව ‘2026 වසරේ ශ්‍රී ලාංකේය බැංකුව’ ලෙස ලංකා බැංකුව නම් කරයි",
+        "summary_si": "ලංකා බැංකුව, ශ්‍රී ලංකාවේ ප්‍රමුඛතම මුල්‍ය ආයතනය ලෙස සිය ස්ථානය නැවතත් තහවුරු කරමින්, එක්සත් රාජධානියේ ප්‍රකට Financial Times මාධ්‍ය සමූහය විසින් ප්‍රකාශයට පත් කරනු ලබන, ජාත්‍යන්තර බැංකු හා මූල්‍ය ක්ෂේත්‍රය පිළිබඳ විශේෂඥ විශ්ලේෂණ සහ තොරතුරු ඉදිරිපත් කරන කීර්තිමත් ප්‍රකාශනයක් වන The Ban සඟරාව වෙතින් ‘2026 වසරේ ශ්‍රී ලාංකේය බැංකුව’ යන ගෞරවනීය නාමයෙන් පිදුම් ලැබීමට සමත් විය.",
+        "link": "https://www.lankadeepa.lk/business/එක්සත්-රාජධානියේ-The-Banker--සඟරාව-‘2026-වසරේ-ශ්‍රී-ලාංකේය-බැංකුව’-ලෙස-ලංකා-බැංකුව-නම්-කරයි/9-701944",
+        "source": "Lankadeepa Business",
+        "published": 1796971200
+      },
+      "status": "queued",
+      "queued_at": 1796994061.7963452
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -38608,7 +38744,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796993817.4904602,
+      "checked_at": 1796994258.4573774,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
