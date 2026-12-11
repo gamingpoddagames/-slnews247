@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796957297.6023085,
+  "checked_at": 1796960981.8486457,
   "configured_feeds": 26,
   "sources": [
     {
@@ -97,7 +97,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 5,
+      "fresh_sinhala": 6,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
