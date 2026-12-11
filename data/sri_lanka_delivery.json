@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2102",
-          "at": 1796975297.0354676,
+          "id": "2114",
+          "at": 1796979124.090301,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130551835318605",
-          "at": 1796975297.0354676,
+          "id": "1020689164470492_122130556209318605",
+          "at": 1796979124.090301,
           "format": "branded_news_graphic"
         }
       },
@@ -22036,7 +22036,19 @@
         "source": "Lankadeepa Business",
         "published": 1796971860
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2115",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556287318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "70ef2d0ed79293359ee07d5e": {
       "article": {
@@ -22047,7 +22059,19 @@
         "source": "Lankadeepa Latest",
         "published": 1796972580
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2116",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556371318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "f5e5a77e882ac3c03c87d655": {
       "article": {
@@ -22058,7 +22082,88 @@
         "source": "Lankadeepa Latest",
         "published": 1796972760
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2117",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556467318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "96a302c2c633a49d3d217d0e": {
+      "article": {
+        "id": "96a302c2c633a49d3d217d0e",
+        "title_si": "රිමාන්ඩ් කර සිටි චාමර සම්පත්ට ඇප",
+        "summary_si": "අල්ලස් ලබා ගැනීමේ සිද්ධියක් සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටි පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් දසනායක මහතා ඇප මත මුදා හරින ලෙස කොළඹ මහේස්ත්‍රාත් අධිකරණය නියම කළා. ඒ අනුව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා නියෝග කළේ සැකකාර මන්ත්‍රීවරයා රුපියල් ලක්ෂ 10 බැගින් වූ ශරීර ඇප දෙකක් මත මුදා හැරීමටයි. එමෙන්ම පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b7%8f%e0%b6%b1%e0%b7%8a%e0%b6%a9%e0%b7%8a-%e0%b6%9a%e0%b6%bb-%e0%b7%83%e0%b7%92%e0%b6%a7%e0%b7%92-%e0%b6%a0%e0%b7%8f%e0%b6%b8%e0%b6%bb-%e0%b7%83%e0%b6%b8%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1796976513
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2118",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556605318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4e12af26a186ff9fd9c7a29e": {
+      "article": {
+        "id": "4e12af26a186ff9fd9c7a29e",
+        "title_si": "සිරිලිය නඩුවට ශිරන්ති අධිකරණයට නොඑයි",
+        "summary_si": "සිරිලිය සවිය සංවිධානයේ ගිණුම් සම්බන්ධයෙන් සිදු කරන විමර්ශනය තවදුරටත් පැවැත්වෙන බව අල්ලස් හෝ දුෂණ චෝදනා විමර්ශන කොමිෂන් සභාව අද කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දුන්නා. මෙම නඩුකරය අද කැඳවූ අවස්ථාවේදී ඇපමත මුදාහැර සිටින සැකකාර හිටපු ජනාධිපති ආර්යා ශිරන්ති රාජපක්ෂ මහත්මිය අධිකරණයේ පෙනී නොසිටි අතර සැකකාර ප්‍රදීප් කාරියවසම් මහතා අධිකරණය හමුවේ පෙනී සිටියා. සැකකාර ශිරන්ති රාජපක්ෂ මහත්මිය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b1%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%85%e0%b6%b0/",
+        "source": "Neth Politics",
+        "published": 1796976646
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2119",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556683318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4b2f1d4844ba125dcccf1a82": {
+      "article": {
+        "id": "4b2f1d4844ba125dcccf1a82",
+        "title_si": "ජනාධිපති කාර්යාලයට රන් සම්මානයක්",
+        "summary_si": "8වන IEEE පරිගණක තාක්ෂණයේ අභිවර්ධනයන් පිළිබඳ ජාත්‍යන්තර සමුළුවේ (ICAC 2026) කර්මාන්ත පර්යේෂණ සහ නවෝත්පාදන සම්මාන උලෙළෙහිදී, ඩිජිටල් රාජ්‍ය පාලනය සහ රාජ්‍ය අංශයේ නවෝත්පාදන අංශයේ රන් සම්මානය දිනා ගැනීමට ජනාධිපති කාර්යාලය සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනාධිපති-කාර්යාලයට-රන්-සම්මානයක්/1-701951",
+        "source": "Lankadeepa Latest",
+        "published": 1796977440
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2120",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130556809318605",
+          "at": 1796979124.090301,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22080,7 +22185,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796975297.0354676,
+  "last_scan_at": 1796979124.090301,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23170,6 +23275,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130552615318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "6e05a38f27305f7696e3c3ea": {
+      "telegram": {
+        "id": "2121",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130556917318605",
         "format": "branded_news_graphic"
       }
     }
@@ -33392,8 +33507,13 @@
         "source": "Siyatha News",
         "published": 1796964396
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796979124.090301
     },
     "8d8346fa5750cf4eac98796a": {
       "at": 1796972472.2095404,
@@ -33405,8 +33525,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796965740
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796979124.090301
     },
     "1e4998b171362866747e334a": {
       "at": 1796972472.2095404,
@@ -33418,8 +33543,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796968980
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796979124.090301
     },
     "ae1a4178897f1f9ec3e9fc9a": {
       "at": 1796972472.2095404,
@@ -33547,6 +33677,84 @@
         "link": "https://www.lankadeepa.lk/business/කුකුළු-නිෂ්පාදන-අපනයනය-ඉහළ-නැංවීමට-පවතින-ප්‍රතිපත්තිමය-බාධා-ඉවත්-කළ-යුතුයි/9-701946",
         "source": "Lankadeepa Business",
         "published": 1796971500
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8dfb08950b97d1501ad7396b": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "8dfb08950b97d1501ad7396b",
+        "title_si": "උද්ධමනය - ආර්ථික වර්ධනය මහ බැංකුවේ ස්වාධීනත්වය",
+        "summary_si": "උද්ධමනය අඩු සහ ආර්ථික තත්වය යහපත් වන කාලවල මහ බැංකුවේ ස්වාධීනත්වය පිළිබඳව වැඩි කතාබහක් ඇති නොවේ. එහෙත් උද්ධමනය ඉහළ යාමට පටන් ගත් විට, ආර්ථික වර්ධනය මන්දගාමීව පවතින විට සහ ආර්ථික ක්‍රියාකාරකම් සඳහා මුදල් ප්‍රතිපත්තියේ සහාය වැඩි කළ යුතු බවට ඉල්ලීම් ඉහළ යන විට, මෙම සංවාදය වඩාත් තීව්‍ර වේ.",
+        "link": "https://www.lankadeepa.lk/business/උද්ධමනය----ආර්ථික-වර්ධනය-මහ-බැංකුවේ-ස්වාධීනත්වය/9-701949",
+        "source": "Lankadeepa Business",
+        "published": 1796971860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "70ef2d0ed79293359ee07d5e": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "70ef2d0ed79293359ee07d5e",
+        "title_si": "සිවිල් නඩු විධාන සංශෝධනයට කාරක සභා අනුමැතිය",
+        "summary_si": "සාක්ෂිකරුවන්ගේ සාක්ෂි ශ්‍රව්‍ය-දෘශ්‍ය සම්බන්ධතා ඔස්සේ ලබා ගැනීමට අවශ්‍ය නීතිමය විධිවිධාන සැලසීම සඳහා ඉදිරිපත් කර ඇති සිවිල් නඩු විධාන සංග්‍රහය (සංශෝධන) පනත් කෙටුම්පතට, රාජ්‍ය පාලනය, යුක්තිය සහ සිවිල් ආරක්ෂණය පිළිබඳ ආංශික අධීක්ෂණ කාරක සභාවේ අනුමැතිය හිමි විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිවිල්-නඩු-විධාන-සංශෝධනයට-කාරක-සභා-අනුමැතිය/1-701948",
+        "source": "Lankadeepa Latest",
+        "published": 1796972580
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f5e5a77e882ac3c03c87d655": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "f5e5a77e882ac3c03c87d655",
+        "title_si": "යටියන්තොට ප්‍රා ස අයවැය දෙවැනි වරටත් මාලිමාව පරදියි",
+        "summary_si": "යටියන්තොට ප්‍රාදේශීය සභාවේ 2027 වර්ෂය සඳහා වූ අයවැය දෙවනවරට යළිත් අද (11) පැවැති මහා සභාවේදී ඡන්ද හතරකින් පරාජයට පත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/යටියන්තොට-ප්‍රා-ස-අයවැය-දෙවැනි-වරටත්-මාලිමාව-පරදියි/1-701929",
+        "source": "Lankadeepa Latest",
+        "published": 1796972760
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "96a302c2c633a49d3d217d0e": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "96a302c2c633a49d3d217d0e",
+        "title_si": "රිමාන්ඩ් කර සිටි චාමර සම්පත්ට ඇප",
+        "summary_si": "අල්ලස් ලබා ගැනීමේ සිද්ධියක් සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටි පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් දසනායක මහතා ඇප මත මුදා හරින ලෙස කොළඹ මහේස්ත්‍රාත් අධිකරණය නියම කළා. ඒ අනුව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා නියෝග කළේ සැකකාර මන්ත්‍රීවරයා රුපියල් ලක්ෂ 10 බැගින් වූ ශරීර ඇප දෙකක් මත මුදා හැරීමටයි. එමෙන්ම පාර්ලිමේන්තු මන්ත්‍රී චාමර සම්පත් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b7%8f%e0%b6%b1%e0%b7%8a%e0%b6%a9%e0%b7%8a-%e0%b6%9a%e0%b6%bb-%e0%b7%83%e0%b7%92%e0%b6%a7%e0%b7%92-%e0%b6%a0%e0%b7%8f%e0%b6%b8%e0%b6%bb-%e0%b7%83%e0%b6%b8%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1796976513
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4e12af26a186ff9fd9c7a29e": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "4e12af26a186ff9fd9c7a29e",
+        "title_si": "සිරිලිය නඩුවට ශිරන්ති අධිකරණයට නොඑයි",
+        "summary_si": "සිරිලිය සවිය සංවිධානයේ ගිණුම් සම්බන්ධයෙන් සිදු කරන විමර්ශනය තවදුරටත් පැවැත්වෙන බව අල්ලස් හෝ දුෂණ චෝදනා විමර්ශන කොමිෂන් සභාව අද කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දුන්නා. මෙම නඩුකරය අද කැඳවූ අවස්ථාවේදී ඇපමත මුදාහැර සිටින සැකකාර හිටපු ජනාධිපති ආර්යා ශිරන්ති රාජපක්ෂ මහත්මිය අධිකරණයේ පෙනී නොසිටි අතර සැකකාර ප්‍රදීප් කාරියවසම් මහතා අධිකරණය හමුවේ පෙනී සිටියා. සැකකාර ශිරන්ති රාජපක්ෂ මහත්මිය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b1%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%85%e0%b6%b0/",
+        "source": "Neth Politics",
+        "published": 1796976646
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4b2f1d4844ba125dcccf1a82": {
+      "at": 1796979124.090301,
+      "article": {
+        "id": "4b2f1d4844ba125dcccf1a82",
+        "title_si": "ජනාධිපති කාර්යාලයට රන් සම්මානයක්",
+        "summary_si": "8වන IEEE පරිගණක තාක්ෂණයේ අභිවර්ධනයන් පිළිබඳ ජාත්‍යන්තර සමුළුවේ (ICAC 2026) කර්මාන්ත පර්යේෂණ සහ නවෝත්පාදන සම්මාන උලෙළෙහිදී, ඩිජිටල් රාජ්‍ය පාලනය සහ රාජ්‍ය අංශයේ නවෝත්පාදන අංශයේ රන් සම්මානය දිනා ගැනීමට ජනාධිපති කාර්යාලය සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනාධිපති-කාර්යාලයට-රන්-සම්මානයක්/1-701951",
+        "source": "Lankadeepa Latest",
+        "published": 1796977440
       },
       "status": "queued",
       "destinations": {}
@@ -36697,6 +36905,42 @@
       },
       "status": "queued",
       "queued_at": 1796975297.0354676
+    },
+    "5c52acc88d74fe75cd4d7130": {
+      "article": {
+        "id": "5c52acc88d74fe75cd4d7130",
+        "title_si": "වෙළෙඳ ආතතීන් සහ යුද ගැටුම් G20 සමුළුවේ ප්‍රධාන අවධානයට",
+        "summary_si": "ඇමරිකානු ජනාධිපති Donald Trump විසින් ලබන සතියේ Florida හිදී සත්කාරකත්වය දරන G20 නායක සමුළුවේදී වෙළෙඳ ආතතීන්, බලශක්ති ආරක්ෂාව සහ ඉරානයේ හා යුක්රේනයේ යුද්ධ ප්‍රධාන වශයෙන් සාකච්ඡාවට ලක්වනු ඇතැයි අපේක්ෂා කෙරේ. චීනය සහ ඇමරිකාව අතර වෙළෙඳ සටන් විරාමය දීර්ඝ කිරීම, Nvidia සමාගම සම්බන්ධ මතභේදය සහ උසස් අර්ධ සන්නායක තාක්ෂණය පිළිබඳ පාලනයන් ද සමුළුවේ ප්‍රධාන අවධානයට ලක්වනු ඇත.",
+        "link": "https://siyathanews.lk/archives/175222",
+        "source": "Siyatha News",
+        "published": 1796964396
+      },
+      "status": "queued",
+      "queued_at": 1796979124.090301
+    },
+    "8d8346fa5750cf4eac98796a": {
+      "article": {
+        "id": "8d8346fa5750cf4eac98796a",
+        "title_si": "රාජ්‍ය සේවා කොමිසමේ විභාග අයැදුම් කාලය දිගු කරයි",
+        "summary_si": "රාජ්‍ය සේවා කොමිෂන් සභාව විසින් පවත්වන පොදු තරඟ විභාගයක අයැදුම් පත් කැඳවීමේ අවසන් දිනය දීර්ඝ කිරීමට තීරණය කළ බව රාජ්‍ය සේවා කොමිෂන් සභාවේ ලේකම් ඩබ්. එච්. එම්. එම්. සී. කේ. දයාරත්න මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවා-කොමිසමේ-විභාග-අයැදුම්-කාලය-දිගු-කරයි/1-701927",
+        "source": "Lankadeepa Latest",
+        "published": 1796965740
+      },
+      "status": "queued",
+      "queued_at": 1796979124.090301
+    },
+    "1e4998b171362866747e334a": {
+      "article": {
+        "id": "1e4998b171362866747e334a",
+        "title_si": "ප්‍රවීණ මාධ්‍යවේදි හඩ්සන් සමරසිංහ කලුරිය කරයි",
+        "summary_si": "අවස්ථා කිහිපයකදිම ශ්‍රී ලංකා ගුවන් විදුලි සංස්ථාවේ සභාපතිවරයෙක් ලෙස කටයුතු කල ජ්‍යෙෂ්ඨ මාධ්‍යවේදි හඩ්සන් සමරසිංහ මහතා අභාවප්‍රාප්ත වී තිබේ. කොළඹ පෞද්ගලික රෝහලකදී ප්‍රතිකාර ලබමින් සිටියදී ඒ මහතා අභාවප්‍රාප්ත වි ඇති අතර මිය යන විට 84 වියෙහි පසුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රවීණ-මාධ්‍යවේදි-හඩ්සන්-සමරසිංහ-කලුරිය-කරයි/1-701932",
+        "source": "Lankadeepa Latest",
+        "published": 1796968980
+      },
+      "status": "queued",
+      "queued_at": 1796979124.090301
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -37078,14 +37322,14 @@
     "ba910cf84a6f2aa063267495": {
       "status": "submitted",
       "caption": "🇱🇰 රාජ්‍ය ණය කළමනාකරණ කාර්යාලය දෙවැනි සංවත්සරය සමරයි\n\nමුදල්, ක්‍රමසම්පාදන සහ ආර්ථික සංවර්ධන අමාත්‍යාංශය යටතේ ක්‍රියාත්මක රාජ්‍ය ණය කළමනාකරණ කාර්යාලය (PDMO ) පසුගියදා සිය දෙවැනි සංවත්සරය සැමරීය. මේ නිමිත්තෙන් සංවිධානය කරන ලද සැමරුම් උත්සවය 2026 දෙසැම්බර් 02 වැනි දින පෙරවරුවේ මුදල් අමාත්‍යාංශ පරිශ්‍රයේදී පැවැත්වී තිබේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 14:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796975514.296315,
+      "checked_at": 1796979315.920989,
       "post_id": "6b12bd80b4aacbb2205b14e4",
       "provider_status": "error"
     },
     "a4e0d84719b885df70eb5a94": {
       "status": "submitted",
       "caption": "🇱🇰 හිටපු මන්ත්‍රී බුද්ධික පතිරණ රිමාන්ඩ්\n\nඅපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව විසින් අත්අඩංගුවට ගත් හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ මහතා එළැඹෙන 18 වැනි දින දක්වා රක්ෂිත බන්ධනාගාරගත කර තිබෙනවා. ඒ, ඔහු මාතර මහේස්ත්‍රාත් අධිකරණයට ඉදිරිපත් කිරීමෙන් අනතුරුවයි. බුද්ධික පතිරණ මහතා අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව විසින් ඊයේ අත්අඩංගුවට ගනු ලැබුවා.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-04 17:31\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1796975514.481429,
+      "checked_at": 1796979316.0417726,
       "post_id": "6b12c09ab4aacbb2205ccca5",
       "provider_status": "error"
     },
@@ -37762,6 +38006,16 @@
       "checked_at": 1796975531.4201088,
       "post_id": "6b1babaad26164b7b9f3c1a8",
       "provider_status": "error"
+    },
+    "5c52acc88d74fe75cd4d7130": {
+      "status": "uncertain",
+      "caption": "🇱🇰 වෙළෙඳ ආතතීන් සහ යුද ගැටුම් G20 සමුළුවේ ප්‍රධාන අවධානයට\n\nඇමරිකානු ජනාධිපති Donald Trump විසින් ලබන සතියේ Florida හිදී සත්කාරකත්වය දරන G20 නායක සමුළුවේදී වෙළෙඳ ආතතීන්, බලශක්ති ආරක්ෂාව සහ ඉරානයේ හා යුක්රේනයේ යුද්ධ ප්‍රධාන වශයෙන් සාකච්ඡාවට ලක්වනු ඇතැයි අපේක්ෂා කෙරේ. චීනය සහ ඇමරිකාව අතර වෙළෙඳ සටන් විරාමය දීර්ඝ කිරීම, Nvidia සමාගම සම්බන්ධ මතභේදය සහ උසස් අර්ධ සන්නායක තාක්ෂණය පිළිබඳ පාලනයන් ද සමුළුවේ ප්‍රධාන අවධානයට ලක්වනු ඇත.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-11 10:16\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1796979124.090301
+    },
+    "8d8346fa5750cf4eac98796a": {
+      "status": "uncertain",
+      "caption": "🇱🇰 රාජ්‍ය සේවා කොමිසමේ විභාග අයැදුම් කාලය දිගු කරයි\n\nරාජ්‍ය සේවා කොමිෂන් සභාව විසින් පවත්වන පොදු තරඟ විභාගයක අයැදුම් පත් කැඳවීමේ අවසන් දිනය දීර්ඝ කිරීමට තීරණය කළ බව රාජ්‍ය සේවා කොමිෂන් සභාවේ ලේකම් ඩබ්. එච්. එම්. එම්. සී. කේ. දයාරත්න මහතා පවසයි.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-11 10:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1796979124.090301
     }
   },
   "buffer_youtube": {
@@ -37911,7 +38165,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796975531.6815536,
+      "checked_at": 1796979322.5620599,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -38387,6 +38641,39 @@
       "processing_status": "succeeded",
       "post_url": "https://www.youtube.com/shorts/wALxolHEQTc",
       "thumbnail": "set"
+    },
+    "1e4998b171362866747e334a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796979341.717549,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Hp1H7b2h1N8",
+      "submitted_at": 1796979341.576253,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "18eac4fd87bf859f7a3e8443": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796979365.0954568,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "JpToq9vp3hU",
+      "submitted_at": 1796979364.9640176,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "e209d5c52f58f41556d42207": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1796979405.9936352,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "4zZ9CTBpapM",
+      "submitted_at": 1796979405.843721,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
     }
   },
   "event_photo_owners": {
