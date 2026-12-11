@@ -1,18 +1,20 @@
 {
-  "checked_at": 1796961515.4793196,
+  "checked_at": 1796972016.1608582,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "http": 200,
-      "entries": 0,
-      "fresh_sinhala": 0,
+      "entries": 1,
+      "fresh_sinhala": 1,
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml"
     },
     {
       "source": "Ada Derana Sinhala",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 8,
+      "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
       "source": "Dinamina",
@@ -28,21 +30,21 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 4,
+      "fresh_sinhala": 11,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
       "source": "Lankadeepa Business",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 9,
       "feed_url": "https://www.lankadeepa.lk/rss/business/9"
     },
     {
       "source": "Siyatha News",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 7,
       "feed_url": "https://siyathanews.lk/feed/"
     },
     {
@@ -78,7 +80,7 @@
       "source": "Lankadeepa Video News",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 1,
       "feed_url": "https://www.lankadeepa.lk/rss/videos/12"
     },
     {
@@ -97,7 +99,7 @@
       "source": "Lanka Truth Sinhala",
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 6,
+      "fresh_sinhala": 3,
       "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
@@ -146,7 +148,7 @@
       "source": "Siyatha World",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 6,
       "feed_url": "https://siyathanews.lk/archives/category/world-news/feed"
     },
     {
