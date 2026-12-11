@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2143",
-          "at": 1796994061.7963452,
+          "id": "2151",
+          "at": 1796997336.2286482,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130603123318605",
-          "at": 1796994061.7963452,
+          "id": "1020689164470492_122130607095318605",
+          "at": 1796997336.2286482,
           "format": "branded_news_graphic"
         }
       },
@@ -22417,6 +22417,52 @@
         }
       },
       "uncertain": {}
+    },
+    "0786680dd832439809f1ef06": {
+      "article": {
+        "id": "0786680dd832439809f1ef06",
+        "title_si": "දීඝවාපි ප්‍රතිසංස්කරණ කඩිනම් කරන්න ජනපති නියෝග",
+        "summary_si": "දීඝවාපි සෑයේ අතීත පෞරාණිකත්වය, පුරාවිද්‍යාත්මක වටිනාකම සහ ආගමික උරුමය සුරැකෙන පරිදි විද්‍යාත්මක ක්‍රමවේදයන්ට අනුකූලව සහ ඉහළ තාක්ෂණය භාවිත කරමින් ප්‍රතිසංස්කරණ කටයුතු සිදු කරන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා අද (11) උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දීඝවාපි-ප්‍රතිසංස්කරණ-කඩිනම්-කරන්න-ජනපති-නියෝග/1-701961",
+        "source": "Lankadeepa Latest",
+        "published": 1796994540
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2152",
+          "at": 1796997336.2286482,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130607185318605",
+          "at": 1796997336.2286482,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9f42f8c18be5096c1a72b982": {
+      "article": {
+        "id": "9f42f8c18be5096c1a72b982",
+        "title_si": "ලංකාවට සාත්තු සේවක පුහුණුවේ ජාත්‍යන්තර අත්දැකීමක්",
+        "summary_si": "රෝගීන්ගේ පවුලේ සාත්තු සේවකයින් (family caregivers) පුහුණු කිරීම සඳහා රාජ්‍ය සෞඛ්‍ය පද්ධති සමඟ එක්ව කටයුතු කරන ලාභ නොලබන ජාත්‍යන්තර රාජ්‍ය නොවන සංවිධානයක් වන ’නූරා හෙල්ත්’ (Noora Health) ආයතනයේ නියෝජියන් සහ සෞඛ්‍ය නියෝජ්‍ය අමාත්‍ය වෛද්‍ය හංසක විජේමුණි මහතා අතර හමුවක් සෞඛ්‍ය අමාත්‍යංශයේදී සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට-සාත්තු-සේවක-පුහුණුවේ-ජාත්‍යන්තර-අත්දැකීමක්/1-701962",
+        "source": "Lankadeepa Latest",
+        "published": 1796996400
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2153",
+          "at": 1796997336.2286482,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130607275318605",
+          "at": 1796997336.2286482,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22438,7 +22484,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796994061.7963452,
+  "last_scan_at": 1796997336.2286482,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23568,6 +23614,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130603477318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "4b2f1d4844ba125dcccf1a82": {
+      "telegram": {
+        "id": "2154",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130607347318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34006,8 +34062,13 @@
         "source": "Lankadeepa Business",
         "published": 1796971500
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796997336.2286482
     },
     "8dfb08950b97d1501ad7396b": {
       "at": 1796979124.090301,
@@ -34019,8 +34080,13 @@
         "source": "Lankadeepa Business",
         "published": 1796971860
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "photo_news_reel:verified_institution_photo",
+      "last_attempt_at": 1796997336.2286482
     },
     "70ef2d0ed79293359ee07d5e": {
       "at": 1796979124.090301,
@@ -34032,8 +34098,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796972580
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796997336.2286482
     },
     "f5e5a77e882ac3c03c87d655": {
       "at": 1796979124.090301,
@@ -34226,6 +34297,32 @@
         "link": "https://www.lankadeepa.lk/latest_news/අපේ-අමාත්‍යාංශය-ගැන-මැති-ඇමැතිලා-කවුරැවත්-මගෙන්-ප්‍රශ්න-අහලා-නෑ/1-701958",
         "source": "Lankadeepa Latest",
         "published": 1796991660
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0786680dd832439809f1ef06": {
+      "at": 1796997336.2286482,
+      "article": {
+        "id": "0786680dd832439809f1ef06",
+        "title_si": "දීඝවාපි ප්‍රතිසංස්කරණ කඩිනම් කරන්න ජනපති නියෝග",
+        "summary_si": "දීඝවාපි සෑයේ අතීත පෞරාණිකත්වය, පුරාවිද්‍යාත්මක වටිනාකම සහ ආගමික උරුමය සුරැකෙන පරිදි විද්‍යාත්මක ක්‍රමවේදයන්ට අනුකූලව සහ ඉහළ තාක්ෂණය භාවිත කරමින් ප්‍රතිසංස්කරණ කටයුතු සිදු කරන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා අද (11) උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දීඝවාපි-ප්‍රතිසංස්කරණ-කඩිනම්-කරන්න-ජනපති-නියෝග/1-701961",
+        "source": "Lankadeepa Latest",
+        "published": 1796994540
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9f42f8c18be5096c1a72b982": {
+      "at": 1796997336.2286482,
+      "article": {
+        "id": "9f42f8c18be5096c1a72b982",
+        "title_si": "ලංකාවට සාත්තු සේවක පුහුණුවේ ජාත්‍යන්තර අත්දැකීමක්",
+        "summary_si": "රෝගීන්ගේ පවුලේ සාත්තු සේවකයින් (family caregivers) පුහුණු කිරීම සඳහා රාජ්‍ය සෞඛ්‍ය පද්ධති සමඟ එක්ව කටයුතු කරන ලාභ නොලබන ජාත්‍යන්තර රාජ්‍ය නොවන සංවිධානයක් වන ’නූරා හෙල්ත්’ (Noora Health) ආයතනයේ නියෝජියන් සහ සෞඛ්‍ය නියෝජ්‍ය අමාත්‍ය වෛද්‍ය හංසක විජේමුණි මහතා අතර හමුවක් සෞඛ්‍ය අමාත්‍යංශයේදී සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට-සාත්තු-සේවක-පුහුණුවේ-ජාත්‍යන්තර-අත්දැකීමක්/1-701962",
+        "source": "Lankadeepa Latest",
+        "published": 1796996400
       },
       "status": "queued",
       "destinations": {}
@@ -37520,6 +37617,42 @@
       },
       "status": "queued",
       "queued_at": 1796994061.7963452
+    },
+    "a6250a11fe5d60c64b6bee5f": {
+      "article": {
+        "id": "a6250a11fe5d60c64b6bee5f",
+        "title_si": "කුකුළු නිෂ්පාදන අපනයනය ඉහළ නැංවීමට පවතින ප්‍රතිපත්තිමය බාධා ඉවත් කළ යුතුයි",
+        "summary_si": "ශ්‍රී ලංකාවේ කුකුළු නිෂ්පාදන අපනයනය ඉහළ නැංවීම සඳහා පවතින ප්‍රතිපත්තිමය බාධා ඉවත් කිරීමත්, වෙළෙඳ පහසුකම් පුළුල් කිරීමත්, නිෂ්පාදන පිරිවැය අඩු කර ජාත්‍යන්තර වෙළෙඳපොළේ තරගකාරීත්වය වර්ධනය කිරීමත් අත්‍යවශ්‍ය බව ශ්‍රී ලංකා අපනයන සංවර්ධන මණ්ඩලයේ සභාපති මංගල විජේසිංහ මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/business/කුකුළු-නිෂ්පාදන-අපනයනය-ඉහළ-නැංවීමට-පවතින-ප්‍රතිපත්තිමය-බාධා-ඉවත්-කළ-යුතුයි/9-701946",
+        "source": "Lankadeepa Business",
+        "published": 1796971500
+      },
+      "status": "queued",
+      "queued_at": 1796997336.2286482
+    },
+    "8dfb08950b97d1501ad7396b": {
+      "article": {
+        "id": "8dfb08950b97d1501ad7396b",
+        "title_si": "උද්ධමනය - ආර්ථික වර්ධනය මහ බැංකුවේ ස්වාධීනත්වය",
+        "summary_si": "උද්ධමනය අඩු සහ ආර්ථික තත්වය යහපත් වන කාලවල මහ බැංකුවේ ස්වාධීනත්වය පිළිබඳව වැඩි කතාබහක් ඇති නොවේ. එහෙත් උද්ධමනය ඉහළ යාමට පටන් ගත් විට, ආර්ථික වර්ධනය මන්දගාමීව පවතින විට සහ ආර්ථික ක්‍රියාකාරකම් සඳහා මුදල් ප්‍රතිපත්තියේ සහාය වැඩි කළ යුතු බවට ඉල්ලීම් ඉහළ යන විට, මෙම සංවාදය වඩාත් තීව්‍ර වේ.",
+        "link": "https://www.lankadeepa.lk/business/උද්ධමනය----ආර්ථික-වර්ධනය-මහ-බැංකුවේ-ස්වාධීනත්වය/9-701949",
+        "source": "Lankadeepa Business",
+        "published": 1796971860
+      },
+      "status": "queued",
+      "queued_at": 1796997336.2286482
+    },
+    "70ef2d0ed79293359ee07d5e": {
+      "article": {
+        "id": "70ef2d0ed79293359ee07d5e",
+        "title_si": "සිවිල් නඩු විධාන සංශෝධනයට කාරක සභා අනුමැතිය",
+        "summary_si": "සාක්ෂිකරුවන්ගේ සාක්ෂි ශ්‍රව්‍ය-දෘශ්‍ය සම්බන්ධතා ඔස්සේ ලබා ගැනීමට අවශ්‍ය නීතිමය විධිවිධාන සැලසීම සඳහා ඉදිරිපත් කර ඇති සිවිල් නඩු විධාන සංග්‍රහය (සංශෝධන) පනත් කෙටුම්පතට, රාජ්‍ය පාලනය, යුක්තිය සහ සිවිල් ආරක්ෂණය පිළිබඳ ආංශික අධීක්ෂණ කාරක සභාවේ අනුමැතිය හිමි විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිවිල්-නඩු-විධාන-සංශෝධනයට-කාරක-සභා-අනුමැතිය/1-701948",
+        "source": "Lankadeepa Latest",
+        "published": 1796972580
+      },
+      "status": "queued",
+      "queued_at": 1796997336.2286482
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -38744,7 +38877,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796994258.4573774,
+      "checked_at": 1796997509.8316944,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -39358,6 +39491,8 @@
     "sha256:efe3e20693248a4c21a59221c3e75c0057fe191215ff36e226de6658f6d39ad9": "04d14a02285fb2b3d264bd8d",
     "source:https://www.pexels.com/photo/blue-train-321569/": "04d14a02285fb2b3d264bd8d",
     "sha256:c302e4d8e20040d87f71b2e5443b08abd1eed74e29a0085dab092d47b8db7b59": "f29c29f71c4dd42f3f5c2af6",
-    "source:https://www.pexels.com/photo/a-person-is-standing-on-the-shore-of-a-body-of-water-27593125/": "f29c29f71c4dd42f3f5c2af6"
+    "source:https://www.pexels.com/photo/a-person-is-standing-on-the-shore-of-a-body-of-water-27593125/": "f29c29f71c4dd42f3f5c2af6",
+    "sha256:ed5c0de0972754957ce95fe4c6c45fba90008c452966e6c47d2856a30053f586": "8dfb08950b97d1501ad7396b",
+    "source:https://commons.wikimedia.org/wiki/File:Sri_lanka2024.png": "8dfb08950b97d1501ad7396b"
   }
 }
