@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796981696.9314013,
+  "checked_at": 1796993605.5365763,
   "configured_feeds": 26,
   "sources": [
     {
@@ -11,10 +11,8 @@
     },
     {
       "source": "Ada Derana Sinhala",
-      "http": 200,
-      "entries": 25,
-      "fresh_sinhala": 10,
-      "feed_url": "https://sinhala.adaderana.lk/rss.php"
+      "error": "HTTPError",
+      "http": 403
     },
     {
       "source": "Dinamina",
@@ -44,7 +42,7 @@
       "source": "Siyatha News",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 7,
+      "fresh_sinhala": 11,
       "feed_url": "https://siyathanews.lk/feed/"
     },
     {
@@ -97,8 +95,10 @@
     },
     {
       "source": "Lanka Truth Sinhala",
-      "error": "HTTPError",
-      "http": 401
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 8,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
       "source": "Lankadeepa Politics",
@@ -146,23 +146,29 @@
       "source": "Siyatha World",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 6,
+      "fresh_sinhala": 9,
       "feed_url": "https://siyathanews.lk/archives/category/world-news/feed"
     },
     {
       "source": "Lanka Truth World",
-      "error": "HTTPError",
-      "http": 401
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 1,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=3"
     },
     {
       "source": "Lanka Truth Economy",
-      "error": "HTTPError",
-      "http": 401
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=5"
     },
     {
       "source": "Lanka Truth Sport",
-      "error": "HTTPError",
-      "http": 401
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 1,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6"
     }
   ]
 }

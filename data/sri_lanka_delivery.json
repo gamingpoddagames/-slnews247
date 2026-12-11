@@ -1335,13 +1335,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2125",
-          "at": 1796981696.9314013,
+          "id": "2131",
+          "at": 1796993605.5365763,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130561153318605",
-          "at": 1796981696.9314013,
+          "id": "1020689164470492_122130600855318605",
+          "at": 1796993605.5365763,
           "format": "branded_news_graphic"
         }
       },
@@ -22187,6 +22187,200 @@
         }
       },
       "uncertain": {}
+    },
+    "94283572a7c017f078cf10a5": {
+      "article": {
+        "id": "94283572a7c017f078cf10a5",
+        "title_si": "ශ්‍රී ලංකාවේ සාගර පරිසර පද්ධති අනතුරේ",
+        "summary_si": "දේශගුණික විපර්යාස, සාගර උෂ්ණත්වය ඉහළ යෑම, වෙරළ ඛාදනය සහ ජල විද්‍යාත්මක වෙනස්කම් හේතුවෙන් ශ්‍රී ලංකාවේ සාගර හා වෙරළබඩ පරිසර පද්ධති දැඩි අවදානමකට ලක්ව ඇති බව ශ්‍රී ලංකා දේශගුණය පිළිබඳ පාර්ලිමේන්තු සංසදයේදී තොරතුරැ අනාවරණය විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාවේ-සාගර-පරිසර-පද්ධති-අනතුරේ/1-701934",
+        "source": "Lankadeepa Latest",
+        "published": 1796979060
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2132",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601023318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f8281cf9a0aea625cea9caec": {
+      "article": {
+        "id": "f8281cf9a0aea625cea9caec",
+        "title_si": "ඊශ්‍රායලයේ නව අගමැති ගාඩි – නෙතන්යාහු විපක්ෂයට (VIDEO)",
+        "summary_si": "ඊශ්‍රායල, දේශපාලන ඉතිහාසයේ තීරණාත්මක බල පෙරළියක් සනිටුහන් කරමින් බෙන්ජමින් නෙතන්යාහුගේ පාලනය ඊයේ අවසන් වුණා. ඒ හිටපු හමුදා ප්‍රධානියෙකු වන ගාඩ් අයිසන්කොට් ඊශ්‍රායලයේ නව අග්‍රාමාත්‍ය ලෙස දිවුරුම් දීමත් සමගයි.",
+        "link": "https://siyathanews.lk/archives/175228",
+        "source": "Siyatha News",
+        "published": 1796982619
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2133",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601089318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "0ee2f6f99d2cf1e0ba8400b7": {
+      "article": {
+        "id": "0ee2f6f99d2cf1e0ba8400b7",
+        "title_si": "2026 නොබෙල් ත්‍යාග ප්‍රදානෝත්සවය ඊයේ උත්කර්ෂවත්ව පැවැත්වුණා (VIDEO)",
+        "summary_si": "ලොව පුරා අවධානය දිනාගත් විශිෂ්ටයන්ගේ කැපවීම, දක්ෂතාව සහ මානව මෙහෙවර ඇගයීමට ලක් කෙරෙන 2026 නොබෙල් ප්‍රදානෝත්සවයන් ඊයේ උත්කර්ෂවත් අයුරින් පැවැත්වුණා. රටවල් දෙකක් කේන්ද්‍ර කර ගනිමින් සම්මාන උලෙළ දෙකක් සංවිධාන කර තිබූ අතර, එහිදී කාගෙත් අවධානය දිනාගත් නොබෙල් සාම ත්‍යාග පිරිනැමීමේ උත්සවය පැවැත්වුණේ නෝර්වේ ඔස්ලෝ නුවරදීයි.",
+        "link": "https://siyathanews.lk/archives/175232",
+        "source": "Siyatha News",
+        "published": 1796982932
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2134",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601197318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4443874ce9b62c8a305b25a9": {
+      "article": {
+        "id": "4443874ce9b62c8a305b25a9",
+        "title_si": "සිරිපුර පොළව හෙල්ලෙයි",
+        "summary_si": "දිඹුලාගල සිරිපුර ප්‍රදේශයේ 11 වෙනිදා 1. 11 ට පමණ, විශාල ශබ්දයක් සමඟ භූ චලනයක් සිදුව ඇති බව ප්‍රදේශවාසීන් කියති.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිරිපුර-පොළව-හෙල්ලෙයි/1-701955",
+        "source": "Lankadeepa Latest",
+        "published": 1796983260
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2135",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601275318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "282dca88d9b43f1a9d79b279": {
+      "article": {
+        "id": "282dca88d9b43f1a9d79b279",
+        "title_si": "වි අලෙවි මණ්ඩලයේ වි ටොන් ලක්ෂයක් කුකුළු කර්මාන්තයට",
+        "summary_si": "වී අලෙවි මණ්ඩලය සතුව පවතින වී තොගයෙන් මෙට්‍රික් ටොන් ලක්ෂයක් පමණ කුකුළු කර්මාන්තයේ සත්ව ආහාර නිෂ්පාදනය සඳහා ලබාදීමේ වැඩපිළිවෙළක් පිළිබඳව විශේෂ අවධානය යොමුව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/වි-අලෙවි-මණ්ඩලයේ-වි-ටොන්-ලක්ෂයක්-කුකුළු-කර්මාන්තයට/1-701959",
+        "source": "Lankadeepa Latest",
+        "published": 1796985540
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2136",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601401318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "a17559b5470875ac50494cf2": {
+      "article": {
+        "id": "a17559b5470875ac50494cf2",
+        "title_si": "මාලදිවයිනට ඇතුළු වුණු “කානි”",
+        "summary_si": "“කානි” සුළි කුණාටුව ඊයේ රාත්‍රියේ මාලදිවයිනට ඇතුළු වුණා. එය ඉදිරියේදී දුර්වල වනු ඇති බවයි ඉන්දීය කාලගුණ අංශ පවසන්නේ. මේ අතර දෙසැම්බර් 14 වනදායින් පසුව දිවයින ආසන්නයේ තවත් කැළඹිලි ස්වභාවයක් නිර්මාණය වීමේ හැකියාවක් පවතින බවයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව අනාවැකි පළ කරන්නේ.",
+        "link": "https://siyathanews.lk/archives/175236",
+        "source": "Siyatha News",
+        "published": 1796987147
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2137",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601503318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "2d3e1b44f14e643a96629767": {
+      "article": {
+        "id": "2d3e1b44f14e643a96629767",
+        "title_si": "ලංකාවට - යුරෝපා අප්‍රිකා අලුත් අපනයන වෙළෙඳපොළක්",
+        "summary_si": "යුරෝපා සහ අප්‍රිකා කලාප වල අලුත් අපනයන වෙළඳපොළ ගණනාවක් ලංකාවට විවෘත වෙමින් තිබෙන බව වෙළෙඳ, වාණිජ, ආහාර සුරක්ෂිතතා සහ සමුපකාර සංවර්ධන අමාත්‍ය වසන්ත සමරසිංහ මහතා පාර්ලිමේන්තුවේදී ඊයේ පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට---යුරෝපා-අප්‍රිකා-අලුත්-අපනයන-වෙළෙඳපොළක්/1-701957",
+        "source": "Lankadeepa Latest",
+        "published": 1796987520
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2138",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130601617318605",
+          "at": 1796993605.5365763,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4939647a43a5766ec31cb730": {
+      "article": {
+        "id": "4939647a43a5766ec31cb730",
+        "title_si": "ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වෙයි",
+        "summary_si": "ශ්‍රී ලංකා රූපවාහිනි සංස්ථාවේ ජ්‍යේෂ්ඨ නිර්මාණවේදියෙකු වූ ගෝඩ්න් ද සිල්වා අභාවප්‍රාප්ත වී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175241",
+        "source": "Siyatha News",
+        "published": 1796988148
+      },
+      "receipts": {}
+    },
+    "b4a53691d30de5c39fee9c13": {
+      "article": {
+        "id": "b4a53691d30de5c39fee9c13",
+        "title_si": "නීතිවිරෝධීව රැදී සිටි චීන ජාතිකයන් 15ක් අත්අඩංගුවට",
+        "summary_si": "නීති විරෝධී අයුරින් මෙරට රැඳී සිටි චීන ජාතිකයන් 15 කු අත්අඩංගුවට ගත් බව මරදාන පොලිසිය සඳහන් කරයි. අත්අඩංගුවට ගත් සියලුම චින ජාතික සැකකරුවන්ට විදෙස් ගමන් බලපත්‍ර හෝ මෙරට රැඳී සිටීමට වීසා බලපත්‍ර සන්තකයේ නොවු බව පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නීතිවිරෝධීව-රැදී-සිටි-චීන-ජාතිකයන්-15ක්-අත්අඩංගුවට/1-701960",
+        "source": "Lankadeepa Latest",
+        "published": 1796989200
+      },
+      "receipts": {}
+    },
+    "a6c0acdb9d5f9b9cbb59800f": {
+      "article": {
+        "id": "a6c0acdb9d5f9b9cbb59800f",
+        "title_si": "අපේ අමාත්‍යාංශය ගැන මැති ඇමැතිලා කවුරැවත් මගෙන් ප්‍රශ්න අහලා නෑ",
+        "summary_si": "ජාතික අභ්‍යවකාශ ප්‍රතිපත්තිය සකස් කර අවසන් අතර, ඉදිරියේදී එය කැබිනට් අනුමැතිය සඳහා යොමු කිරීමට නියමිත බව විද්‍යා හා තාක්ෂණ අමාත්‍ය මහාචාර්ය ක්‍රිෂාන්ත අබේසේන මහතා පාර්ලිමේන්තුවේදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අපේ-අමාත්‍යාංශය-ගැන-මැති-ඇමැතිලා-කවුරැවත්-මගෙන්-ප්‍රශ්න-අහලා-නෑ/1-701958",
+        "source": "Lankadeepa Latest",
+        "published": 1796991660
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -22208,7 +22402,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1796981696.9314013,
+  "last_scan_at": 1796993605.5365763,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23318,6 +23512,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130561345318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "7e03034b17e72d884d78f555": {
+      "telegram": {
+        "id": "2139",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130601683318605",
         "format": "branded_news_graphic"
       }
     }
@@ -33648,8 +33852,13 @@
         "source": "Lankadeepa Business",
         "published": 1796970600
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796993605.5365763
     },
     "4f64d6a0db2d4e86252e0a72": {
       "at": 1796975297.0354676,
@@ -33661,8 +33870,13 @@
         "source": "Lankadeepa Business",
         "published": 1796970660
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796993605.5365763
     },
     "7108a864bccb630057f9d6e6": {
       "at": 1796975297.0354676,
@@ -33674,8 +33888,13 @@
         "source": "Lankadeepa Business",
         "published": 1796970900
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1796993605.5365763
     },
     "fad5858c995ee8652980c9a4": {
       "at": 1796975297.0354676,
@@ -33816,6 +34035,97 @@
         "link": "https://www.lankadeepa.lk/latest_news/කෞෂල්‍යාගේ-පෞද්ගලික-ලේකම්--රියදුරු-අර්චුනා/1-701952",
         "source": "Lankadeepa Latest",
         "published": 1796978460
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "94283572a7c017f078cf10a5": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "94283572a7c017f078cf10a5",
+        "title_si": "ශ්‍රී ලංකාවේ සාගර පරිසර පද්ධති අනතුරේ",
+        "summary_si": "දේශගුණික විපර්යාස, සාගර උෂ්ණත්වය ඉහළ යෑම, වෙරළ ඛාදනය සහ ජල විද්‍යාත්මක වෙනස්කම් හේතුවෙන් ශ්‍රී ලංකාවේ සාගර හා වෙරළබඩ පරිසර පද්ධති දැඩි අවදානමකට ලක්ව ඇති බව ශ්‍රී ලංකා දේශගුණය පිළිබඳ පාර්ලිමේන්තු සංසදයේදී තොරතුරැ අනාවරණය විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාවේ-සාගර-පරිසර-පද්ධති-අනතුරේ/1-701934",
+        "source": "Lankadeepa Latest",
+        "published": 1796979060
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f8281cf9a0aea625cea9caec": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "f8281cf9a0aea625cea9caec",
+        "title_si": "ඊශ්‍රායලයේ නව අගමැති ගාඩි – නෙතන්යාහු විපක්ෂයට (VIDEO)",
+        "summary_si": "ඊශ්‍රායල, දේශපාලන ඉතිහාසයේ තීරණාත්මක බල පෙරළියක් සනිටුහන් කරමින් බෙන්ජමින් නෙතන්යාහුගේ පාලනය ඊයේ අවසන් වුණා. ඒ හිටපු හමුදා ප්‍රධානියෙකු වන ගාඩ් අයිසන්කොට් ඊශ්‍රායලයේ නව අග්‍රාමාත්‍ය ලෙස දිවුරුම් දීමත් සමගයි.",
+        "link": "https://siyathanews.lk/archives/175228",
+        "source": "Siyatha News",
+        "published": 1796982619
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0ee2f6f99d2cf1e0ba8400b7": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "0ee2f6f99d2cf1e0ba8400b7",
+        "title_si": "2026 නොබෙල් ත්‍යාග ප්‍රදානෝත්සවය ඊයේ උත්කර්ෂවත්ව පැවැත්වුණා (VIDEO)",
+        "summary_si": "ලොව පුරා අවධානය දිනාගත් විශිෂ්ටයන්ගේ කැපවීම, දක්ෂතාව සහ මානව මෙහෙවර ඇගයීමට ලක් කෙරෙන 2026 නොබෙල් ප්‍රදානෝත්සවයන් ඊයේ උත්කර්ෂවත් අයුරින් පැවැත්වුණා. රටවල් දෙකක් කේන්ද්‍ර කර ගනිමින් සම්මාන උලෙළ දෙකක් සංවිධාන කර තිබූ අතර, එහිදී කාගෙත් අවධානය දිනාගත් නොබෙල් සාම ත්‍යාග පිරිනැමීමේ උත්සවය පැවැත්වුණේ නෝර්වේ ඔස්ලෝ නුවරදීයි.",
+        "link": "https://siyathanews.lk/archives/175232",
+        "source": "Siyatha News",
+        "published": 1796982932
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4443874ce9b62c8a305b25a9": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "4443874ce9b62c8a305b25a9",
+        "title_si": "සිරිපුර පොළව හෙල්ලෙයි",
+        "summary_si": "දිඹුලාගල සිරිපුර ප්‍රදේශයේ 11 වෙනිදා 1. 11 ට පමණ, විශාල ශබ්දයක් සමඟ භූ චලනයක් සිදුව ඇති බව ප්‍රදේශවාසීන් කියති.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිරිපුර-පොළව-හෙල්ලෙයි/1-701955",
+        "source": "Lankadeepa Latest",
+        "published": 1796983260
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "282dca88d9b43f1a9d79b279": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "282dca88d9b43f1a9d79b279",
+        "title_si": "වි අලෙවි මණ්ඩලයේ වි ටොන් ලක්ෂයක් කුකුළු කර්මාන්තයට",
+        "summary_si": "වී අලෙවි මණ්ඩලය සතුව පවතින වී තොගයෙන් මෙට්‍රික් ටොන් ලක්ෂයක් පමණ කුකුළු කර්මාන්තයේ සත්ව ආහාර නිෂ්පාදනය සඳහා ලබාදීමේ වැඩපිළිවෙළක් පිළිබඳව විශේෂ අවධානය යොමුව තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/වි-අලෙවි-මණ්ඩලයේ-වි-ටොන්-ලක්ෂයක්-කුකුළු-කර්මාන්තයට/1-701959",
+        "source": "Lankadeepa Latest",
+        "published": 1796985540
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a17559b5470875ac50494cf2": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "a17559b5470875ac50494cf2",
+        "title_si": "මාලදිවයිනට ඇතුළු වුණු “කානි”",
+        "summary_si": "“කානි” සුළි කුණාටුව ඊයේ රාත්‍රියේ මාලදිවයිනට ඇතුළු වුණා. එය ඉදිරියේදී දුර්වල වනු ඇති බවයි ඉන්දීය කාලගුණ අංශ පවසන්නේ. මේ අතර දෙසැම්බර් 14 වනදායින් පසුව දිවයින ආසන්නයේ තවත් කැළඹිලි ස්වභාවයක් නිර්මාණය වීමේ හැකියාවක් පවතින බවයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව අනාවැකි පළ කරන්නේ.",
+        "link": "https://siyathanews.lk/archives/175236",
+        "source": "Siyatha News",
+        "published": 1796987147
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2d3e1b44f14e643a96629767": {
+      "at": 1796993605.5365763,
+      "article": {
+        "id": "2d3e1b44f14e643a96629767",
+        "title_si": "ලංකාවට - යුරෝපා අප්‍රිකා අලුත් අපනයන වෙළෙඳපොළක්",
+        "summary_si": "යුරෝපා සහ අප්‍රිකා කලාප වල අලුත් අපනයන වෙළඳපොළ ගණනාවක් ලංකාවට විවෘත වෙමින් තිබෙන බව වෙළෙඳ, වාණිජ, ආහාර සුරක්ෂිතතා සහ සමුපකාර සංවර්ධන අමාත්‍ය වසන්ත සමරසිංහ මහතා පාර්ලිමේන්තුවේදී ඊයේ පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට---යුරෝපා-අප්‍රිකා-අලුත්-අපනයන-වෙළෙඳපොළක්/1-701957",
+        "source": "Lankadeepa Latest",
+        "published": 1796987520
       },
       "status": "queued",
       "destinations": {}
@@ -37038,6 +37348,42 @@
       },
       "status": "queued",
       "queued_at": 1796981696.9314013
+    },
+    "2a6fba19fb4f502f932f1ba3": {
+      "article": {
+        "id": "2a6fba19fb4f502f932f1ba3",
+        "title_si": "2026 SLIM ජාතික විකුණුම් සම්මාන උළෙලේදී සන්ෂයින් හෝල්ඩින්ග්ස් විකුණුම් විශිෂ්ටයන්ට සම්මාන 29ක්",
+        "summary_si": "විවිධාංගීකරණය වූ සමාගම් සමූහයක් වන සන්ෂයින් හෝල්ඩින්ග්ස් පසුගියදා පැවති 2026 SLIM ජාතික විකුණුම් සම්මාන උළෙලේදී (NSA) සම්මාන 29ක් දිනා ගැනීමට සමත්ව ඇත. සමූහයේ විවිධ ව්‍යාපාරික අංශ නියෝජනය කරන විකුණුම් වෘත්තිකයින් දැක්වූ විශිෂ්ට දක්ෂතා ඇගයීමට ලක් කරමින් මෙම සම්මාන පිරිනැමුණි.",
+        "link": "https://www.lankadeepa.lk/business/2026-SLIM--ජාතික-විකුණුම්-සම්මාන-උළෙලේදී-සන්ෂයින්-හෝල්ඩින්ග්ස්-විකුණුම්-විශිෂ්ටයන්ට-සම්මාන-29ක්/9-701938",
+        "source": "Lankadeepa Business",
+        "published": 1796970600
+      },
+      "status": "queued",
+      "queued_at": 1796993605.5365763
+    },
+    "4f64d6a0db2d4e86252e0a72": {
+      "article": {
+        "id": "4f64d6a0db2d4e86252e0a72",
+        "title_si": "TVS Lanka නව Ronin මාදිලි දෙකක් NTORQ Race Edition FI ස්කූටරය මෙරට වෙළෙඳපොළට හඳුන්වා දෙයි",
+        "summary_si": "යතුරුපැදි සහ ත්‍රිරෝද රථ නිෂ්පාදනයේ ගෝලීය ප්‍රමුඛ සමාගමක් වන TVS Motor සමාගම TVS ලංකා පුද්ගලික සමාගම සමග එක්ව TVS Ronin Base, TVS Ronin Agonda සහ TVS Ntorq 125 Race Edition FI යන නව මාදිලි තුන ලංකාවට හඳුන්වා දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/business/TVS-Lanka--නව-Ronin--මාදිලි-දෙකක්-NTORQ-Race-Edition-FI--ස්කූටරය-මෙරට-වෙළෙඳපොළට-හඳුන්වා-දෙයි/9-701939",
+        "source": "Lankadeepa Business",
+        "published": 1796970660
+      },
+      "status": "queued",
+      "queued_at": 1796993605.5365763
+    },
+    "7108a864bccb630057f9d6e6": {
+      "article": {
+        "id": "7108a864bccb630057f9d6e6",
+        "title_si": "සියයට 272.5ක අලෙවි වර්ධනයක් සමග SENARO මෙරට යතුරුපැදි වෙළෙඳපොළේ තෙවැනි තැනට",
+        "summary_si": "2026 මුල් මාස හත තුළ සියයට 272. 5ක අලෙවි වර්ධනයක් වාර්තා කළ ශ්‍රී ලාංකේය යතුරුපැදි සන්නාමයක් වනSENARO මෙරට යතුරුපැදි අලෙවියේ තෙවැනි ස්ථානය හිමි කර ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/සියයට-272-5ක-අලෙවි-වර්ධනයක්-සමග-SENARO--මෙරට-යතුරුපැදි-වෙළෙඳපොළේ-තෙවැනි-තැනට/9-701942",
+        "source": "Lankadeepa Business",
+        "published": 1796970900
+      },
+      "status": "queued",
+      "queued_at": 1796993605.5365763
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -38262,7 +38608,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796981856.3262196,
+      "checked_at": 1796993817.4904602,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -38779,37 +39125,43 @@
       "thumbnail": "set"
     },
     "bb8e4778d374fd3b3f3a0153": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796981884.8353357,
+      "checked_at": 1796993823.857426,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "0VQgQfnhiSM",
       "submitted_at": 1796981884.7065034,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/0VQgQfnhiSM",
+      "thumbnail": "set"
     },
     "5a7a0c7119fe4e249f139275": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796981895.0222635,
+      "checked_at": 1796993828.993393,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "qg6OkMJh5ic",
       "submitted_at": 1796981894.9141436,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/qg6OkMJh5ic",
+      "thumbnail": "set"
     },
     "ae1a4178897f1f9ec3e9fc9a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1796981906.6504664,
+      "checked_at": 1796993834.736018,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Alnhs3zbgkk",
       "submitted_at": 1796981906.503893,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Alnhs3zbgkk",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
