@@ -22967,7 +22967,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797094340.4160914,
+  "last_scan_at": 1797094715.2605026,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24237,6 +24237,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130809217318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "c0eaf028df16a29bb867881d": {
+      "telegram": {
+        "id": "2235",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130810285318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35023,8 +35033,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796994540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797094715.2605026
     },
     "9f42f8c18be5096c1a72b982": {
       "at": 1796997336.2286482,
@@ -35036,8 +35051,10 @@
         "source": "Lankadeepa Latest",
         "published": 1796996400
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "render_failed",
+      "destinations": {},
+      "last_attempt_at": 1797094715.2605026,
+      "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
       "at": 1797000546.4220576,
@@ -35049,8 +35066,13 @@
         "source": "Lankadeepa Latest",
         "published": 1796999160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797094715.2605026
     },
     "967a185dfe1a9c7a88abebcb": {
       "at": 1797043763.7484632,
@@ -39206,6 +39228,30 @@
       },
       "status": "queued",
       "queued_at": 1797094340.4160914
+    },
+    "0786680dd832439809f1ef06": {
+      "article": {
+        "id": "0786680dd832439809f1ef06",
+        "title_si": "දීඝවාපි ප්‍රතිසංස්කරණ කඩිනම් කරන්න ජනපති නියෝග",
+        "summary_si": "දීඝවාපි සෑයේ අතීත පෞරාණිකත්වය, පුරාවිද්‍යාත්මක වටිනාකම සහ ආගමික උරුමය සුරැකෙන පරිදි විද්‍යාත්මක ක්‍රමවේදයන්ට අනුකූලව සහ ඉහළ තාක්ෂණය භාවිත කරමින් ප්‍රතිසංස්කරණ කටයුතු සිදු කරන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා අද (11) උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දීඝවාපි-ප්‍රතිසංස්කරණ-කඩිනම්-කරන්න-ජනපති-නියෝග/1-701961",
+        "source": "Lankadeepa Latest",
+        "published": 1796994540
+      },
+      "status": "queued",
+      "queued_at": 1797094715.2605026
+    },
+    "a3432296544a4bc1f8fe5f44": {
+      "article": {
+        "id": "a3432296544a4bc1f8fe5f44",
+        "title_si": "කුඩා තේ වතු ගොවීන්ට පොහොර සහනාධාර දෙන්න රුපියල් කෝටි 600 ක්",
+        "summary_si": "ලබන වසරේ සිට කුඩා තේ වතු ගොවීන් සදහා පොහොර සහනාධාර ලබාදීමට රුපියල් කෝටි 600 ක් වෙන් කිරීමට සැලසුම් කර ඇති බව වැවිල සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුඩා-තේ-වතු-ගොවීන්ට-පොහොර-සහනාධාර-දෙන්න-රුපියල්-කෝටි-600-ක්/1-701963",
+        "source": "Lankadeepa Latest",
+        "published": 1796999160
+      },
+      "status": "queued",
+      "queued_at": 1797094715.2605026
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -40445,7 +40491,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797094537.3204968,
+      "checked_at": 1797094869.4591978,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
