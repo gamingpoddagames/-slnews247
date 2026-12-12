@@ -22898,7 +22898,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797072694.9127312,
+  "last_scan_at": 1797073189.4992714,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24138,6 +24138,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130750963318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "e6816e7345c3235fad82364b": {
+      "telegram": {
+        "id": "2220",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130752199318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35174,8 +35184,13 @@
         "source": "Neth Politics",
         "published": 1797065198
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797073189.4992714
     },
     "d2e5943b0cb75feb2df229c0": {
       "at": 1797072694.9127312,
@@ -35187,8 +35202,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797066540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797073189.4992714
     },
     "d7c804f56d27b3c15193f077": {
       "at": 1797072694.9127312,
@@ -35200,8 +35220,13 @@
         "source": "Neth Sports",
         "published": 1797067209
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797073189.4992714
     },
     "8f93e158ed509a4de6bc34b9": {
       "at": 1797072694.9127312,
@@ -38915,6 +38940,42 @@
       },
       "status": "queued",
       "queued_at": 1797072694.9127312
+    },
+    "9b4da3d2c2f19f948b2b12a9": {
+      "article": {
+        "id": "9b4da3d2c2f19f948b2b12a9",
+        "title_si": "වයස අවුරුදු 19 න් පහළ ආසියානු කුසලාන කාන්තා පන්දුවාර විස්ස තරගාවලියේ නේපාලය සමග පැවති තරගයේ ජය එක්සත් අරාබි එමීර් රාජ්‍යයට",
+        "summary_si": "වයස අවුරුදු 19න් පහළ ආසියානු කුසලාන කාන්තා පන්දුවාර විස්ස ක්‍රිකට් තරගාවලියේ නේපාලය සමග පැවති තරගය කඩුළු 4 කින් ජය ගැනීමට එක්සත් අරාබි එමිර් රාජ්‍ය කණ්ඩායම සමත් වුණා. තරගයේ පළමුව පන්දුවට පහරදුන් නේපාල කණ්ඩායම නියමිත පන්දුවාර විස්ස අවසානයේ කඩුළු 5ක් දැවී ලකුණු 107ක් රැස් කළා. ජයග්‍රාහි ලකුණු 108ක ඉලක්කයක් හඹා ගිය එක්සත් අරාබි එමීර් රාජ්‍ය කණ්ඩායම ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19-%e0%b6%b1%e0%b7%8a-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%86%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1/",
+        "source": "Neth Politics",
+        "published": 1797065198
+      },
+      "status": "queued",
+      "queued_at": 1797073189.4992714
+    },
+    "d2e5943b0cb75feb2df229c0": {
+      "article": {
+        "id": "d2e5943b0cb75feb2df229c0",
+        "title_si": "ස්ථිර නොවෙච්ච ආණ්ඩුවෙ රස්සා ස්ථිර කරන චක්‍රලේඛය එයි",
+        "summary_si": "රාජ්‍ය පරිපාලන චක්‍රලේඛ 11/2026 යටතේ ආවරණය නොවන, රාජ්‍ය අංශයේ ආයතන සඳහා තාවකාලික, අනියම්(දෛනික), ආදේශක, කොන්ත්‍රාත් හෝ සහන පදනම මත සේවයේ නිරත සේවකයන්ට ස්ථිර පත්වීම් ලබා දීම සඳහා වන චක්‍රලේඛය නිකුත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ස්ථිර-නොවෙච්ච-ආණ්ඩුවෙ-රස්සා-ස්ථිර-කරන-චක්‍රලේඛය-එයි/1-701971",
+        "source": "Lankadeepa Latest",
+        "published": 1797066540
+      },
+      "status": "queued",
+      "queued_at": 1797073189.4992714
+    },
+    "d7c804f56d27b3c15193f077": {
+      "article": {
+        "id": "d7c804f56d27b3c15193f077",
+        "title_si": "වයස අවුරුදු 19 පහළ බංග්ලාදේශ කාන්තා ක්‍රිකට් කණ්ඩායම ශ්‍රී ලංකාවට එරෙහිව පළමුව පිත්ත අතට ගනී",
+        "summary_si": "වයස අවුරුදු 19න් පහළ ආසියානු කුසලාන කාන්තා ඔ20 ක්‍රිකට් තරගාවලියේ ශ්‍රී ලංකා සහ බංග්ලාදේශ කණ්ඩායම් අතර තරගය මේ වනවිට ඩුබායිහිදී පැවැත්වෙනවා. තරගයේ කාසියේ වාසිය දිනූ බංග්ලාදේශ වයස අවුරුදු 19න් පහළ කණ්ඩායම පළමු පන්දුවට පහරදීමට තීරණය කළා. ඒ අනුව පිටියට පිවිසි බංග්ලාදේශ කණ්ඩායම මීට නොබෝ වේලාවකට පෙර (2. 45 PM) පන්දුවාර 4 ක් අවසානයේ කිසිවෙකු නොදැවී ලකුණු ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%b6%e0%b6%82%e0%b6%9c%e0%b7%8a%e0%b6%bd%e0%b7%8f%e0%b6%af%e0%b7%9a/",
+        "source": "Neth Sports",
+        "published": 1797067209
+      },
+      "status": "queued",
+      "queued_at": 1797073189.4992714
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -40154,7 +40215,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797072886.814018,
+      "checked_at": 1797073367.6796513,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -40749,37 +40810,43 @@
       "thumbnail": "set"
     },
     "d7225694ac2c87aab1e6279a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797072932.23011,
+      "checked_at": 1797073373.0663128,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "HDjP5xO4flA",
       "submitted_at": 1797072932.122276,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/HDjP5xO4flA",
+      "thumbnail": "set"
     },
     "6af9186ea74241dd49dd94a1": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797072945.3677728,
+      "checked_at": 1797073376.1373456,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "TKfB3hOT-tA",
       "submitted_at": 1797072945.2461538,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/TKfB3hOT-tA",
+      "thumbnail": "set"
     },
     "c0eaf028df16a29bb867881d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797072959.7501647,
+      "checked_at": 1797073379.7073956,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "YD6CzznO1hA",
       "submitted_at": 1797072959.6230316,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/YD6CzznO1hA",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
