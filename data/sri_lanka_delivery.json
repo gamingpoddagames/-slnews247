@@ -22967,7 +22967,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797115775.2099643,
+  "last_scan_at": 1797119346.5581136,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24307,6 +24307,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130831963318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "70ef2d0ed79293359ee07d5e": {
+      "telegram": {
+        "id": "2245",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130834495318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35011,7 +35021,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797115775.2099643,
+      "last_attempt_at": 1797119346.5581136,
       "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
@@ -35026,7 +35036,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797115775.2099643,
+      "last_attempt_at": 1797119346.5581136,
       "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
@@ -35113,7 +35123,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797115775.2099643,
+      "last_attempt_at": 1797119346.5581136,
       "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
@@ -40551,7 +40561,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797115804.4375427,
+      "checked_at": 1797119367.4265862,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
