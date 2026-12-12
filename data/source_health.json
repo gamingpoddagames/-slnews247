@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797073189.4992714,
+  "checked_at": 1797076194.9097817,
   "configured_feeds": 26,
   "sources": [
     {
@@ -28,7 +28,7 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 10,
+      "fresh_sinhala": 11,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
