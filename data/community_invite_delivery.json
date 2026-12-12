@@ -178,5 +178,17 @@
       "id": "2077",
       "url": null
     }
+  },
+  "youtube-invite:2026-12-12": {
+    "facebook": {
+      "status": "accepted",
+      "id": "1020689164470492_122130733275318605",
+      "url": "https://www.facebook.com/1020689164470492_122130733275318605"
+    },
+    "telegram": {
+      "status": "accepted",
+      "id": "2200",
+      "url": null
+    }
   }
 }
