@@ -22555,6 +22555,75 @@
         }
       },
       "uncertain": {}
+    },
+    "f39ea259e2d1d3310f8290b5": {
+      "article": {
+        "id": "f39ea259e2d1d3310f8290b5",
+        "title_si": "කුමන්ත්‍රණයකට එරෙහිව පැමිණිල්ලක්…",
+        "summary_si": "මෙරට විදේශ විනිමය ඉපයීම් මාර්ග අඩපණ කිරීමට කුමන්ත්‍රණයක් තිබෙන්නේ දැයි බලවත් සැකයක් පවතින බවට ඒකාබද්ධ විපක්ෂය කරුණු ඉදිරිපත් කරයි.",
+        "link": "https://lankatruth.com/si/?p=207663",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797046078
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2185",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130725883318605",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "e6816e7345c3235fad82364b": {
+      "article": {
+        "id": "e6816e7345c3235fad82364b",
+        "title_si": "ආසියානු වයස අවුරුදු 19 න් පහළ T20 කාන්තා කුසලානය වෙනුවෙන් ශ්‍රී ලංකාව අද තරග බිමට",
+        "summary_si": "වයස අවුරුදු 19න් පහළ ආසියානු කුසලාන කාන්තා T20 ක්‍රිකට් තරගාවලියේ ශ්‍රී ලංකාව සහභාගි වන පළමු තරඟය අද පැවැත්වෙනවා. ශ්‍රී ලංකාව මෙහිදී තරග වදින්නේ බංගලාදේශයට එරෙහිවයි. මෙම තරගාවලිය සඳහා කණ්ඩායම් 8ක් සහභාගී වන අතර පළමු වටයේදි ඔවුන් කාණ්ඩ දෙකක් යටතේ ලීග් ක්‍රමයට තරග වදිනවා. මෙහිදී ශ්‍රී ලංකාව ඇතුළත්ව සිටින්නේ B කාණ්ඩයටයි. බංගලාදේශය, නේපාලය සහ එක්සත් අරාබි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19-%e0%b6%b1%e0%b7%8a-%e0%b6%b4%e0%b7%84/",
+        "source": "Neth Sports",
+        "published": 1797048306
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2186",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130725979318605",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "981b81deaa21f9c783ba4fd2": {
+      "article": {
+        "id": "981b81deaa21f9c783ba4fd2",
+        "title_si": "ටින් අංකය ගැන අලුත් ගැසට් නිවේදනයක්",
+        "summary_si": "​බදු ගෙවන්නන් හඳුනාගැනීමේ අංකයක් (TIN) ලබා ගැනීම අනිවාර්ය කරමින් 2023 මැයි 31 වැනිදා නිකුත් කළ පෙර ගැසට් නිවේදනය වෙනුවට නව ගැසට් නිවේදනයක් නිකුත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ටින්-අංකය-ගැන-අලුත්-ගැසට්-නිවේදනයක්/1-701966",
+        "source": "Lankadeepa Latest",
+        "published": 1797048540
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2187",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130726069318605",
+          "at": 1797051159.1513948,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22576,7 +22645,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797043763.7484632,
+  "last_scan_at": 1797051159.1513948,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23766,6 +23835,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130689919318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "8ff1c1b8b413693b6a56c6c2": {
+      "telegram": {
+        "id": "2188",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130726177318605",
         "format": "branded_news_graphic"
       }
     }
@@ -34599,6 +34678,60 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797043763.7484632
+    },
+    "f39ea259e2d1d3310f8290b5": {
+      "at": 1797051159.1513948,
+      "article": {
+        "id": "f39ea259e2d1d3310f8290b5",
+        "title_si": "කුමන්ත්‍රණයකට එරෙහිව පැමිණිල්ලක්…",
+        "summary_si": "මෙරට විදේශ විනිමය ඉපයීම් මාර්ග අඩපණ කිරීමට කුමන්ත්‍රණයක් තිබෙන්නේ දැයි බලවත් සැකයක් පවතින බවට ඒකාබද්ධ විපක්ෂය කරුණු ඉදිරිපත් කරයි.",
+        "link": "https://lankatruth.com/si/?p=207663",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797046078
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051159.1513948
+    },
+    "e6816e7345c3235fad82364b": {
+      "at": 1797051159.1513948,
+      "article": {
+        "id": "e6816e7345c3235fad82364b",
+        "title_si": "ආසියානු වයස අවුරුදු 19 න් පහළ T20 කාන්තා කුසලානය වෙනුවෙන් ශ්‍රී ලංකාව අද තරග බිමට",
+        "summary_si": "වයස අවුරුදු 19න් පහළ ආසියානු කුසලාන කාන්තා T20 ක්‍රිකට් තරගාවලියේ ශ්‍රී ලංකාව සහභාගි වන පළමු තරඟය අද පැවැත්වෙනවා. ශ්‍රී ලංකාව මෙහිදී තරග වදින්නේ බංගලාදේශයට එරෙහිවයි. මෙම තරගාවලිය සඳහා කණ්ඩායම් 8ක් සහභාගී වන අතර පළමු වටයේදි ඔවුන් කාණ්ඩ දෙකක් යටතේ ලීග් ක්‍රමයට තරග වදිනවා. මෙහිදී ශ්‍රී ලංකාව ඇතුළත්ව සිටින්නේ B කාණ්ඩයටයි. බංගලාදේශය, නේපාලය සහ එක්සත් අරාබි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19-%e0%b6%b1%e0%b7%8a-%e0%b6%b4%e0%b7%84/",
+        "source": "Neth Sports",
+        "published": 1797048306
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051159.1513948
+    },
+    "981b81deaa21f9c783ba4fd2": {
+      "at": 1797051159.1513948,
+      "article": {
+        "id": "981b81deaa21f9c783ba4fd2",
+        "title_si": "ටින් අංකය ගැන අලුත් ගැසට් නිවේදනයක්",
+        "summary_si": "​බදු ගෙවන්නන් හඳුනාගැනීමේ අංකයක් (TIN) ලබා ගැනීම අනිවාර්ය කරමින් 2023 මැයි 31 වැනිදා නිකුත් කළ පෙර ගැසට් නිවේදනය වෙනුවට නව ගැසට් නිවේදනයක් නිකුත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ටින්-අංකය-ගැන-අලුත්-ගැසට්-නිවේදනයක්/1-701966",
+        "source": "Lankadeepa Latest",
+        "published": 1797048540
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051159.1513948
     }
   },
   "reels_started_at": 1795349700,
@@ -38106,6 +38239,42 @@
       },
       "status": "queued",
       "queued_at": 1797043763.7484632
+    },
+    "f39ea259e2d1d3310f8290b5": {
+      "article": {
+        "id": "f39ea259e2d1d3310f8290b5",
+        "title_si": "කුමන්ත්‍රණයකට එරෙහිව පැමිණිල්ලක්…",
+        "summary_si": "මෙරට විදේශ විනිමය ඉපයීම් මාර්ග අඩපණ කිරීමට කුමන්ත්‍රණයක් තිබෙන්නේ දැයි බලවත් සැකයක් පවතින බවට ඒකාබද්ධ විපක්ෂය කරුණු ඉදිරිපත් කරයි.",
+        "link": "https://lankatruth.com/si/?p=207663",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797046078
+      },
+      "status": "queued",
+      "queued_at": 1797051159.1513948
+    },
+    "e6816e7345c3235fad82364b": {
+      "article": {
+        "id": "e6816e7345c3235fad82364b",
+        "title_si": "ආසියානු වයස අවුරුදු 19 න් පහළ T20 කාන්තා කුසලානය වෙනුවෙන් ශ්‍රී ලංකාව අද තරග බිමට",
+        "summary_si": "වයස අවුරුදු 19න් පහළ ආසියානු කුසලාන කාන්තා T20 ක්‍රිකට් තරගාවලියේ ශ්‍රී ලංකාව සහභාගි වන පළමු තරඟය අද පැවැත්වෙනවා. ශ්‍රී ලංකාව මෙහිදී තරග වදින්නේ බංගලාදේශයට එරෙහිවයි. මෙම තරගාවලිය සඳහා කණ්ඩායම් 8ක් සහභාගී වන අතර පළමු වටයේදි ඔවුන් කාණ්ඩ දෙකක් යටතේ ලීග් ක්‍රමයට තරග වදිනවා. මෙහිදී ශ්‍රී ලංකාව ඇතුළත්ව සිටින්නේ B කාණ්ඩයටයි. බංගලාදේශය, නේපාලය සහ එක්සත් අරාබි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19-%e0%b6%b1%e0%b7%8a-%e0%b6%b4%e0%b7%84/",
+        "source": "Neth Sports",
+        "published": 1797048306
+      },
+      "status": "queued",
+      "queued_at": 1797051159.1513948
+    },
+    "981b81deaa21f9c783ba4fd2": {
+      "article": {
+        "id": "981b81deaa21f9c783ba4fd2",
+        "title_si": "ටින් අංකය ගැන අලුත් ගැසට් නිවේදනයක්",
+        "summary_si": "​බදු ගෙවන්නන් හඳුනාගැනීමේ අංකයක් (TIN) ලබා ගැනීම අනිවාර්ය කරමින් 2023 මැයි 31 වැනිදා නිකුත් කළ පෙර ගැසට් නිවේදනය වෙනුවට නව ගැසට් නිවේදනයක් නිකුත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ටින්-අංකය-ගැන-අලුත්-ගැසට්-නිවේදනයක්/1-701966",
+        "source": "Lankadeepa Latest",
+        "published": 1797048540
+      },
+      "status": "queued",
+      "queued_at": 1797051159.1513948
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -39345,7 +39514,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797043940.5871642,
+      "checked_at": 1797051326.1916816,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
