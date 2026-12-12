@@ -22645,7 +22645,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797051564.931875,
+  "last_scan_at": 1797054547.3947587,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23855,6 +23855,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130727179318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "bbec2cee10115f7fbd1fff29": {
+      "telegram": {
+        "id": "2196",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130731835318605",
         "format": "branded_news_graphic"
       }
     }
@@ -33693,8 +33703,13 @@
         "source": "Lankadeepa Business",
         "published": 1796894820
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797054547.3947587
     },
     "5ec466f43f70b043d1b814e6": {
       "at": 1796929056.8457375,
@@ -33706,8 +33721,13 @@
         "source": "Lankadeepa Business",
         "published": 1796894940
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797054547.3947587
     },
     "378e28e189766910a7e5358b": {
       "at": 1796929056.8457375,
@@ -33719,8 +33739,13 @@
         "source": "Lankadeepa Business",
         "published": 1796895000
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797054547.3947587
     },
     "b5760b2a023584eebb824181": {
       "at": 1796929056.8457375,
@@ -38336,6 +38361,42 @@
       },
       "status": "queued",
       "queued_at": 1797051564.931875
+    },
+    "1112c42d28c81787106f96a7": {
+      "article": {
+        "id": "1112c42d28c81787106f96a7",
+        "title_si": "HNB ජෙනරල් ඉන්ෂුවරන්ස් සමාගම ෆිච් රේටිංස් ශ්‍රේණිගත කිරීමේ ‘A+(lka)’ දක්වා ඉහළට",
+        "summary_si": "ෆිච් රේටිංස් (Fitch Ratings) ආයතනය විසින් සිය ජාතික රක්ෂක මූල්‍ය ශක්තිය පිළිබඳ (National IFS) ශ්‍රේණිගත කිරීම යටතේ, HNB ජෙනරල් ඉන්ෂුවරන්ස් (HNBGI) සමාගම ‘A(lka) ශ්‍රේණිගත කිරීමේ සිට ‘A+(lka)’ දක්වා ඉහළ නංවා ඇති අතර, එහි ඉදිරි දැක්ම ස්ථාවර ඉදිරි දැක්මක් (Stable Outlook ලෙස නම් කර ඇත.",
+        "link": "https://www.lankadeepa.lk/business/HNB-ජෙනරල්-ඉන්ෂුවරන්ස්-සමාගම-ෆිච්-රේටිංස්-ශ්‍රේණිගත-කිරීමේ-‘A-(lka)’-දක්වා-ඉහළට/9-701894",
+        "source": "Lankadeepa Business",
+        "published": 1796894820
+      },
+      "status": "queued",
+      "queued_at": 1797054547.3947587
+    },
+    "5ec466f43f70b043d1b814e6": {
+      "article": {
+        "id": "5ec466f43f70b043d1b814e6",
+        "title_si": "මහජන බැංකුවෙන් ජ’පුර විශ්වවිද්‍යාලයේ සිසු සිසුවියන්ට වැඩමුළුවක්",
+        "summary_si": "ශ්‍රී ජයවර්ධනපුර විශ්වවිද්‍යාලයේ කළමනාකරණ අධ්‍යයන හා වාණිජ පීඨයේ නව කණ්ඩායමේ සිසු සිසුවියන් සිය දෙනකු වෙත බැංකු ක්ෂේත්‍රය සහ වෘත්තීය පරිසරය පිළිබඳ අවබෝධය ලබා දීමේ අරමුණින් මහජන බැංකුව පසුගියදා විශේෂ වැඩසටහනක් සංවිධානය කරන ලදී.",
+        "link": "https://www.lankadeepa.lk/business/මහජන-බැංකුවෙන්-ජ’පුර-විශ්වවිද්‍යාලයේ-සිසු-සිසුවියන්ට-වැඩමුළුවක්/9-701895",
+        "source": "Lankadeepa Business",
+        "published": 1796894940
+      },
+      "status": "queued",
+      "queued_at": 1797054547.3947587
+    },
+    "378e28e189766910a7e5358b": {
+      "article": {
+        "id": "378e28e189766910a7e5358b",
+        "title_si": "උත්සව සමයට HNB කාඩ්පත් වෙතින් සියයට 70ක් දක්වා සුවිශේෂී වට්ටම්",
+        "summary_si": "ශ්‍රී ලංකාවේ ප්‍රමුඛතම පුද්ගලික අංශයේ බැංකුවක් වන හැටන් නැෂනල් බැංකුව, මෙවර උත්සව සමය වෙනුවෙන් සිය ක්‍රෙඩිට් සහ ඩෙබිට් කාඩ්පත්හිමියන් සඳහා “Add Happy to Christmas with HNB Credit and Debit Cards” ප්‍රවර්ධන වැඩසටහන හඳුන්වා දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/උත්සව-සමයට-HNB-කාඩ්පත්-වෙතින්-සියයට-70ක්-දක්වා-සුවිශේෂී-වට්ටම්/9-701896",
+        "source": "Lankadeepa Business",
+        "published": 1796895000
+      },
+      "status": "queued",
+      "queued_at": 1797054547.3947587
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -39575,7 +39636,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797051715.3590355,
+      "checked_at": 1797054716.1278117,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
