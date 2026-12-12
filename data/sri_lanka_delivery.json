@@ -22645,7 +22645,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797051159.1513948,
+  "last_scan_at": 1797051564.931875,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -23845,6 +23845,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130726177318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "967a185dfe1a9c7a88abebcb": {
+      "telegram": {
+        "id": "2192",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130727179318605",
         "format": "branded_news_graphic"
       }
     }
@@ -33611,8 +33621,13 @@
         "source": "Lankadeepa Business",
         "published": 1796894280
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051564.931875
     },
     "3e2ad9ede3d5be799dc053dc": {
       "at": 1796918168.8701637,
@@ -33624,8 +33639,13 @@
         "source": "Lankadeepa Business",
         "published": 1796894460
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051564.931875
     },
     "a3e070c4ee35fb9b6b63d3f4": {
       "at": 1796918168.8701637,
@@ -33655,8 +33675,13 @@
         "source": "Lankadeepa Business",
         "published": 1796894520
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797051564.931875
     },
     "1112c42d28c81787106f96a7": {
       "at": 1796929056.8457375,
@@ -38275,6 +38300,42 @@
       },
       "status": "queued",
       "queued_at": 1797051159.1513948
+    },
+    "36e6636b97bd85ed580d4eca": {
+      "article": {
+        "id": "36e6636b97bd85ed580d4eca",
+        "title_si": "අම්බලන්ගොඩ දොළොස්මහ රෙදි පිළි මන්දිරයේ තෙවැනි ශාබාව පානදුරේදී",
+        "summary_si": "අම්බලන්ගොඩ දොළොස්මහ රෙදිපිළි මන්දිරයේ තෙවැනි ශාබාව පෙරේදා (8) පානදුර නගර මධ්‍යයේදී විවෘත කෙරිණ.",
+        "link": "https://www.lankadeepa.lk/business/අම්බලන්ගොඩ-දොළොස්මහ-රෙදි-පිළි-මන්දිරයේ--තෙවැනි-ශාබාව-පානදුරේදී/9-701890",
+        "source": "Lankadeepa Business",
+        "published": 1796894280
+      },
+      "status": "queued",
+      "queued_at": 1797051564.931875
+    },
+    "3e2ad9ede3d5be799dc053dc": {
+      "article": {
+        "id": "3e2ad9ede3d5be799dc053dc",
+        "title_si": "අවුරුදු 8ක සහ 14ක දරුවන් දෙදෙනකුගෙන් Young Minds හරහා අනාගත ව්‍යවසායක පරපුරක් බිහිකිරීමට නව පියවරක්",
+        "summary_si": "Young Minds නමින් හඳුන්වන මෙම වැඩපිළිවෙළට මුල් වූයේ අවුරුදු 8ක දැරියකට අන් අයට උදව් කිරීමට ඇතිවූ කැමැත්තයි. එම අදහස සැබෑවක් කිරීමට ස්වීඩනයේ වෙසෙන අවුරුදු 14ක ලාංකික දරුවකු ඩිජිටල් වේදිකාවේ මුල් ආකෘතිය නිර්මාණය කරමින් දායක වී තිබේ. මේ වන විට පිළිගත් මෘදුකාංග සමාගමක සහාය ඇතිව එම වේදිකාව තවදුරටත් සංවර්ධනය කරමින් දරුවන් දෙදෙනාගේ පොදු සිහිනය සැබෑ කරගැනීමට කටයුතු කරමින් සිටී.",
+        "link": "https://www.lankadeepa.lk/business/අවුරුදු-8ක-සහ-14ක-දරුවන්-දෙදෙනකුගෙන්-Young-Minds-හරහා-අනාගත--ව්‍යවසායක-පරපුරක්-බිහිකිරීමට-නව-පියවරක්/9-701891",
+        "source": "Lankadeepa Business",
+        "published": 1796894460
+      },
+      "status": "queued",
+      "queued_at": 1797051564.931875
+    },
+    "cfb548cc76387b4ced4212e8": {
+      "article": {
+        "id": "cfb548cc76387b4ced4212e8",
+        "title_si": "රක්ෂණ ක්ෂේත්‍රයේ උන්නතියට ලබාදුන් දායකත්වයට ජනශක්ති සමූහයේ ප්‍රකාශ් ෂාෆ්ටර් ට 2026 SLII Hall of Fame සම්මානය",
+        "summary_si": "Janashakthi Life සමාගමේ විධායක නියෝජ්‍ය සභාපති සහ JXG හි නියෝජ්‍ය සභාපති ප්‍රකාශ් ෂාෆ්ටර් මහතා, ශ්‍රී ලංකාවේ රක්ෂණ ක්ෂේත්‍රයට ලබා දුන් දීර්ඝකාලීන දායකත්වය වෙනුවෙන් ශ්‍රී ලංකා රක්ෂණ ආයතනය (SLII) මගින් පිරිනමන ‘Hall of Fame’ සම්මානයෙන් පිදුම් ලැබීය. පසුගියදා කොළඹ Cinnamon Life හිදී පැවැත්වුණු 2026 ජාත්‍යන්තර රක්ෂණ සමුළුවේ සමාරම්භක උත්සවයේදී මෙම සම්මානය ඒ මහතා වෙත පිරිනමන ලදී.",
+        "link": "https://www.lankadeepa.lk/business/රක්ෂණ-ක්ෂේත්‍රයේ-උන්නතියට-ලබාදුන්-දායකත්වයට-ජනශක්ති-සමූහයේ-ප්‍රකාශ්-ෂාෆ්ටර්-ට-2026-SLII-Hall-of-Fame-සම්මානය/9-701893",
+        "source": "Lankadeepa Business",
+        "published": 1796894520
+      },
+      "status": "queued",
+      "queued_at": 1797051564.931875
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -39514,7 +39575,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797051326.1916816,
+      "checked_at": 1797051715.3590355,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
