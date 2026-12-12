@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-12T22:47:51Z",
+  "timestamp": "2026-12-12T23:47:27Z",
   "reason": "stale_production_run",
   "last_success_run_id": 49006564557,
-  "note": "Previous recovery failed at 21:59:13 UTC. No active run on recheck."
+  "note": "Last success 18:03:48 UTC. Latest recovery failed at 22:52:44 UTC; no active run on recheck."
 }
