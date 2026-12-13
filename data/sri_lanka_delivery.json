@@ -22992,6 +22992,29 @@
         }
       },
       "uncertain": {}
+    },
+    "4d91d76ba06524c16e901c1e": {
+      "article": {
+        "id": "4d91d76ba06524c16e901c1e",
+        "title_si": "ප්‍රේමලාල් රට පනිනතුරු බලා සිටියාද?",
+        "summary_si": "හිටපු අමාත්‍ය ප්‍රේමලාල් ජයසේකර මහතා සියලු දේපළ විකුණා විදේශගත වනතුරුම බුද්ධි අංශ නිලධාරීන් සහ විමර්ශන නිලධාරීන් නොදැන සිටියේ ඇයි දැයි යන්න සම්බන්ධයෙන්ද විමර්ශනයක් කරන බව මහජන ආරක්ෂක සහ පාර්ලිමේන්තු කටයුතු අමාත්‍ය ආනන්ද විජේපාල මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රේමලාල්-රට-පනිනතුරු-බලා-සිටියාද-/1-701993",
+        "source": "Lankadeepa Latest",
+        "published": 1797133380
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2253",
+          "at": 1797133952.284545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130875445318605",
+          "at": 1797133952.284545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -23013,7 +23036,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797133693.9052677,
+  "last_scan_at": 1797133952.284545,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24393,6 +24416,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130874851318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "35567d4f23e659d93e035d86": {
+      "telegram": {
+        "id": "2254",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130875523318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35615,6 +35648,24 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797133693.9052677
+    },
+    "4d91d76ba06524c16e901c1e": {
+      "at": 1797133952.284545,
+      "article": {
+        "id": "4d91d76ba06524c16e901c1e",
+        "title_si": "ප්‍රේමලාල් රට පනිනතුරු බලා සිටියාද?",
+        "summary_si": "හිටපු අමාත්‍ය ප්‍රේමලාල් ජයසේකර මහතා සියලු දේපළ විකුණා විදේශගත වනතුරුම බුද්ධි අංශ නිලධාරීන් සහ විමර්ශන නිලධාරීන් නොදැන සිටියේ ඇයි දැයි යන්න සම්බන්ධයෙන්ද විමර්ශනයක් කරන බව මහජන ආරක්ෂක සහ පාර්ලිමේන්තු කටයුතු අමාත්‍ය ආනන්ද විජේපාල මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රේමලාල්-රට-පනිනතුරු-බලා-සිටියාද-/1-701993",
+        "source": "Lankadeepa Latest",
+        "published": 1797133380
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797133952.284545
     }
   },
   "reels_started_at": 1795349700,
@@ -39458,6 +39509,18 @@
       },
       "status": "queued",
       "queued_at": 1797133693.9052677
+    },
+    "4d91d76ba06524c16e901c1e": {
+      "article": {
+        "id": "4d91d76ba06524c16e901c1e",
+        "title_si": "ප්‍රේමලාල් රට පනිනතුරු බලා සිටියාද?",
+        "summary_si": "හිටපු අමාත්‍ය ප්‍රේමලාල් ජයසේකර මහතා සියලු දේපළ විකුණා විදේශගත වනතුරුම බුද්ධි අංශ නිලධාරීන් සහ විමර්ශන නිලධාරීන් නොදැන සිටියේ ඇයි දැයි යන්න සම්බන්ධයෙන්ද විමර්ශනයක් කරන බව මහජන ආරක්ෂක සහ පාර්ලිමේන්තු කටයුතු අමාත්‍ය ආනන්ද විජේපාල මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රේමලාල්-රට-පනිනතුරු-බලා-සිටියාද-/1-701993",
+        "source": "Lankadeepa Latest",
+        "published": 1797133380
+      },
+      "status": "queued",
+      "queued_at": 1797133952.284545
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -40697,7 +40760,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797133773.878979,
+      "checked_at": 1797134032.379076,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
