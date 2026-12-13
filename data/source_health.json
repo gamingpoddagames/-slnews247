@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797123079.3842094,
+  "checked_at": 1797126556.3576558,
   "configured_feeds": 26,
   "sources": [
     {
@@ -13,7 +13,7 @@
       "source": "Ada Derana Sinhala",
       "http": 200,
       "entries": 25,
-      "fresh_sinhala": 5,
+      "fresh_sinhala": 6,
       "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
@@ -97,8 +97,8 @@
     },
     {
       "source": "Lanka Truth Sinhala",
-      "error": "ConnectionError",
-      "http": null
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lankadeepa Politics",
@@ -111,7 +111,7 @@
       "source": "Neth Sports",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 0,
       "feed_url": "https://www.nethnews.lk/sports/feed/"
     },
     {
@@ -151,18 +151,18 @@
     },
     {
       "source": "Lanka Truth World",
-      "error": "ConnectionError",
-      "http": null
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lanka Truth Economy",
-      "error": "ConnectionError",
-      "http": null
+      "error": "HTTPError",
+      "http": 401
     },
     {
       "source": "Lanka Truth Sport",
-      "error": "ConnectionError",
-      "http": null
+      "error": "HTTPError",
+      "http": 401
     }
   ]
 }
