@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2306",
-          "at": 1797176983.4569361,
+          "id": "2315",
+          "at": 1797177365.0395052,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130968217318605",
-          "at": 1797176983.4569361,
+          "id": "1020689164470492_122130969801318605",
+          "at": 1797177365.0395052,
           "format": "branded_news_graphic"
         }
       },
@@ -23567,6 +23567,29 @@
         }
       },
       "uncertain": {}
+    },
+    "3bdfce73265a721e5feb64f1": {
+      "article": {
+        "id": "3bdfce73265a721e5feb64f1",
+        "title_si": "කුසල් 8 වැනි එක්දින ශතකය වාර්තා කරයි",
+        "summary_si": "සංචාරක ශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර ඉන්දියාවේ පැවැත්වෙන පළමු එක්දින තරගයේ ලකුණු 341ක ඉලක්කයක් හඹායමින් සිටින ශ්‍රී ලංකා කණ්ඩායම වෙනුවෙන් අගනා ශතකයක් වාර්තා කිරිමට නායක කුසල් මෙන්ඩිස් සමත්විය. ඔහු වාර්තා කළේ සිය එක්දින දිවියේ අටවැනි ශතකයයි. කුසල් හා පවන් තෙවැනි කඩුල්ල වෙනුවෙන් සාර්ථක සබඳතාවක් පවත්වමින් ශ්‍රී ලංකා කණ්ඩායමමේ වන විට තරගයේ ජයග්‍රහණය වෙනුවෙන් රැගෙන යමින් සිටියි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුසල්-8-වැනි-එක්දින-ශතකය-වාර්තා-කරයි/1-702007",
+        "source": "Lankadeepa Latest",
+        "published": 1797176400
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2316",
+          "at": 1797177365.0395052,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130969879318605",
+          "at": 1797177365.0395052,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -23588,7 +23611,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797176983.4569361,
+  "last_scan_at": 1797177365.0395052,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -25068,6 +25091,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130968655318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "47f74d74c5ceeb8c5882951c": {
+      "telegram": {
+        "id": "2317",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130969945318605",
         "format": "branded_news_graphic"
       }
     }
@@ -36661,8 +36694,13 @@
         "source": "Siyatha News",
         "published": 1797163075
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797177365.0395052
     },
     "b1dcc098f4b9689e12462f47": {
       "at": 1797176983.4569361,
@@ -36674,8 +36712,13 @@
         "source": "Siyatha News",
         "published": 1797163235
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797177365.0395052
     },
     "7536de1b470e726eef907e96": {
       "at": 1797176983.4569361,
@@ -36687,8 +36730,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797165900
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797177365.0395052
     },
     "98917f97e8781530cbf4ae07": {
       "at": 1797176983.4569361,
@@ -36712,6 +36760,19 @@
         "link": "https://www.lankadeepa.lk/latest_news/’’-නාමල්-තුළින්-මම-මා-දකිමි’’/1-702006",
         "source": "Lankadeepa Latest",
         "published": 1797171180
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3bdfce73265a721e5feb64f1": {
+      "at": 1797177365.0395052,
+      "article": {
+        "id": "3bdfce73265a721e5feb64f1",
+        "title_si": "කුසල් 8 වැනි එක්දින ශතකය වාර්තා කරයි",
+        "summary_si": "සංචාරක ශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර ඉන්දියාවේ පැවැත්වෙන පළමු එක්දින තරගයේ ලකුණු 341ක ඉලක්කයක් හඹායමින් සිටින ශ්‍රී ලංකා කණ්ඩායම වෙනුවෙන් අගනා ශතකයක් වාර්තා කිරිමට නායක කුසල් මෙන්ඩිස් සමත්විය. ඔහු වාර්තා කළේ සිය එක්දින දිවියේ අටවැනි ශතකයයි. කුසල් හා පවන් තෙවැනි කඩුල්ල වෙනුවෙන් සාර්ථක සබඳතාවක් පවත්වමින් ශ්‍රී ලංකා කණ්ඩායමමේ වන විට තරගයේ ජයග්‍රහණය වෙනුවෙන් රැගෙන යමින් සිටියි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුසල්-8-වැනි-එක්දින-ශතකය-වාර්තා-කරයි/1-702007",
+        "source": "Lankadeepa Latest",
+        "published": 1797176400
       },
       "status": "queued",
       "destinations": {}
@@ -40798,6 +40859,42 @@
       },
       "status": "queued",
       "queued_at": 1797176983.4569361
+    },
+    "ed34993bae7f803a057859af": {
+      "article": {
+        "id": "ed34993bae7f803a057859af",
+        "title_si": "කැළණිය හෙරොයින් සිද්ධියට තවත් 06ක් අත්අඩංගුවට (VIDEO)",
+        "summary_si": "කැලණිය කොහොල්විල ප්‍රදේශයේ නිවසක තිබී සොයාගත් හෙරොයින් තොගය සම්බන්ධයෙන් තවත් 06 දෙනෙකු අත්අඩංගුවට ගෙන තිබෙනවා. ඒ අතර සැකකරුවන් පස් දෙනෙකු සහ සැකකාරියක ද වන බවයි බස්නාහිර පළාත් උතුර අපරාධ කොට්ඨාසය ප්‍රකාශ කළේ.",
+        "link": "https://siyathanews.lk/archives/175259",
+        "source": "Siyatha News",
+        "published": 1797163075
+      },
+      "status": "queued",
+      "queued_at": 1797177365.0395052
+    },
+    "b1dcc098f4b9689e12462f47": {
+      "article": {
+        "id": "b1dcc098f4b9689e12462f47",
+        "title_si": "ඉන්දීය ගුවන් හමුදා විද්‍යා පීඨයේ විසිර යෑමේ උත්සවයට එක්වුණු ශ්‍රී ලංකා ගුවන් හමුදාපති (VIDEO)",
+        "summary_si": "ඉන්දීය ගුවන් හමුදා විද්‍යා පීඨයේ විසිර යාමේ පෙළපාලියේ ප්‍රධාන ආරාධිතයා ලෙස ශ්‍රී ලංකා ගුවන් හමුදාපති එයාර් මාර්ෂල් බන්දු එදිරිසිංහ සහභාගී වුණා. දෙරටේ ගුවන් හමුදාවන් අතර පවතින මිත්‍රත්වය සහ සහයෝගීතාව තවදුරටත් ශක්තිමත් කරගැනීමට මෙය කදිම අවස්ථාවක් වූ බවයි ගුවන් හමුදාව පවසන්නේ.",
+        "link": "https://siyathanews.lk/archives/175262",
+        "source": "Siyatha News",
+        "published": 1797163235
+      },
+      "status": "queued",
+      "queued_at": 1797177365.0395052
+    },
+    "7536de1b470e726eef907e96": {
+      "article": {
+        "id": "7536de1b470e726eef907e96",
+        "title_si": "ජනපති : මහ ඡන්ද එකම දිනයක",
+        "summary_si": "ජනාධිපතිවරණය සහ මහ මැතිවරණය එකම අවස්ථාවක(දිනයක) පැවැත්වීම සම්බන්දයෙන් ඉදිරිපත් කෙරැණු යෝජනාවක් ගැන මැතිවරණ නීති (පළාත් සභා ඡන්ද විමසීමට අදාළ නීති හැර) සමාලෝචනය කර යෝජනා සහ නිර්දේශ ඉදිරිපත් කිරීම සඳහා වන පාර්ලිමේන්තු විශේෂ කාරක සභාවේ අවධානය යොමුව ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනපති-:-මහ-ඡන්ද-එකම-දිනයක/1-702005",
+        "source": "Lankadeepa Latest",
+        "published": 1797165900
+      },
+      "status": "queued",
+      "queued_at": 1797177365.0395052
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -42037,7 +42134,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797177156.1952815,
+      "checked_at": 1797177537.5026383,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
