@@ -23590,6 +23590,75 @@
         }
       },
       "uncertain": {}
+    },
+    "0c929357e3b92ccb72abddcd": {
+      "article": {
+        "id": "0c929357e3b92ccb72abddcd",
+        "title_si": "මනම්පිටිය- ගල්ලෑල්ල අතර හදිසි ගංවතුර තත්ත්වයක්",
+        "summary_si": "පොලොන්නරුව මඩකලපුව ප්‍රධාන මාර්ගයේ මනම්පිටිය හා ගල්ලෑල්ල අතර මාර්ගයේ හදිසියේ ඇති වූ ගංවතුර තත්වයක් හේතුවෙන් හෙට (14) උදෑසන වන තෙක් වාහන ගමනාගමනය සීමා කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මනම්පිටිය--ගල්ලෑල්ල-අතර-හදිසි-ගංවතුර-තත්ත්වයක්/1-702008",
+        "source": "Lankadeepa Latest",
+        "published": 1797176940
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2321",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130998685318605",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "8a141843f9dd57e862b34aa3": {
+      "article": {
+        "id": "8a141843f9dd57e862b34aa3",
+        "title_si": "පවන්ගෙනුත් ශතකයක්",
+        "summary_si": "සංචාරක ශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර ඉන්දියාවේ පැවැත්වෙන පළමු එක්දින තරගයේ ලකුණු 341ක ඉලක්කයක් හඹායමින් සිටින ශ්‍රී ලංකා කණ්ඩායම වෙනුවෙන් අගනා ශතකයක් වාර්තා කිරිමට නවක ක්‍රීඩක පවන් රත්නායක සමත්විය. ඔහු වාර්තා කළේ සිය එක්දින දිවියේ හතරවැනි ශතකයයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පවන්ගෙනුත්-ශතකයක්/1-702009",
+        "source": "Lankadeepa Latest",
+        "published": 1797177300
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2322",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130998787318605",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4e73969a9d6344d384ea33ee": {
+      "article": {
+        "id": "4e73969a9d6344d384ea33ee",
+        "title_si": "ශ්‍රී ලංකාව ඉන්දියාවට එරෙහි සාර්ථකව එක්දින හඹායාමේ වාර්තාව පිහිටුවයි",
+        "summary_si": "ඉන්දීය එක්දින කණ්ඩායමකට එරෙහිව වැඩිම ලකුණු ප්‍රමාණයක් හඹා ගොස් ලබා ගත් එක්දින තරග ජයට හිමි වාර්තාව පිහිටුවිමට ශ්‍රී ලංකා කණ්ඩායම අද සමත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාව-ඉන්දියාවට-එරෙහි-සාර්ථකව-එක්දින-හඹායාමේ-වාර්තාව-පිහිටුවයි/1-702011",
+        "source": "Lankadeepa Latest",
+        "published": 1797179760
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2323",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130998871318605",
+          "at": 1797201723.6971416,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -23611,7 +23680,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797177365.0395052,
+  "last_scan_at": 1797201723.6971416,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -25101,6 +25170,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130969945318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "ed34993bae7f803a057859af": {
+      "telegram": {
+        "id": "2324",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130998967318605",
         "format": "branded_news_graphic"
       }
     }
@@ -36748,8 +36827,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797169140
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797201723.6971416
     },
     "11246e921623fffcc5a62abf": {
       "at": 1797176983.4569361,
@@ -36761,8 +36845,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797171180
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797201723.6971416
     },
     "3bdfce73265a721e5feb64f1": {
       "at": 1797177365.0395052,
@@ -36773,6 +36862,50 @@
         "link": "https://www.lankadeepa.lk/latest_news/කුසල්-8-වැනි-එක්දින-ශතකය-වාර්තා-කරයි/1-702007",
         "source": "Lankadeepa Latest",
         "published": 1797176400
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0c929357e3b92ccb72abddcd": {
+      "at": 1797201723.6971416,
+      "article": {
+        "id": "0c929357e3b92ccb72abddcd",
+        "title_si": "මනම්පිටිය- ගල්ලෑල්ල අතර හදිසි ගංවතුර තත්ත්වයක්",
+        "summary_si": "පොලොන්නරුව මඩකලපුව ප්‍රධාන මාර්ගයේ මනම්පිටිය හා ගල්ලෑල්ල අතර මාර්ගයේ හදිසියේ ඇති වූ ගංවතුර තත්වයක් හේතුවෙන් හෙට (14) උදෑසන වන තෙක් වාහන ගමනාගමනය සීමා කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මනම්පිටිය--ගල්ලෑල්ල-අතර-හදිසි-ගංවතුර-තත්ත්වයක්/1-702008",
+        "source": "Lankadeepa Latest",
+        "published": 1797176940
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797201723.6971416
+    },
+    "8a141843f9dd57e862b34aa3": {
+      "at": 1797201723.6971416,
+      "article": {
+        "id": "8a141843f9dd57e862b34aa3",
+        "title_si": "පවන්ගෙනුත් ශතකයක්",
+        "summary_si": "සංචාරක ශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර ඉන්දියාවේ පැවැත්වෙන පළමු එක්දින තරගයේ ලකුණු 341ක ඉලක්කයක් හඹායමින් සිටින ශ්‍රී ලංකා කණ්ඩායම වෙනුවෙන් අගනා ශතකයක් වාර්තා කිරිමට නවක ක්‍රීඩක පවන් රත්නායක සමත්විය. ඔහු වාර්තා කළේ සිය එක්දින දිවියේ හතරවැනි ශතකයයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පවන්ගෙනුත්-ශතකයක්/1-702009",
+        "source": "Lankadeepa Latest",
+        "published": 1797177300
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4e73969a9d6344d384ea33ee": {
+      "at": 1797201723.6971416,
+      "article": {
+        "id": "4e73969a9d6344d384ea33ee",
+        "title_si": "ශ්‍රී ලංකාව ඉන්දියාවට එරෙහි සාර්ථකව එක්දින හඹායාමේ වාර්තාව පිහිටුවයි",
+        "summary_si": "ඉන්දීය එක්දින කණ්ඩායමකට එරෙහිව වැඩිම ලකුණු ප්‍රමාණයක් හඹා ගොස් ලබා ගත් එක්දින තරග ජයට හිමි වාර්තාව පිහිටුවිමට ශ්‍රී ලංකා කණ්ඩායම අද සමත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකාව-ඉන්දියාවට-එරෙහි-සාර්ථකව-එක්දින-හඹායාමේ-වාර්තාව-පිහිටුවයි/1-702011",
+        "source": "Lankadeepa Latest",
+        "published": 1797179760
       },
       "status": "queued",
       "destinations": {}
@@ -40895,6 +41028,42 @@
       },
       "status": "queued",
       "queued_at": 1797177365.0395052
+    },
+    "98917f97e8781530cbf4ae07": {
+      "article": {
+        "id": "98917f97e8781530cbf4ae07",
+        "title_si": "දැරිය හැකි මිලකට අධ්‍යාපනය දෙන ක්‍රමයක් ඕනෑ",
+        "summary_si": "ශ්‍රී ලංකාවේ උසස් අධ්‍යාපන ක්‍රමය නවීකරණය කරමින් දැරිය හැකි මිලකට ගුණාත්මක අධ්‍යාපනයක් සඳහා ප්‍රවේශය පුළුල් කළ යුතුව ඇතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැරිය-හැකි-මිලකට-අධ්‍යාපනය-දෙන-ක්‍රමයක්-ඕනෑ/1-702004",
+        "source": "Lankadeepa Latest",
+        "published": 1797169140
+      },
+      "status": "queued",
+      "queued_at": 1797201723.6971416
+    },
+    "11246e921623fffcc5a62abf": {
+      "article": {
+        "id": "11246e921623fffcc5a62abf",
+        "title_si": "’’ නාමල් තුළින් මම මා දකිමි’’",
+        "summary_si": "යකඩ වැටකින් ශාරීරිකව මිනිසකු සිර ගත කළ හැකි නමුත් යටපත් කළ නොහැකි බව හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා තම පුතු නාමල් රාජපක්ෂ මහතා අමතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/’’-නාමල්-තුළින්-මම-මා-දකිමි’’/1-702006",
+        "source": "Lankadeepa Latest",
+        "published": 1797171180
+      },
+      "status": "queued",
+      "queued_at": 1797201723.6971416
+    },
+    "0c929357e3b92ccb72abddcd": {
+      "article": {
+        "id": "0c929357e3b92ccb72abddcd",
+        "title_si": "මනම්පිටිය- ගල්ලෑල්ල අතර හදිසි ගංවතුර තත්ත්වයක්",
+        "summary_si": "පොලොන්නරුව මඩකලපුව ප්‍රධාන මාර්ගයේ මනම්පිටිය හා ගල්ලෑල්ල අතර මාර්ගයේ හදිසියේ ඇති වූ ගංවතුර තත්වයක් හේතුවෙන් හෙට (14) උදෑසන වන තෙක් වාහන ගමනාගමනය සීමා කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මනම්පිටිය--ගල්ලෑල්ල-අතර-හදිසි-ගංවතුර-තත්ත්වයක්/1-702008",
+        "source": "Lankadeepa Latest",
+        "published": 1797176940
+      },
+      "status": "queued",
+      "queued_at": 1797201723.6971416
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -42134,7 +42303,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797177537.5026383,
+      "checked_at": 1797201880.439449,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
