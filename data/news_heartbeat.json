@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T01:47:34Z",
+  "timestamp": "2026-12-13T03:46:44Z",
   "reason": "stale_production_run",
   "last_success_run_id": 49006564557,
-  "note": "Previous recovery failed at 00:52:51 UTC. No queued or active production run on recheck."
+  "note": "Last production attempt ended at 01:52:24 UTC. No run queued or active on recheck."
 }
