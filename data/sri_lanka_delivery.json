@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2274",
-          "at": 1797155630.3694537,
+          "id": "2286",
+          "at": 1797156088.7736917,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130900513318605",
-          "at": 1797155630.3694537,
+          "id": "1020689164470492_122130902607318605",
+          "at": 1797156088.7736917,
           "format": "branded_news_graphic"
         }
       },
@@ -23335,7 +23335,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797155630.3694537,
+  "last_scan_at": 1797156088.7736917,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24775,6 +24775,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130901305318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "441af5eb83d475238d3a086e": {
+      "telegram": {
+        "id": "2287",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130902685318605",
         "format": "branded_news_graphic"
       }
     }
@@ -36188,8 +36198,13 @@
         "source": "Neth Sports",
         "published": 1797150033
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797156088.7736917
     },
     "9eae23943c71a15b9684c441": {
       "at": 1797155630.3694537,
@@ -36201,8 +36216,13 @@
         "source": "Neth Politics",
         "published": 1797152145
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797156088.7736917
     },
     "69a38891c89c60d263c52198": {
       "at": 1797155630.3694537,
@@ -36214,8 +36234,13 @@
         "source": "Neth Politics",
         "published": 1797152824
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797156088.7736917
     },
     "80151c2f97f88b451b23f46e": {
       "at": 1797155630.3694537,
@@ -40192,6 +40217,42 @@
       },
       "status": "queued",
       "queued_at": 1797155630.3694537
+    },
+    "1481fd397737e9583830a093": {
+      "article": {
+        "id": "1481fd397737e9583830a093",
+        "title_si": "ශ්‍රී ලංකා – ඉන්දීය පළමු එක්දින තරගයේ කාසියේ වාසිය ශ්‍රී ලංකාවට පළමුව පන්දු යැවීමට තීරණය කෙරේ",
+        "summary_si": "සංචාරක ශ්‍රී ලංකා කණ්ඩායම සහ ඉන්දියාව අතර තරග 3කින් සමන්විත එක්දින ක්‍රිකට් තරගාවලිය අද ආරම්භ වුණා. එහි පළමු තරගයේ කාසියේ වාසිය දිනා ගත් ශ්‍රී ලංකා නායක කුසල් මෙන්ඩිස් පළමුව පන්දු යැවීමට තීරණය කළා.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%bd%e0%b6%82%e0%b6%9a%e0%b7%8f-%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%93%e0%b6%ba-%e0%b6%b4%e0%b7%85%e0%b6%b8%e0%b7%94-%e0%b6%91%e0%b6%9a/",
+        "source": "Neth Sports",
+        "published": 1797150033
+      },
+      "status": "queued",
+      "queued_at": 1797156088.7736917
+    },
+    "9eae23943c71a15b9684c441": {
+      "article": {
+        "id": "9eae23943c71a15b9684c441",
+        "title_si": "ඉන්දීය ජනරජ දින උළෙලේ ප්‍රධාන ආරාධිතයා ලෙස ජනපති අනුරට ඇරයුම්",
+        "summary_si": "ඉන්දියාවේ 78 වැනි ජනරජ දින සැමරුම් උළෙලේ ප්‍රධාන ආරාධිතයා ලෙස සහභාගී වන ලෙස ශ්‍රී ලංකා ජනාධිපති අනුර කුමාර දිසානායක මහතාට ඉන්දියාවෙන් ආරාධනා කර තිබෙනවා. ඒ අනුව ලබන 2027 වසරේ ජනවාරි මස 26 වැනිදා නවදිල්ලි නුවර පැවැත්වීමට නියමිත ජනරජ දින පෙළපාළිය සහ සැමරුම් උළෙලේ ප්‍රධාන ආරාධිතයා ලෙස ජනාධිපතිවරයා සහභාගී වීමට නියමිත බවයි ඉන්දීය එක්ස්ප්‍රස් පුවත්පත ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%93%e0%b6%ba-%e0%b6%a2%e0%b6%b1%e0%b6%bb%e0%b6%a2-%e0%b6%af%e0%b7%92%e0%b6%b1-%e0%b6%8b%e0%b7%85%e0%b7%99%e0%b6%bd%e0%b7%9a-%e0%b6%b4%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1797152145
+      },
+      "status": "queued",
+      "queued_at": 1797156088.7736917
+    },
+    "69a38891c89c60d263c52198": {
+      "article": {
+        "id": "69a38891c89c60d263c52198",
+        "title_si": "දීඝවාපී චෛත්‍යයේ ඉදිකිරීම් සිදු කරන හැටි ඇමති සුනිල් සෙනෙවි පහදයි",
+        "summary_si": "වර්ෂාව හමුවේ කැඩීයාමට ලක්වූ දීඝවාපී චෛත්‍යයේ ඉදිකිරීම් සම්බන්ධයෙන් පරීක්ෂණ පැවැත්වීමට පත්කර ඇති කමිටු නිර්දේශ අනුව ඉදිරි ක්‍රියාමාර්ග ගන්නා බව අමාත්‍ය ආචාර්ය හිනිදුම සුනිල් සෙනෙවි මහතා පවසනවා. මාලඹේ ශ්‍රී සාලවනෝද්‍යාරාම විහාරස්ථානයේ පැවති උත්සවයකදී අමාත්‍යවරයා මෙම අදහස් පළ කළා. දිවියට සවියක් වැඩසටහන යටකේ නොමිලේ පවත්වන වෛද්‍ය සායනයක් එම විහාරස්ථානයේදී පැවැත්වුණා. කඩුවෙල ප්‍රාදේශීය සභාව, නගර සභාව සහ ජාතික ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%93%e0%b6%9d%e0%b7%80%e0%b7%8f%e0%b6%b4%e0%b7%93-%e0%b6%a0%e0%b7%9b%e0%b6%ad%e0%b7%8a%e0%b6%ba%e0%b6%ba%e0%b7%9a-%e0%b6%89%e0%b6%af%e0%b7%92%e0%b6%9a%e0%b7%92%e0%b6%bb%e0%b7%93/",
+        "source": "Neth Politics",
+        "published": 1797152824
+      },
+      "status": "queued",
+      "queued_at": 1797156088.7736917
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -41431,7 +41492,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797155827.6743968,
+      "checked_at": 1797156242.0324173,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -42065,34 +42126,73 @@
       "thumbnail": "set"
     },
     "821ccec68bcf25ab3e155ad7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797155873.4962592,
+      "checked_at": 1797156259.0776136,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "UG4BUKavawE",
       "submitted_at": 1797155873.3896258,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/UG4BUKavawE",
+      "thumbnail": "set"
     },
     "aeaac13db1ad0cd8f6c3bd28": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797155885.5810173,
+      "checked_at": 1797156265.5720654,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "wX8-vVkDmMc",
       "submitted_at": 1797155885.377086,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/wX8-vVkDmMc",
+      "thumbnail": "set"
+    },
+    "da0207a0f0b1dd4fec77b08a": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797156273.300902,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "LbnB4l3ykSo",
+      "submitted_at": 1797155895.2107003,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/LbnB4l3ykSo",
+      "thumbnail": "set"
+    },
+    "69a38891c89c60d263c52198": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797156292.3970497,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xfjInvQwF-E",
+      "submitted_at": 1797156292.28928,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "da0207a0f0b1dd4fec77b08a": {
+    "9eae23943c71a15b9684c441": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797155895.3225493,
+      "checked_at": 1797156302.477226,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "LbnB4l3ykSo",
-      "submitted_at": 1797155895.2107003,
+      "post_id": "uDaU55PLbYQ",
+      "submitted_at": 1797156302.3612483,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "1481fd397737e9583830a093": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797156313.041645,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "9Xxa38Gzbl4",
+      "submitted_at": 1797156312.9224153,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
