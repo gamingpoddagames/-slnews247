@@ -23015,6 +23015,52 @@
         }
       },
       "uncertain": {}
+    },
+    "2569c55a99c14884d70bcda7": {
+      "article": {
+        "id": "2569c55a99c14884d70bcda7",
+        "title_si": "දැදුරු ඔය දෙපස ජනතාවට හදිසි නිවේදනයක්",
+        "summary_si": "දැදුරු ඔය ජලාශයට මේ වන විට ලැබෙන ජල ප්‍රමාණය පාලනය කර ගැනීම සඳහා මේ වන විටත් විවෘත කර ඇති වාන් දොරටු ප්‍රමාණයන් වැඩි කිරීමට සිදුව තිබෙන බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැදුරු-ඔය-දෙපස-ජනතාවට-හදිසි-නිවේදනයක්/1-701997",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2256",
+          "at": 1797137738.3759885,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130879927318605",
+          "at": 1797137738.3759885,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "ca9c05c586211cfbd5490e3c": {
+      "article": {
+        "id": "ca9c05c586211cfbd5490e3c",
+        "title_si": "සර්බියාවේ පුපුරණ ද්‍රව්‍ය කම්හලක පිපිරීමක්: 11 මරුට, 1772ට තුවාල",
+        "summary_si": "සර්බියාවේ බෙල්ග්‍රේඩ් අගනුවර ආසන්නයේ පිහිටි පුපුරණ ද්‍රව්‍ය කම්හලක ඊයේ රාත්‍රියේ සිදු වූ දැවැන්ත පිපිරීමකින් අවම වශයෙන් පුද්ගලයින් 11 දෙනෙකු මිය ගොස් තවත් පුද්ගලයන් 1,772 දෙනෙකු තුවාල ලබා ඇති බව ප්‍රාදේශීය නිලධාරීන්උපුටා දක්වමින් ජාත්‍යන්තර මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සර්බියාවේ-පුපුරණ-ද්‍රව්‍ය-කම්හලක-පිපිරීමක්:-11-මරුට--1772ට-තුවාල/1-701996",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2257",
+          "at": 1797137738.3759885,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130879987318605",
+          "at": 1797137738.3759885,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -23036,7 +23082,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797133952.284545,
+  "last_scan_at": 1797137738.3759885,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24426,6 +24472,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130875523318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "2154b0e3b123e98427697e0b": {
+      "telegram": {
+        "id": "2258",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130880101318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35130,7 +35186,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797133693.9052677,
+      "last_attempt_at": 1797137738.3759885,
       "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
@@ -35145,7 +35201,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797133693.9052677,
+      "last_attempt_at": 1797137738.3759885,
       "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
@@ -35232,7 +35288,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797133693.9052677,
+      "last_attempt_at": 1797137738.3759885,
       "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
@@ -35666,6 +35722,42 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797133952.284545
+    },
+    "2569c55a99c14884d70bcda7": {
+      "at": 1797137738.3759885,
+      "article": {
+        "id": "2569c55a99c14884d70bcda7",
+        "title_si": "දැදුරු ඔය දෙපස ජනතාවට හදිසි නිවේදනයක්",
+        "summary_si": "දැදුරු ඔය ජලාශයට මේ වන විට ලැබෙන ජල ප්‍රමාණය පාලනය කර ගැනීම සඳහා මේ වන විටත් විවෘත කර ඇති වාන් දොරටු ප්‍රමාණයන් වැඩි කිරීමට සිදුව තිබෙන බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැදුරු-ඔය-දෙපස-ජනතාවට-හදිසි-නිවේදනයක්/1-701997",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797137738.3759885
+    },
+    "ca9c05c586211cfbd5490e3c": {
+      "at": 1797137738.3759885,
+      "article": {
+        "id": "ca9c05c586211cfbd5490e3c",
+        "title_si": "සර්බියාවේ පුපුරණ ද්‍රව්‍ය කම්හලක පිපිරීමක්: 11 මරුට, 1772ට තුවාල",
+        "summary_si": "සර්බියාවේ බෙල්ග්‍රේඩ් අගනුවර ආසන්නයේ පිහිටි පුපුරණ ද්‍රව්‍ය කම්හලක ඊයේ රාත්‍රියේ සිදු වූ දැවැන්ත පිපිරීමකින් අවම වශයෙන් පුද්ගලයින් 11 දෙනෙකු මිය ගොස් තවත් පුද්ගලයන් 1,772 දෙනෙකු තුවාල ලබා ඇති බව ප්‍රාදේශීය නිලධාරීන්උපුටා දක්වමින් ජාත්‍යන්තර මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සර්බියාවේ-පුපුරණ-ද්‍රව්‍ය-කම්හලක-පිපිරීමක්:-11-මරුට--1772ට-තුවාල/1-701996",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797137738.3759885
     }
   },
   "reels_started_at": 1795349700,
@@ -39521,6 +39613,30 @@
       },
       "status": "queued",
       "queued_at": 1797133952.284545
+    },
+    "2569c55a99c14884d70bcda7": {
+      "article": {
+        "id": "2569c55a99c14884d70bcda7",
+        "title_si": "දැදුරු ඔය දෙපස ජනතාවට හදිසි නිවේදනයක්",
+        "summary_si": "දැදුරු ඔය ජලාශයට මේ වන විට ලැබෙන ජල ප්‍රමාණය පාලනය කර ගැනීම සඳහා මේ වන විටත් විවෘත කර ඇති වාන් දොරටු ප්‍රමාණයන් වැඩි කිරීමට සිදුව තිබෙන බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැදුරු-ඔය-දෙපස-ජනතාවට-හදිසි-නිවේදනයක්/1-701997",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "status": "queued",
+      "queued_at": 1797137738.3759885
+    },
+    "ca9c05c586211cfbd5490e3c": {
+      "article": {
+        "id": "ca9c05c586211cfbd5490e3c",
+        "title_si": "සර්බියාවේ පුපුරණ ද්‍රව්‍ය කම්හලක පිපිරීමක්: 11 මරුට, 1772ට තුවාල",
+        "summary_si": "සර්බියාවේ බෙල්ග්‍රේඩ් අගනුවර ආසන්නයේ පිහිටි පුපුරණ ද්‍රව්‍ය කම්හලක ඊයේ රාත්‍රියේ සිදු වූ දැවැන්ත පිපිරීමකින් අවම වශයෙන් පුද්ගලයින් 11 දෙනෙකු මිය ගොස් තවත් පුද්ගලයන් 1,772 දෙනෙකු තුවාල ලබා ඇති බව ප්‍රාදේශීය නිලධාරීන්උපුටා දක්වමින් ජාත්‍යන්තර මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සර්බියාවේ-පුපුරණ-ද්‍රව්‍ය-කම්හලක-පිපිරීමක්:-11-මරුට--1772ට-තුවාල/1-701996",
+        "source": "Lankadeepa Latest",
+        "published": 1797135120
+      },
+      "status": "queued",
+      "queued_at": 1797137738.3759885
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -40760,7 +40876,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797134032.379076,
+      "checked_at": 1797137873.571622,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
