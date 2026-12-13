@@ -22969,6 +22969,29 @@
         }
       },
       "uncertain": {}
+    },
+    "2154b0e3b123e98427697e0b": {
+      "article": {
+        "id": "2154b0e3b123e98427697e0b",
+        "title_si": "ලබන වසරේ ගුරු -විදුහල්පතිවරු වැඩි පිරිසක් ගන්නවා",
+        "summary_si": "2027 වසර තුළදී සැලකිය යුතු තරම් ගුරු විදුහල්පතිවරුන් පිරිසක් බඳවා ගැනීමට හැකි වනු ඇති බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පාර්ලිමේන්තුවේදී පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබන-වසරේ-ගුරු--විදුහල්පතිවරු-වැඩි-පිරිසක්-ගන්නවා/1-701992",
+        "source": "Lankadeepa Latest",
+        "published": 1797129480
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2250",
+          "at": 1797133693.9052677,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130874767318605",
+          "at": 1797133693.9052677,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -22990,7 +23013,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797126556.3576558,
+  "last_scan_at": 1797133693.9052677,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24360,6 +24383,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130839997318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "b4a53691d30de5c39fee9c13": {
+      "telegram": {
+        "id": "2251",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130874851318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35064,7 +35097,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797126556.3576558,
+      "last_attempt_at": 1797133693.9052677,
       "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
@@ -35079,7 +35112,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797126556.3576558,
+      "last_attempt_at": 1797133693.9052677,
       "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
@@ -35166,7 +35199,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797126556.3576558,
+      "last_attempt_at": 1797133693.9052677,
       "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
@@ -35564,6 +35597,24 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797126556.3576558
+    },
+    "2154b0e3b123e98427697e0b": {
+      "at": 1797133693.9052677,
+      "article": {
+        "id": "2154b0e3b123e98427697e0b",
+        "title_si": "ලබන වසරේ ගුරු -විදුහල්පතිවරු වැඩි පිරිසක් ගන්නවා",
+        "summary_si": "2027 වසර තුළදී සැලකිය යුතු තරම් ගුරු විදුහල්පතිවරුන් පිරිසක් බඳවා ගැනීමට හැකි වනු ඇති බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පාර්ලිමේන්තුවේදී පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබන-වසරේ-ගුරු--විදුහල්පතිවරු-වැඩි-පිරිසක්-ගන්නවා/1-701992",
+        "source": "Lankadeepa Latest",
+        "published": 1797129480
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797133693.9052677
     }
   },
   "reels_started_at": 1795349700,
@@ -39395,6 +39446,18 @@
       },
       "status": "queued",
       "queued_at": 1797126556.3576558
+    },
+    "2154b0e3b123e98427697e0b": {
+      "article": {
+        "id": "2154b0e3b123e98427697e0b",
+        "title_si": "ලබන වසරේ ගුරු -විදුහල්පතිවරු වැඩි පිරිසක් ගන්නවා",
+        "summary_si": "2027 වසර තුළදී සැලකිය යුතු තරම් ගුරු විදුහල්පතිවරුන් පිරිසක් බඳවා ගැනීමට හැකි වනු ඇති බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පාර්ලිමේන්තුවේදී පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබන-වසරේ-ගුරු--විදුහල්පතිවරු-වැඩි-පිරිසක්-ගන්නවා/1-701992",
+        "source": "Lankadeepa Latest",
+        "published": 1797129480
+      },
+      "status": "queued",
+      "queued_at": 1797133693.9052677
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -40634,7 +40697,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797126648.490427,
+      "checked_at": 1797133773.878979,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
