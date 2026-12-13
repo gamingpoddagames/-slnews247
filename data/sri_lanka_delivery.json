@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "1667",
-          "at": 1796463425.547904,
+          "id": "2268",
+          "at": 1797145234.696723,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122129503917318605",
-          "at": 1796463425.547904,
+          "id": "1020689164470492_122130889029318605",
+          "at": 1797145234.696723,
           "format": "branded_news_graphic"
         }
       },
@@ -23107,6 +23107,52 @@
         }
       },
       "uncertain": {}
+    },
+    "7ddc6abf58b4ff3b9a0c761b": {
+      "article": {
+        "id": "7ddc6abf58b4ff3b9a0c761b",
+        "title_si": "වරාය අධිකාරියේ නිල පුවත් පත්‍රිකාව හෙට එළිදක්වයි",
+        "summary_si": "ශ්‍රී ලංකා වරාය අධිකාරිය (SLPA) සිය නිල පුවත් පත්‍රිකාව වන The Island Navigator හි පළමු කලාපය 2026 දෙසැම්බර් හෙට (14දා) එළිදැක්වීමට නියමිතය. මෙම ඩිජිටල් ප්‍රකාශනය ශ්‍රී ලංකා වරාය අධිකාරියේ නිල වෙබ් අඩවිය වන slpa. lk සහ එහි ප්‍රවෘත්ති වෙබ් අඩවිය වන news. slpa. lk ඔස්සේ පරිශීලනය කළ හැකිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/වරාය-අධිකාරියේ-නිල-පුවත්-පත්‍රිකාව-හෙට-එළිදක්වයි/1-701998",
+        "source": "Lankadeepa Latest",
+        "published": 1797138360
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2269",
+          "at": 1797145234.696723,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130889107318605",
+          "at": 1797145234.696723,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "e491243c0b7aa26c252bc5fc": {
+      "article": {
+        "id": "e491243c0b7aa26c252bc5fc",
+        "title_si": "මාලදිවයිනට සවියක් වෙන්න සූදානම් බව ලංකාව කියයි",
+        "summary_si": "දුෂ්කර අවස්ථාවේදී මාලදිවයිනට අවශ්‍ය සහාය ලබාදීමට ශ්‍රී ලංකා රජය සූදානමින් සිටින බව විදේශ කටයුතු සහ විදේශ රැකියා අමාත්‍ය විජිත හේරත් මහතා මාල දිවයින් රජයට දැනුම් දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මාලදිවයිනට-සවියක්-වෙන්න-සූදානම්-බව-ලංකාව-කියයි/1-701995",
+        "source": "Lankadeepa Latest",
+        "published": 1797142560
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2270",
+          "at": 1797145234.696723,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130889197318605",
+          "at": 1797145234.696723,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -23128,7 +23174,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797141397.9215636,
+  "last_scan_at": 1797145234.696723,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24548,6 +24594,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130885777318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "ca9c05c586211cfbd5490e3c": {
+      "telegram": {
+        "id": "2271",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130889293318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35252,7 +35308,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797141149.952402,
+      "last_attempt_at": 1797145234.696723,
       "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
@@ -35267,7 +35323,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797141149.952402,
+      "last_attempt_at": 1797145234.696723,
       "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
@@ -35354,7 +35410,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797141149.952402,
+      "last_attempt_at": 1797145234.696723,
       "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
@@ -35860,6 +35916,42 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797141149.952402
+    },
+    "7ddc6abf58b4ff3b9a0c761b": {
+      "at": 1797145234.696723,
+      "article": {
+        "id": "7ddc6abf58b4ff3b9a0c761b",
+        "title_si": "වරාය අධිකාරියේ නිල පුවත් පත්‍රිකාව හෙට එළිදක්වයි",
+        "summary_si": "ශ්‍රී ලංකා වරාය අධිකාරිය (SLPA) සිය නිල පුවත් පත්‍රිකාව වන The Island Navigator හි පළමු කලාපය 2026 දෙසැම්බර් හෙට (14දා) එළිදැක්වීමට නියමිතය. මෙම ඩිජිටල් ප්‍රකාශනය ශ්‍රී ලංකා වරාය අධිකාරියේ නිල වෙබ් අඩවිය වන slpa. lk සහ එහි ප්‍රවෘත්ති වෙබ් අඩවිය වන news. slpa. lk ඔස්සේ පරිශීලනය කළ හැකිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/වරාය-අධිකාරියේ-නිල-පුවත්-පත්‍රිකාව-හෙට-එළිදක්වයි/1-701998",
+        "source": "Lankadeepa Latest",
+        "published": 1797138360
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797145234.696723
+    },
+    "e491243c0b7aa26c252bc5fc": {
+      "at": 1797145234.696723,
+      "article": {
+        "id": "e491243c0b7aa26c252bc5fc",
+        "title_si": "මාලදිවයිනට සවියක් වෙන්න සූදානම් බව ලංකාව කියයි",
+        "summary_si": "දුෂ්කර අවස්ථාවේදී මාලදිවයිනට අවශ්‍ය සහාය ලබාදීමට ශ්‍රී ලංකා රජය සූදානමින් සිටින බව විදේශ කටයුතු සහ විදේශ රැකියා අමාත්‍ය විජිත හේරත් මහතා මාල දිවයින් රජයට දැනුම් දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මාලදිවයිනට-සවියක්-වෙන්න-සූදානම්-බව-ලංකාව-කියයි/1-701995",
+        "source": "Lankadeepa Latest",
+        "published": 1797142560
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797145234.696723
     }
   },
   "reels_started_at": 1795349700,
@@ -39763,6 +39855,30 @@
       },
       "status": "queued",
       "queued_at": 1797141149.952402
+    },
+    "7ddc6abf58b4ff3b9a0c761b": {
+      "article": {
+        "id": "7ddc6abf58b4ff3b9a0c761b",
+        "title_si": "වරාය අධිකාරියේ නිල පුවත් පත්‍රිකාව හෙට එළිදක්වයි",
+        "summary_si": "ශ්‍රී ලංකා වරාය අධිකාරිය (SLPA) සිය නිල පුවත් පත්‍රිකාව වන The Island Navigator හි පළමු කලාපය 2026 දෙසැම්බර් හෙට (14දා) එළිදැක්වීමට නියමිතය. මෙම ඩිජිටල් ප්‍රකාශනය ශ්‍රී ලංකා වරාය අධිකාරියේ නිල වෙබ් අඩවිය වන slpa. lk සහ එහි ප්‍රවෘත්ති වෙබ් අඩවිය වන news. slpa. lk ඔස්සේ පරිශීලනය කළ හැකිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/වරාය-අධිකාරියේ-නිල-පුවත්-පත්‍රිකාව-හෙට-එළිදක්වයි/1-701998",
+        "source": "Lankadeepa Latest",
+        "published": 1797138360
+      },
+      "status": "queued",
+      "queued_at": 1797145234.696723
+    },
+    "e491243c0b7aa26c252bc5fc": {
+      "article": {
+        "id": "e491243c0b7aa26c252bc5fc",
+        "title_si": "මාලදිවයිනට සවියක් වෙන්න සූදානම් බව ලංකාව කියයි",
+        "summary_si": "දුෂ්කර අවස්ථාවේදී මාලදිවයිනට අවශ්‍ය සහාය ලබාදීමට ශ්‍රී ලංකා රජය සූදානමින් සිටින බව විදේශ කටයුතු සහ විදේශ රැකියා අමාත්‍ය විජිත හේරත් මහතා මාල දිවයින් රජයට දැනුම් දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මාලදිවයිනට-සවියක්-වෙන්න-සූදානම්-බව-ලංකාව-කියයි/1-701995",
+        "source": "Lankadeepa Latest",
+        "published": 1797142560
+      },
+      "status": "queued",
+      "queued_at": 1797145234.696723
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -41002,7 +41118,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797141418.0718136,
+      "checked_at": 1797145355.6550565,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
