@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2286",
-          "at": 1797156088.7736917,
+          "id": "2291",
+          "at": 1797159133.378273,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130902607318605",
-          "at": 1797156088.7736917,
+          "id": "1020689164470492_122130906723318605",
+          "at": 1797159133.378273,
           "format": "branded_news_graphic"
         }
       },
@@ -23335,7 +23335,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797156088.7736917,
+  "last_scan_at": 1797159133.378273,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24785,6 +24785,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130902685318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "7ddc6abf58b4ff3b9a0c761b": {
+      "telegram": {
+        "id": "2292",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130906807318605",
         "format": "branded_news_graphic"
       }
     }
@@ -35489,7 +35499,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797145234.696723,
+      "last_attempt_at": 1797159133.378273,
       "last_error": "ValueError"
     },
     "2d3e1b44f14e643a96629767": {
@@ -35504,7 +35514,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797145234.696723,
+      "last_attempt_at": 1797159133.378273,
       "last_error": "ValueError"
     },
     "4939647a43a5766ec31cb730": {
@@ -35591,7 +35601,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797145234.696723,
+      "last_attempt_at": 1797159133.378273,
       "last_error": "ValueError"
     },
     "a3432296544a4bc1f8fe5f44": {
@@ -36252,8 +36262,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797153540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797159133.378273
     }
   },
   "reels_started_at": 1795349700,
@@ -40253,6 +40268,18 @@
       },
       "status": "queued",
       "queued_at": 1797156088.7736917
+    },
+    "80151c2f97f88b451b23f46e": {
+      "article": {
+        "id": "80151c2f97f88b451b23f46e",
+        "title_si": "ගාල්ල බන්ධනාගාරයේ රැඳවියන් පිරිසක් බූස්සට",
+        "summary_si": "ගාල්ල බන්ධනාගාරයේ රඳවා සිටින රැදවියන් අතර පවතින අධික තදබදයට විසඳුමක් ලෙස බන්ධනාගාරයේ රඳවා සිටින රැඳවියන් පිරිසක් බූස්ස බන්ධනාගාරය වෙත මාරුකර යැවීමට ඊයේ (13) පියවර ගත් බැව් ගාල්ල බන්ධනාගාර අධිකාරී කර්යාලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගාල්ල-බන්ධනාගාරයේ-රැඳවියන්-පිරිසක්-බූස්සට/1-702001",
+        "source": "Lankadeepa Latest",
+        "published": 1797153540
+      },
+      "status": "queued",
+      "queued_at": 1797159133.378273
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -41492,7 +41519,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797156242.0324173,
+      "checked_at": 1797159216.876861,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -42165,37 +42192,43 @@
       "thumbnail": "set"
     },
     "69a38891c89c60d263c52198": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797156292.3970497,
+      "checked_at": 1797159232.821568,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "xfjInvQwF-E",
       "submitted_at": 1797156292.28928,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xfjInvQwF-E",
+      "thumbnail": "set"
     },
     "9eae23943c71a15b9684c441": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797156302.477226,
+      "checked_at": 1797159238.4641328,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "uDaU55PLbYQ",
       "submitted_at": 1797156302.3612483,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/uDaU55PLbYQ",
+      "thumbnail": "set"
     },
     "1481fd397737e9583830a093": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797156313.041645,
+      "checked_at": 1797159244.0825355,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "9Xxa38Gzbl4",
       "submitted_at": 1797156312.9224153,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/9Xxa38Gzbl4",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
