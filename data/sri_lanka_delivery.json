@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2294",
-          "at": 1797167479.1431713,
+          "id": "2306",
+          "at": 1797176983.4569361,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122130953619318605",
-          "at": 1797167479.1431713,
+          "id": "1020689164470492_122130968217318605",
+          "at": 1797176983.4569361,
           "format": "branded_news_graphic"
         }
       },
@@ -23485,7 +23485,87 @@
         "source": "Siyatha News",
         "published": 1797163235
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2307",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130968277318605",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7536de1b470e726eef907e96": {
+      "article": {
+        "id": "7536de1b470e726eef907e96",
+        "title_si": "ජනපති : මහ ඡන්ද එකම දිනයක",
+        "summary_si": "ජනාධිපතිවරණය සහ මහ මැතිවරණය එකම අවස්ථාවක(දිනයක) පැවැත්වීම සම්බන්දයෙන් ඉදිරිපත් කෙරැණු යෝජනාවක් ගැන මැතිවරණ නීති (පළාත් සභා ඡන්ද විමසීමට අදාළ නීති හැර) සමාලෝචනය කර යෝජනා සහ නිර්දේශ ඉදිරිපත් කිරීම සඳහා වන පාර්ලිමේන්තු විශේෂ කාරක සභාවේ අවධානය යොමුව ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනපති-:-මහ-ඡන්ද-එකම-දිනයක/1-702005",
+        "source": "Lankadeepa Latest",
+        "published": 1797165900
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2308",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130968379318605",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "98917f97e8781530cbf4ae07": {
+      "article": {
+        "id": "98917f97e8781530cbf4ae07",
+        "title_si": "දැරිය හැකි මිලකට අධ්‍යාපනය දෙන ක්‍රමයක් ඕනෑ",
+        "summary_si": "ශ්‍රී ලංකාවේ උසස් අධ්‍යාපන ක්‍රමය නවීකරණය කරමින් දැරිය හැකි මිලකට ගුණාත්මක අධ්‍යාපනයක් සඳහා ප්‍රවේශය පුළුල් කළ යුතුව ඇතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැරිය-හැකි-මිලකට-අධ්‍යාපනය-දෙන-ක්‍රමයක්-ඕනෑ/1-702004",
+        "source": "Lankadeepa Latest",
+        "published": 1797169140
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2309",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130968469318605",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "11246e921623fffcc5a62abf": {
+      "article": {
+        "id": "11246e921623fffcc5a62abf",
+        "title_si": "’’ නාමල් තුළින් මම මා දකිමි’’",
+        "summary_si": "යකඩ වැටකින් ශාරීරිකව මිනිසකු සිර ගත කළ හැකි නමුත් යටපත් කළ නොහැකි බව හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා තම පුතු නාමල් රාජපක්ෂ මහතා අමතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/’’-නාමල්-තුළින්-මම-මා-දකිමි’’/1-702006",
+        "source": "Lankadeepa Latest",
+        "published": 1797171180
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2310",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122130968577318605",
+          "at": 1797176983.4569361,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     }
   },
@@ -23508,7 +23588,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797167479.1431713,
+  "last_scan_at": 1797176983.4569361,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -24978,6 +25058,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122130954387318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "9eae23943c71a15b9684c441": {
+      "telegram": {
+        "id": "2311",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122130968655318605",
         "format": "branded_news_graphic"
       }
     }
@@ -36517,8 +36607,13 @@
         "source": "Siyatha News",
         "published": 1797162396
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797176983.4569361
     },
     "dfa7d71fa4e342999c5a602c": {
       "at": 1797167479.1431713,
@@ -36530,8 +36625,13 @@
         "source": "Siyatha News",
         "published": 1797162592
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797176983.4569361
     },
     "4ef68a4aa894e05e3176af0d": {
       "at": 1797167479.1431713,
@@ -36543,8 +36643,13 @@
         "source": "Siyatha News",
         "published": 1797162832
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797176983.4569361
     },
     "ed34993bae7f803a057859af": {
       "at": 1797167479.1431713,
@@ -36555,6 +36660,58 @@
         "link": "https://siyathanews.lk/archives/175259",
         "source": "Siyatha News",
         "published": 1797163075
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b1dcc098f4b9689e12462f47": {
+      "at": 1797176983.4569361,
+      "article": {
+        "id": "b1dcc098f4b9689e12462f47",
+        "title_si": "ඉන්දීය ගුවන් හමුදා විද්‍යා පීඨයේ විසිර යෑමේ උත්සවයට එක්වුණු ශ්‍රී ලංකා ගුවන් හමුදාපති (VIDEO)",
+        "summary_si": "ඉන්දීය ගුවන් හමුදා විද්‍යා පීඨයේ විසිර යාමේ පෙළපාලියේ ප්‍රධාන ආරාධිතයා ලෙස ශ්‍රී ලංකා ගුවන් හමුදාපති එයාර් මාර්ෂල් බන්දු එදිරිසිංහ සහභාගී වුණා. දෙරටේ ගුවන් හමුදාවන් අතර පවතින මිත්‍රත්වය සහ සහයෝගීතාව තවදුරටත් ශක්තිමත් කරගැනීමට මෙය කදිම අවස්ථාවක් වූ බවයි ගුවන් හමුදාව පවසන්නේ.",
+        "link": "https://siyathanews.lk/archives/175262",
+        "source": "Siyatha News",
+        "published": 1797163235
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7536de1b470e726eef907e96": {
+      "at": 1797176983.4569361,
+      "article": {
+        "id": "7536de1b470e726eef907e96",
+        "title_si": "ජනපති : මහ ඡන්ද එකම දිනයක",
+        "summary_si": "ජනාධිපතිවරණය සහ මහ මැතිවරණය එකම අවස්ථාවක(දිනයක) පැවැත්වීම සම්බන්දයෙන් ඉදිරිපත් කෙරැණු යෝජනාවක් ගැන මැතිවරණ නීති (පළාත් සභා ඡන්ද විමසීමට අදාළ නීති හැර) සමාලෝචනය කර යෝජනා සහ නිර්දේශ ඉදිරිපත් කිරීම සඳහා වන පාර්ලිමේන්තු විශේෂ කාරක සභාවේ අවධානය යොමුව ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජනපති-:-මහ-ඡන්ද-එකම-දිනයක/1-702005",
+        "source": "Lankadeepa Latest",
+        "published": 1797165900
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "98917f97e8781530cbf4ae07": {
+      "at": 1797176983.4569361,
+      "article": {
+        "id": "98917f97e8781530cbf4ae07",
+        "title_si": "දැරිය හැකි මිලකට අධ්‍යාපනය දෙන ක්‍රමයක් ඕනෑ",
+        "summary_si": "ශ්‍රී ලංකාවේ උසස් අධ්‍යාපන ක්‍රමය නවීකරණය කරමින් දැරිය හැකි මිලකට ගුණාත්මක අධ්‍යාපනයක් සඳහා ප්‍රවේශය පුළුල් කළ යුතුව ඇතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දැරිය-හැකි-මිලකට-අධ්‍යාපනය-දෙන-ක්‍රමයක්-ඕනෑ/1-702004",
+        "source": "Lankadeepa Latest",
+        "published": 1797169140
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "11246e921623fffcc5a62abf": {
+      "at": 1797176983.4569361,
+      "article": {
+        "id": "11246e921623fffcc5a62abf",
+        "title_si": "’’ නාමල් තුළින් මම මා දකිමි’’",
+        "summary_si": "යකඩ වැටකින් ශාරීරිකව මිනිසකු සිර ගත කළ හැකි නමුත් යටපත් කළ නොහැකි බව හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා තම පුතු නාමල් රාජපක්ෂ මහතා අමතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/’’-නාමල්-තුළින්-මම-මා-දකිමි’’/1-702006",
+        "source": "Lankadeepa Latest",
+        "published": 1797171180
       },
       "status": "queued",
       "destinations": {}
@@ -40605,6 +40762,42 @@
       },
       "status": "queued",
       "queued_at": 1797167479.1431713
+    },
+    "0858920c278befe1401431f4": {
+      "article": {
+        "id": "0858920c278befe1401431f4",
+        "title_si": "මහවැලි ගඟේ ඉවුර තැන් කීපයකින් කැඩෙයි – පහත් බිම් වල ජනතාව ආරක්ෂිත ස්ථාන වලට (VIDEO)",
+        "summary_si": "මහවැලි ගගේ ගංවතුර ආරක්ෂක බැමි, ස්ථාන කිහිපයකින් බිඳී ගොස් ඇති බව වාර්තා වනවා. ඒ, පැවති අධික වර්ෂාවත් සමඟ ගංගාවේ ජල මට්ටම ඉහළ යාම හේතුවෙනුයි. පහත් බිම්වල ජනතාව මේ වනවිට ආරක්ෂිත ස්ථාන වෙත යොමු කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175250",
+        "source": "Siyatha News",
+        "published": 1797162396
+      },
+      "status": "queued",
+      "queued_at": 1797176983.4569361
+    },
+    "dfa7d71fa4e342999c5a602c": {
+      "article": {
+        "id": "dfa7d71fa4e342999c5a602c",
+        "title_si": "ඉහළ යන මුඛ පිළිකා (VIDEO)",
+        "summary_si": "මුඛ පිළිකා හේතුවෙන් දිනකට මරණ 03ක් සිදුවන බව මුඛ හා හනුක විශේෂඥ ශල්‍ය වෛද්‍ය මංජුල හේරත් පවසනවා. මෙරට පිරිමි ජනගහනය අතර බහුලව දක්නට ඇති පිළිකා විශේෂය වන්නේ මුඛ පිළිකා බවයි ඔහු වැඩිදුරටත් පෙන්වා දෙන්නේ.",
+        "link": "https://siyathanews.lk/archives/175253",
+        "source": "Siyatha News",
+        "published": 1797162592
+      },
+      "status": "queued",
+      "queued_at": 1797176983.4569361
+    },
+    "4ef68a4aa894e05e3176af0d": {
+      "article": {
+        "id": "4ef68a4aa894e05e3176af0d",
+        "title_si": "ආණ්ඩුක්‍රම ව්‍යවස්ථාවේ තුන්වන පරිච්ඡේදය අළුතින් ලියන්න ඕනේ (VIDEO)",
+        "summary_si": "1978 ආණ්ඩුක්‍රම ව්‍යවස්ථාවේ තුන්වන පරිච්ඡේදය අලුතින් ලිවිය යුතු බව මහාචාර්ය ප්‍රතිභා මහානාම හේවා පවසනවා. දස අවුරුදු මානව හිමිකම් ක්‍රියාකාරී සැලැස්මක් තිබිය යුතු බවයි ඔහු වැඩිදුරටත් පෙන්වා දෙන්නේ.",
+        "link": "https://siyathanews.lk/archives/175256",
+        "source": "Siyatha News",
+        "published": 1797162832
+      },
+      "status": "queued",
+      "queued_at": 1797176983.4569361
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -41844,7 +42037,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797167663.5057027,
+      "checked_at": 1797177156.1952815,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
