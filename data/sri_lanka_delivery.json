@@ -24310,6 +24310,11 @@
           "id": "2379",
           "at": 1797349241.8315415,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309533318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24327,6 +24332,11 @@
         "telegram": {
           "id": "2380",
           "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309593318605",
+          "at": 1797367890.865702,
           "format": "branded_news_graphic"
         }
       },
@@ -24346,6 +24356,11 @@
           "id": "2381",
           "at": 1797349241.8315415,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309671318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24364,6 +24379,11 @@
           "id": "2382",
           "at": 1797349241.8315415,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309761318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24377,7 +24397,18 @@
         "source": "Neth International",
         "published": 1797233132
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2386",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309863318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "eb6d293e00abf7fcd31c223c": {
@@ -24389,7 +24420,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797233580
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2387",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131309965318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "64365cd4ff623f2f6bc4f948": {
@@ -24401,7 +24443,18 @@
         "source": "Neth Sports",
         "published": 1797233682
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2388",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131310067318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "324c4b86421cdb106fb6942d": {
@@ -24413,7 +24466,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797234900
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2389",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131310163318605",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e9c74ddf0859dfe974a35384": {
@@ -24425,7 +24489,13 @@
         "source": "Neth Politics",
         "published": 1797235746
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2390",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c6be68a7d902c14fc3db5556": {
@@ -24437,7 +24507,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797236820
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2391",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8c34c591112256771f1f3700": {
@@ -24449,7 +24525,13 @@
         "source": "Siyatha News",
         "published": 1797238737
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2392",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8911c63b83aa206f36776da2": {
@@ -24461,7 +24543,13 @@
         "source": "Siyatha News",
         "published": 1797239947
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2393",
+          "at": 1797367890.865702,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "995adddef46ab399d5d76774": {
@@ -25261,6 +25349,17 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "2f272de4343d2d058bfcf234": {
+      "article": {
+        "id": "2f272de4343d2d058bfcf234",
+        "title_si": "පෙර පාසල් සංගණනයක්",
+        "summary_si": "ජාතික පෙර පාසල් සංගණනය - 2027 සඳහා කැබිනට් අනුමැතිය ලැබී ඇත. පෙර පාසල් අධ්‍යාපනය, වයස අවුරුදු 3-5 අතර දරුවන්ගේ බුද්ධිමය, සමාජීය, චිත්තවේගීය හා ශාරීරික සංවර්ධනය සඳහා තීරණාත්මක සාධකයක් වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/පෙර-පාසල්-සංගණනයක්/1-702131",
+        "source": "Lankadeepa Latest",
+        "published": 1797350520
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -25282,7 +25381,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797349241.8315415,
+  "last_scan_at": 1797367890.865702,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -38717,8 +38816,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797217140
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797367890.865702
     },
     "fd1fc3dcd9d6094e5f423ec3": {
       "at": 1797283857.5646012,
@@ -38730,8 +38834,13 @@
         "source": "Neth International",
         "published": 1797218462
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797367890.865702
     },
     "4d4d9dc059801736d95e7633": {
       "at": 1797283857.5646012,
@@ -38743,8 +38852,13 @@
         "source": "Neth International",
         "published": 1797220037
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797367890.865702
     },
     "3080cf6daf82d1afadfc0835": {
       "at": 1797283857.5646012,
@@ -39014,6 +39128,110 @@
         "link": "https://www.nethnews.lk/breaking-news/foreign-news/meta-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%9c%e0%b6%b8%e0%b6%a7-%e0%b6%85%e0%b6%ba%e0%b6%ad%e0%b7%8a-whatsapp-instagram-%e0%b7%83%e0%b7%84-facebook-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%a2-%e0%b6%b8%e0%b7%8f/",
         "source": "Neth International",
         "published": 1797225360
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "d3777aa7d91b2d3d5d23be57": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "d3777aa7d91b2d3d5d23be57",
+        "title_si": "සරසවි සියල්ලේ අධ්‍යයන වර්ෂය එකම දිනයක",
+        "summary_si": "රාජ්‍ය විශ්වවිද්‍යාල සියල්ලේම නව අධ්‍යයන වර්ෂය එකම දිනයකදී එනම් සැප්තැම්බර් මාසය ඉලක්ක කරමින් ආරම්භ කිරීමේ යෝජනාවක් සම්බන්ධයෙන් උසස් අධ්‍යාපනය පිළිබඳ අනු කාරක සභාවේ දී අවධානය යොමුව ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/සරසවි-සියල්ලේ-අධ්‍යයන-වර්ෂය-එකම-දිනයක/1-702014",
+        "source": "Lankadeepa Latest",
+        "published": 1797230400
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a765825ee95bebe70781f2d5": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "a765825ee95bebe70781f2d5",
+        "title_si": "ඉන්දියාවට එරෙහිව එළව එළවා පහරදුන් ශ්‍රී ලංකාව ගැන රෝහිත් ශර්මා කතා කරයි",
+        "summary_si": "ශ්‍රී ලංකාව සමග ඊයේ පැවති තරගයේදි කණ්ඩායමක් ලෙස තමන් අසමත් වූ බව ඉන්දීය ක්‍රීඩක රෝහිත් ශර්මා පවසනවා. පන්දු යැවීම, පන්දු රැකීම සහ පිතිකරණ යන අංශ තුනෙන්ම ශ්‍රී ලංකාව ඉන්දියාවට වඩා ඉදිරියෙන් සිටි බවයි තරගයෙන් පසු පැවති මාධ්‍ය හමුවේදී ඔහු වැඩිදුරටත් පැවසුවේ. කණ්ඩායමක් ලෙස තමන් ලැබූ මෙම පරාජය සහ ඊට හේතුවූ කණ්ඩායමේ දුර්වලතා පිළිගැනීමට ලැජ්ඡා නොවන ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80-%e0%b6%91%e0%b7%85%e0%b7%80-%e0%b6%91%e0%b7%85%e0%b7%80/",
+        "source": "Neth Sports",
+        "published": 1797231517
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "861174b8be086ed48f54e88b": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "861174b8be086ed48f54e88b",
+        "title_si": "නාමල්ගේ ඇප ඉල්ලීම පිළිබඳ පෙත්සම කැඳවීමට දින දෙයි",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටින තමන්ගේ ඇප ඉල්ලීම ප්‍රතික්ෂේප කරමින් කොළඹ මහේස්ත්‍රාත් අධිකරණය ඉකුත්දා ලබාදුන් නියෝගය ප්‍රතිශෝධනය කර තමන්ව ඇප මත මුදාහරින ලෙස ඉල්ලා පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා විසින් සිය නීතිඥවරු මාර්ගයෙන් ඉදිරිපත් කළ පෙත්සමක් විභාගයට ගැනීම සඳහා වග උත්තරකරුවන්ට නොතීසි නිකුත් කරන ලෙස කොළඹ මහාධිකරණය නියම කළා. පෙත්සම්කාර නාමල් රාජපක්ෂ ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%8f%e0%b6%b8%e0%b6%bd%e0%b7%8a%e0%b6%9c%e0%b7%9a-%e0%b6%87%e0%b6%b4-%e0%b6%89%e0%b6%bd%e0%b7%8a%e0%b6%bd%e0%b7%93%e0%b6%b8-%e0%b6%b4%e0%b7%92%e0%b7%85%e0%b7%92%e0%b6%b6%e0%b6%b3/",
+        "source": "Neth Politics",
+        "published": 1797231624
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a6ed6e07b9f727e8a39faabf": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "a6ed6e07b9f727e8a39faabf",
+        "title_si": "නගරාධිපතිගේ ඡන්දයෙන් ගාල්ල මහ නගර සභාවේ අයවැය සම්ම්ත වෙයි",
+        "summary_si": "ජාතික ජනබලවේගයට බලය හිමි ගාල්ල මහ නගර සභාවේ ලබන වසර සදහා වන අයවැය අද සම්මත වුණා. ඒ, නගරාධිපතිවරයාගේ තීරක ඡන්දයෙන්. අයවැයට පක්‍ෂව සහ විපක්‍ෂව ඡන්ද 17 බැගින් ලැබී තිබුණා. සමගි ජනබලවේගයේ මන්ත්‍රීවරුන් දෙදෙනෙකු අද සභාවට නොපැමිණි බවයි නෙන් නිවුස් ගාල්ල නියෝජිත රවීන්ද්‍ර චන්ද්‍රලාල් පැවසුවේ.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b6%9c%e0%b6%bb%e0%b7%8f%e0%b6%b0%e0%b7%92%e0%b6%b4%e0%b6%ad%e0%b7%92%e0%b6%9c%e0%b7%9a-%e0%b6%a1%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%ba%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%9c%e0%b7%8f%e0%b6%bd/",
+        "source": "Neth Politics",
+        "published": 1797232156
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "78b3ba7113fa229b71727a20": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "78b3ba7113fa229b71727a20",
+        "title_si": "චීන භූ කම්පනයෙන් මියගිය පිරිස තවත් ඉහළට",
+        "summary_si": "චීනයේ වයඹදිග කඳුකර ගැන්සු පළාතට සිදු වූ රික්ටර් මාපාංක 5. 8ක භූ කම්පනයෙන් මිය ගිය පුද්ගලයින්ගේ සංඛ්‍යාව 61ක් දක්වා ඉහළ ගොස් තිබෙනවා. තුවාල ලැබූ පිරිස 121 දක්වා ඉහළ ගොස් ඇති බවයි චීන රාජ්‍ය රූපවාහිනිය වාර්තා කරන්නේ. බයින් නගරයේ හුයිනිං ප්‍රාන්තය කේන්ද්‍ර කර ගනිමින් අද අලුයම මෙම භූ කම්පනය සිදුව ඇති අතර, එහි ගැඹුර කිලෝමීටර් 10ක් ලෙසයි ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%a0%e0%b7%93%e0%b6%b1-%e0%b6%b7%e0%b7%96-%e0%b6%9a%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b6%b1%e0%b6%ba%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%ba%e0%b6%9c%e0%b7%92%e0%b6%ba-%e0%b6%b4/",
+        "source": "Neth International",
+        "published": 1797233132
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "eb6d293e00abf7fcd31c223c": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "eb6d293e00abf7fcd31c223c",
+        "title_si": "ලබන වසරේ පාසල් නිල ඇඳුම් රෙදි චීනයෙන් දෙයි",
+        "summary_si": "2027 වර්ෂය සඳහා සම්පූර්ණ පාසල් නිල ඇඳුම් රෙදි අවශ්‍යතාව චීන රජයේ ප්‍රදානයක් ලෙස ලැබී අවසන් බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පැවැසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබන-වසරේ-පාසල්-නිල-ඇඳුම්-රෙදි-චීනයෙන්-දෙයි/1-702033",
+        "source": "Lankadeepa Latest",
+        "published": 1797233580
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "64365cd4ff623f2f6bc4f948": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "64365cd4ff623f2f6bc4f948",
+        "title_si": "IPLවෙන්දේසිය අතහැර කුසල් මෙන්ඩිස් පාකිස්තාන සුපර් ලීග් පිටියට",
+        "summary_si": "ශ්‍රී ලංකා කඩුලු රකින පිතිකරු කුසල් මෙන්ඩිස් 2027 ඉන්දීය ප්‍රිමියර් ලීග් ක්‍රීඩක වෙන්දේසියෙන් ඉවත් වී තිබෙනවා. ඒ, පාකිස්තාන සුපර් ලීග් PSL තරගාවලියේ පෙෂාවර් සල්මි කණ්ඩායම සමඟ වාර්තාගත තුන් අවුරුදු ගිවිසුමකට එළඹීමත් සමඟයි. අදාළ ගිවිසුමේ වටිනාකම පාකිස්තාන රුපියල් කෝටි 41. 45කට අධික වන අතර, එය ආසන්න වශයෙන් අමෙරිකානු ඩොලර් මිලියන 1. 5ක් බවයි වාර්තා වන්නේ. ඒ අනුව, එක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/ipl%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%9a%e0%b7%83%e0%b7%92%e0%b6%ba-%e0%b6%85%e0%b6%ad%e0%b7%84%e0%b7%90%e0%b6%bb-%e0%b6%9a%e0%b7%94%e0%b7%83%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%99/",
+        "source": "Neth Sports",
+        "published": 1797233682
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "324c4b86421cdb106fb6942d": {
+      "at": 1797367890.865702,
+      "article": {
+        "id": "324c4b86421cdb106fb6942d",
+        "title_si": "අතිරේක බෝග සඳහාත් හෙක්ටයාරයකට රු. 20,000ක පොහොර සහනාධාරයක්",
+        "summary_si": "දේශීය අතිරේක බෝග නිෂ්පාදනය ඉහළ නැංවීමේ අරමුණින් 2026/2027 මහ කන්නයේදී අතිරේක බෝග වගා කරන ගොවීන්ට හෙක්ටයාරයකට රුපියල් 20,000ක පොහොර සහනාධාරයක් ලබාදීමට රජය තීරණය කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/අතිරේක-බෝග-සඳහාත්-හෙක්ටයාරයකට-රු--20-000ක-පොහොර-සහනාධාරයක්/1-702031",
+        "source": "Lankadeepa Latest",
+        "published": 1797234900
       },
       "status": "queued",
       "destinations": {}
@@ -43316,6 +43534,42 @@
       },
       "status": "queued",
       "queued_at": 1797349241.8315415
+    },
+    "523f4a29b1a75bb9b96d72dc": {
+      "article": {
+        "id": "523f4a29b1a75bb9b96d72dc",
+        "title_si": "චීනයේ භූමි කම්පාවකින් 16ක් මරුට",
+        "summary_si": "චීනයේ වයඹ දිග පිහිටි ගන්සු (Gansu) පළාතට රික්ටර් මාපකයේ 5. 8ක ප්‍රබලත්වයෙන් යුත් භූමිකම්පාවක් සිදුවීමෙන් අවම වශයෙන් පුද්ගලයින් 16 දෙනෙකු මිය ගොස් තවත් විශාල පිරිසක් තුවාල ලබා ඇති බව චිනයේ රාජ්‍ය මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/චීනයේ-භූමි-කම්පාවකින්-16ක්-මරුට/1-702017",
+        "source": "Lankadeepa Latest",
+        "published": 1797217140
+      },
+      "status": "queued",
+      "queued_at": 1797367890.865702
+    },
+    "fd1fc3dcd9d6094e5f423ec3": {
+      "article": {
+        "id": "fd1fc3dcd9d6094e5f423ec3",
+        "title_si": "චීනයේ භූ කම්පනයෙන් මියගිය පිරිස 39ක් දක්වා ඉහළට",
+        "summary_si": "චීනයේ වයඹදිග ගැන්සු පළාතට සිදු වූ රික්ටර් මාපාංක 5. 8ක භූ කම්පනයෙන් මිය ගිය පුද්ගලයින්ගේ සංඛ්‍යාව 39 දක්වා ඉහළ ගොස් තිබෙනවා. තවත් 60කට වැඩි පිරිසක් තුවාල ලබා ඇති බවයි චීන රාජ්‍ය රූපවාහිනිය වාර්තා කරන්නේ. බයින් නගරයේ හුයිනිං ප්‍රාන්තය කේන්ද්‍ර කර ගනිමින් අද අලුයම 5. 13ට පමණ මෙම භූ කම්පනය සිදුව තිබෙනවා. එහි ගැඹුර කිලෝමීටර් 10ක් ලෙස චීන ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%a0%e0%b7%93%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b6%b7%e0%b7%96-%e0%b6%9a%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b6%b1%e0%b6%ba%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%ba%e0%b6%9c%e0%b7%92/",
+        "source": "Neth International",
+        "published": 1797218462
+      },
+      "status": "queued",
+      "queued_at": 1797367890.865702
+    },
+    "4d4d9dc059801736d95e7633": {
+      "article": {
+        "id": "4d4d9dc059801736d95e7633",
+        "title_si": "ඉන්දියාවේ ගල්අඟුරු පතලක පිපිරීමක් – පතල් සේවකයින් 40ක් පමණ සිරවී ඇති බවට සැකයක්",
+        "summary_si": "ඉන්දියාවේ ගල්අඟුරු පතලක සිදු වූ ප්‍රබල පිපිරීමකින් පතල් සේවකයින් 40 දෙනෙකු පමණ සිරවී ඇති බවට බලධාරීන් සැක පළ කරනවා. බටහිර බෙංගාල ප්‍රාන්තයේ අසන්සෝල් නගරය ආසන්නයේ පිහිටි පතලක එම පිපිරීම සිදු වී තිබෙනවා. එම ස්ථානය ප්‍රාන්ත අගනුවර වන කොල්කටා සිට කිලෝමීටර් 230ක් පමණ දුරින් පිහිටා ඇති බව විදෙස් මාධ්‍ය වාර්තා කළා. භූගත පතල තුළ සේවකයින් 40 ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b7%9a-%e0%b6%9c%e0%b6%bd%e0%b7%8a%e0%b6%85%e0%b6%9f%e0%b7%94%e0%b6%bb%e0%b7%94-%e0%b6%b4%e0%b6%ad%e0%b6%bd%e0%b6%9a/",
+        "source": "Neth International",
+        "published": 1797220037
+      },
+      "status": "queued",
+      "queued_at": 1797367890.865702
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -44555,7 +44809,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797349468.0563204,
+      "checked_at": 1797368072.8103263,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -45345,26 +45599,30 @@
       "thumbnail": "set"
     },
     "bdf6a43afd0ba1f3bc18b306": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797349522.7784765,
+      "checked_at": 1797368102.5348618,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "FUNuQOWQ5_Y",
       "submitted_at": 1797349522.5568285,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/FUNuQOWQ5_Y",
+      "thumbnail": "set"
     },
     "6aa8e64de117301a8e4fa035": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797349536.2012367,
+      "checked_at": 1797368109.3878195,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "nr4zlTzxToI",
       "submitted_at": 1797349536.0339596,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/nr4zlTzxToI",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
