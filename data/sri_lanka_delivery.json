@@ -24149,6 +24149,11 @@
           "id": "2356",
           "at": 1797283857.5646012,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288071318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24166,6 +24171,11 @@
         "telegram": {
           "id": "2357",
           "at": 1797283857.5646012,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288191318605",
+          "at": 1797349241.8315415,
           "format": "branded_news_graphic"
         }
       },
@@ -24185,6 +24195,11 @@
           "id": "2368",
           "at": 1797320605.883209,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288275318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24203,6 +24218,11 @@
           "id": "2369",
           "at": 1797320605.883209,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288353318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24216,7 +24236,18 @@
         "source": "Siyatha News",
         "published": 1797224309
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2376",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288461318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "40ec77eb1bb13fcbe28c8c03": {
@@ -24228,7 +24259,18 @@
         "source": "Lankadeepa Business",
         "published": 1797224340
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2377",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288557318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "90f5c60bb8f1ab475c4a4ec4": {
@@ -24240,7 +24282,18 @@
         "source": "Neth International",
         "published": 1797225360
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2378",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131288665318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d3777aa7d91b2d3d5d23be57": {
@@ -24252,7 +24305,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797230400
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2379",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a765825ee95bebe70781f2d5": {
@@ -24264,7 +24323,13 @@
         "source": "Neth Sports",
         "published": 1797231517
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2380",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "861174b8be086ed48f54e88b": {
@@ -24276,7 +24341,13 @@
         "source": "Neth Politics",
         "published": 1797231624
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2381",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a6ed6e07b9f727e8a39faabf": {
@@ -24288,7 +24359,13 @@
         "source": "Neth Politics",
         "published": 1797232156
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2382",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "78b3ba7113fa229b71727a20": {
@@ -24667,7 +24744,8 @@
         "source": "Neth Politics",
         "published": 1797297555
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7ae27366d889c1ba74f447aa": {
       "article": {
@@ -24678,7 +24756,8 @@
         "source": "Neth Politics",
         "published": 1797297819
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b8225783814d73b02add587c": {
       "article": {
@@ -24689,7 +24768,8 @@
         "source": "Neth International",
         "published": 1797298415
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9f5dda7487c5962bfb2546de": {
       "article": {
@@ -24700,7 +24780,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797299460
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b1b676be3452a2ad8f6c2259": {
       "article": {
@@ -24711,7 +24792,8 @@
         "source": "Neth International",
         "published": 1797301911
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5ed74daf5d79394775b91801": {
       "article": {
@@ -24722,7 +24804,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797303222
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a0d7eca82f83051af6200f5d": {
       "article": {
@@ -24733,7 +24816,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797307380
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f2321199677b38a405eb5836": {
       "article": {
@@ -24744,7 +24828,8 @@
         "source": "Neth Politics",
         "published": 1797308498
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "efa89e9519c522dde9728dbe": {
       "article": {
@@ -24755,7 +24840,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797312060
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "95d4b89c9c01388d8cc3d59c": {
       "article": {
@@ -24766,7 +24852,8 @@
         "source": "Siyatha News",
         "published": 1797313547
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5ad9fdffff74de40ecc5b325": {
       "article": {
@@ -24777,7 +24864,8 @@
         "source": "Siyatha News",
         "published": 1797313785
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0f924870fd4c3ea559058c61": {
       "article": {
@@ -24788,7 +24876,8 @@
         "source": "Siyatha News",
         "published": 1797313898
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1d1f1f8087509b0d8f5f9170": {
       "article": {
@@ -24799,7 +24888,8 @@
         "source": "Siyatha News",
         "published": 1797314177
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c3f3de0d7c5956f02550016f": {
       "article": {
@@ -24810,7 +24900,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797315120
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "277d7b7dc67dd163c4411052": {
       "article": {
@@ -24821,7 +24912,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797316140
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "619aaa42b66e88ceebc264cc": {
       "article": {
@@ -24832,7 +24924,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797317460
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c3133d10f3f99aad9207e683": {
       "article": {
@@ -24843,7 +24936,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797317700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b7a8f3271aec6945135eae17": {
       "article": {
@@ -24854,7 +24948,8 @@
         "source": "Lankadeepa Business",
         "published": 1797318600
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "508c612a8526e84d95a795ca": {
       "article": {
@@ -24865,7 +24960,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797319054
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "26605f86f961c3857f2507fd": {
       "article": {
@@ -24876,7 +24972,8 @@
         "source": "Neth Politics",
         "published": 1797319596
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8e3343b5b1114b4af474a937": {
       "article": {
@@ -24887,7 +24984,8 @@
         "source": "Neth Politics",
         "published": 1797319728
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "11ca0d4b83b5e18126c86a49": {
       "article": {
@@ -24898,7 +24996,8 @@
         "source": "Neth Politics",
         "published": 1797319857
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e1b7892ec32edeb50d9f1424": {
       "article": {
@@ -24908,6 +25007,239 @@
         "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%94%e0%b6%b9%e0%b7%94%e0%b6%bb%e0%b7%94-%e0%b6%89%e0%b6%a9%e0%b6%b8%e0%b7%8a%e0%b7%80%e0%b6%bd-%e0%b6%ad%e0%b6%bd-%e0%b7%80%e0%b7%80%e0%b6%b1%e0%b7%8a%e0%b6%b1-%e0%b6%b4%e0%b7%9c/",
         "source": "Neth Politics",
         "published": 1797320345
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "bdf6a43afd0ba1f3bc18b306": {
+      "article": {
+        "id": "bdf6a43afd0ba1f3bc18b306",
+        "title_si": "අදත් තද වැසි – යළි හිස ඔසවන ඩෙංගු (VIDEO)",
+        "summary_si": "ගත වූ පැය 24 තුළත් ප්‍රදේශ කිහිපයකට මිලිමීටර් 100 ට වැඩි තද වැසි ලැබී තිබුණා. මිලිමීටර් 133 ඉක්මවූ වැඩිම වර්ෂාපතනය වාර්තා වූයේ රත්නපුර රජවක ප්‍රදේශයෙනුයි. මේ අතර පවතින අයහපත් කාලගුණය හමුවේ ඩෙංගු රෝගීන් වාර්තා වීම ඉහළ යමින් පවතිනවා. මේ දක්වා වාර්තා වී ඇති ඩෙංගු මරණ සංඛ්‍යාව 87 ක්.",
+        "link": "https://siyathanews.lk/archives/175364",
+        "source": "Siyatha News",
+        "published": 1797325336
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2375",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131287987318605",
+          "at": 1797349241.8315415,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7af317fa54636f9662ea5e64": {
+      "article": {
+        "id": "7af317fa54636f9662ea5e64",
+        "title_si": "යෝෂිත රාජපක්ෂගේ නඩුවක සාක්ෂි සටහන් කර ගැනේ",
+        "summary_si": "මුදල් විශුද්ධීකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂ මහතාට එරෙහිව ඉදිරිපත් කර තිබෙන නඩුවක වැඩිදුර විභාගය ජනවාරි මස 20 දක්වා කල් තැබීමට කොළඹ මහාධිකරණය නියම කළා. මෙම නඩුකරය කොළඹ මහාධිකරණ විනිසුරු උදේශ් රණතුංග මහතා ඉදිරියේ අද කැඳවනු ලැබුවා. එහිදී පැමිණිල්ලේ සාක්ෂිකරුවන්ගෙන් සාක්ෂි සටහන් කර ගැනීම සිදුවුණා. ඉන් අනතුරුව වැඩිදුර සාක්ෂි විභාගය ජනවාරි මස 20 දක්වා කල්තැබීමටද ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/45977/",
+        "source": "Neth Politics",
+        "published": 1797319596
+      },
+      "receipts": {}
+    },
+    "38bb8535ad4dc8a45486069d": {
+      "article": {
+        "id": "38bb8535ad4dc8a45486069d",
+        "title_si": "සංචාරක ඕස්ට්‍රේලියානු කාන්තා කණ්ඩායමට එරෙහිව විශ්මිගෙන් සාර්ථක ආරම්භයක්",
+        "summary_si": "සංචාරක ඕස්ට්‍රේලියා කාන්තා කණ්ඩායම සමග පැවැත්වෙන පළමු එක්දින ක්‍රිකට් තරගයේ පළමුව පන්දුවට පහර දෙන ශ්‍රී ලංකා කාන්තා කණ්ඩායම මීට නොබෝ වේලාවකට (1. 16PM) පන්දුවාර 30ක් අවසානයේ කඩුළු 05 ක් දැවි ලකුණු 142 ක් රැස්කර ගෙන සිටියා. නොදැවී පන්දුවට පහර දෙන විශ්මි ගුණරත්න රැස්කරගෙන සිටි ලකුණු සංඛ්‍යාව 72 ක්. අනෙක් අන්තයේ නොදැවී කඩුල්ලේ රැදී සිටින කව්ෂිනි නුත්‍යංගනා ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%83%e0%b6%82%e0%b6%a0%e0%b7%8f%e0%b6%bb%e0%b6%9a-%e0%b6%95%e0%b7%83%e0%b7%8a%e0%b6%a7%e0%b7%8a%e0%b6%bb%e0%b7%9a%e0%b6%bd%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b6%9a%e0%b7%8f/",
+        "source": "Neth Sports",
+        "published": 1797320901
+      },
+      "receipts": {}
+    },
+    "71c8aab7c097efce614d84a5": {
+      "article": {
+        "id": "71c8aab7c097efce614d84a5",
+        "title_si": "පළමු එක්දින තරගය ජයගන්න ඕස්ට්‍රේලියානු කාන්තා ක්‍රිකට් කණ්ඩායමට ලකුණු 193 ක ඉලක්කයක්",
+        "summary_si": "සංචාරක ඕස්ට්‍රේලියා කාන්තා කණ්ඩායම සමග පැවැත්වෙන පළමු එක්දින ක්‍රිකට් තරගයේ පළමුව පන්දුවට පහරදුන් ශ්‍රී ලංකා කාන්තා කණ්ඩායම පන්දුවාර 43 යි පන්දු 5ක් අවසානයේ සියලු දෙනා දැවී ලකුණු 192 ක් රැස් කළා. විශිෂ්ට ඉනිමක් ක්‍රීඩා කළ විශ්මි ගුණරත්න රැස් කළ ලකුණු සංඛ්‍යාව 87 ක්. ඇයගේ ඉනිමට හයේ පහර 2 ක් සහ හතරේ පහර 13 ක් ඇතුළත් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b4%e0%b7%85%e0%b6%b8%e0%b7%94-%e0%b6%91%e0%b6%9a%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%b1-%e0%b6%ad%e0%b6%bb%e0%b6%9c%e0%b6%ba-%e0%b6%a2%e0%b6%ba%e0%b6%9c%e0%b6%b1%e0%b7%8a%e0%b6%b1-%e0%b6%95/",
+        "source": "Neth Sports",
+        "published": 1797324121
+      },
+      "receipts": {}
+    },
+    "2cd6dd6b91294141d06f1ed9": {
+      "article": {
+        "id": "2cd6dd6b91294141d06f1ed9",
+        "title_si": "හිටපු රාජ්‍ය අමාත්‍ය ආචාර්ය නාලක ගොඩහේවා අල්ලස් අත්අඩංගුවට (VIDEO)",
+        "summary_si": "හිටපු රාජ්‍ය අමාත්‍ය ආචාර්ය නාලක ගොඩහේවා අල්ලස් කොමිසම මගින් අත්අඩංගුවට ගෙන තිබෙනවා. මේ අතර පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ ලබන 29 වනදා දක්වා මේ තවදුරටත් රක්ෂිත බන්ධනාගාරගත කිරීමටයි පියවර ගෙන තිබෙන්නේ. පාර්ලිමේන්තු මන්ත්‍රී මනෝ ගනේෂන්ගෙන්ද ප්‍රකාශයක් ලබා ගැනීම සඳහා වැල්ලවත්ත පොලීසියට කැඳවා ඇති බව පොලිස් මාධ්‍ය ප්‍රකාශක සහකාර පොලිස් අධිකාරී එෆ්. යූ වුට්ලර් පවසනවා.",
+        "link": "https://siyathanews.lk/archives/175358",
+        "source": "Siyatha News",
+        "published": 1797324319
+      },
+      "receipts": {}
+    },
+    "4f7f9714bf02550978838b7c": {
+      "article": {
+        "id": "4f7f9714bf02550978838b7c",
+        "title_si": "වායුසමීකරණ ඉල්ලු‍ම කැපීපෙනෙන ලෙස ඉහළ ගිහින්",
+        "summary_si": "මෙරට තුළ වායුසමීකරණ මිලදී ගැනීම සඳහා වන ඉල්ලු‍ම කැපීපෙනෙන ලෙස ඉහළ ගොස් ඇතැයි වාර්තා වෙයි.",
+        "link": "https://www.lankadeepa.lk/business/වායුසමීකරණ-ඉල්ලු‍ම-කැපීපෙනෙන-ලෙස-ඉහළ-ගිහින්/9-702109",
+        "source": "Lankadeepa Business",
+        "published": 1797324900
+      },
+      "receipts": {}
+    },
+    "39169c2abe8cc85562588ce8": {
+      "article": {
+        "id": "39169c2abe8cc85562588ce8",
+        "title_si": "මුල් මාස 11 සංචාරක බදු ආදායම රු.බි. 3.87ක් දක්වා ඉහළට",
+        "summary_si": "2026 වසරේ පළමු මාස 11 තුළ සංචාරක සංවර්ධන බදු ආදායම (TDL) රුපියල් බිලියන 3. 87 ක් දක්වා වර්ධනය වී ඇතැයි සංචාරක අමාත්‍ය විජිත හේරත් මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/මුල්-මාස-11-සංචාරක-බදු-ආදායම-රු-බි--3-87ක්-දක්වා-ඉහළට/9-702111",
+        "source": "Lankadeepa Business",
+        "published": 1797325380
+      },
+      "receipts": {}
+    },
+    "da36db3e39f0cccf5017b203": {
+      "article": {
+        "id": "da36db3e39f0cccf5017b203",
+        "title_si": "දෙසැම්බරයේ මුල් දින 13ට සංචාරක පැමිණීම් 114,042ක්",
+        "summary_si": "දෙසැම්බර් මාසයේ මුල් දින 13 තුළ මෙරට වෙත පැමිණ ඇති සංචාරකයන් සංඛ්‍යාව 114,042ක් බව සංචාරක සංවර්ධන අධිකාරිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/දෙසැම්බරයේ-මුල්-දින-13ට-සංචාරක-පැමිණීම්-114-042ක්/9-702113",
+        "source": "Lankadeepa Business",
+        "published": 1797325620
+      },
+      "receipts": {}
+    },
+    "767c84ffe51a5fd5a2216ef3": {
+      "article": {
+        "id": "767c84ffe51a5fd5a2216ef3",
+        "title_si": "සංචාරක කර්මාන්තය විධිමත් කිරීමට අවධානය",
+        "summary_si": "සංචාරක ක්ෂේත්‍රය ප්‍රතිසංස්කරණය කිරීමේ රජයේ සැලසුම් පිළිබඳව ඊයේ (14) පාර්ලිමේන්තුවේදී කරුණු අනාවරණය කරමින් සංචාරක අමාත්‍ය විජිත හේරත් මහතා මේ බව සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/business/සංචාරක-කර්මාන්තය-විධිමත්-කිරීමට-අවධානය/9-702116",
+        "source": "Lankadeepa Business",
+        "published": 1797325920
+      },
+      "receipts": {}
+    },
+    "3fac7a74f8122e89d69b8492": {
+      "article": {
+        "id": "3fac7a74f8122e89d69b8492",
+        "title_si": "නීති විරෝධී ගිනිඅවි දෙකක් සමඟ සැකකරුවෙකු අත්අඩංගුවට (VIDEO)",
+        "summary_si": "නීති විරෝධී ගිනි අවි දෙකක් සමඟ සැකකරුවෙකු වනජීවී නිලධාරීන් අත්අඩංගුවට ගෙන තිබෙනවා. ඒ අග්බෝ ඇතා ගැවසෙන ප්‍රදේශ ආශ්‍රිතව සිදු කළ විශේෂ සෝදිසි මෙහෙයුමකදීයි.",
+        "link": "https://siyathanews.lk/archives/175380",
+        "source": "Siyatha News",
+        "published": 1797327392
+      },
+      "receipts": {}
+    },
+    "d26fe723d3f66597b93046f9": {
+      "article": {
+        "id": "d26fe723d3f66597b93046f9",
+        "title_si": "එයාර් බස් අල්ලස් නඩුවට නාමල් රාජපක්ෂ ඇප මත මුදා හැරේ",
+        "summary_si": "එයාර් බස් ගුවන් යානා මිලදී ගැනීමේදී රුපියල් මිලියන සියයක අල්ලසක් ලබාගත් බවට චෝදනා ලබා රිමාන්ඩ් භාරයේ පසුවූ පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා ඇප මත මුදා හැරීමට කොළඹ ස්ථිර ත්‍රිපුද්ගල මහාධිකරණ විනිසුරු මඩුල්ල නියෝග කර තිබෙනවා. ඒ අනුව, සැකකාර මන්ත්‍රීවරයා රුපියල් ලක්ෂ 10ක මුදල් ඇපයක් සහ රුපියල් ලක්ෂ 75 බැගින් වූ ශරීර ඇප දෙකක් මත මුදා ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%91%e0%b6%ba%e0%b7%8f%e0%b6%bb%e0%b7%8a-%e0%b6%b6%e0%b7%83%e0%b7%8a-%e0%b6%85%e0%b6%bd%e0%b7%8a%e0%b6%bd%e0%b7%83%e0%b7%8a-%e0%b6%b1%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b6%b1%e0%b7%8f/",
+        "source": "Neth Politics",
+        "published": 1797327946
+      },
+      "receipts": {}
+    },
+    "805c6769e47570248ee002cf": {
+      "article": {
+        "id": "805c6769e47570248ee002cf",
+        "title_si": "ලංකා - යුරෝපා සංගම් ගිවිසුමක්",
+        "summary_si": "’සමාජ සහජීවනය සහ ආරවුල් විසඳීම ශක්තිමත් කිරීමේ ව්‍යාපෘතිය’ ක්‍රියාත්මක කිරීම සඳහා ශ්‍රී ලංකාව සහ යුරෝපා සංගමය අතර මූල්‍යකරණ ගිවිසුමකට එළඹීමට කැබිනට් අනුමැතිය ලැබී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකා---යුරෝපා-සංගම්-ගිවිසුමක්/1-702120",
+        "source": "Lankadeepa Latest",
+        "published": 1797328800
+      },
+      "receipts": {}
+    },
+    "abc97cf4f723c43c036f9613": {
+      "article": {
+        "id": "abc97cf4f723c43c036f9613",
+        "title_si": "ආසියා තේ රැස්වීම ලංකාවේ",
+        "summary_si": "ආසියානු තේ සන්ධානයේ 7 වන වාර්ෂික රැස්වීම සහ ආසියානු ජාත්‍යන්තර තේ සමුළුව - 2027 පැවැත්වීම සඳහා ශ්‍රී ලංකාව විසින් සත්කාරකත්වය දැරීමට කැබිනට් අනුමැතිය ලැබී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආසියා-තේ-රැස්වීම-ලංකාවේ/1-702121",
+        "source": "Lankadeepa Latest",
+        "published": 1797330060
+      },
+      "receipts": {}
+    },
+    "941955c7250295b29b9f4ff4": {
+      "article": {
+        "id": "941955c7250295b29b9f4ff4",
+        "title_si": "කොච්චර සල්ලි වෙන් කළා කිව්වත් වෙච්ච දෙයක් නෑ",
+        "summary_si": "අච්චර මෙච්චර මුදල් වෙන් කළා යැයි ආණ්ඩුව රටට කිව්වත් ජනතාවට කිසිම සෙතක් සැලසී නැතැයි ජනතාවාදී ඒකාබද්ධ විපක්ෂයේ කැඳවුම්කරු මහාචාර්ය ජී. එල් පීරිස් මහතා මාධ්‍ය හමුවකදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොච්චර-සල්ලි-වෙන්-කළා-කිව්වත්-වෙච්ච-දෙයක්-නෑ/1-702123",
+        "source": "Lankadeepa Latest",
+        "published": 1797330420
+      },
+      "receipts": {}
+    },
+    "989f2fc38c78f7efd0d18855": {
+      "article": {
+        "id": "989f2fc38c78f7efd0d18855",
+        "title_si": "රජයේ ඉඩම් බදු දෙන නියෝග සංශෝධනයට",
+        "summary_si": "රජයේ ඉඩම් දීර්ඝකාලීන බදු පදනම මත බැහැර කිරීම සහ මධ්‍යම පාන්තික ඉඩම් සඳහා දීමනා පත්‍ර සකස් කිරීම හා පැවරීම සම්බන්ධයෙන් වන නියෝග හා චක්‍රලේඛ සංශෝධනය කිරීමට කැබිනට් අනුමැතිය ලැබී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/රජයේ-ඉඩම්-බදු-දෙන-නියෝග-සංශෝධනයට/1-702124",
+        "source": "Lankadeepa Latest",
+        "published": 1797334680
+      },
+      "receipts": {}
+    },
+    "f452aeb3768cb891957203c8": {
+      "article": {
+        "id": "f452aeb3768cb891957203c8",
+        "title_si": "එයාර් බස් නඩුවට නාමල්ට",
+        "summary_si": "ප්‍රශ්නගත එයාර් බස් ගනුදෙනුව සම්බන්ධයෙන් කොළඹ ස්ථිර ත්‍රිපුද්ගල අධිකරණයේ පවතින නඩුවට අදාළව පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා ඇප මත මුදාහැරීමට එම මහාධිකරණය නියෝග කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/එයාර්-බස්-නඩුවට-නාමල්ට/1-702126",
+        "source": "Lankadeepa Latest",
+        "published": 1797334680
+      },
+      "receipts": {}
+    },
+    "812de0c34b1d51962a6c19e3": {
+      "article": {
+        "id": "812de0c34b1d51962a6c19e3",
+        "title_si": "නාලක ගොඩහේවා රිමාන්ඩ්",
+        "summary_si": "ප්‍රශ්නගත ක්‍රිෂ් ගනුදෙනුවට අදාළව රුපියල් මිලියන 07ක අල්ලස් ලබාගැනීමේ චෝදනාවක් සම්බන්ධයෙන් අත්අඩංගුවට ගෙන අධිකරණයට ඉදිරිපත් කළ හිටපු අමාත්‍ය නාලක ගොඩහේවා මහතා දෙසැම්බර් 29 වැනිදා දක්වා රක්ෂිත බන්ධනාගාරගත කිරීමට කොළඹ ප්‍රධාන අධිකරණය නියෝග කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/නාලක-ගොඩහේවා-රිමාන්ඩ්/1-702127",
+        "source": "Lankadeepa Latest",
+        "published": 1797334980
+      },
+      "receipts": {}
+    },
+    "da8e219109ff3750e8596aeb": {
+      "article": {
+        "id": "da8e219109ff3750e8596aeb",
+        "title_si": "අපුර වෛද්‍යවරිය අතවරලයට ලක්කිරීම: ලිංගික ප්‍රවේශයක් සිදුව ඇති බවට තහවුරු වෙයි",
+        "summary_si": "වෛද්‍යවරියට ලිංගික ප්‍රවේශයක් සිදුව ඇති බව අධිකරණ වෛද්‍ය පරීක්ෂණයේදී තහවුරු වු බව විශේෂඥ අධිකරණ වෛද්‍ය සමිපත් සේනතුංග පැය 3 ක් සාක්ෂි ලබා දෙමින් කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අපුර-වෛද්‍යවරිය-අතවරලයට-ලක්කිරීම:-ලිංගික-ප්‍රවේශයක්-සිදුව-ඇති-බවට-තහවුරු-වෙයි/1-702129",
+        "source": "Lankadeepa Latest",
+        "published": 1797335340
+      },
+      "receipts": {}
+    },
+    "7c2e757aca3421ac7da69ed9": {
+      "article": {
+        "id": "7c2e757aca3421ac7da69ed9",
+        "title_si": "තෙවැනි කාර්තුවේ ආර්ථික වර්ධනය සියයට 2.6යි",
+        "summary_si": "2026 වසරේ තෙවැනි කාර්තුවේ ශ්‍රී ලංකාවේ ආර්ථික වර්ධනය සියයට 2. 6ක් බවට පත්ව තිබේ. එය මේ වසරේ පළමු කාර්තුවේදී වාර්තා වූ සියයට 5. 1ක සහ දෙවන කාර්තුවේදී වාර්තා වූ සියයට 4. 2ක වර්ධනයට සාපේක්ෂව සැලකිය යුතු අඩුවීමකි.",
+        "link": "https://www.lankadeepa.lk/latest_news/තෙවැනි-කාර්තුවේ-ආර්ථික-වර්ධනය-සියයට-2-6යි/1-702136",
+        "source": "Lankadeepa Latest",
+        "published": 1797341220
+      },
+      "receipts": {}
+    },
+    "398b6b157c5e5ba4b8ce1ea6": {
+      "article": {
+        "id": "398b6b157c5e5ba4b8ce1ea6",
+        "title_si": "වර්ජන වෙනුවට සහයෝගෙන් ප්‍රශ්න විසඳාගමු",
+        "summary_si": "ගැටුම්, වර්ජන, අරගල වෙනුවට ඉවසීම, එකඟතාවය, සහයෝගීතාව තුලින් සාමකාමී වැඩපොළක් ගොඩනැඟීමට සේව්‍ය සේවක සියලු පාර්ශවයන් එක්ව කටයුතු කළ යුතු බව කම්කරු ආමාත්‍ය සහ මුදල් හා ක්‍රමසම්පාදන නියෝජ්‍ය අමාත්‍ය ආචාර්ය අනිල් ජයන්ත ප්‍රනාන්දු මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වර්ජන-වෙනුවට-සහයෝගෙන්-ප්‍රශ්න-විසඳාගමු/1-702133",
+        "source": "Lankadeepa Latest",
+        "published": 1797347580
       },
       "receipts": {}
     }
@@ -24931,7 +25263,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797320605.883209,
+  "last_scan_at": 1797349241.8315415,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -38348,8 +38680,13 @@
         "source": "Neth Politics",
         "published": 1797216885
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797349241.8315415
     },
     "523f4a29b1a75bb9b96d72dc": {
       "at": 1797283857.5646012,
@@ -38506,8 +38843,13 @@
         "source": "Siyatha News",
         "published": 1797308539
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797349241.8315415
     },
     "8b911f9aaff6f67fe803d19a": {
       "at": 1797320605.883209,
@@ -38544,6 +38886,115 @@
         "link": "https://siyathanews.lk/archives/175283",
         "source": "Siyatha News",
         "published": 1797222846
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "bdf6a43afd0ba1f3bc18b306": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "bdf6a43afd0ba1f3bc18b306",
+        "title_si": "අදත් තද වැසි – යළි හිස ඔසවන ඩෙංගු (VIDEO)",
+        "summary_si": "ගත වූ පැය 24 තුළත් ප්‍රදේශ කිහිපයකට මිලිමීටර් 100 ට වැඩි තද වැසි ලැබී තිබුණා. මිලිමීටර් 133 ඉක්මවූ වැඩිම වර්ෂාපතනය වාර්තා වූයේ රත්නපුර රජවක ප්‍රදේශයෙනුයි. මේ අතර පවතින අයහපත් කාලගුණය හමුවේ ඩෙංගු රෝගීන් වාර්තා වීම ඉහළ යමින් පවතිනවා. මේ දක්වා වාර්තා වී ඇති ඩෙංගු මරණ සංඛ්‍යාව 87 ක්.",
+        "link": "https://siyathanews.lk/archives/175364",
+        "source": "Siyatha News",
+        "published": 1797325336
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797349241.8315415
+    },
+    "54008682c4ca7ee723f72a59": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "54008682c4ca7ee723f72a59",
+        "title_si": "2027 අයවැයේ අවසන් ඡන්ද විමසීම අද පස්වරුවේ",
+        "summary_si": "2027 වසර සඳහා වන අයවැයේ තෙවන වර කියවීමේ ඡන්ද විමසීම අද (14) පස්වරු 6. 00ට පැවැත්වීමට නියමිතව තිබෙනවා. මුදල් අමාත්‍යවරයා ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා පසුගිය නොවැම්බර් 12 වැනිදා අයවැය පාර්ලිමේන්තුවට ඉදිරිපත් කළා. අනතුරුව නොවැම්බර් 13 වැනිදා සිට දෙවන වර කියවීමේ විවාදය පැවැත්වුණු අතර, එහි ඡන්ද විමසීම නොවැම්බර් 20 වැනිදා පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175286",
+        "source": "Siyatha News",
+        "published": 1797223360
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "174434dee2042e97991c08da": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "174434dee2042e97991c08da",
+        "title_si": "හම්බන්තොට වරායේ නව දොඹකර සමග මෙරට භාණ්ඩ ප්‍රතිනැව්ගත කිරීමේ අපේක්ෂා ඉහළට",
+        "summary_si": "හම්බන්තොට ජාත්‍යන්තර වරායේ පහසුකම් තවදුරටත් පුළුල් කරමින් පසුගියදා නෞකාවේ-සිට-වෙරළට (STS) දොඹකර තුනක් සහ රබර් ටයර් සහිත ගැන්ට්‍රි දොඹකර (RTG) හයක් පැමිණි බව පවසයි. ඒ අනුව මෙම පහසුකම් එක්වීමත් සමගින්ම ජාත්‍යන්තර බහාලු‍ම් ප්‍රතිනැව්ගත කිරීමේ සේවා සැපයීමට ශ්‍රී ලංකාව සතු හැකියාව තවදුරටත් ශක්තිමත් වී ඇතැයි වරාය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/හම්බන්තොට-වරායේ-නව-දොඹකර-සමග-මෙරට-භාණ්ඩ-ප්‍රතිනැව්ගත-කිරීමේ-අපේක්ෂා-ඉහළට/9-702026",
+        "source": "Lankadeepa Business",
+        "published": 1797223920
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c0aa4a2a0dce03874a679d9b": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "c0aa4a2a0dce03874a679d9b",
+        "title_si": "මුල් මාස 11 දී ප්‍රේෂණ ආදායම් ඩොලර් බිලියන 8 ඉක්මවයි",
+        "summary_si": "විදෙස් ගත ශ්‍රමිකයන් හරහා 2026 වසරේ ජනවාරි සිට නොවැම්බර් දක්වා ගත වූ මුල් මාස 11ක කාලය තුළ මෙරටට හිමි වූ සමස්ත ප්‍රේෂණ මුදල්වල වටිනාකම එක්සත් ජනපද ඩොලර් මිලියන 8,237 ක් ලෙස සටහන්ව තිබේ. ඒ අනුව මෙය 2025 වසරේ එම කාලසීමාවේදී හිමි වූ ඩොලර් මිලියන 7,197 ක ආදායම හා සැසඳීමේදී සියයට 15. 1 ක වර්ධනයකි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මුල්-මාස-11-දී-ප්‍රේෂණ-ආදායම්-ඩොලර්-බිලියන-8-ඉක්මවයි/1-702027",
+        "source": "Lankadeepa Latest",
+        "published": 1797224100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8d7953f7238afa7e9703661a": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "8d7953f7238afa7e9703661a",
+        "title_si": "මුල් මාස 11 දී සංචාරක ආදායම සියයට 6.9 කින් පහළට",
+        "summary_si": "මේ වසරේ ජනවාරි සිට නොවැම්බර් දක්වා ගත වූ මාස 11ක කාලය තුළ සංචාරක කර්මාන්තය හරහා මෙරට වෙත හිමිව ඇති ආදායම එක්සත් ජනපද ඩොලර් මිලියන 2,710ක් ලෙස සටහන්ව තිබේ. මෙය 2025 වසරේ එම කාලසීමාවේදී හිමි වූ එක්සත් ජනපද ඩොලර් මිලියන 2,911 ට සාපේක්ෂව සියයට 6. 9 ක අඩුවිමකි.",
+        "link": "https://www.lankadeepa.lk/business/මුල්-මාස-11-දී-සංචාරක-ආදායම-සියයට-6-9-කින්-පහළට/9-702029",
+        "source": "Lankadeepa Business",
+        "published": 1797224220
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "90e53d41a027fc66a5f247fe": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "90e53d41a027fc66a5f247fe",
+        "title_si": "Facebook, WhatsApp සහ Instagram සේවාවලට බාධා",
+        "summary_si": "මෙටා සමාගමට අයත් Facebook, WhatsApp සහ Instagram සමාජ මාධ්‍ය ජාලවල සේවා කටයුතුවලට බාධා එල්ල වී ඇති බව විදෙස් මාධ්‍ය වාර්තා කරනවා. ඒ අනුව, පණිවිඩ හුවමාරු කිරීමේ අපහසුතා, යෙදුම් නිසි පරිදි ක්‍රියාත්මක නොවීම සහ අන්තර්ගතයන් යාවත්කාලීන නොවීම සම්බන්ධයෙන් පරිශීලකයින් රැසක් පැමිණිලි කර ඇති බව සඳහන්.",
+        "link": "https://siyathanews.lk/archives/175291",
+        "source": "Siyatha News",
+        "published": 1797224309
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "40ec77eb1bb13fcbe28c8c03": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "40ec77eb1bb13fcbe28c8c03",
+        "title_si": "බත් පිගානක වියදම ඔක්තෝබරයේ සියයට 13 කින් ඉහළට - ඇඩ්වොකාටා බත් කරි දර්ශකය (BCI) පවසයි",
+        "summary_si": "මෙරට ජනතාවගේ ප්‍රධාන ආහාර වේල වන බත් සහ ව්‍යාංජන සඳහා ඔක්තෝබර් මාසයේදී සතියක් සඳහා වැය වූ මුදල රුපියල් 2,524ක් වන බව මෙරට ක්‍රියාත්මක පර්යේෂණ ආයතනයක් වන ඇඩ්වොකාටා ආයතනය පවසයි. එම ආයතනය මාසිකව සකසන බත් කරි ඉන්ඩිකේටර් (BCI) දර්ශකයේ ඔක්තෝබරය සඳහා වන දත්ත ඉදිරිපත් කරමින් මෙම කරුණු සඳහන් කර තිබේ. සාමාජිකයින් හතර දෙනෙකුගෙන් යුත් පවුලකට සතියකට අවශ්‍ය සාමාන්‍ය බත් සහ ව්‍යාංජන වේලක් සකසා ගැනීමට වැයවන මුදල මෙහිදී ගණන් බැලේ.",
+        "link": "https://www.lankadeepa.lk/business/බත්-පිගානක-වියදම-ඔක්තෝබරයේ-සියයට-13-කින්-ඉහළට---ඇඩ්වොකාටා-බත්-කරි-දර්ශකය-(BCI)-පවසයි/9-702030",
+        "source": "Lankadeepa Business",
+        "published": 1797224340
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "90f5c60bb8f1ab475c4a4ec4": {
+      "at": 1797349241.8315415,
+      "article": {
+        "id": "90f5c60bb8f1ab475c4a4ec4",
+        "title_si": "Meta සමාගමට අයත් WhatsApp, Instagram සහ Facebook සමාජ මාධ්‍ය ජාලා බිඳ වැටෙයි",
+        "summary_si": "Meta සමාගමට අයත් WhatsApp, Instagram සහ Facebook සමාජ මාධ්‍ය ජාලා බිඳ වැටී තිබෙනවා. මේ හේතුවෙන් පරිශීලකයින් රැසකට එම යෙදුම් වෙත පිවිසීමේදී සහ ඒවා භාවිත කිරීමේදී ගැටලු මතුව ඇති බවයි වාර්තා වන්නේ. පසුගිය පැය 24 තුළ Instagram සම්බන්ධයෙන් පැමිණිලි 1,000කට ආසන්න සංඛ්‍යාවක් සහ WhatsApp සම්බන්ධයෙන් පැමිණිලි 1,500කට ආසන්න සංඛ්‍යාවක් වාර්තා වී ඇතැයි සදහන්. එමෙන්ම Facebook සම්බන්ධයෙන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/meta-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%9c%e0%b6%b8%e0%b6%a7-%e0%b6%85%e0%b6%ba%e0%b6%ad%e0%b7%8a-whatsapp-instagram-%e0%b7%83%e0%b7%84-facebook-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%a2-%e0%b6%b8%e0%b7%8f/",
+        "source": "Neth International",
+        "published": 1797225360
       },
       "status": "queued",
       "destinations": {}
@@ -42810,6 +43261,42 @@
       },
       "status": "queued",
       "queued_at": 1797320605.883209
+    },
+    "b5d04a3bb68c72cb99f3fc29": {
+      "article": {
+        "id": "b5d04a3bb68c72cb99f3fc29",
+        "title_si": "ඉල්ලීම්වලට අද දිනයේ විසඳුම් නොලැබුණොත් ඉදිරියේදී විරෝධතා රැල්ලක් – වෘත්තීය සමිතිවලින් රජයට රතු එළියක්",
+        "summary_si": "වත්මන් ආණ්ඩුව බලයට පැමිණීමට පෙර පොරොන්දු වූ පරිදි වැටුප් විෂමතා ඇතුළු ගැටලු ගණනාවකට අයවැයෙන් විසඳුම් ලබා නොදීමට විරෝධය පළ කරමින්, පසුගිය දිනවල වෛද්‍යවරුන්, ගුරු-විදුහල්පතිවරුන් සහ විශ්වවිද්‍යාල අනධ්‍යයන සේවකයින් ඇතුළු වෘත්තීය සමිති රැසක් විවිධ වෘත්තීය ක්‍රියාමාර්ගවල නිරත වුණා. මෙවන් පසුබිමක අයවැය අවසන් විවාදය අද පාර්ලිමේන්තුවේ පැවැත්වීමට නියමිතව තිබියදී, ඊට සමගාමීව විරෝධතා කිහිපයක් පැවැත්වීමටයි එම වෘත්තීය සමිති ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%bd%e0%b7%8a%e0%b6%bd%e0%b7%93%e0%b6%b8%e0%b7%8a%e0%b7%80%e0%b6%bd%e0%b6%a7-%e0%b6%85%e0%b6%af-%e0%b6%af%e0%b7%92%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b7%80%e0%b7%92%e0%b7%83%e0%b6%b3/",
+        "source": "Neth Politics",
+        "published": 1797216885
+      },
+      "status": "queued",
+      "queued_at": 1797349241.8315415
+    },
+    "6aa8e64de117301a8e4fa035": {
+      "article": {
+        "id": "6aa8e64de117301a8e4fa035",
+        "title_si": "G20 අරඹමින් ලෝක නායකයන් සමූහ ඡායාරූපයකට",
+        "summary_si": "ලෝක ආර්ථික බලවතුන්ගේ හමුව හෙවත් ‘ජී20’ සමුළුව ඇමරිකාවේ Miami නගරයේදී ආරම්භ වෙයි. චීන ජනාධිපති ෂී ජින්පිං මහතා, ඇමරිකානු ජනපති ඩොනල්ඩ් ට්‍රම්ප් මහතා ඇතුළු ජී20 කණ්ඩායමේ නායකයන් සමග සමූහ ඡායාරූපයකට පෙනී සිටී. ඒ ඇමරිකානු වේලාවෙන් 14වැනිදා පෙරවරුවේ එරට Miami නගරයේදීය.",
+        "link": "https://siyathanews.lk/archives/175326",
+        "source": "Siyatha News",
+        "published": 1797308539
+      },
+      "status": "queued",
+      "queued_at": 1797349241.8315415
+    },
+    "bdf6a43afd0ba1f3bc18b306": {
+      "article": {
+        "id": "bdf6a43afd0ba1f3bc18b306",
+        "title_si": "අදත් තද වැසි – යළි හිස ඔසවන ඩෙංගු (VIDEO)",
+        "summary_si": "ගත වූ පැය 24 තුළත් ප්‍රදේශ කිහිපයකට මිලිමීටර් 100 ට වැඩි තද වැසි ලැබී තිබුණා. මිලිමීටර් 133 ඉක්මවූ වැඩිම වර්ෂාපතනය වාර්තා වූයේ රත්නපුර රජවක ප්‍රදේශයෙනුයි. මේ අතර පවතින අයහපත් කාලගුණය හමුවේ ඩෙංගු රෝගීන් වාර්තා වීම ඉහළ යමින් පවතිනවා. මේ දක්වා වාර්තා වී ඇති ඩෙංගු මරණ සංඛ්‍යාව 87 ක්.",
+        "link": "https://siyathanews.lk/archives/175364",
+        "source": "Siyatha News",
+        "published": 1797325336
+      },
+      "status": "queued",
+      "queued_at": 1797349241.8315415
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -44049,7 +44536,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797320816.7787185,
+      "checked_at": 1797349468.0563204,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -44800,34 +45287,62 @@
       "thumbnail": "set"
     },
     "5f5813585bf5d690108a4e8d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797320863.9632125,
+      "checked_at": 1797349483.2649477,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "pXOQGk7YOYA",
       "submitted_at": 1797320863.847562,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/pXOQGk7YOYA",
+      "thumbnail": "set"
     },
     "edebe2701d0fc5420c04f640": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797320874.4820783,
+      "checked_at": 1797349488.583858,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "h1CSMmg8zKs",
       "submitted_at": 1797320874.3754282,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/h1CSMmg8zKs",
+      "thumbnail": "set"
+    },
+    "a65b671f9b76518f11e18ccc": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797349494.134793,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dEe25SD-jXg",
+      "submitted_at": 1797320885.3799005,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dEe25SD-jXg",
+      "thumbnail": "set"
+    },
+    "bdf6a43afd0ba1f3bc18b306": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797349522.7784765,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "FUNuQOWQ5_Y",
+      "submitted_at": 1797349522.5568285,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "a65b671f9b76518f11e18ccc": {
+    "6aa8e64de117301a8e4fa035": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797320885.4889212,
+      "checked_at": 1797349536.2012367,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "dEe25SD-jXg",
-      "submitted_at": 1797320885.3799005,
+      "post_id": "nr4zlTzxToI",
+      "submitted_at": 1797349536.0339596,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
