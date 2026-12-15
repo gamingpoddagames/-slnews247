@@ -24678,6 +24678,11 @@
           "id": "2401",
           "at": 1797368268.1477544,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131315983318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24695,6 +24700,11 @@
         "telegram": {
           "id": "2402",
           "at": 1797368268.1477544,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316043318605",
+          "at": 1797371488.0113385,
           "format": "branded_news_graphic"
         }
       },
@@ -24714,6 +24724,11 @@
           "id": "2403",
           "at": 1797368268.1477544,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316133318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24732,6 +24747,11 @@
           "id": "2404",
           "at": 1797368268.1477544,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316217318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -24745,7 +24765,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797259440
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2409",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316319318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "de58b8c53015c61a0a084d25": {
@@ -24757,7 +24788,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797259680
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2410",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316427318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f3c3a1cb28d8fc07fe1c5ef1": {
@@ -24769,7 +24811,18 @@
         "source": "Neth Politics",
         "published": 1797260047
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2411",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316505318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "13bbfbf7aa9c2dffab7c6b1c": {
@@ -24781,7 +24834,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797261420
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2412",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131316631318605",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "ea0f7d5bf314b5700fdecd2d": {
@@ -24793,7 +24857,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797269700
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2413",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5f5813585bf5d690108a4e8d": {
@@ -24920,7 +24990,13 @@
         "source": "Neth Politics",
         "published": 1797297555
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2414",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7ae27366d889c1ba74f447aa": {
@@ -24932,7 +25008,13 @@
         "source": "Neth Politics",
         "published": 1797297819
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2415",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b8225783814d73b02add587c": {
@@ -24944,7 +25026,13 @@
         "source": "Neth International",
         "published": 1797298415
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2416",
+          "at": 1797371488.0113385,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "9f5dda7487c5962bfb2546de": {
@@ -25459,7 +25547,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797360147
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -25481,7 +25570,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797368268.1477544,
+  "last_scan_at": 1797371488.0113385,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -27032,6 +27121,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131312125318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "812de0c34b1d51962a6c19e3": {
+      "telegram": {
+        "id": "2417",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131316769318605",
         "format": "branded_news_graphic"
       }
     }
@@ -39034,8 +39133,13 @@
         "source": "Siyatha News",
         "published": 1797222355
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797371488.0113385
     },
     "5f5813585bf5d690108a4e8d": {
       "at": 1797320605.883209,
@@ -39132,8 +39236,13 @@
         "source": "Siyatha News",
         "published": 1797222594
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797371488.0113385
     },
     "081c5c7ccd11f8f87db0d8cd": {
       "at": 1797320605.883209,
@@ -39145,8 +39254,13 @@
         "source": "Siyatha News",
         "published": 1797222846
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797371488.0113385
     },
     "bdf6a43afd0ba1f3bc18b306": {
       "at": 1797349241.8315415,
@@ -39461,6 +39575,110 @@
         "link": "https://sinhala.adaderana.lk/news/256165",
         "source": "Ada Derana Sinhala",
         "published": 1797242605
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0f52211c38b8ed5457176fc7": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "0f52211c38b8ed5457176fc7",
+        "title_si": "දියසෙන් කුමාරයත් ෆේල්",
+        "summary_si": "76 වසරක විනාශයෙන් රට බේරා ගැනීම සඳහා පත් කර ගත් නූතන දියසෙන් කුමාරයාගේ කාලයේත් ජනතාව වැඩිපුරම අසහනයට පත්ව සිටින බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පාර්ලිමේන්තුවේදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දියසෙන්-කුමාරයත්-ෆේල්/1-702053",
+        "source": "Lankadeepa Latest",
+        "published": 1797254640
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5f8bc38fa35bc13b9c254794": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "5f8bc38fa35bc13b9c254794",
+        "title_si": "අයවැය තුනෙන් දෙකෙන් සම්මතයි",
+        "summary_si": "රජයේ අයවැය ලේඛනය (2027) වැඩි ඡන්ද 99 කින් පාර්ලිමේන්තුවේදී අද (14) පස්වරුවේ සම්මත විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අයවැය-තුනෙන්-දෙකෙන්-සම්මතයි/1-702059",
+        "source": "Lankadeepa Latest",
+        "published": 1797258240
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f983831f09c6359c9fe24fd0": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "f983831f09c6359c9fe24fd0",
+        "title_si": "ආදායම් බදු වාර්තා දෙන්න දුන් කාලය අවසන්",
+        "summary_si": "2025 සහ 2026 වසර සඳහා ආදායම් බදු වාර්තා ගොනුකිරීමට ලබාදී තිබූ කාලය අදින් අවසන් විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආදායම්-බදු-වාර්තා-දෙන්න-දුන්-කාලය-අවසන්/1-702049",
+        "source": "Lankadeepa Latest",
+        "published": 1797258660
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f57ccc2156112485fabe9e5a": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "f57ccc2156112485fabe9e5a",
+        "title_si": "කවුසලියාත් අයවැයට පක්ෂව ඡන්දය දෙයි",
+        "summary_si": "නවක මන්ත්‍රීනී කවුසලියා නරේන්ද්‍රන් සහ කාදර් මස්තාන් මහතා අයවැය ලේඛනයට (2027) පක්ෂව ඡන්දය ප්‍රකාශ කිරීම විශේෂත්වයකි. අයවැය ඡන්ද විමසීම අද පස්වරැ 6.",
+        "link": "https://www.lankadeepa.lk/latest_news/කවුසලියාත්-අයවැයට-පක්ෂව-ඡන්දය-දෙයි/1-702061",
+        "source": "Lankadeepa Latest",
+        "published": 1797259200
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b70be5cf54d335154f84d5aa": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "b70be5cf54d335154f84d5aa",
+        "title_si": "අර්ජුන් ඇලෝසියස් ඇතුළු තිදෙනා රිමාන්ඩ්",
+        "summary_si": "මත්පැන් නිෂ්පාදනය කර බෙදා හැරී ඩබ්ලිව්. එම්. මෙන්ඩිස් සහ සමාගම රජයට ගෙවිය යුතු බදු අඩු කර ගැනීම සඳහා කළුතර සුරාබදු අධිකාරීට ලක්ෂ 210 ක අල්ලසක් පිරිනැමූවේ යැයි කියන එම සමාගමේ පිය පුතු අධ්‍යක්ෂකවරුන් දෙදෙනා ඇතුළු සැකකරුවන් ට තිදෙනා අද15 දින දක්වා රක්ෂිත බන්ධනාගාර ගත කිරීමට කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා අද (14) නියෝග කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අර්ජුන්-ඇලෝසියස්-ඇතුළු-තිදෙනා-රිමාන්ඩ්/1-702062",
+        "source": "Lankadeepa Latest",
+        "published": 1797259440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "de58b8c53015c61a0a084d25": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "de58b8c53015c61a0a084d25",
+        "title_si": "ගණේමුල්ල සංජීව අත්තනගල්ල උසාවියේදී ඝාතනය කිරීමටත් සැලසුම් තිබිලා",
+        "summary_si": "කොළඹ මහෙස්ත්‍රාත් අධිකරණ විත්ති කූඩුවේ දී ඝාතනයට ලක්වූ පාතාල කල්ලි සාමාජිකයෙකු යැයි කියන ගණේමුල්ල සංජීව අත්තනගල්ල මහේස්ත්‍රාත් අධිකරණයේදී වෙඩි තබා ඝාතනය කිරීමට පූර්ව සැලසුම් සකස් කර තිබූ බවට තොරතුරු අනාවරණය වී ඇතිබව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා හමුවේ කරුණු දැක්වූ කොළඹ අපරාධ කොට්ඨාසය සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගණේමුල්ල-සංජීව-අත්තනගල්ල-උසාවියේදී-ඝාතනය-කිරීමටත්-සැලසුම්-තිබිලා/1-702064",
+        "source": "Lankadeepa Latest",
+        "published": 1797259680
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f3c3a1cb28d8fc07fe1c5ef1": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "f3c3a1cb28d8fc07fe1c5ef1",
+        "title_si": "අයවැය තෙවන වර කියවීම වැඩි ඡන්ද 99කින් සම්මත වෙයි",
+        "summary_si": "2027 අයවැය තෙවන වර කියවීම වැඩි ඡන්ද 99කින් අද (14) පාර්ලිමේන්තුවේදී සම්මත වුණා. ඊට පක්ෂව ඡන්ද 160ක් හිමි වුණා. විපක්ෂව ලැබුණේ ඡන්ද 61ක් පමණයි.",
+        "link": "https://www.nethnews.lk/breaking-news/%e0%b6%85%e0%b6%ba%e0%b7%80%e0%b7%90%e0%b6%ba-%e0%b6%ad%e0%b7%99%e0%b7%80%e0%b6%b1-%e0%b7%80%e0%b6%bb-%e0%b6%9a%e0%b7%92%e0%b6%ba%e0%b7%80%e0%b7%93%e0%b6%b8-%e0%b7%80%e0%b7%90%e0%b6%a9%e0%b7%92/",
+        "source": "Neth Politics",
+        "published": 1797260047
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "13bbfbf7aa9c2dffab7c6b1c": {
+      "at": 1797371488.0113385,
+      "article": {
+        "id": "13bbfbf7aa9c2dffab7c6b1c",
+        "title_si": "රටේ උද්ධමනය භයානක තැනකට ඇවිත්",
+        "summary_si": "රටේ උද්ධමනය සියයට එකසිය ගාණකින් වැඩි වී ඇතැයි සමගි ජන බලවේගයේ කුරුණෑගල දිස්ත්‍රික් මන්ත්‍රී නීතිඥ දයාසිරි ජයසේකර මහතා පාර්ලිමේන්තුවේදී අද පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රටේ-උද්ධමනය-භයානක-තැනකට-ඇවිත්/1-702047",
+        "source": "Lankadeepa Latest",
+        "published": 1797261420
       },
       "status": "queued",
       "destinations": {}
@@ -43835,6 +44053,42 @@
       },
       "status": "queued",
       "queued_at": 1797368268.1477544
+    },
+    "788ffa42b24c51187a8eda67": {
+      "article": {
+        "id": "788ffa42b24c51187a8eda67",
+        "title_si": "නව ඊශ්‍රායල අගමැති Gadi Eisenkot හමුවීමට Donald Trump සූදානම් වෙයි",
+        "summary_si": "ඇමරිකානු ජනාධිපති Donald Trump ලබන සතියේදී ඊශ්‍රායලයේ නව අගමැති Gadi Eisenkot හමුවීමට නියමිත බව CNN වෙත ඇමරිකානු නිලධාරීන් දෙදෙනෙකු සහ ඊශ්‍රායල නිලධාරියෙකු පවසා තිබේ. මෙම හමුව Florida හි Mar-a-Lago හිදී පැවැත්වීමට නියමිතය. Trump පසුගිය දින කිහිපය තුළ අවම වශයෙන් දෙවරක්වත් Eisenkot සමඟ දුරකථන සංවාද පවත්වා තිබේ.",
+        "link": "https://siyathanews.lk/archives/175277",
+        "source": "Siyatha News",
+        "published": 1797222355
+      },
+      "status": "queued",
+      "queued_at": 1797371488.0113385
+    },
+    "12f84d522321aa5737154eb1": {
+      "article": {
+        "id": "12f84d522321aa5737154eb1",
+        "title_si": "කෙන්යාවේ අලි ඇතුන් 18ක් සැකකටයුතු විෂ ශරීරගත වීමකින් මරුට",
+        "summary_si": "කෙන්යාවේ Amboseli පරිසර පද්ධතිය තුළ අලි ඇතුන් 18 දෙනෙකු සැකකටයුතු විෂ ශරීරගත වීමකින් මියයාමත් සමඟ නැගෙනහිර අප්‍රිකාවේ වැදගත්ම වනජීවී පරිසර කලාපයක් වන එහි අනාගතය පිළිබඳ නැවතත් කනස්සල්ලක් මතුව තිබේ. එම ප්‍රදේශයේ කෘෂිකාර්මික ගොවිපළ හෝටල් සහ ජනාවාස ව්‍යාප්ත වීම හේතුවෙන් අලි ඇතුන්ගේ සංක්‍රමණ මාර්ග ආක්‍රමණයට ලක්වෙමින් පවතී. මේ සම්බන්ධයෙන් අද(14) අල්ජසීරා පුවත් සේවය වාර්තා කර තිබේ.",
+        "link": "https://siyathanews.lk/archives/175280",
+        "source": "Siyatha News",
+        "published": 1797222594
+      },
+      "status": "queued",
+      "queued_at": 1797371488.0113385
+    },
+    "081c5c7ccd11f8f87db0d8cd": {
+      "article": {
+        "id": "081c5c7ccd11f8f87db0d8cd",
+        "title_si": "සරසවි අනධ්‍යයන සේවකයින් අද කළු විරෝධතාවයක",
+        "summary_si": "සියලු රාජ්‍ය විශ්වවිද්‍යාලවල සේවකයින් අද (14) කළු විරෝධතාවක නිරත වන බව විශ්වවිද්‍යාල වෘත්තීය සමිති ඒකාබද්ධ කමිටුව පවසනවා. එහි සම සභාපති මංගල දඹරේරා සඳහන් කළේ, අයවැය යෝජනාවලියෙන් විශ්වවිද්‍යාල අනධ්‍යයන සේවකයින්ගේ වැටුප් ගැටලුවලට විසඳුම් ලබාදීමට කිසිදු යෝජනාවක් ඉදිරිපත් කර නොමැති බවයි.",
+        "link": "https://siyathanews.lk/archives/175283",
+        "source": "Siyatha News",
+        "published": 1797222846
+      },
+      "status": "queued",
+      "queued_at": 1797371488.0113385
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -45074,7 +45328,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797368486.2380664,
+      "checked_at": 1797371707.789582,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
