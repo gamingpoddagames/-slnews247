@@ -27243,6 +27243,11 @@
           "id": "2571",
           "at": 1797444008.0927196,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131464093318605",
+          "at": 1797445198.2546773,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -27261,6 +27266,11 @@
           "id": "2572",
           "at": 1797444008.0927196,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131464159318605",
+          "at": 1797445198.2546773,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -27278,6 +27288,11 @@
         "telegram": {
           "id": "2573",
           "at": 1797444008.0927196,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131464243318605",
+          "at": 1797445198.2546773,
           "format": "branded_news_graphic"
         }
       },
@@ -27303,7 +27318,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797444008.0927196,
+  "last_scan_at": 1797445198.2546773,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -28994,6 +29009,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131462245318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "13c5956c84c870146ce3f655": {
+      "telegram": {
+        "id": "2578",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131464381318605",
         "format": "branded_news_graphic"
       }
     }
@@ -42582,7 +42607,7 @@
       },
       "status": "render_failed",
       "destinations": {},
-      "last_attempt_at": 1797444008.0927196,
+      "last_attempt_at": 1797445198.2546773,
       "last_error": "ValueError"
     },
     "11a93444b91010394f302c55": {
@@ -42618,8 +42643,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797406440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797445198.2546773,
+      "facebook_receipt": {
+        "id": "1942130843483467",
+        "story_accepted": true,
+        "at": 1797445198.2546773
+      }
     },
     "d41039816c53af032d6b9534": {
       "at": 1797430137.287585,
@@ -42723,8 +42758,18 @@
         "source": "Divaina",
         "published": 1797406060
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797445198.2546773,
+      "facebook_receipt": {
+        "id": "1465561065252125",
+        "story_accepted": true,
+        "at": 1797445198.2546773
+      }
     },
     "c472b44a95e5144fe00503fd": {
       "at": 1797430137.287585,
@@ -42749,8 +42794,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797407760
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797445198.2546773,
+      "facebook_receipt": {
+        "id": "3165293923802999",
+        "story_accepted": true,
+        "at": 1797445198.2546773
+      }
     },
     "c12bc5a8a5091276a2ec9552": {
       "at": 1797431124.0847092,
@@ -43060,6 +43115,45 @@
         "link": "https://www.lankadeepa.lk/latest_news/කුකුල්-මස්--බිත්තර-පිරිවැය-අඩු-කරන්න-කඩිනම්-පියවර/1-702188",
         "source": "Lankadeepa Latest",
         "published": 1797437340
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e3f44459b81b4f4b9682fdd3": {
+      "at": 1797445198.2546773,
+      "article": {
+        "id": "e3f44459b81b4f4b9682fdd3",
+        "title_si": "රෝහිත්ගේ 179න් ඉන්දියාවට ලකුණු 96ක ජයක්",
+        "summary_si": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර පැවැති දෙවැනි එක්දින ක්‍රිකට් තරගයෙන් ලකුණු 96ක ජයක් වාර්තා කිරීමට ඉන්දීය කණ්ඩායම සමත් විය. ඒ අනුව අද (16) වැනිදා බැංගලෝරයේ එම්. චින්නස්වාමි ක්‍රීඩාංගණයේ පැවැති මෙම තරගයේදී පළමුව පන්දුවට පහරදුන් ඉන්දීය කණ්ඩායම නියමිත පන්දුවාර 50 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 397ක් රැස් කළේය.",
+        "link": "https://www.divaina.lk/breaking-news/121414",
+        "source": "Divaina",
+        "published": 1797439214
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a3889995812235fb5fdf571e": {
+      "at": 1797445198.2546773,
+      "article": {
+        "id": "a3889995812235fb5fdf571e",
+        "title_si": "මේ වසරේ මාරක රිය අනතුරු 2496කින් 2631ක් මරුට",
+        "summary_si": "2026 වසරේ ජනවාරි 01 වන දින සිට දෙසැම්බර් 15 දින දක්වා මාරක රිය අනතුරු 2496 ක් වාර්තා වී ඇති බවත් එම අනතුරුවලින් පුද්ගලයින් 2631 දෙනෙකු ලෙස මිය ගොස් ඇති බවත් පොලීසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මේ-වසරේ-මාරක-රිය-අනතුරු-2496කින්-2631ක්-මරුට/1-702191",
+        "source": "Lankadeepa Latest",
+        "published": 1797439740
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ed3b0cef2c58f4c1eebd6178": {
+      "at": 1797445198.2546773,
+      "article": {
+        "id": "ed3b0cef2c58f4c1eebd6178",
+        "title_si": "ඔබ මිලදී ගන්නා උම්බලකඩ කුඩු බෝතල් ගැන ප්‍රවේශම් වන්න! – පිටකොටුවෙන් හෙළි වූ කූඨ ජාවාරම",
+        "summary_si": "ඔබ මිලදී ගන්නා උම්බලකඩ කුඩු බෝතල් ගැන ප්‍රවේශම් වන්න!",
+        "link": "https://sinhala.adaderana.lk/news/256296",
+        "source": "Ada Derana Sinhala",
+        "published": 1797439822
       },
       "status": "queued",
       "destinations": {}
@@ -47938,6 +48032,42 @@
       },
       "status": "queued",
       "queued_at": 1797444008.0927196
+    },
+    "2eaa9ba624bcb8736a693b86": {
+      "article": {
+        "id": "2eaa9ba624bcb8736a693b86",
+        "title_si": "ආයුර්වේද ඖෂධ සංස්ථාවට ජාත්‍යන්තර සහතිකයක්",
+        "summary_si": "ශ්‍රී ලංකා ආයුර්වේද ඖෂධ සංස්ථාව විසින් සංවිධානය කරන ලද ’’පළාත් ආයුර්වේද කොමසාරිස්වරුන්ගේ සමුළුව - 2026’’ (Provincial Commissioner’s Forum - 2026) සෞඛ්‍ය නියෝජ්‍ය අමාත්‍ය වෛද්‍ය හංසක විජේමුණි මහතාගේ ප්‍රධානත්වයෙන් තලවතුගොඩ ග්‍රෑන්ඩ් මොනාච් (Grand Monarch Hotel) හෝටලයේදී පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආයුර්වේද-ඖෂධ-සංස්ථාවට-ජාත්‍යන්තර-සහතිකයක්/1-702158",
+        "source": "Lankadeepa Latest",
+        "published": 1797406440
+      },
+      "status": "queued",
+      "queued_at": 1797445198.2546773
+    },
+    "87a1db240fca33e174cbcfb3": {
+      "article": {
+        "id": "87a1db240fca33e174cbcfb3",
+        "title_si": "IPL ඉතිහාසයේ මෙතෙක් වැඩිම මිල මතීෂට –",
+        "summary_si": "ඉන්දිය ප්‍රිමියර් ලීග් ඉතිහාසයේ මෙතෙක් වැඩිම මිලට ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායමේ වේගපන්දු යවන ක්‍රීඩක මතීෂ පතිරණ අලෙවි වී ඇත. එහිදී ඔහු ඉන්දියානු රුපියල් කෝටි 28කට මිලදී ගනු ලැබූවේ මුම්බායි ඉන්දියන්ස් කණ්ඩායම විසිනි. එම මුදල ශ්‍රී ලංකා රුපියල් කෝටි 101. 25කි.",
+        "link": "https://www.divaina.lk/breaking-news/121355",
+        "source": "Divaina",
+        "published": 1797406060
+      },
+      "status": "queued",
+      "queued_at": 1797445198.2546773
+    },
+    "817d6d8282ad5f58c4494ae4": {
+      "article": {
+        "id": "817d6d8282ad5f58c4494ae4",
+        "title_si": "යුරෝපා සංගම් තානාපතිනිය අධිකරණ ඇමති හමුවෙයි",
+        "summary_si": "අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය නීතිඥ හර්ෂණ නානායක්කාර මහතා සහ යුරෝපා සංගමයේ ශ්‍රී ලංකා තානාපති සිල්වියා හාට්ලීෆ් මහත්මිය (Sylvia Hartleif) අතර හමුවක් අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍යාංශයේදී පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/යුරෝපා-සංගම්-තානාපතිනිය-අධිකරණ-ඇමති-හමුවෙයි/1-702162",
+        "source": "Lankadeepa Latest",
+        "published": 1797407760
+      },
+      "status": "queued",
+      "queued_at": 1797445198.2546773
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -50263,34 +50393,73 @@
       "thumbnail": "set"
     },
     "11a93444b91010394f302c55": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797444255.4659965,
+      "checked_at": 1797445409.2028708,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "4sg6SHW0ceg",
       "submitted_at": 1797444255.285696,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/4sg6SHW0ceg",
+      "thumbnail": "set"
     },
     "df67c6769e0e02a5aa0ba3c1": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797444269.6150286,
+      "checked_at": 1797445416.6237857,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "xo6QcUbOxiY",
       "submitted_at": 1797444269.4467487,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xo6QcUbOxiY",
+      "thumbnail": "set"
+    },
+    "f1231fcf860602102294f539": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797445423.9624882,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "3CQJV55WYxg",
+      "submitted_at": 1797444284.8196082,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/3CQJV55WYxg",
+      "thumbnail": "set"
+    },
+    "817d6d8282ad5f58c4494ae4": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797445444.8294358,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "3bLHyi_uj1Y",
+      "submitted_at": 1797445444.682621,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "f1231fcf860602102294f539": {
+    "2eaa9ba624bcb8736a693b86": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797444284.9774618,
+      "checked_at": 1797445457.472315,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "3CQJV55WYxg",
-      "submitted_at": 1797444284.8196082,
+      "post_id": "qex2SF0bVyA",
+      "submitted_at": 1797445457.3568358,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "87a1db240fca33e174cbcfb3": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797445469.213828,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Gc-hesE8B_M",
+      "submitted_at": 1797445469.1037652,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
