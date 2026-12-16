@@ -44,6 +44,8 @@ def main():
     draw.text((50,707),"AI NEWS PRESENTER",fill="white")
     dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
+    from scripts.live_render_monitor import LiveMonitor
+    monitor=LiveMonitor()
     try:
         for i,level in enumerate(levels):
             frame=base.copy()
@@ -52,8 +54,10 @@ def main():
             emphasis=.85*emphasis+.15*target
             frame.paste(motion.frame(t,level),(x,y))
             proc.stdin.write(frame.tobytes())
+            monitor.update(frame,i,len(levels),fps)
         proc.stdin.close()
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
+        monitor.update(frame,len(levels)-1,len(levels),fps,final=True)
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
     (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Approved AI portrait, 24 fps, CPU landmark-based facial animation; stationary hands; approximate audio-amplitude lip motion, not generative video"},ensure_ascii=False,indent=2))
