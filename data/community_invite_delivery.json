@@ -226,5 +226,17 @@
       "id": "2374",
       "url": null
     }
+  },
+  "youtube-invite:2026-12-16": {
+    "facebook": {
+      "status": "accepted",
+      "id": "1020689164470492_122131394649318605",
+      "url": "https://www.facebook.com/1020689164470492_122131394649318605"
+    },
+    "telegram": {
+      "status": "accepted",
+      "id": "2458",
+      "url": null
+    }
   }
 }
