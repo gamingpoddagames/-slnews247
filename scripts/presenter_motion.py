@@ -36,6 +36,8 @@ class PresenterMotion:
         blue=np.clip((rgb[:,:,2]-rgb[:,:,0]-35)/65,0,1)
         logo_guard=1-np.clip((u-.65)/.035,0,1)*np.clip((.25-v)/.025,0,1)
         self.map_mask=background*blue*logo_guard*np.clip((.88-v)/.08,0,1)
+        from scripts.studio_globe import StudioGlobe
+        self.globe=StudioGlobe(self.w,self.h)
         self.hands=[]
         self.inner_lip=self.face[[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]]
         self.lip_color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
@@ -64,7 +66,7 @@ class PresenterMotion:
         l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
         mid=(u+l)*.5
         half=(l-u)*.5
-        factor=.025+1.10*level
+        factor=.025+1.20*level
         tu=mid-half*factor; tl=mid+half*factor
         top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
         bottom=l+self.mouth_width*.14
@@ -94,8 +96,8 @@ class PresenterMotion:
         # Do not tie head movement to individual syllables.
         center=self.face.mean(axis=0)
         head=self.field(center,self.mouth_width*3.0,self.mouth_width*3.9)
-        nod=self.mouth_width*(.025*math.sin(t*1.65)+.011*math.sin(t*.73)+.016*max(0.,min(1.,emphasis)))
-        depth=.009*math.sin(t*1.05)+.003*math.sin(t*.49)
+        nod=self.mouth_width*(.033*math.sin(t*1.65)+.014*math.sin(t*.73)+.020*max(0.,min(1.,emphasis)))
+        depth=.012*math.sin(t*1.05)+.004*math.sin(t*.49)
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
         # Slow display motion and travelling light across the original map.
@@ -106,4 +108,4 @@ class PresenterMotion:
         sweep=np.exp(-((phase-.5)/.085)**2)
         glow=self.map_mask*(.045*math.sin(t*.8)+.12*sweep)
         frame=np.uint8(np.clip(frame.astype(np.float32)*(1+glow[...,None]),0,255))
-        return Image.fromarray(frame)
+        return Image.fromarray(self.globe.apply(frame,self.map_mask,t))
