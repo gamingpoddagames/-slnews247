@@ -15,12 +15,7 @@ class PresenterMotion:
         if not result.multi_face_landmarks:
             raise RuntimeError("No presenter face detected; refusing inaccurate mouth animation")
         self.face=np.array([(p.x*self.w,p.y*self.h) for p in result.multi_face_landmarks[0].landmark])
-        self.hands=[]
-        with mp.solutions.hands.Hands(static_image_mode=True,max_num_hands=2,min_detection_confidence=.35) as detector:
-            result=detector.process(self.image)
-        for hand in result.multi_hand_landmarks or []:
-            points=np.array([(p.x*self.w,p.y*self.h) for p in hand.landmark])
-            self.hands.append((points.mean(axis=0),max(18,np.ptp(points[:,0])*.85),max(22,np.ptp(points[:,1])*.85)))
+        self.hands=[]  # Preserve the approved hand pose; no artificial waving.
         self.mouth=(self.face[13]+self.face[14])/2
         self.mouth_width=np.linalg.norm(self.face[61]-self.face[291])
         self.eyes=[(self.face[a]+self.face[b])/2 for a,b in [(33,133),(362,263)]]
@@ -34,13 +29,15 @@ class PresenterMotion:
         dx=np.zeros_like(self.xx);dy=np.zeros_like(self.yy)
         # Expand lower lip and jaw locally, centered on detected lips.
         mouth=self.field(self.mouth,self.mouth_width*.9,self.mouth_width*.55)
-        dy-=mouth*np.maximum(self.yy-my,0)*(.42*level)
-        dy-=mouth*level*2.0
+        level=max(0.,min(1.,float(level)))
+        # Contract the source's already open mouth in pauses, expand during speech.
+        dy+=mouth*(self.yy-my)*(.62-1.10*level)
+        dx+=mouth*(self.xx-mx)*(.12-.24*level)
         # Brief blinks using detected eye centers.
         blink=math.exp(-((t%4.3-2.1)/.085)**2)
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
-            dy+=(self.yy-eye[1])*field*blink*1.5
+            dy+=(self.yy-eye[1])*field*blink*2.0
         # Smooth head and upper torso sway; background remains stationary.
         center=self.face.mean(axis=0)
         head=self.field(center,self.mouth_width*3.8,self.mouth_width*5)
