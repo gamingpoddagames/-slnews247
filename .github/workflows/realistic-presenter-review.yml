@@ -59,6 +59,16 @@ jobs:
         run: |
           python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py scripts/live_render_monitor.py
           python -c 'from scripts.presenter_motion import PresenterMotion'
+          python - <<'PY'
+          from scripts.sinhala_visemes import units,timeline,SHAPES
+          assert units("මූ")==[("MBP",.55),("U",1.45)]
+          assert units("පි")[1][0]=="I"
+          assert units("බ්")==[("MBP",.55)]
+          t=timeline([{"text":"මා මූ","start":0,"end":2}],[.8]*48,24)
+          assert any(a==0 for a,w in t) and any(w<.95 for a,w in t)
+          assert all(a==0 for a,w in timeline([{"text":"මා","start":0,"end":1}],[0]*24,24))
+          print("Sinhala viseme tests passed")
+          PY
       - name: Render recent sourced news
         run: |
           python -c "from PIL import Image; Image.open('assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png').convert('RGB').save('assets/news_presenter.webp')"
@@ -85,12 +95,13 @@ jobs:
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: studio-lip-edge-review
+          name: sinhala-viseme-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
             output/realistic_presenter_review/contact.jpg
             output/realistic_presenter_review/lip-states.jpg
+            output/realistic_presenter_review/phrase-timing.json
           retention-days: 3
       - name: Build browser preview
         run: python -m scripts.build_preview_site
