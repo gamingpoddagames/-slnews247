@@ -96,12 +96,19 @@ jobs:
               sheet.paste(m.frame(.5,v),(i*m.w,0))
           sheet.save(out/"lip-states.jpg")
           PY
+          python - <<'PY'
+          from unittest.mock import patch
+          from animated_bulletin import render_bulletin
+          with patch("event_media_policy.required",return_value=False), patch("real_photo.select_real_photo",return_value=(None,None,None)), patch("scripts.realistic_presenter_review.render_presenter",return_value="test.mp4") as render:
+              assert render_bulletin({"title_si":"test"},"test.mp4")=="test.mp4"
+              render.assert_called_once()
+          PY
           python -m scripts.realistic_presenter_review
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: slnews-rotating-globe-review
+          name: slnews-production-integration-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
