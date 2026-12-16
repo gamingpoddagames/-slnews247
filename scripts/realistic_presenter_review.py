@@ -7,23 +7,17 @@ from news_presenter_preview import speech_levels
 from animated_bulletin import _slide, narration_for
 from voice import create_voice
 
-def main():
+def render_presenter(article, output_path, review=False):
+    """Reusable studio renderer; never publishes or modifies delivery receipts."""
     portrait=Path("assets/news_presenter.webp")
     if not portrait.exists():
-        raise SystemExit("Upload approved portrait as assets/news_presenter.webp")
-    state=json.loads(Path("data/sri_lanka_delivery.json").read_text())
-    candidates=sorted((x.get("article",{}) for x in state.get("reels",{}).values()),key=lambda x:x.get("published",0),reverse=True)
-    for article in candidates:
-        if not article.get("link") or not 0<=time.time()-article.get("published",0)<=86400:
-            continue
-        try:
-            script=narration_for(article)
-            break
-        except ValueError:
-            continue
-    else:
-        raise SystemExit("No recent sourced news in delivery records")
-    out=Path("output/realistic_presenter_review");out.mkdir(parents=True,exist_ok=True)
+        portrait=Path("assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png")
+    if not portrait.is_file():
+        raise RuntimeError("Approved presenter asset missing")
+    script=narration_for(article)
+    dest=Path(output_path)
+    out=dest.parent/(dest.stem+"_presenter") if not review else dest.parent
+    out.mkdir(parents=True,exist_ok=True)
     audio=out/"voice.mp3"
     timing=out/"phrase-timing.json"
     if not create_voice(script,str(audio),timing_path=timing):
@@ -59,10 +53,9 @@ def main():
     source=urlparse(article["link"]).netloc.removeprefix("www.")
     draw.line((30,1210,690,1210),fill="#e3a765",width=2)
     draw.text((30,1225),"SOURCE  |  "+source,font=latin_font(21,bold=True),fill="white")
-    dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     from scripts.live_render_monitor import LiveMonitor
-    monitor=LiveMonitor()
+    monitor=LiveMonitor() if review else None
     try:
         for i,level in enumerate(levels):
             frame=base.copy()
@@ -72,13 +65,28 @@ def main():
             frame.paste(motion.frame(t,*shapes[i],emphasis=emphasis),(x,y))
             # Original studio branding remains visible inside the portrait.
             proc.stdin.write(frame.tobytes())
-            monitor.update(frame,i,len(levels),fps)
+            if monitor: monitor.update(frame,i,len(levels),fps)
         proc.stdin.close()
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
-        monitor.update(frame,len(levels)-1,len(levels),fps,final=True)
+        if monitor: monitor.update(frame,len(levels)-1,len(levels),fps,final=True)
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
     (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Approved AI portrait, 24 fps, CPU landmark-based facial animation; stationary hands; Sinhala text-guided visemes with measured phrase durations and approximate within-phrase timing, not generative video"},ensure_ascii=False,indent=2))
-    print(dest)
+    return str(dest)
+
+def main():
+    state=json.loads(Path("data/sri_lanka_delivery.json").read_text())
+    candidates=sorted((x.get("article",{}) for x in state.get("reels",{}).values()),key=lambda x:x.get("published",0),reverse=True)
+    for article in candidates:
+        if not article.get("link") or not 0<=time.time()-article.get("published",0)<=86400:
+            continue
+        try:
+            script=narration_for(article)
+            break
+        except ValueError:
+            continue
+    else:
+        raise SystemExit("No recent sourced news in delivery records")
+    print(render_presenter(article,"output/realistic_presenter_review/news-preview.mp4",review=True))
 
 if __name__=="__main__":main()
