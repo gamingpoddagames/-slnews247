@@ -37,14 +37,14 @@ class PresenterMotion:
     def field(self, center, rx, ry):
         x,y=center
         return np.exp(-2*((self.xx-x)/max(rx,1))**2-2*((self.yy-y)/max(ry,1))**2)
-    def frame(self,t,level):
+    def frame(self,t,level,width=1.0):
         mx,my=self.mouth
         dx=np.zeros_like(self.xx);dy=np.zeros_like(self.yy)
         # Expand lower lip and jaw locally, centered on detected lips.
         # Piecewise lip mapping: move the two inner lip edges together at
         # pauses instead of stretching the whole face or painting over teeth.
         level=max(0.,min(1.,float(level)))
-        level=max(0.,min(1.,(level-.09)/.91))
+        width=max(.86,min(1.09,float(width)))
         upper=self.face[[78,191,80,81,82,13,312,311,310,415,308]]
         lower=self.face[[78,95,88,178,87,14,317,402,318,324,308]]
         upper=upper[np.argsort(upper[:,0])]
@@ -54,7 +54,7 @@ class PresenterMotion:
         l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
         mid=(u+l)*.5
         half=(l-u)*.5
-        factor=.035+1.045*level
+        factor=.025+.98*level
         tu=mid-half*factor; tl=mid+half*factor
         top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
         bottom=l+self.mouth_width*.14
@@ -64,6 +64,8 @@ class PresenterMotion:
                   l+(Y-tl)*(bottom-l)/np.maximum(bottom-tl,.1)))
         active=(self.xx>=max(upper[0,0],lower[0,0]))&(self.xx<=min(upper[-1,0],lower[-1,0]))&(Y>top)&(Y<bottom)&(Y>self.face[2,1]+2)
         dy+=np.where(active,mapped-Y,0).astype(np.float32)
+        lipfield=self.field(self.mouth,self.mouth_width*.60,self.mouth_width*.18)
+        dx+=np.where(active,(self.xx-mx)*(1/width-1)*lipfield,0).astype(np.float32)
         blink=max(math.exp(-((t%3.1-1.35)/.105)**2),.85*math.exp(-((t%7.3-5.8)/.095)**2))
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
