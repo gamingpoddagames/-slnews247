@@ -70,17 +70,19 @@ def actor(x,y,scale=1.,kind="male",pose="walk",view="threequarter",t=0.,
     seated=pose=="sit"
     # Body mass changes with support phase; seated figures keep stable pelvis.
     turn=0.8*sin(t*.8+phase*2) if walking else .3*sin(t*.7)
-    breath=1.1*sin(t*1.05+phase)
+    speech=clamp(float(unused.get("speech",0)))
+    emphasis=clamp(float(unused.get("emphasis",speech)))
+    breath=1.1*sin(t*1.05+phase)+(2.0*emphasis if pose=="talk" else 0)
     stepA=gait(t,speed,phase)
     stepB=gait(t,speed,phase+.5)
     bounce=2.4*sin(t*speed*4*pi)**2 if walking else breath
     pelvis=-145+bounce
     shoulder=-248+bounce
     head_tilt=.9*sin(t*speed*2*pi+phase) if walking else 1.0*sin(t*.83)
-    if pose=="talk":head_tilt+=1.3*sin(t*1.8)
+    if pose=="talk":head_tilt+=2.2*sin(t*1.8)+1.5*emphasis
     sx=1 if right else 0
     # Consistent silhouette at every frame. Shadow goes beneath planted shoes.
-    q=[f'<g id="v19-human-{escape(kind)}-{escape(pose)}" transform="translate({F(x)} {F(y)}) scale({F(scale)})">',
+    q=[f'<g id="v19-human-{escape(kind)}-{escape(pose)}" transform="translate({F(x)} {F(y)}) scale({F(scale)}) rotate({F(1.8*sin(t*1.25)+1.1*emphasis if pose=="talk" else 0)} 0 -145)">',
        e(0,3,57,8,"#26332f")]
     # Rear lower limb behind torso; front limb inked over it; keep feet on floor.
     def limb(sign,foot_info,far=False):
@@ -142,9 +144,15 @@ def actor(x,y,scale=1.,kind="male",pose="walk",view="threequarter",t=0.,
         elbow_y=shoulder_y+47
         wrist_x=elbow_x-sign*3+(cycle*-.4 if walking else 0)
         wrist_y=elbow_y+48
-        if pose=="talk" and sign==1:
-            gesture=clamp(float(unused.get("speech",0)))
-            elbow_x+=16;elbow_y-=7+10*gesture;wrist_x+=30+14*sin(t*2)*gesture;wrist_y-=19+24*gesture
+        if pose=="talk":
+            beat=(.5+.5*sin(t*2.0+sign*1.55))
+            lift=emphasis*(.35+.65*beat)
+            a=.18+.65*lift
+            bend=.65+1.85*lift
+            elbow_x=shoulder_x+sign*47*sin(a)
+            elbow_y=shoulder_y+47*cos(a)
+            wrist_x=elbow_x+sign*48*sin(a+bend)
+            wrist_y=elbow_y+48*cos(a+bend)
         elif pose=="wave" and sign==1:
             elbow_x+=15;elbow_y-=81;wrist_x+=7;wrist_y-=147
         elif pose=="hold_rail" and sign==1:
@@ -230,11 +238,15 @@ def actor(x,y,scale=1.,kind="male",pose="walk",view="threequarter",t=0.,
                       f"-29 {F(base_top+46)}Z",hair,INK,1.6))
         head.append(e(-32,base_top+48,2.8,3.5,"#bf9665"))
     mouth=4 if pose=="talk" else 0
-    if pose=="talk":mouth=0.4+5*clamp(float(unused.get("speech",0)))
+    if pose=="talk":mouth=9*speech**.7
     if right:
         head.append(e(33,base_top+65,3.6,1+mouth,"#753d3c",INK,1.2))
-    elif pose=="talk":
-        head.append(e(2,base_top+66,5.5,2+mouth,"#713e3d",INK,1.1))
+    elif pose=="talk" and speech>.045:
+        w=6+4*speech
+        cy=base_top+66
+        head.append(p(f"M{F(2-w)} {F(cy)} Q2 {F(cy-2)} {F(2+w)} {F(cy)} Q2 {F(cy+mouth*2)} {F(2-w)} {F(cy)}Z","#54292d","#874f47",1.4))
+        if mouth>2:
+            head.append(p(f"M{F(2-w*.7)} {F(cy+.5)} Q2 {F(cy+2)} {F(2+w*.7)} {F(cy+.5)} L{F(2+w*.55)} {F(cy+2.5)} Q2 {F(cy+4)} {F(2-w*.55)} {F(cy+2.5)}Z","#f7e9db","none"))
     else:
         head.append(p(f"M-7 {F(base_top+68)} Q3 {F(base_top+71)} 12 {F(base_top+68)}",
                       stroke="#874f47",sw=1.8))
