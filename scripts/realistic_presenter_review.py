@@ -30,36 +30,28 @@ def main():
     pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(audio),"-ac","1","-ar","16000","-f","s16le","pipe:1"])
     samples=array("h");samples.frombytes(pcm)
     fps=15;levels=speech_levels(samples,fps)
-    _slide(article,article["title_si"],0,portrait,out/"layout.png",photo_label="AI NEWS PRESENTER")
+    # Build the existing branded layout once, without embedding the portrait twice.
+    _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
     base=Image.open(out/"layout.png").convert("RGB")
-    # Fit whole approved portrait without cropping the face or hands.
-    photo=ImageOps.contain(Image.open(portrait).convert("RGB"),(650,485))
-    x=35+(650-photo.width)//2;y=210
-    draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,699),fill="#07356d")
-    # Mouth movement is a localized image warp, not a phoneme model.
-    mx,my=int(photo.width*.48),int(photo.height*.302)
-    rx,ry=max(8,int(photo.width*.065)),max(5,int(photo.height*.026))
-    box=(mx-rx,my-ry,mx+rx,my+ry)
-    mouth=photo.crop(box)
-    mask=Image.new("L",mouth.size);ImageDraw.Draw(mask).ellipse((0,0,mouth.width-1,mouth.height-1),fill=255)
-    from PIL import ImageFilter
-    mask=mask.filter(ImageFilter.GaussianBlur(3))
+    draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,735),fill="#07356d")
+    photo=ImageOps.fit(Image.open(portrait).convert("RGB"),(650,485),centering=(.5,.42))
+    from scripts.presenter_motion import PresenterMotion
+    motion=PresenterMotion(photo)
+    x,y=35,210
+    draw.rectangle((35,695,685,735),fill="#102b50")
+    draw.text((50,707),"AI NEWS PRESENTER",fill="white")
     dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     try:
-        for level in levels:
-            frame=base.copy();p=photo.copy()
-            h=max(2,round(mouth.height*(.72+.45*level)))
-            patch=mouth.resize((mouth.width,h),Image.Resampling.BICUBIC)
-            alpha=mask.resize(patch.size,Image.Resampling.BICUBIC)
-            p.paste(patch,(mx-rx,my-h//2),alpha)
-            frame.paste(p,(x,y))
+        for i,level in enumerate(levels):
+            frame=base.copy()
+            frame.paste(motion.frame(i/fps,level),(x,y))
             proc.stdin.write(frame.tobytes())
         proc.stdin.close()
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"approximate amplitude mouth warp; no true lip sync or hand motion"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"landmark-driven face, blink, head and detected hand deformation; amplitude sync, not phoneme-level or generative motion"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
