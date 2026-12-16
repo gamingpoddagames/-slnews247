@@ -73,17 +73,24 @@ jobs:
           assert np.array_equal(a[y-2:y+2,x-2:x+2],b[y-2:y+2,x-2:x+2]), "Nose changes with speech"
           assert np.any(a!=b), "No speech movement"
           print("Nose protection and speech motion checks passed")
+          from pathlib import Path
+          out=Path("output/realistic_presenter_review");out.mkdir(parents=True,exist_ok=True)
+          sheet=Image.new("RGB",(m.w*3,m.h))
+          for i,v in enumerate((0.,.5,1.)):
+              sheet.paste(m.frame(.5,v),(i*m.w,0))
+          sheet.save(out/"lip-states.jpg")
           PY
           python -m scripts.realistic_presenter_review
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: studio-lip-protected-review
+          name: studio-lip-edge-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
             output/realistic_presenter_review/contact.jpg
+            output/realistic_presenter_review/lip-states.jpg
           retention-days: 3
       - name: Build browser preview
         run: python -m scripts.build_preview_site
