@@ -51,7 +51,7 @@ def m1_pronunciation(text, romanize):
     text = re.sub(r'මංගල්‍ය', 'මංගල්ය', text)
     return romanize(text)
 
-def create_voice(script, output_file):
+def create_voice(script, output_file, timing_path=None):
     script = spoken_text(script)
     if not script:
         return False
@@ -67,6 +67,8 @@ def create_voice(script, output_file):
             from newsroom_speech import phrasing
             rate = int(synth.output_sample_rate)
             segments = []
+            timing = []
+            cursor = 0
             model = synth.tts_model
             # Modest native duration control, not artificial pitch shifting.
             if hasattr(model, 'length_scale'):
@@ -85,7 +87,11 @@ def create_voice(script, output_file):
                     raise RuntimeError('Narration sentence has no active speech')
                 margin = int(rate * 0.14)
                 waveform = waveform[max(0, int(active[0])-margin):min(len(waveform), int(active[-1])+margin+1)]
-                segments.extend((waveform, np.zeros(int(rate*pause),dtype=np.float32)))
+                begin=cursor
+                silence=np.zeros(int(rate*pause),dtype=np.float32)
+                timing.append({"text":unit,"start":begin/rate,"end":(begin+len(waveform))/rate})
+                cursor+=len(waveform)+len(silence)
+                segments.extend((waveform,silence))
             if not segments:
                 raise RuntimeError('Narration produced no phrases')
             sf.write(str(raw), np.concatenate(segments), rate, subtype='PCM_16')
@@ -99,6 +105,9 @@ def create_voice(script, output_file):
             if encoded.stat().st_size < 10000:
                 raise RuntimeError('Narration output too short')
             output.write_bytes(encoded.read_bytes())
+            if timing_path is not None:
+                import json
+                Path(timing_path).write_text(json.dumps(timing,ensure_ascii=False))
         print('Sinhala narration engine:', 'M1 Sanjaya' if male else 'Oshadi V2')
         return True
     except Exception as exc:
