@@ -37,6 +37,14 @@ def main():
     article = {"title_si":"පුවත් ඉදිරිපත් කිරීමේ අත්හදා බැලීම", "summary_si":SCRIPT}
     slide = folder / "base.png"
     _slide(article, SCRIPT, 0, None, slide, photo_label="AI presenter demo")
+    # Reserve the blue hero area for the anchor; headline and lower-third stay intact.
+    with Image.open(slide) as original:
+        canvas = original.convert("RGB")
+    draw = ImageDraw.Draw(canvas)
+    for y in range(210,735):
+        t=(y-210)/525
+        draw.line((35,y,685,y),fill=(int(7+8*t),int(27+24*t),int(53+25*t)))
+    canvas.save(slide)
     base = folder / "base.mp4"
     subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-framerate","30","-i",str(slide),"-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-c:a","aac","-shortest",str(base)],check=True,timeout=120)
     print(render(base,folder/"presenter-preview.mp4",a.gender,"general"))
