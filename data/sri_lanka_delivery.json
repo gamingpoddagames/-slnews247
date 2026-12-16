@@ -47606,11 +47606,16 @@
   },
   "vidiq_tiktok": {
     "ae7722d0f4c54ecb17e3c2a3": {
-      "status": "reconciliationRequired",
+      "status": "completed",
       "kind": "reel",
-      "source": "vidiq_owner_review",
-      "provider_status": "draft",
-      "checked_at": 1797432325.062
+      "source": "vidiq_manual_publish_reconciled",
+      "provider_status": "completed",
+      "checked_at": 1797432427.803,
+      "postId": "35f82608-223d-45dc-b060-394f71487c7e",
+      "publicationId": "85f3eeb5-192e-47df-a25c-ace40596df95",
+      "platformPostId": "7719913298845584661",
+      "postUrl": "https://www.tiktok.com/@slnewstwentyfourseven/video/7719913298845584661",
+      "completed_at": "2026-12-16T14:47:07.803223Z"
     }
   },
   "vidiq_tiktok_limit_at": 0,
