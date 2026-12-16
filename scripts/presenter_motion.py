@@ -78,14 +78,14 @@ class PresenterMotion:
             cheek=np.maximum(0.,1.-rr)**2
             cheek*=((self.yy>self.face[2,1]+3)&(~active))
             direction=1 if cx>mx else -1
-            dx+=cheek*direction*(width-1)*self.mouth_width*.16
-            dy-=cheek*level*self.mouth_width*.018
+            dx+=cheek*direction*(width-1)*self.mouth_width*.21
+            dy-=cheek*level*self.mouth_width*.025
         # Independent slow vertical nods and depth motion, with gentle emphasis.
         # Do not tie head movement to individual syllables.
         center=self.face.mean(axis=0)
         head=self.field(center,self.mouth_width*3.0,self.mouth_width*3.9)
-        nod=self.mouth_width*(.018*math.sin(t*1.65)+.008*math.sin(t*.73)+.012*max(0.,min(1.,emphasis)))
-        depth=.007*math.sin(t*1.05)+.002*math.sin(t*.49)
+        nod=self.mouth_width*(.025*math.sin(t*1.65)+.011*math.sin(t*.73)+.016*max(0.,min(1.,emphasis)))
+        depth=.009*math.sin(t*1.05)+.003*math.sin(t*.49)
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
