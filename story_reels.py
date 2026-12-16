@@ -166,7 +166,7 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
     """
     from fast_news import publishable, save, caption
     from telegram import upload_video as telegram_video
-    from facebook import upload_video as facebook_video
+    from facebook import upload_video_receipt as facebook_video
     max_per_run = (max_per_run if max_per_run is not None
                    else int(os.getenv('MAX_REELS_PER_RUN', '2')))
     max_per_run = max(1, min(3, max_per_run))
@@ -322,7 +322,12 @@ def publish_reels(state, articles, now, preview=False, max_per_run=None):
             entry['destinations'][platform] = 'unconfirmed'
             save(state)
             try:
-                ok = bool(uploader(path, message))
+                response = uploader(path, message)
+                ok = bool(response)
+                if platform == 'facebook' and isinstance(response, dict):
+                    ok = bool(response.get('id'))
+                    if ok:
+                        entry['facebook_receipt'] = {**response, 'at': now}
             except Exception as exc:
                 print('Reel delivery issue:', platform, type(exc).__name__)
                 ok = False

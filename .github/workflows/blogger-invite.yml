@@ -2,10 +2,12 @@ name: SL News Blogger invitations
 on:
   schedule:
     - cron: '30 3 * * *'
-  push:
-    branches: [main]
-    paths: ['.github/workflows/blogger-invite.yml', 'scripts/blogger_invite.py']
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Allow live changes on main'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -13,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   invite:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish)
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:

@@ -24,11 +24,25 @@ class BufferError(Exception):
     pass
 
 
+class RateLimited(BufferError):
+    def __init__(self, response):
+        super().__init__("buffer_http_429")
+        value = str(response.headers.get("Retry-After", "")).strip()
+        try:
+            from email.utils import parsedate_to_datetime
+            delay = int(value) if value.isdigit() else parsedate_to_datetime(value).timestamp() - time.time()
+        except (TypeError, ValueError, OverflowError):
+            delay = 3600
+        self.delay = max(300, delay)
+
+
 def gql(key, query, variables=None):
     reply = requests.post("https://api.buffer.com",
         headers={"Authorization": "Bearer " + key},
         json={"query": query, "variables": variables or {}}, timeout=(8, 45),
         allow_redirects=False)
+    if reply.status_code == 429:
+        raise RateLimited(reply)
     if reply.status_code != 200:
         raise BufferError("buffer_http_" + str(reply.status_code))
     result = reply.json()
@@ -68,6 +82,8 @@ def upload(key, org, path):
                      "Content-Type": "application/offset+octet-stream",
                      "Upload-Length": str(size), "Upload-Metadata": metadata},
             timeout=(8, 180), allow_redirects=False)
+    if reply.status_code == 429:
+        raise RateLimited(reply)
     if reply.status_code != 201:
         raise BufferError("buffer_upload_http_" + str(reply.status_code))
     asset = reply.json()
@@ -95,17 +111,19 @@ def claim(ident):
 def status_for(key, channel, entry):
     post = gql(key, "query($id:PostId!){post(input:{id:$id}){" + FIELDS + "}}",
                {"id": entry["post_id"]})["post"]
-    if post.get("channelId") != channel or post.get("text") != entry["caption"]:
+    if not post or post.get("id") != entry["post_id"] or post.get("channelId") != channel or post.get("text") != entry["caption"]:
         raise BufferError("buffer_receipt_identity_mismatch")
     link = urlsplit(post.get("externalLink") or "")
     confirmed = (post.get("status") == "sent" and link.scheme == "https"
                  and link.hostname in ("tiktok.com", "www.tiktok.com")
-                 and link.path.lower().startswith("/@" + TARGET + "/video/"))
+                 and re.fullmatch(r"/@" + TARGET + r"/video/[0-9]+/?", link.path.lower()))
     entry.update(status="completed" if confirmed else "submitted",
                  provider_status=post.get("status"), checked_at=time.time())
+    if post.get("status") in ("error", "failed"):
+        entry["status"] = "failed_review_required"
     if confirmed:
         entry["post_url"] = post["externalLink"]
-    return confirmed
+    return bool(confirmed)
 
 
 def publish_buffer(state, now, preview=False, save=None, max_items=2):
@@ -116,21 +134,49 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
     if not key:
         return report
     save = save or (lambda _: None)
+    if state.get("buffer_retry_at", 0) > now:
+        return dict(report, status="rate_limited", retry_at=state["buffer_retry_at"])
+
+    def defer(exc):
+        state["buffer_retry_at"] = max(now, time.time()) + exc.delay
+        save(state)
+        return dict(report, status="rate_limited", retry_at=state["buffer_retry_at"])
+
+    journal = state.setdefault("buffer_tiktok", {})
+    for entry in journal.values():
+        if entry.get("status") == "submitted" and entry.get("provider_status") in ("error", "failed"):
+            entry["status"] = "failed_review_required"
+    report["needs_review"] = sum(e.get("status") in ("uncertain", "failed_review_required")
+                                 for e in journal.values())
     try:
         org, channel = channel_for(key)
+    except RateLimited as exc:
+        return defer(exc)
     except (BufferError, requests.RequestException, KeyError, ValueError) as exc:
         return dict(report, status="connection_required",
                     errors=[str(exc) if isinstance(exc, BufferError) else type(exc).__name__])
     report["status"] = "ready"
-    journal = state.setdefault("buffer_tiktok", {})
-    for ident, entry in journal.items():
+    pending = sorted(journal.values(), key=lambda e: e.get("checked_at", 0))
+    checked = 0
+    for entry in pending:
+        if checked >= 3:
+            break
         if entry.get("status") != "submitted" or not entry.get("post_id"):
             continue
+        if now - entry.get("checked_at", 0) < 600:
+            continue
+        checked += 1
+        entry["checked_at"] = now
         try:
             if status_for(key, channel, entry):
                 report["sent"] += 1
+            elif entry["status"] == "failed_review_required":
+                report["errors"].append("provider_delivery_failed")
             save(state)
-        except (BufferError, requests.RequestException, KeyError, ValueError):
+        except RateLimited as exc:
+            return defer(exc)
+        except (BufferError, requests.RequestException, KeyError, ValueError) as exc:
+            report["errors"].append("receipt:" + type(exc).__name__)
             continue
     attempts = 0
     # Fresh, original videos already accepted by the intended Telegram channel.
@@ -150,7 +196,7 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
             continue
         legacy = state.get("vidiq_tiktok", {}).get(ident, {})
         official = state.get("tiktok_news", {}).get(ident, {})
-        if legacy.get("postId") or legacy.get("status") in ("creating", "uncertain", "completed", "reconciliationRequired"):
+        if legacy.get("postId") or legacy.get("status"):
             continue
         if official.get("publish_id") or official.get("status") not in (None, "queued"):
             continue
@@ -180,7 +226,11 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
             report["submitted"] += 1
             if status_for(key, channel, entry):
                 report["sent"] += 1
+            elif entry["status"] == "failed_review_required":
+                report["errors"].append("provider_delivery_failed")
             save(state)
+        except RateLimited as exc:
+            return defer(exc)
         except (BufferError, requests.RequestException, OSError, ValueError, KeyError) as exc:
             report["errors"].append(str(exc) if isinstance(exc, BufferError) else type(exc).__name__)
     return report

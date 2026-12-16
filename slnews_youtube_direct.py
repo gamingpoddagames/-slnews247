@@ -60,13 +60,16 @@ def check_video(headers, entry, channel):
     if not items:
         return False
     item = items[0]
-    if item.get('snippet',{}).get('channelId') != channel:
+    if item.get('id') != entry['post_id'] or item.get('snippet',{}).get('channelId') != channel:
         raise ValueError('YouTube video channel mismatch')
     status = item.get('status',{})
     entry['provider_status'] = status.get('uploadStatus')
     entry['privacy'] = status.get('privacyStatus')
     entry['processing_status'] = item.get('processingDetails',{}).get('processingStatus')
     entry['checked_at'] = time.time()
+    if status.get('uploadStatus') in ('failed', 'rejected', 'deleted') or entry['processing_status'] == 'failed':
+        entry['status'] = 'failed_review_required'
+        return False
     if status.get('uploadStatus') == 'processed' and status.get('privacyStatus') == 'public':
         entry['status'] = 'completed'
         entry['post_url'] = 'https://www.youtube.com/shorts/'+entry['post_id']
@@ -91,18 +94,30 @@ def publish_news_youtube(state, now, preview=False, save=None):
     except (requests.RequestException, ValueError, KeyError, TypeError):
         return dict(report,status='connection_required',errors=['youtube_oauth_or_channel_check_failed'])
     journal = state.setdefault('buffer_youtube',{})
-    for ident, entry in journal.items():
+    thumbnail_checks = 0
+    for ident, entry in sorted(journal.items(), key=lambda pair: pair[1].get('checked_at', 0)):
+        if entry.get('status') == 'completed' and not entry.get('thumbnail'):
+            if thumbnail_checks >= 2 or now - entry.get('checked_at', 0) < 3600:
+                continue
+            if entry.get('channel_id') == channel and entry.get('route') == 'youtube_direct':
+                thumbnail_checks += 1
         if entry.get('channel_id')==channel and entry.get('route')=='youtube_direct' and (entry.get('status')=='submitted' or (entry.get('status')=='completed' and not entry.get('thumbnail'))) and entry.get('post_id'):
             try:
-                report['sent'] += int(check_video(headers,entry,channel))
-                if entry.get('processing_status')=='succeeded' and not entry.get('thumbnail'):
+                was_pending = entry['status'] == 'submitted'
+                confirmed = check_video(headers,entry,channel)
+                report['sent'] += int(was_pending and confirmed)
+                save(state)
+                if entry.get('status') == 'failed_review_required':
+                    report['errors'].append('youtube_processing_failed')
+                if confirmed and entry.get('processing_status')=='succeeded' and not entry.get('thumbnail'):
                     article=state.get('reels',{}).get(ident,{}).get('article',{})
                     if re.fullmatch(r'[a-f0-9]{24}',ident) and article.get('id')==ident:
                         media=Path('output/reels')/(ident+'.mp4')
                         if media.is_file() or recover_media(ident,'reel',media):
                             entry['thumbnail']=apply_thumbnail(headers,entry['post_id'],media,article['title_si'],Path('output/youtube_thumbnails')/(ident+'.jpg'),short=True)
                 save(state)
-            except (requests.RequestException,ValueError,KeyError):
+            except (requests.RequestException,ValueError,KeyError,OSError,RuntimeError,subprocess.SubprocessError) as exc:
+                report['errors'].append('receipt_or_thumbnail:' + type(exc).__name__)
                 continue
     max_items = max(1,min(3,int(os.getenv('MAX_REELS_PER_RUN','2'))))
     attempts = 0
@@ -198,6 +213,8 @@ def publish_news_youtube(state, now, preview=False, save=None):
                 report['submitted'] += 1
                 stage = 'verify_receipt'
                 report['sent'] += int(check_video(headers,entry,channel))
+                if entry.get('status') == 'failed_review_required':
+                    report['errors'].append('youtube_processing_failed')
                 save(state)
         except (BufferError, requests.RequestException, OSError, ValueError, KeyError, RuntimeError, subprocess.SubprocessError) as exc:
             # Never log credentials, upload session URLs or raw provider messages.

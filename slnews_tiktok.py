@@ -224,7 +224,14 @@ def process_tiktok_queue(state, now, preview=False, render=None,
                 and info.get("status") == "delivered" and info.get("article")):
             journal[story_id] = {"article": info["article"],
                                  "status": "queued", "queued_at": now}
-    result["queued"] = sum(x.get("status") == "queued" for x in journal.values())
+    from vidiq_tiktok_bridge import LEGACY
+    def available(key, entry):
+        return (entry.get("status") == "queued"
+                and key not in LEGACY
+                and key not in state.get("buffer_tiktok", {})
+                and key not in state.get("vidiq_tiktok", {})
+                and 0 <= now - entry.get("article", {}).get("published", 0) <= 43200)
+    result["queued"] = sum(available(k, v) for k, v in journal.items())
     if preview:
         result["status"] = "preview_only"
         return result
@@ -273,7 +280,7 @@ def process_tiktok_queue(state, now, preview=False, render=None,
         return result
 
     candidates = sorted(
-        ((k, v) for k, v in journal.items() if v.get("status") == "queued"),
+        ((k, v) for k, v in journal.items() if available(k, v)),
         key=lambda pair: pair[1].get("queued_at", 0))
     if not candidates:
         result["status"] = "no_new_tiktok_reels"

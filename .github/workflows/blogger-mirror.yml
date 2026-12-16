@@ -3,15 +3,21 @@ on:
   schedule:
     - cron: '11,41 * * * *'
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Allow live changes on main'
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: read
   id-token: write
 concurrency:
-  group: sinhala-news-production
+  group: slnews-blogger-mirror
   cancel-in-progress: false
 jobs:
   mirror:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -28,6 +34,7 @@ jobs:
       - name: Verify Python syntax
         run: python -m py_compile blogger/mirror.py
       - name: Mirror approved news posts
+        id: mirror
         env:
           PYTHONPATH: .
           SLNEWS_VIDIQ_BRIDGE_URL: 'https://everydaykit.gamingpoddagames.workers.dev/slnews247/vidiq'
@@ -41,12 +48,18 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python blogger/mirror.py
       - name: Preserve Blogger and TikTok delivery checkpoints
-        if: always()
+        if: always() && steps.mirror.outcome != 'skipped' && steps.mirror.outcome != ''
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           snapshot=$(mktemp -d)
-          cp data/sri_lanka_delivery.json "$snapshot/sri_lanka_delivery.json"
+          # Merge only journals this job owns. Other receipts can change during OAuth.
+          python - "$snapshot" <<'PYTHON'
+          import json, pathlib, sys
+          data = json.loads(pathlib.Path("data/sri_lanka_delivery.json").read_text())
+          (pathlib.Path(sys.argv[1]) / "sri_lanka_delivery.json").write_text(
+              json.dumps({k: data[k] for k in ("blogger_posts", "vidiq_tiktok", "vidiq_tiktok_limit_at") if k in data}))
+          PYTHON
           for attempt in 1 2 3; do
             git fetch --quiet origin main
             git reset --hard origin/main

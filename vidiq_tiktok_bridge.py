@@ -324,6 +324,9 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         ident = str(article.get("id", ""))
         if not re.fullmatch(r"[a-f0-9]{24}", ident) or not 0 <= now - article.get("published", 0) <= 43200:
             continue
+        official = state.get("tiktok_news", {}).get(ident, {})
+        if ident in state.get("buffer_tiktok", {}) or official.get("publish_id") or official.get("status") not in (None, "queued"):
+            continue
         record = state.get("stories", {}).get(ident, {})
         blog = state.get("blogger_posts", {}).get(ident, {})
         if not any(r.get("id") for r in record.get("receipts", {}).values() if isinstance(r, dict)) and not blog.get("id"):

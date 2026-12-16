@@ -33,9 +33,10 @@ class PerStoryReelTests(unittest.TestCase):
              patch('story_reels._media_attribution', return_value=''), \
              patch('fast_news.save'), \
              patch('telegram.upload_video', side_effect=lambda path, caption: events.append('telegram') or True), \
-             patch('facebook.upload_video', side_effect=lambda path, caption: events.append('facebook') or True):
+             patch('facebook.upload_video_receipt', side_effect=lambda path, caption: events.append('facebook') or {'id': '123', 'story_accepted': False}):
             first = publish_reels(self.state, [self.article], 1795350300)
             second = publish_reels(self.state, [self.article], 1795350310)
+        self.assertEqual(self.state['reels']['event-one']['facebook_receipt']['id'], '123')
         self.assertEqual(first['sent'], {'telegram': 1, 'facebook': 1})
         self.assertEqual(second['sent'], {'telegram': 0, 'facebook': 0})
         self.assertEqual(events, ['telegram', 'facebook'])
@@ -55,12 +56,13 @@ class PerStoryReelTests(unittest.TestCase):
              patch('story_reels._media_attribution', return_value=''), \
              patch('fast_news.save'), \
              patch('telegram.upload_video', return_value=True), \
-             patch('facebook.upload_video', return_value=True):
+             patch('facebook.upload_video_receipt', return_value=True):
             result = publish_reels(state, [article], 1795354100)
         self.assertEqual(result['sent']['facebook'], 1)
         self.assertEqual(state['reels']['event-one']['status'], 'delivered')
 
-    def test_no_image_receipts_means_no_reel(self):
+    @patch('fast_news.save')
+    def test_no_image_receipts_means_no_reel(self, save):
         with patch('fast_news.publishable', return_value=True), \
              patch('animated_bulletin.render_bulletin') as render:
             out = publish_reels({}, [self.article], 1795350300)
@@ -74,7 +76,7 @@ class PerStoryReelTests(unittest.TestCase):
              patch('story_reels._media_attribution', return_value=''), \
              patch('fast_news.save'), \
              patch('telegram.upload_video', return_value=False) as telegram, \
-             patch('facebook.upload_video', return_value=True):
+             patch('facebook.upload_video_receipt', return_value=True):
             out = publish_reels(self.state, [self.article], 1795350300)
             followup = publish_reels(self.state, [self.article], 1795350600)
         self.assertEqual(out['failed_or_uncertain'], 1)
@@ -111,7 +113,7 @@ class PerStoryReelTests(unittest.TestCase):
              patch('fast_news.save'), \
              patch('story_reels._render_reel') as render, \
              patch('telegram.upload_video') as telegram, \
-             patch('facebook.upload_video') as facebook:
+             patch('facebook.upload_video_receipt') as facebook:
             result = publish_reels(self.state, [self.article], 1795350300)
         self.assertEqual(result['rendered'], 0)
         self.assertEqual(self.state['reels'][self.article['id']]['media_status'],
@@ -130,7 +132,7 @@ class PerStoryReelTests(unittest.TestCase):
              patch('story_reels._media_attribution', return_value=''), \
              patch('animated_bulletin.render_bulletin', return_value='news.mp4'), \
              patch('telegram.upload_video', return_value=True), \
-             patch('facebook.upload_video', return_value=True):
+             patch('facebook.upload_video_receipt', return_value=True):
             result = publish_reels(self.state, [self.article], 1795350300)
         self.assertEqual(result['sent'], {'telegram': 1, 'facebook': 1})
         self.assertEqual(self.state['reels']['event-one']['format'], 'original_news_reel')
@@ -146,7 +148,7 @@ class PerStoryReelTests(unittest.TestCase):
              patch('story_reels._media_attribution', return_value=''), \
              patch('fast_news.save'), \
              patch('telegram.upload_video', return_value=True) as tg, \
-             patch('facebook.upload_video', return_value=True) as fb:
+             patch('facebook.upload_video_receipt', return_value=True) as fb:
             first = publish_reels(self.state, [self.article, second],
                                   1795350300, max_per_run=1)
             # Second story is no longer in the fresh feed, but queued.
