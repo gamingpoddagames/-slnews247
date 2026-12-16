@@ -29,7 +29,8 @@ def main():
         raise RuntimeError("Sinhala narration failed")
     pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(audio),"-ac","1","-ar","16000","-f","s16le","pipe:1"])
     samples=array("h");samples.frombytes(pcm)
-    fps=15;levels=speech_levels(samples,fps)
+    fps=24;levels=speech_levels(samples,fps)
+    emphasis=0.0
     # Build the existing branded layout once, without embedding the portrait twice.
     _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
     base=Image.open(out/"layout.png").convert("RGB")
@@ -46,7 +47,9 @@ def main():
         for i,level in enumerate(levels):
             frame=base.copy()
             t=i/fps
-            figure=actor(325,745,2.0,kind="male",pose="talk",t=t,shirt="#193754",speech=level,look=.5)
+            target=max(levels[max(0,i-3):min(len(levels),i+4)])
+            emphasis=.85*emphasis+.15*target
+            figure=actor(325,745,2.0,kind="male",pose="talk",t=t,shirt="#193754",speech=level,emphasis=emphasis,look=.5)
             svg='<svg xmlns="http://www.w3.org/2000/svg" width="650" height="485" viewBox="0 0 650 485">'+figure+'</svg>'
             with Image.open(BytesIO(cairosvg.svg2png(bytestring=svg.encode()))) as layer:
                 frame.paste(layer,(x,y),layer)
@@ -55,7 +58,7 @@ def main():
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Real-Cartoon-Cloud V19 articulated 2D actor; audio amplitude driven mouth and arm gestures; not photorealistic"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Real-Cartoon-Cloud V19 articulated 2D actor; 24 fps, audio amplitude driven mouth, smoothed alternating arm gestures and torso sway; not photorealistic"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
