@@ -25345,6 +25345,11 @@
           "id": "2438",
           "at": 1797386123.3455532,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131364583318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25362,6 +25367,11 @@
         "telegram": {
           "id": "2439",
           "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131364655318605",
+          "at": 1797390910.9135854,
           "format": "branded_news_graphic"
         }
       },
@@ -25381,6 +25391,11 @@
           "id": "2440",
           "at": 1797386123.3455532,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131364703318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25399,6 +25414,11 @@
           "id": "2441",
           "at": 1797386123.3455532,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131364823318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25412,7 +25432,18 @@
         "source": "Neth Politics",
         "published": 1797319596
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2446",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131364961318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8e3343b5b1114b4af474a937": {
@@ -25424,7 +25455,18 @@
         "source": "Neth Politics",
         "published": 1797319728
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2448",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131365177318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "11ca0d4b83b5e18126c86a49": {
@@ -25436,7 +25478,18 @@
         "source": "Neth Politics",
         "published": 1797319857
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2449",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131365291318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e1b7892ec32edeb50d9f1424": {
@@ -25448,7 +25501,13 @@
         "source": "Neth Politics",
         "published": 1797320345
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2450",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bdf6a43afd0ba1f3bc18b306": {
@@ -25483,7 +25542,18 @@
         "source": "Neth Politics",
         "published": 1797319596
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2447",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131365051318605",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "38bb8535ad4dc8a45486069d": {
@@ -25495,7 +25565,13 @@
         "source": "Neth Sports",
         "published": 1797320901
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2451",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "71c8aab7c097efce614d84a5": {
@@ -25507,7 +25583,13 @@
         "source": "Neth Sports",
         "published": 1797324121
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2452",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2cd6dd6b91294141d06f1ed9": {
@@ -25519,7 +25601,13 @@
         "source": "Siyatha News",
         "published": 1797324319
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2453",
+          "at": 1797390910.9135854,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4f7f9714bf02550978838b7c": {
@@ -25746,7 +25834,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797386123.3455532,
+  "last_scan_at": 1797390910.9135854,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -27327,6 +27415,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131360515318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "2f272de4343d2d058bfcf234": {
+      "telegram": {
+        "id": "2454",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131365387318605",
         "format": "branded_news_graphic"
       }
     }
@@ -39594,8 +39692,13 @@
         "source": "Neth International",
         "published": 1797225360
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797390910.9135854
     },
     "d3777aa7d91b2d3d5d23be57": {
       "at": 1797367890.865702,
@@ -39607,8 +39710,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797230400
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797390910.9135854
     },
     "a765825ee95bebe70781f2d5": {
       "at": 1797367890.865702,
@@ -39620,8 +39728,13 @@
         "source": "Neth Sports",
         "published": 1797231517
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797390910.9135854
     },
     "861174b8be086ed48f54e88b": {
       "at": 1797367890.865702,
@@ -40113,6 +40226,110 @@
         "link": "https://www.lankadeepa.lk/latest_news/නාමල්-හා-ජානකී-යළි-රිමාන්ඩ්/1-702089",
         "source": "Lankadeepa Latest",
         "published": 1797316140
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "619aaa42b66e88ceebc264cc": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "619aaa42b66e88ceebc264cc",
+        "title_si": "නව වසරේ පළමු පාර්ලිමේන්තු රැස්වීම ජනවාරි 5",
+        "summary_si": "නව වසරේ පළමු පාර්ලිමේන්තු රැස්වීම ජනවාරි 5 පැවැත්වේ පාර්ලිමේන්තුව ජනවාරි 05 සිට 08 දක්වා රැස්වීමට නියමිත බව පාර්ලිමේන්තුවේ මහ ලේකම් නීතිඥ කුෂානි රෝහණදීර මහත්මිය පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නව-වසරේ-පළමු-පාර්ලිමේන්තු-රැස්වීම-ජනවාරි-5/1-702094",
+        "source": "Lankadeepa Latest",
+        "published": 1797317460
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c3133d10f3f99aad9207e683": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "c3133d10f3f99aad9207e683",
+        "title_si": "රුපියල් 2,200ක වානේ පුටුව රුපියල් 20,000කට මිලදි ගෙන",
+        "summary_si": "රුහුණු විශ්වවිද්‍යාලයේ ඉංග්‍රිසි අධ්‍යනාංශය සදහා 2022 වර්ෂයේ වානේ පුටු මිලිදි ගැනිමේ දි එක් පුටුවක වෙළදපොළ මිල රුපියල් 2,200 කට ආසන්න බව නිරික්ෂණය වුවද එක් වානේ පුටුවක් සදහා රුපියල් විසිදහස (20,000) බැගින් ගෙවිම් කොට ඇති බැව් ජාතික විගණන කාර්යාලය මගින් නිකුත්කොට ඇති නවතම විගණන වාර්තාවක් මගින් අනාවරණය වි ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/රුපියල්-2-200ක-වානේ-පුටුව-රුපියල්-20-000කට-මිලදි-ගෙන/1-702088",
+        "source": "Lankadeepa Latest",
+        "published": 1797317700
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b7a8f3271aec6945135eae17": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "b7a8f3271aec6945135eae17",
+        "title_si": "හම්බන්තොට ජාත්‍යන්තර වරායට නව දොඹකර පද්ධතියක්",
+        "summary_si": "හම්බන්තොට ජාත්‍යන්තර වරායේ බහාලු‍ම් ධාරිතාව මිලියන දෙකකට වැඩි කිරීමට නව දොඹකර පද්ධතියක් හම්බන්තොට ජාත්‍යන්තර වරායට රැගෙන ඒම (12) සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/business/හම්බන්තොට-ජාත්‍යන්තර-වරායට--නව-දොඹකර-පද්ධතියක්/9-702093",
+        "source": "Lankadeepa Business",
+        "published": 1797318600
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "508c612a8526e84d95a795ca": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "508c612a8526e84d95a795ca",
+        "title_si": "නාලක ගොඩහේවා අල්ලස් කොමිසමේ අත්අඩංගුවට",
+        "summary_si": "හිටපු ඇමති ආචාර්ය නාලක ගොඩහේවා අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිසම විසින් අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://lankatruth.com/si/?p=207752",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797319054
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "26605f86f961c3857f2507fd": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "26605f86f961c3857f2507fd",
+        "title_si": "යෝශිත රාජපක්ෂගේ නඩුවක සාක්ෂි සටහන් කර ගැනේ",
+        "summary_si": "මුදල් විශුද්ධීකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂ මහතාට එරෙහිව ඉදිරිපත් කර තිබෙන නඩුවක වැඩිදුර විභාගය ජනවාරි මස 20 දක්වා කල් තැබීමට කොළඹ මහාධිකරණය නියම කළා. මෙම නඩුකරය කොළඹ මහාධිකරණ විනිසුරු උදේශ් රණතුංග මහතා ඉදිරියේ අද කැඳවනු ලැබුවා. එහිදී පැමිණිල්ලේ සාක්ෂිකරුවන්ගෙන් සාක්ෂි සටහන් කර ගැනීම සිදුවුණා. ඉන් අනතුරුව වැඩිදුර සාක්ෂි විභාගය ජනවාරි මස 20 දක්වා කල්තැබීමටද ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/45977/",
+        "source": "Neth Politics",
+        "published": 1797319596
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8e3343b5b1114b4af474a937": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "8e3343b5b1114b4af474a937",
+        "title_si": "සිරිලිය සවිය හිටපු ලේකම්වරියගෙන් අධිකරණයට ප්‍රකාශයක්",
+        "summary_si": "රක්‍ෂිත බන්ධනාගාරගත කර සිටින සිරිලිය සවිය සංවිධානයේ හිටපු ලේකම් වශයෙන් කටයුතු කළ සිතා කල්‍යාණි කුමාරි නමැත්තිය අධිකරණයට ප්‍රකාශයක් ලබා දීමට සූදානම් බව කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දුන්නා. මෙම නඩු කරය කොළඹ මහස්ත්‍රාත් අධිකරණය හමුවේ අද කැඳවූ අවස්ථාවේ දී එම සැකකාරිය වෙනුවෙන් පෙනීසිටි ජනාධිපති නීතිඥ සාලිය පීරිස් මහතා මෙම දැනුම් දීම සිදුකළා. එහිදී මහේස්ත්‍රාත්වරයා සැකකාරිය වෙත ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b7%83%e0%b7%80%e0%b7%92%e0%b6%ba-%e0%b7%84%e0%b7%92%e0%b6%a7%e0%b6%b4%e0%b7%94-%e0%b6%bd%e0%b7%9a%e0%b6%9a%e0%b6%b8%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1797319728
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "11ca0d4b83b5e18126c86a49": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "11ca0d4b83b5e18126c86a49",
+        "title_si": "නාමල් පැටළුණු ක්‍රිෂ් ගනුදෙනුවේ විමර්ශන ගැන අල්ලස් කොමිසමෙන් අධිකරණයට කරුණු දැක්වීමක්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා ඇතුළු සැකකරුවන්ට එරෙහිව කඩිනමින් අධි චෝදනා ඉදිරිපත් කිරීමට පියවර ගන්නා බව අල්ලස් කොමිසම අද කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දුන්නා. මෙම නඩු කරය කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා ඉදිරියේ අද කැඳවනු ලැබුවා. එහිදී අල්ලස් කොමිසමේ නිලධාරිණිය අධිකරණයට දැනුම් දුන්නේ මෙම සිද්ධිය සම්බන්ධයෙන් තවදුරටත් විමර්ශන සිදුකරන බවයි. ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%8f%e0%b6%b8%e0%b6%bd%e0%b7%8a-%e0%b6%b4%e0%b7%90%e0%b6%a7%e0%b7%85%e0%b7%94%e0%b6%ab%e0%b7%94-%e0%b6%9a%e0%b7%8a%e0%b6%bb%e0%b7%92%e0%b7%82%e0%b7%8a-%e0%b6%9c%e0%b6%b1/",
+        "source": "Neth Politics",
+        "published": 1797319857
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7af317fa54636f9662ea5e64": {
+      "at": 1797390910.9135854,
+      "article": {
+        "id": "7af317fa54636f9662ea5e64",
+        "title_si": "යෝෂිත රාජපක්ෂගේ නඩුවක සාක්ෂි සටහන් කර ගැනේ",
+        "summary_si": "මුදල් විශුද්ධීකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂ මහතාට එරෙහිව ඉදිරිපත් කර තිබෙන නඩුවක වැඩිදුර විභාගය ජනවාරි මස 20 දක්වා කල් තැබීමට කොළඹ මහාධිකරණය නියම කළා. මෙම නඩුකරය කොළඹ මහාධිකරණ විනිසුරු උදේශ් රණතුංග මහතා ඉදිරියේ අද කැඳවනු ලැබුවා. එහිදී පැමිණිල්ලේ සාක්ෂිකරුවන්ගෙන් සාක්ෂි සටහන් කර ගැනීම සිදුවුණා. ඉන් අනතුරුව වැඩිදුර සාක්ෂි විභාගය ජනවාරි මස 20 දක්වා කල්තැබීමටද ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/45977/",
+        "source": "Neth Politics",
+        "published": 1797319596
       },
       "status": "queued",
       "destinations": {}
@@ -44595,6 +44812,42 @@
       },
       "status": "queued",
       "queued_at": 1797386123.3455532
+    },
+    "90f5c60bb8f1ab475c4a4ec4": {
+      "article": {
+        "id": "90f5c60bb8f1ab475c4a4ec4",
+        "title_si": "Meta සමාගමට අයත් WhatsApp, Instagram සහ Facebook සමාජ මාධ්‍ය ජාලා බිඳ වැටෙයි",
+        "summary_si": "Meta සමාගමට අයත් WhatsApp, Instagram සහ Facebook සමාජ මාධ්‍ය ජාලා බිඳ වැටී තිබෙනවා. මේ හේතුවෙන් පරිශීලකයින් රැසකට එම යෙදුම් වෙත පිවිසීමේදී සහ ඒවා භාවිත කිරීමේදී ගැටලු මතුව ඇති බවයි වාර්තා වන්නේ. පසුගිය පැය 24 තුළ Instagram සම්බන්ධයෙන් පැමිණිලි 1,000කට ආසන්න සංඛ්‍යාවක් සහ WhatsApp සම්බන්ධයෙන් පැමිණිලි 1,500කට ආසන්න සංඛ්‍යාවක් වාර්තා වී ඇතැයි සදහන්. එමෙන්ම Facebook සම්බන්ධයෙන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/meta-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%9c%e0%b6%b8%e0%b6%a7-%e0%b6%85%e0%b6%ba%e0%b6%ad%e0%b7%8a-whatsapp-instagram-%e0%b7%83%e0%b7%84-facebook-%e0%b7%83%e0%b6%b8%e0%b7%8f%e0%b6%a2-%e0%b6%b8%e0%b7%8f/",
+        "source": "Neth International",
+        "published": 1797225360
+      },
+      "status": "queued",
+      "queued_at": 1797390910.9135854
+    },
+    "d3777aa7d91b2d3d5d23be57": {
+      "article": {
+        "id": "d3777aa7d91b2d3d5d23be57",
+        "title_si": "සරසවි සියල්ලේ අධ්‍යයන වර්ෂය එකම දිනයක",
+        "summary_si": "රාජ්‍ය විශ්වවිද්‍යාල සියල්ලේම නව අධ්‍යයන වර්ෂය එකම දිනයකදී එනම් සැප්තැම්බර් මාසය ඉලක්ක කරමින් ආරම්භ කිරීමේ යෝජනාවක් සම්බන්ධයෙන් උසස් අධ්‍යාපනය පිළිබඳ අනු කාරක සභාවේ දී අවධානය යොමුව ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/සරසවි-සියල්ලේ-අධ්‍යයන-වර්ෂය-එකම-දිනයක/1-702014",
+        "source": "Lankadeepa Latest",
+        "published": 1797230400
+      },
+      "status": "queued",
+      "queued_at": 1797390910.9135854
+    },
+    "a765825ee95bebe70781f2d5": {
+      "article": {
+        "id": "a765825ee95bebe70781f2d5",
+        "title_si": "ඉන්දියාවට එරෙහිව එළව එළවා පහරදුන් ශ්‍රී ලංකාව ගැන රෝහිත් ශර්මා කතා කරයි",
+        "summary_si": "ශ්‍රී ලංකාව සමග ඊයේ පැවති තරගයේදි කණ්ඩායමක් ලෙස තමන් අසමත් වූ බව ඉන්දීය ක්‍රීඩක රෝහිත් ශර්මා පවසනවා. පන්දු යැවීම, පන්දු රැකීම සහ පිතිකරණ යන අංශ තුනෙන්ම ශ්‍රී ලංකාව ඉන්දියාවට වඩා ඉදිරියෙන් සිටි බවයි තරගයෙන් පසු පැවති මාධ්‍ය හමුවේදී ඔහු වැඩිදුරටත් පැවසුවේ. කණ්ඩායමක් ලෙස තමන් ලැබූ මෙම පරාජය සහ ඊට හේතුවූ කණ්ඩායමේ දුර්වලතා පිළිගැනීමට ලැජ්ඡා නොවන ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80-%e0%b6%91%e0%b7%85%e0%b7%80-%e0%b6%91%e0%b7%85%e0%b7%80/",
+        "source": "Neth Sports",
+        "published": 1797231517
+      },
+      "status": "queued",
+      "queued_at": 1797390910.9135854
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -45834,7 +46087,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797386327.083956,
+      "checked_at": 1797391111.3848083,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
