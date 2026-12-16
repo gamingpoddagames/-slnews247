@@ -169,6 +169,21 @@ def build_scene_images(article, script, directory):
 
 def render_bulletin(article, output_path='output/animated_news_bulletin.mp4'):
     """Three-scene vertical Sinhala voice bulletin; never copy TV footage."""
+    # The approved studio format is the default for original factual bulletins.
+    # Never replace verified event images or bypass strict media policy.
+    from event_media_policy import required
+    if (os.getenv("SLNEWS_STUDIO_PRESENTER","false").lower()=="true"
+            and not required() and not article.get("require_event_media")
+            and (not article.get("require_real_photo") and os.getenv("NEWS_REQUIRE_REAL_MEDIA","false").lower()!="true"
+                 or os.getenv("NEWS_ALLOW_FACTUAL_GRAPHICS","false").lower()=="true")):
+        from real_photo import select_real_photo
+        try:
+            photo, _, _ = select_real_photo(article)
+        except Exception:
+            photo = None
+        if not photo:
+            from scripts.realistic_presenter_review import render_presenter
+            return render_presenter(article, output_path)
     import math
     from mutagen.mp3 import MP3
     from voice import create_voice
