@@ -25161,6 +25161,11 @@
           "id": "2425",
           "at": 1797375264.8056133,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131359699318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25178,6 +25183,11 @@
         "telegram": {
           "id": "2426",
           "at": 1797375264.8056133,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131359747318605",
+          "at": 1797386123.3455532,
           "format": "branded_news_graphic"
         }
       },
@@ -25197,6 +25207,11 @@
           "id": "2427",
           "at": 1797375264.8056133,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131359843318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25215,6 +25230,11 @@
           "id": "2428",
           "at": 1797375264.8056133,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131359921318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -25228,7 +25248,18 @@
         "source": "Siyatha News",
         "published": 1797313898
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2434",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131360065318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1d1f1f8087509b0d8f5f9170": {
@@ -25240,7 +25271,18 @@
         "source": "Siyatha News",
         "published": 1797314177
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2435",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131360185318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c3f3de0d7c5956f02550016f": {
@@ -25252,7 +25294,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797315120
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2436",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131360287318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "277d7b7dc67dd163c4411052": {
@@ -25264,7 +25317,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797316140
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2437",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131360371318605",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "619aaa42b66e88ceebc264cc": {
@@ -25276,7 +25340,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797317460
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2438",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c3133d10f3f99aad9207e683": {
@@ -25288,7 +25358,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797317700
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2439",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b7a8f3271aec6945135eae17": {
@@ -25300,7 +25376,13 @@
         "source": "Lankadeepa Business",
         "published": 1797318600
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2440",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "508c612a8526e84d95a795ca": {
@@ -25312,7 +25394,13 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797319054
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2441",
+          "at": 1797386123.3455532,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "26605f86f961c3857f2507fd": {
@@ -25658,7 +25746,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797375264.8056133,
+  "last_scan_at": 1797386123.3455532,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -27229,6 +27317,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131322001318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "398b6b157c5e5ba4b8ce1ea6": {
+      "telegram": {
+        "id": "2442",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131360515318605",
         "format": "branded_news_graphic"
       }
     }
@@ -39442,8 +39540,13 @@
         "source": "Lankadeepa Business",
         "published": 1797224220
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797386123.3455532
     },
     "90e53d41a027fc66a5f247fe": {
       "at": 1797349241.8315415,
@@ -39455,8 +39558,13 @@
         "source": "Siyatha News",
         "published": 1797224309
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797386123.3455532
     },
     "40ec77eb1bb13fcbe28c8c03": {
       "at": 1797349241.8315415,
@@ -39468,8 +39576,13 @@
         "source": "Lankadeepa Business",
         "published": 1797224340
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797386123.3455532
     },
     "90f5c60bb8f1ab475c4a4ec4": {
       "at": 1797349241.8315415,
@@ -39896,6 +40009,110 @@
         "link": "https://www.lankadeepa.lk/latest_news/ගෙදර-ලක්ෂ-33ක-රන්-බඩු-හා-මුදල්-රු--30000ක්-සොරකම්-කළ-පුතා-අත්අඩංගුවට/1-702077",
         "source": "Lankadeepa Latest",
         "published": 1797307380
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f2321199677b38a405eb5836": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "f2321199677b38a405eb5836",
+        "title_si": "ක්‍රිෂ් නඩුවට නාමල් අදත් අධිකරණයට",
+        "summary_si": "රිමාන්ඩ් භාරයට පත්කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා කොළඹ මහේස්ත්‍රාත් අධිකරණයට රැගෙන විත් තිබෙනවා. ක්‍රිෂ් ගනුදෙනුව සම්බන්ධ නඩුකරය අද කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අධිකරණය හමුවේ කැඳවීමට නියමිතයි. එම නඩුකරයට ඉදිරිපත් කිරීම සඳහා සැකකාර නාමල් රාජපක්ෂ මහතා බන්ධනාගාර නිලධාරින් විසින් එලෙස අධිකරණයට රැගෙන විත් තිබෙනවා.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%8a%e0%b6%bb%e0%b7%92%e0%b7%82%e0%b7%8a-%e0%b6%b1%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b6%b1%e0%b7%8f%e0%b6%b8%e0%b6%bd%e0%b7%8a-%e0%b6%85%e0%b6%af%e0%b6%ad%e0%b7%8a/",
+        "source": "Neth Politics",
+        "published": 1797308498
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "efa89e9519c522dde9728dbe": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "efa89e9519c522dde9728dbe",
+        "title_si": "ඇමති විජිත රුසියාවේ සංචාරයකට",
+        "summary_si": "විදේශ කටයුතු, විදේශ රැකියා සහ සංචාරක අමාත්‍ය විජිත හේරත් මහතා දෙසැම්බර් 16 සිට 18 දක්වා රුසියානු සමූහාණ්ඩුවේ නිල සංචාරයක නිරත වීමට නියමිත බව එම අමාත්‍යංශය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඇමති-විජිත-රුසියාවේ-සංචාරයකට/1-702086",
+        "source": "Lankadeepa Latest",
+        "published": 1797312060
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "95d4b89c9c01388d8cc3d59c": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "95d4b89c9c01388d8cc3d59c",
+        "title_si": "ඇමේසන් වනාන්තරයේ ආරක්ෂකයා රාඕනි මෙටුක්ටිරේ දිවි ගමනට සමුදෙයි",
+        "summary_si": "ඇමේසන් වැසි වනාන්තරය සුරැකීම සහ ආදිවාසී ජනතාවගේ ඉඩම් අයිතිවාසිකම් වෙනුවෙන් දශක ගණනාවක් පුරා ජාත්‍යන්තර මට්ටමින් හඬ නැඟූ බ්‍රසීලයේ කයාපෝ (Kayapó) ගෝත්‍රික නායක රාඕනි මෙටුක්ටිරේ (Raoni Metuktire) ඊයේ (14) අභාවප්‍රාප්ත විය. මියයන විට ඔහු වයස අවුරුදු 94ක පමණ වියේ පසු වූ බව විදෙස් මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://siyathanews.lk/archives/175346",
+        "source": "Siyatha News",
+        "published": 1797313547
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5ad9fdffff74de40ecc5b325": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "5ad9fdffff74de40ecc5b325",
+        "title_si": "අවසන් තීරණයක් ගැනීමට GMOA අද රැස්වෙයි",
+        "summary_si": "වැටුප් හා දීමනා ගැටලු ඇතුළු සිය වෘත්තීය ඉල්ලීම්වලට බලධාරීන් විසින් නිසි විසඳුම් ලබා නොදීමට එරෙහිව ඉදිරියේදී ගනු ලබන වෘත්තීය සමිති ක්‍රියාමාර්ග සම්බන්ධයෙන් අවසන් තීරණයක් ගැනීම සඳහා රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමයේ (GMOA) මධ්‍යම කාරක සභාව සහ විධායක කමිටුව අද (15) රැස්වීමට නියමිතව ඇත.",
+        "link": "https://siyathanews.lk/archives/175349",
+        "source": "Siyatha News",
+        "published": 1797313785
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0f924870fd4c3ea559058c61": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "0f924870fd4c3ea559058c61",
+        "title_si": "නාමල් අධිකරණයට",
+        "summary_si": "රක්ෂිත බන්ධනාගාර භාරයට පත්කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා අද(15) කොළඹ මහේස්ත්‍රාත් අධිකරණයට රැගෙන විත් තිබේ. ක්‍රිෂ් ගනුදෙනුව සම්බන්ධ නඩුකරය අද කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අධිකරණය හමුවේ කැඳවීමට නියමිතයි. එම නඩුකරයට ඉදිරිපත් කිරීම සඳහා සැකකාර නාමල් රාජපක්ෂ මහතාව බන්ධනාගාර නිලධාරින් විසින් අධිකරණයට රැගෙන විත් තිබේ.",
+        "link": "https://siyathanews.lk/archives/175352",
+        "source": "Siyatha News",
+        "published": 1797313898
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "1d1f1f8087509b0d8f5f9170": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "1d1f1f8087509b0d8f5f9170",
+        "title_si": "විශ්වවිද්‍යාල අනධ්‍යයන සේවකයින් හෙට යළි වැඩවර්ජනයක",
+        "summary_si": "වැටුප් විෂමතා ඇතුළු සිය වෘත්තීය ඉල්ලීම්වලට බලධාරීන්ගෙන් මෙතෙක් නිසි ප්‍රතිචාරයක් නොලැබීමට විරෝධය පළ කරමින්, හෙට (16) දිනයේ යළිත් දිවයින පුරා රාජ්‍ය විශ්වවිද්‍යාලවල සංකේත වැඩවර්ජනයක නිරත වීමට විශ්වවිද්‍යාල අනධ්‍යයන කාර්ය මණ්ඩල තීරණය කර තිබේ. විශ්වවිද්‍යාලීය අනධ්‍යයන කාර්ය මණ්ඩලයේ සමගි සේවක සංගමයේ සමුළු ලේකම් පී. පී. නිශාන්ත අද (15) මාධ්‍ය වෙත අදහස් දක්වමින් මේ බව තහවුරු කළේය.",
+        "link": "https://siyathanews.lk/archives/175355",
+        "source": "Siyatha News",
+        "published": 1797314177
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c3f3de0d7c5956f02550016f": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "c3f3de0d7c5956f02550016f",
+        "title_si": "රාජකාරි වෙලාවේදී කාන්තාවකට බත් පාරසල් දෙන්න ගිහින්: පී.සීගේ වැඩ තහනම්",
+        "summary_si": "කළුතර මහජන ක්‍රීඩාංගනයේ සංගීත සංදර්ශනයක බුද්ධි ආවේෂණ රාජකාරී යොදවා සිටි කොස්තාපල්වරයෙකු නිසි අවසරයක් නොලබා, සිය රාජකාරිය නිසි අයුරින් නොකර රාජකාරී ස්ථානයෙන් පිටව කළුතර දකුණ බඩු ගබඩා පාර නිවසකට ගොස් ඔහුට ලබාදුන් රාත්‍රී ආහාර පාර්සලය කාන්තාවකට ලබාදීම සම්බන්ධයෙන් රාජකාරී වැඩ තහනම් කළ බව පොලිස් විශේෂ කාර්යාංශය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජකාරි-වෙලාවේදී-කාන්තාවකට-බත්-පාරසල්-දෙන්න-ගිහින්:-පී-සීගේ-වැඩ-තහනම්/1-702087",
+        "source": "Lankadeepa Latest",
+        "published": 1797315120
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "277d7b7dc67dd163c4411052": {
+      "at": 1797386123.3455532,
+      "article": {
+        "id": "277d7b7dc67dd163c4411052",
+        "title_si": "නාමල් හා ජානකී යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් සිදුකරනු ලබන විමර්ශනයට අදාලව අත්අඩංගුවට ගෙන රක්ෂිත බන්ධනාගාර ගත කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතා හා එම සමාගමේ හිටපු අධ්‍යක්ෂකවරියක වන ජානකි සිරිවර්ධන ලබන 29 දක්වා තවදුරටත් රක්ෂිත බන්ධනාගාරගත කරන ලෙස කොළඔ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම අද (15) නියෝග කර කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නාමල්-හා-ජානකී-යළි-රිමාන්ඩ්/1-702089",
+        "source": "Lankadeepa Latest",
+        "published": 1797316140
       },
       "status": "queued",
       "destinations": {}
@@ -44342,6 +44559,42 @@
       },
       "status": "queued",
       "queued_at": 1797375264.8056133
+    },
+    "8d7953f7238afa7e9703661a": {
+      "article": {
+        "id": "8d7953f7238afa7e9703661a",
+        "title_si": "මුල් මාස 11 දී සංචාරක ආදායම සියයට 6.9 කින් පහළට",
+        "summary_si": "මේ වසරේ ජනවාරි සිට නොවැම්බර් දක්වා ගත වූ මාස 11ක කාලය තුළ සංචාරක කර්මාන්තය හරහා මෙරට වෙත හිමිව ඇති ආදායම එක්සත් ජනපද ඩොලර් මිලියන 2,710ක් ලෙස සටහන්ව තිබේ. මෙය 2025 වසරේ එම කාලසීමාවේදී හිමි වූ එක්සත් ජනපද ඩොලර් මිලියන 2,911 ට සාපේක්ෂව සියයට 6. 9 ක අඩුවිමකි.",
+        "link": "https://www.lankadeepa.lk/business/මුල්-මාස-11-දී-සංචාරක-ආදායම-සියයට-6-9-කින්-පහළට/9-702029",
+        "source": "Lankadeepa Business",
+        "published": 1797224220
+      },
+      "status": "queued",
+      "queued_at": 1797386123.3455532
+    },
+    "90e53d41a027fc66a5f247fe": {
+      "article": {
+        "id": "90e53d41a027fc66a5f247fe",
+        "title_si": "Facebook, WhatsApp සහ Instagram සේවාවලට බාධා",
+        "summary_si": "මෙටා සමාගමට අයත් Facebook, WhatsApp සහ Instagram සමාජ මාධ්‍ය ජාලවල සේවා කටයුතුවලට බාධා එල්ල වී ඇති බව විදෙස් මාධ්‍ය වාර්තා කරනවා. ඒ අනුව, පණිවිඩ හුවමාරු කිරීමේ අපහසුතා, යෙදුම් නිසි පරිදි ක්‍රියාත්මක නොවීම සහ අන්තර්ගතයන් යාවත්කාලීන නොවීම සම්බන්ධයෙන් පරිශීලකයින් රැසක් පැමිණිලි කර ඇති බව සඳහන්.",
+        "link": "https://siyathanews.lk/archives/175291",
+        "source": "Siyatha News",
+        "published": 1797224309
+      },
+      "status": "queued",
+      "queued_at": 1797386123.3455532
+    },
+    "40ec77eb1bb13fcbe28c8c03": {
+      "article": {
+        "id": "40ec77eb1bb13fcbe28c8c03",
+        "title_si": "බත් පිගානක වියදම ඔක්තෝබරයේ සියයට 13 කින් ඉහළට - ඇඩ්වොකාටා බත් කරි දර්ශකය (BCI) පවසයි",
+        "summary_si": "මෙරට ජනතාවගේ ප්‍රධාන ආහාර වේල වන බත් සහ ව්‍යාංජන සඳහා ඔක්තෝබර් මාසයේදී සතියක් සඳහා වැය වූ මුදල රුපියල් 2,524ක් වන බව මෙරට ක්‍රියාත්මක පර්යේෂණ ආයතනයක් වන ඇඩ්වොකාටා ආයතනය පවසයි. එම ආයතනය මාසිකව සකසන බත් කරි ඉන්ඩිකේටර් (BCI) දර්ශකයේ ඔක්තෝබරය සඳහා වන දත්ත ඉදිරිපත් කරමින් මෙම කරුණු සඳහන් කර තිබේ. සාමාජිකයින් හතර දෙනෙකුගෙන් යුත් පවුලකට සතියකට අවශ්‍ය සාමාන්‍ය බත් සහ ව්‍යාංජන වේලක් සකසා ගැනීමට වැයවන මුදල මෙහිදී ගණන් බැලේ.",
+        "link": "https://www.lankadeepa.lk/business/බත්-පිගානක-වියදම-ඔක්තෝබරයේ-සියයට-13-කින්-ඉහළට---ඇඩ්වොකාටා-බත්-කරි-දර්ශකය-(BCI)-පවසයි/9-702030",
+        "source": "Lankadeepa Business",
+        "published": 1797224340
+      },
+      "status": "queued",
+      "queued_at": 1797386123.3455532
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -45581,7 +45834,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797375510.4594448,
+      "checked_at": 1797386327.083956,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
