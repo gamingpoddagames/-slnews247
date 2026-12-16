@@ -57,7 +57,7 @@ jobs:
           fi
       - name: Validate restored production resources
         run: |
-          python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py scripts/live_render_monitor.py
+          python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py scripts/live_render_monitor.py scripts/studio_globe.py
           python -c 'from scripts.presenter_motion import PresenterMotion'
           python - <<'PY'
           from scripts.sinhala_visemes import units,timeline,SHAPES
@@ -85,7 +85,10 @@ jobs:
           assert np.count_nonzero(m.map_mask>.2)>1000, "No map background detected"
           c=np.asarray(m.frame(2.5,0.0))
           assert np.any(a[m.map_mask>.5]!=c[m.map_mask>.5]), "Map is static"
-          print("Nose protection, speech and animated map checks passed")
+          g=m.globe
+          blank=np.zeros_like(a)
+          assert np.any(g.apply(blank.copy(),m.map_mask,0)!=g.apply(blank.copy(),m.map_mask,5)), "Globe is not rotating"
+          print("Nose protection, speech and rotating globe checks passed")
           from pathlib import Path
           out=Path("output/realistic_presenter_review");out.mkdir(parents=True,exist_ok=True)
           sheet=Image.new("RGB",(m.w*3,m.h))
@@ -98,7 +101,7 @@ jobs:
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: slnews-animated-world-map-review
+          name: slnews-rotating-globe-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
