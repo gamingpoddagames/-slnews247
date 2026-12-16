@@ -48,7 +48,7 @@ def main():
     x,y=(720-photo.width)//2,132
     end_y=y+photo.height
     draw.rectangle((0,end_y,720,end_y+34),fill="#102c50")
-    draw.text((22,end_y+7),"AI NEWS PRESENTER",font=latin_font(17,bold=True),fill="white")
+    draw.text((22,end_y+7),"SL NEWS 24/7",font=latin_font(17,bold=True),fill="white")
     draw.rectangle((0,end_y+34,720,1280),fill="#a71930")
     headline=article["title_si"]
     size,lines,step=fit_headline(draw,headline,width=650,max_height=1200-(end_y+65),start_size=34,min_size=18,bold=True)
@@ -59,6 +59,7 @@ def main():
     source=urlparse(article["link"]).netloc.removeprefix("www.")
     draw.line((30,1210,690,1210),fill="#e3a765",width=2)
     draw.text((30,1225),"SOURCE  |  "+source,font=latin_font(21,bold=True),fill="white")
+    draw.text((690,1256),"AI-generated anchor",font=latin_font(12),fill="#ffe1a2",anchor="ra")
     dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     from scripts.live_render_monitor import LiveMonitor
