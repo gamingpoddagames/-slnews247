@@ -25,11 +25,14 @@ def main():
         raise SystemExit("No recent sourced news in delivery records")
     out=Path("output/realistic_presenter_review");out.mkdir(parents=True,exist_ok=True)
     audio=out/"voice.mp3"
-    if not create_voice(script,str(audio)):
+    timing=out/"phrase-timing.json"
+    if not create_voice(script,str(audio),timing_path=timing):
         raise RuntimeError("Sinhala narration failed")
     pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(audio),"-ac","1","-ar","16000","-f","s16le","pipe:1"])
     samples=array("h");samples.frombytes(pcm)
     fps=24;levels=speech_levels(samples,fps)
+    from scripts.sinhala_visemes import timeline
+    shapes=timeline(json.loads(timing.read_text()),levels,fps)
     emphasis=0.0
     # A single full-width original studio shot, with no artificial side panels.
     from image import draw_mixed, fit_headline, latin_font
@@ -66,7 +69,7 @@ def main():
             t=i/fps
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
             emphasis=.85*emphasis+.15*target
-            frame.paste(motion.frame(t,level),(x,y))
+            frame.paste(motion.frame(t,*shapes[i]),(x,y))
             # Original studio branding remains visible inside the portrait.
             proc.stdin.write(frame.tobytes())
             monitor.update(frame,i,len(levels),fps)
@@ -75,7 +78,7 @@ def main():
         monitor.update(frame,len(levels)-1,len(levels),fps,final=True)
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Approved AI portrait, 24 fps, CPU landmark-based facial animation; stationary hands; approximate audio-amplitude lip motion, not generative video"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Approved AI portrait, 24 fps, CPU landmark-based facial animation; stationary hands; Sinhala text-guided visemes with measured phrase durations and approximate within-phrase timing, not generative video"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
