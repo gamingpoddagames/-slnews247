@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T14:06:44Z",
-  "reason": "approved_production_activation",
+  "timestamp": "2026-12-16T17:49:46Z",
+  "reason": "stale_production_run",
   "last_success_run_id": 49812750281,
-  "note": "Run normal delivery with existing receipts and authorization checks after PR #1."
+  "note": "Last success at 14:02:17 UTC. Latest runs completed; no active news run at recheck."
 }
