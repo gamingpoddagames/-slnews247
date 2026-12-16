@@ -33,6 +33,7 @@ jobs:
           sudo apt-get install -y libcairo2
           python -m pip install cairosvg
           python -m py_compile scripts/cartoon_motion_v19.py scripts/realistic_presenter_review.py
+          python -c 'from scripts.cartoon_motion_v19 import actor; import cairosvg; a=actor(325,745,2,pose="talk",speech=0,emphasis=0); b=actor(325,745,2,pose="talk",speech=1,emphasis=1); assert a!=b; cairosvg.svg2png(bytestring=("<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"485\">"+b+"</svg>").encode())'
           mkdir -p assets/sinhala_fonts
           curl -fLsS --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
       - name: Render recent sourced news
@@ -42,7 +43,7 @@ jobs:
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: cartoon-v19-sinhala-news-review
+          name: cartoon-v20-sinhala-news-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
