@@ -41,10 +41,12 @@ jobs:
           python -c "from PIL import Image; Image.open('assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png').convert('RGB').save('assets/news_presenter.webp')"
           python -m scripts.realistic_presenter_review
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
+          ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: cartoon-v21-sinhala-news-review
+          name: cartoon-v22-sinhala-news-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
+            output/realistic_presenter_review/contact.jpg
           retention-days: 3
