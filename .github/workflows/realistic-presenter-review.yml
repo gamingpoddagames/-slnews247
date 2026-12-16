@@ -27,7 +27,7 @@ jobs:
             .production-venv
             .production-cache/huggingface
             assets/sinhala_fonts
-          key: news-production-v1-${{ runner.os }}-${{ runner.arch }}-py310-${{ hashFiles('requirements.txt', 'voice.py') }}
+          key: news-production-v2-${{ runner.os }}-${{ runner.arch }}-py310-${{ hashFiles('requirements.txt', 'voice.py') }}
       - name: Ensure system rendering tools
         run: |
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || ! ldconfig -p | grep 'libcairo.so.2' >/dev/null; then
@@ -37,12 +37,12 @@ jobs:
           ffmpeg -version | head -n 1
       - name: Prepare reusable Python environment
         run: |
-          if [ ! -x .production-venv/bin/python ] || ! .production-venv/bin/python -c 'import torch, TTS, cairosvg, PIL, huggingface_hub'; then
+          if [ ! -x .production-venv/bin/python ] || ! .production-venv/bin/python -c 'import torch, TTS, cairosvg, PIL, huggingface_hub, mediapipe, cv2'; then
             rm -rf .production-venv
             python -m venv .production-venv
             .production-venv/bin/python -m pip install -r requirements.txt
             .production-venv/bin/python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-            .production-venv/bin/python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1' cairosvg
+            .production-venv/bin/python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1' cairosvg 'mediapipe==0.10.21' 'opencv-contrib-python==4.11.0.86'
           fi
           echo "$GITHUB_WORKSPACE/.production-venv/bin" >> "$GITHUB_PATH"
           mkdir -p assets/sinhala_fonts
@@ -51,8 +51,8 @@ jobs:
           fi
       - name: Validate restored production resources
         run: |
-          python -m py_compile scripts/broadcast_presenter_v21.py scripts/realistic_presenter_review.py
-          python -c 'from scripts.broadcast_presenter_v21 import presenter; import cairosvg; a=presenter(0,0,0); b=presenter(1,1,1); assert a!=b; cairosvg.svg2png(bytestring=b.encode())'
+          python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py
+          python -c 'from scripts.presenter_motion import PresenterMotion'
       - name: Render recent sourced news
         run: |
           python -c "from PIL import Image; Image.open('assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png').convert('RGB').save('assets/news_presenter.webp')"
@@ -61,7 +61,7 @@ jobs:
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: cartoon-v22-sinhala-news-review
+          name: approved-portrait-sinhala-news-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
