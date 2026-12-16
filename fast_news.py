@@ -732,6 +732,32 @@ def share_editorial_update(state, articles, now, preview):
     return 'no_new_reviewed_brief'
 
 
+def reconcile_stories(state, articles, now):
+    """Keep recent delivery evidence even when an earlier article shares a title."""
+    stories = state.setdefault('stories', {})
+    for article in articles:
+        old = stories.get(article['id'], {})
+        prior = old.get('article') or {}
+        if (article.get('source') != OFFICIAL_WEATHER_SOURCE or not prior
+                or prior.get('link') == article.get('link') or old.get('uncertain')):
+            continue
+        # CAP warnings reuse their Sinhala headline. An earlier title-only
+        # receipt issued after this warning may already cover it. In that
+        # case retain the original key and do not replay the alert.
+        receipts = [r.get('at', 0) for name in ('receipts', 'receipt_conflicts')
+                    for r in (old.get(name) or {}).values() if isinstance(r, dict)]
+        if article['published'] > max([prior.get('published', 0)] + receipts):
+            article['id'] = fingerprint(OFFICIAL_WEATHER_SOURCE + article['link'])
+    active = {a['id'] for a in articles}
+    state['stories'] = {
+        key: record for key, record in stories.items()
+        if key in active or record.get('uncertain')
+        or now - record['article']['published'] < 7 * 86400
+        or any(now - r.get('at', 0) < 7 * 86400
+               for r in (record.get('receipts') or {}).values() if isinstance(r, dict))
+    }
+
+
 def main():
     # Real media first, but never hold verified news solely for missing images.
     from event_media_policy import required
@@ -748,6 +774,7 @@ def main():
 
     # No demo/sample posts: only verified real stories with reviewed photos.
     articles, health = collect(now)
+    reconcile_stories(state, articles, now)
     known = {a['id']: a for a in articles}
     for record in state.get('stories', {}).values():
         article = record.get('article') or {}
@@ -758,9 +785,6 @@ def main():
     for article in articles:
         if publishable(article):
             state.setdefault('stories', {}).setdefault(article['id'], {'article': article, 'receipts': {}})
-    # Keep receipts long enough to suppress repeats after delayed schedules.
-    state['stories'] = {key: val for key, val in state.get('stories', {}).items()
-                        if now - val['article']['published'] < 7 * 24 * 3600}
     state['videos'] = {key: val for key, val in state.get('videos', {}).items()
                        if now - val['at'] < 7 * 24 * 3600}
     report = {'preview': preview, 'feeds': health, 'fresh_unique_articles': len(articles),

@@ -114,3 +114,24 @@ class DeliveryTests(unittest.TestCase):
         self.assertEqual(problems({'tiktok_buffer': {'status': 'rate_limited'}},
                                   {'status': 'ready'}), ['tiktok_buffer'])
         self.assertEqual(problems({'preview': True}, {}), [])
+
+    def test_repeated_warning_title_keeps_recent_delivery(self):
+        now = 2000000
+        item = {'id': 'same', 'link': 'https://example.org/current.xml',
+                'source': fast_news.OFFICIAL_WEATHER_SOURCE, 'published': now - 400}
+        record = {'article': dict(item, link='https://example.org/old.xml', published=1),
+                  'receipts': {'facebook': {'id': 'fb', 'at': now - 200},
+                               'telegram': {'id': 'tg', 'at': now - 200}}}
+        state = {'stories': {'same': record}}
+        fast_news.reconcile_stories(state, [item], now)
+        self.assertEqual(item['id'], 'same')
+        with patch.object(fast_news, 'publishable', return_value=True):
+            sender = Mock()
+            fast_news.deliver(state, [item], now, sender=sender)
+            sender.assert_not_called()
+        later = dict(item, link='https://example.org/next.xml', published=now)
+        fast_news.reconcile_stories(state, [later], now)
+        self.assertNotEqual(later['id'], 'same')
+        retry = dict(later, id='same')
+        fast_news.reconcile_stories(state, [retry], now + 60)
+        self.assertEqual(later['id'], retry['id'])
