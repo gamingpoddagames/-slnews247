@@ -26,6 +26,16 @@ class PresenterMotion:
         pts=np.array([(.235,.910),(.265,.897),(.310,.900),(.337,.925),(.337,.974),(.270,.978),(.235,.953)])
         cv2.fillPoly(watch,[np.int32(pts*[self.w,self.h])],255)
         self.image=cv2.inpaint(self.image,watch,9,cv2.INPAINT_TELEA)
+        # Animate the existing blue world-map display, not the anchor or logo.
+        with mp.solutions.selfie_segmentation.SelfieSegmentation(model_selection=0) as seg:
+            person=seg.process(self.image).segmentation_mask
+        background=np.float32(person<.12)
+        background=cv2.erode(background,np.ones((13,13),np.uint8))
+        background=cv2.GaussianBlur(background,(0,0),3)
+        rgb=self.image.astype(np.float32)
+        blue=np.clip((rgb[:,:,2]-rgb[:,:,0]-35)/65,0,1)
+        logo_guard=1-np.clip((u-.65)/.035,0,1)*np.clip((.25-v)/.025,0,1)
+        self.map_mask=background*blue*logo_guard*np.clip((.88-v)/.08,0,1)
         self.hands=[]
         self.inner_lip=self.face[[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]]
         self.lip_color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
@@ -54,7 +64,7 @@ class PresenterMotion:
         l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
         mid=(u+l)*.5
         half=(l-u)*.5
-        factor=.025+.98*level
+        factor=.025+1.10*level
         tu=mid-half*factor; tl=mid+half*factor
         top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
         bottom=l+self.mouth_width*.14
@@ -88,5 +98,12 @@ class PresenterMotion:
         depth=.009*math.sin(t*1.05)+.003*math.sin(t*.49)
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
+        # Slow display motion and travelling light across the original map.
+        dx+=self.map_mask*(2.8*math.sin(t*.55)+1.1*math.sin(t*.23))
+        dy+=self.map_mask*.9*math.sin(t*.48)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
+        phase=(self.xx/self.w+.20*self.yy/self.h-t*.12)%1.
+        sweep=np.exp(-((phase-.5)/.085)**2)
+        glow=self.map_mask*(.045*math.sin(t*.8)+.12*sweep)
+        frame=np.uint8(np.clip(frame.astype(np.float32)*(1+glow[...,None]),0,255))
         return Image.fromarray(frame)
