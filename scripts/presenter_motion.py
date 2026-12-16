@@ -18,14 +18,14 @@ class PresenterMotion:
         # For the approved portrait only: mirror the resting forearm into the raised-arm
         # region. Blend the upper sleeve and center seam; retain the original face.
         u=self.xx/self.w; v=self.yy/self.h
-        mask=np.clip((v-.62)/.045,0,1)*np.clip((.50-u)/.018,0,1)
+        mask=np.clip((v-.665)/.035,0,1)*np.clip((.50-u)/.018,0,1)
         mirrored=self.image[:,::-1].copy()
         self.image=np.uint8(self.image*(1-mask[...,None])+mirrored*mask[...,None])
         # Remove only the duplicate watch introduced by mirroring the resting arm.
         watch=np.zeros((self.h,self.w),np.uint8)
-        pts=np.array([(.235,.925),(.275,.905),(.305,.929),(.292,.975),(.24,.977)])
+        pts=np.array([(.235,.910),(.265,.897),(.310,.900),(.337,.925),(.337,.974),(.270,.978),(.235,.953)])
         cv2.fillPoly(watch,[np.int32(pts*[self.w,self.h])],255)
-        self.image=cv2.inpaint(self.image,watch,5,cv2.INPAINT_TELEA)
+        self.image=cv2.inpaint(self.image,watch,9,cv2.INPAINT_TELEA)
         self.hands=[]
         self.inner_lip=self.face[[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]]
         self.lip_color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
