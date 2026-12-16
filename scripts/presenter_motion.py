@@ -41,21 +41,29 @@ class PresenterMotion:
         mx,my=self.mouth
         dx=np.zeros_like(self.xx);dy=np.zeros_like(self.yy)
         # Expand lower lip and jaw locally, centered on detected lips.
-        # Compact lip-only deformation: zero displacement at nose and cheeks.
-        top=float(self.face[0,1])
-        bottom=float(self.face[17,1])
-        nose=float(self.face[2,1])
-        upper=max(1.,my-max(nose+2,top-self.mouth_width*.035))
-        lower=max(1.,bottom-my+self.mouth_width*.07)
-        ry=np.where(self.yy<my,upper,lower)
-        rr=((self.xx-mx)/(self.mouth_width*.59))**2+((self.yy-my)/ry)**2
-        mouth=np.maximum(0.,1.-rr)**2
-        mouth[self.yy<=nose+2]=0.
+        # Piecewise lip mapping: move the two inner lip edges together at
+        # pauses instead of stretching the whole face or painting over teeth.
         level=max(0.,min(1.,float(level)))
-        # Stronger closure at pauses, opening on voiced syllables.
-        level=max(0.,min(1.,(level-.07)/.93))
-        dy+=mouth*(self.yy-my)*(.80*(1-level)**3-.10*level)
-        dx+=mouth*(self.xx-mx)*(.025-.04*level)
+        level=max(0.,min(1.,(level-.09)/.91))
+        upper=self.face[[78,191,80,81,82,13,312,311,310,415,308]]
+        lower=self.face[[78,95,88,178,87,14,317,402,318,324,308]]
+        upper=upper[np.argsort(upper[:,0])]
+        lower=lower[np.argsort(lower[:,0])]
+        xs=np.arange(self.w,dtype=np.float32)
+        u=np.interp(xs,upper[:,0],upper[:,1])[None,:]
+        l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
+        mid=(u+l)*.5
+        half=(l-u)*.5
+        factor=.035+1.045*level
+        tu=mid-half*factor; tl=mid+half*factor
+        top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
+        bottom=l+self.mouth_width*.14
+        Y=self.yy
+        mapped=np.where(Y<tu,top+(Y-top)*(u-top)/np.maximum(tu-top,.1),
+                  np.where(Y<=tl,u+(Y-tu)*(l-u)/np.maximum(tl-tu,.1),
+                  l+(Y-tl)*(bottom-l)/np.maximum(bottom-tl,.1)))
+        active=(self.xx>=max(upper[0,0],lower[0,0]))&(self.xx<=min(upper[-1,0],lower[-1,0]))&(Y>top)&(Y<bottom)&(Y>self.face[2,1]+2)
+        dy+=np.where(active,mapped-Y,0).astype(np.float32)
         blink=max(math.exp(-((t%3.1-1.35)/.105)**2),.85*math.exp(-((t%7.3-5.8)/.095)**2))
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
