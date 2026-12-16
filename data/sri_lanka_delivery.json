@@ -15805,13 +15805,13 @@
       },
       "receipts": {
         "telegram": {
-          "id": "2495",
-          "at": 1797425698.4370694,
+          "id": "2507",
+          "at": 1797426218.0471463,
           "format": "branded_news_graphic"
         },
         "facebook": {
-          "id": "1020689164470492_122131424163318605",
-          "at": 1797425698.4370694,
+          "id": "1020689164470492_122131426137318605",
+          "at": 1797426218.0471463,
           "format": "branded_news_graphic"
         }
       },
@@ -26196,6 +26196,11 @@
           "id": "2499",
           "at": 1797425698.4370694,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426197318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -26213,6 +26218,11 @@
         "telegram": {
           "id": "2500",
           "at": 1797425698.4370694,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426281318605",
+          "at": 1797426218.0471463,
           "format": "branded_news_graphic"
         }
       },
@@ -26232,6 +26242,11 @@
           "id": "2501",
           "at": 1797425698.4370694,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426383318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -26250,6 +26265,11 @@
           "id": "2502",
           "at": 1797425698.4370694,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426473318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -26263,7 +26283,18 @@
         "source": "Lankadeepa Business",
         "published": 1797401220
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2508",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426581318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "326c1a011a6875746aa66bd5": {
@@ -26275,7 +26306,18 @@
         "source": "Lankadeepa Business",
         "published": 1797401280
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2509",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426683318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6e77c52bc12e1dcf61cfb949": {
@@ -26287,7 +26329,18 @@
         "source": "Lankadeepa Business",
         "published": 1797401460
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2510",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131426791318605",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7aadc1fe9e7504ffec340a41": {
@@ -26299,7 +26352,13 @@
         "source": "Lankadeepa Business",
         "published": 1797401520
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2511",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8a52381efbc528d6abc2ea09": {
@@ -26311,7 +26370,13 @@
         "source": "Lankadeepa Business",
         "published": 1797401700
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2512",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f1231fcf860602102294f539": {
@@ -26323,7 +26388,13 @@
         "source": "Lankadeepa Business",
         "published": 1797401880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2513",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "df67c6769e0e02a5aa0ba3c1": {
@@ -26335,7 +26406,13 @@
         "source": "Siyatha News",
         "published": 1797401945
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2514",
+          "at": 1797426218.0471463,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d613d986b8f16d537640290d": {
@@ -26419,7 +26496,8 @@
         "source": "Siyatha News",
         "published": 1797412312
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "526be431a057ce8ab31fec41": {
       "article": {
@@ -26430,7 +26508,8 @@
         "source": "Siyatha News",
         "published": 1797412630
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b60542b978469f1374b4b237": {
       "article": {
@@ -26441,7 +26520,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797412800
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c11867b099d51c5d1f703b8a": {
       "article": {
@@ -26452,7 +26532,8 @@
         "source": "Siyatha News",
         "published": 1797412812
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ff2cf5ca9369adeded046cc7": {
       "article": {
@@ -26463,7 +26544,8 @@
         "source": "Siyatha News",
         "published": 1797413821
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1bdb8d9d6777ba7442e44cc4": {
       "article": {
@@ -26474,7 +26556,8 @@
         "source": "Siyatha News",
         "published": 1797414560
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "37845295bb75fede8b99498e": {
       "article": {
@@ -26485,7 +26568,8 @@
         "source": "Siyatha News",
         "published": 1797415012
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "83b5a5e46b6ff35ccf700232": {
       "article": {
@@ -26496,7 +26580,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797416340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4d6d1e266b354c390f495f2b": {
       "article": {
@@ -26507,7 +26592,8 @@
         "source": "Ada Derana Sinhala",
         "published": 1797417596
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "519c065a0ee90f87f9046419": {
       "article": {
@@ -26518,7 +26604,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797420960
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7fedc3a850a48fca01a6299e": {
       "article": {
@@ -26529,7 +26616,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797422460
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "641f00504763e313750a5e03": {
       "article": {
@@ -26540,7 +26628,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797424080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ea8ce05212360815cf19f5aa": {
       "article": {
@@ -26551,7 +26640,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797424740
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0fd2cf1c7d2da6d4fd88866e": {
       "article": {
@@ -26562,7 +26652,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797424980
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a0e04e0bf9766d3d028dbbbf": {
       "article": {
@@ -26573,7 +26664,8 @@
         "source": "Neth Sports",
         "published": 1797425630
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -26595,7 +26687,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797425698.4370694,
+  "last_scan_at": 1797426218.0471463,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -28226,6 +28318,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131424943318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "d613d986b8f16d537640290d": {
+      "telegram": {
+        "id": "2515",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131426899318605",
         "format": "branded_news_graphic"
       }
     }
@@ -41499,8 +41601,13 @@
         "source": "Siyatha News",
         "published": 1797397078
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797426218.0471463
     },
     "cd9b103a3850a22003245a45": {
       "at": 1797425698.4370694,
@@ -41512,8 +41619,13 @@
         "source": "Siyatha News",
         "published": 1797397504
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797426218.0471463
     },
     "2f272de4343d2d058bfcf234": {
       "at": 1797425698.4370694,
@@ -41558,6 +41670,102 @@
       },
       "format": "original_news_reel",
       "last_attempt_at": 1797425698.4370694
+    },
+    "375530fbcc6d91e573772459": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "375530fbcc6d91e573772459",
+        "title_si": "ව්‍යවසායකත්ව ප්‍රදර්ශනයක් ලබන 18, 19 අම්බලන්ගොඩදී",
+        "summary_si": "දකුණු පළාත් කෘෂිකර්ම දෙපාර්තමේන්තුව සංවිධානය කරනු ලබන ව්‍යවසායකත්ව ප්‍රදර්ශනයක් දෙසැම්බර් මස 18, 19 දෙදින අම්බලන්ගොඩ ධීවර සංකීර්ණ ශාලාවේදී පැවැත්වේ.",
+        "link": "https://www.lankadeepa.lk/business/ව්‍යවසායකත්ව-ප්‍රදර්ශනයක්-ලබන-18--19-අම්බලන්ගොඩදී/9-702146",
+        "source": "Lankadeepa Business",
+        "published": 1797400320
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797426218.0471463
+    },
+    "2ac56302ad8d6a6f723dba0b": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "2ac56302ad8d6a6f723dba0b",
+        "title_si": "කන්තලේ ව්‍යවසායකයන්ට “Digitalize Your Business” වැඩමුළුවක්",
+        "summary_si": "කන්තලේ ප්‍රාදේශීය ලේකම් කොට්ඨාසයේ ව්‍යවසායකයන්ගේ ව්‍යාපාර ඩිජිටල්කරණය කර ගනිමින් සාර්ථක ව්‍යාපාරයක් ලෙස පවත්වාගෙන යෑම පිළිබඳ දෙදින වැඩමුළුවක් ප්‍රාදේශීය ලේකම් කාර්යාල ශ්‍රවණාගාරයේදී පැවැත්වුණි.",
+        "link": "https://www.lankadeepa.lk/business/කන්තලේ-ව්‍යවසායකයන්ට-“Digitalize-Your-Business”-වැඩමුළුවක්/9-702148",
+        "source": "Lankadeepa Business",
+        "published": 1797400860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "fe71ee9fd5beddc54e5c84f7": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "fe71ee9fd5beddc54e5c84f7",
+        "title_si": "55 වසරක නිපුණතා අභිමානය සමරන ‘නයිටා’ ප්‍රධාන සැමරුම අද",
+        "summary_si": "ශ්‍රී ලංකාවේ තරුණ පරපුරට වෘත්තීය හා කාර්මික පුහුණුව ලබා දෙමින් දේශීය හා විදේශීය ශ්‍රම වෙළෙඳපොළට දක්ෂ ශිල්පීන් බිහි කරන ජාතික ආධුනිකත්ව සහ කාර්මික පුහුණු අධිකාරිය (NAITA) සිය 55 වැනි සංවත්සරය මේ දිනවල අභිමානවත්ව සමරයි. එහි ප්‍රධාන සංවත්සර උත්සවය දෙසැම්බර් 16 වැනිදා (අද) නයිටා ප්‍රධාන කාර්යාලයේ කැනිමඩල ශ්‍රවණාගාරයේදී ශ්‍රී ලංකා ප්‍රජාතන්ත්‍රික සමාජවාදී ජනරජයේ අග්‍රාමාත්‍ය හරිනි අමරසූරිය මැතිණියගේ ප්‍රධානත්වයෙන් පැවැත්වේ.",
+        "link": "https://www.lankadeepa.lk/business/55-වසරක-නිපුණතා-අභිමානය-සමරන-‘නයිටා’-ප්‍රධාන-සැමරුම-අද/9-702147",
+        "source": "Lankadeepa Business",
+        "published": 1797400860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9537527c19d8da32c5e4d616": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "9537527c19d8da32c5e4d616",
+        "title_si": "ලකී සුපර් දෙවැනි ශාඛාව විවෘත කෙරේ",
+        "summary_si": "දර්ගා නගරයේ ව්‍යාපාරික ජාලය පුළුල් කරමින් නව ලකී සුපර් ව්‍යාපාරික මධ්‍යස්ථානයේ දෙවැනි ශාඛා පරිශ්‍රය උත්සව සමය වෙනුවෙන් එහි හිමිකාර හුසිනි මුභාරක් මහතා ඇතුළු ව්‍යාපාරිකයන් සමග ඉකුත්දා (14) විවෘත කළේය.",
+        "link": "https://www.lankadeepa.lk/business/ලකී-සුපර්-දෙවැනි-ශාඛාව-විවෘත-කෙරේ/9-702149",
+        "source": "Lankadeepa Business",
+        "published": 1797401100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ae7722d0f4c54ecb17e3c2a3": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "ae7722d0f4c54ecb17e3c2a3",
+        "title_si": "හොරණ ප්‍රාදේශීය සභාවේ සියලු‍ ගෙවීම් අන්තර්ජාලයෙන්",
+        "summary_si": "රාජ්‍ය සේවා ඩිජිටල්කරණය කිරීමේ ජාතික වැඩපිළිවෙළට තවත් ශක්තියක් එක් කරමින් මහජන බැංකුව සහ වයඹ සංවර්ධන අධිකාරියේ සහයෝගයෙන් හොරණ ප්‍රාදේශීය සභාවේ සියලු‍ම ගෙවීම් කටයුතු අන්තර්ජාලය ඔස්සේ කිරීමේ නව පහසුකම ඉකුත්දා (11) හඳුන්වා දෙනු ලැබීය.",
+        "link": "https://www.lankadeepa.lk/business/හොරණ-ප්‍රාදේශීය-සභාවේ-සියලු‍-ගෙවීම්-අන්තර්ජාලයෙන්/9-702150",
+        "source": "Lankadeepa Business",
+        "published": 1797401220
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "326c1a011a6875746aa66bd5": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "326c1a011a6875746aa66bd5",
+        "title_si": "HNB FINANCE වෙතින් ‘පැළයක් රකිමු හෙටක් සුරකිමු’",
+        "summary_si": "ශ්‍රී ලංකාවේ ප්‍රමුඛතම මූල්‍ය සමාගමක් වන HNB FINANCE PLC, ‘පැළයක් රකිමු හෙටක් සුරකිමු’ යන්න තේමා කරගනිමින් සිය ආයතනික සමාජ වගකීම් (CSR) ප්‍රවේශය යටතේ කුරුණෑගල සහ පුත්තලම් දිස්ත්‍රික්කයේ පාසල් තුනක් කේන්ද්‍ර කර ගනිමින් විශේෂ රුක් රෝපණ වැඩසටහන් මාලාවක් ක්‍රියාත්මක කරන ලදී.",
+        "link": "https://www.lankadeepa.lk/business/HNB-FINANCE-වෙතින්-‘පැළයක්-රකිමු-හෙටක්-සුරකිමු’/9-702151",
+        "source": "Lankadeepa Business",
+        "published": 1797401280
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6e77c52bc12e1dcf61cfb949": {
+      "at": 1797426218.0471463,
+      "article": {
+        "id": "6e77c52bc12e1dcf61cfb949",
+        "title_si": "නැගී එන ව්‍යවසායකයන් සවිබල ගැන්වීමට ලංකා බැංකුව NEDA සමග එක්වෙයි",
+        "summary_si": "ලංකා බැංකුව (BOC), ජාතික ව්‍යවසාය සංවර්ධන අධිකාරිය (NEDA) විසින් ශ්‍රී ලංකාව පුරා ව්‍යවසායකත්වය ප්‍රවර්ධනය කිරීම, නවෝත්පාදනය දිරිගැන්වීම සහ අනාගත ව්‍යවසායකයන් සවිබල ගැන්වීම සඳහා ක්‍රියාත්මක කරන BRAIN INTO BUSINESS වැඩසටහන සඳහා සිය දායකත්වය ලබා දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/business/නැගී-එන-ව්‍යවසායකයන්-සවිබල-ගැන්වීමට-ලංකා-බැංකුව-NEDA-සමග-එක්වෙයි/9-702152",
+        "source": "Lankadeepa Business",
+        "published": 1797401460
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -46217,6 +46425,42 @@
       },
       "status": "queued",
       "queued_at": 1797425698.4370694
+    },
+    "51aba91b94a785f34273191c": {
+      "article": {
+        "id": "51aba91b94a785f34273191c",
+        "title_si": "දේශීය කෘෂි යන්ත්‍රෝපකරණ හඳුන්වාදෙන “Innovative Agricultural Machinery 2026” ප්‍රදර්ශනය ලබන 16 වැනිදා",
+        "summary_si": "කෘෂිකාර්මික ක්ෂේත්‍රයේ නව තාක්ෂණික ප්‍රවණතා හඳුන්වාදීම සහ දේශීය නව නිපැයුම්කරුවන් දිරිගැන්වීමේ අරමුණින් සංවිධානය කරන විශේෂ කෘෂි යන්ත්‍රෝපකරණ ප්‍රදර්ශනයක් ලබන 16 වැනිදා පැවැත්වීමට නියමිතව තිබෙනවා. කෘෂිකර්ම, පශු සම්පත්, ඉඩම් හා වාරිමාර්ග අමාත්‍යාංශය සහ කෘෂිකර්ම දෙපාර්තමේන්තුව එක්ව සංවිධානය කරන මෙම ප්‍රදර්ශනය මහඉලුප්පල්ලම සේවා සංස්කරණ අභ්‍යාස ආයතන පරිශ්‍රයේදී පැවැත්වීමට නියමිතයි.",
+        "link": "https://siyathanews.lk/archives/175401",
+        "source": "Siyatha News",
+        "published": 1797397078
+      },
+      "status": "queued",
+      "queued_at": 1797426218.0471463
+    },
+    "cd9b103a3850a22003245a45": {
+      "article": {
+        "id": "cd9b103a3850a22003245a45",
+        "title_si": "කැලණිය කළු පාලම ද්විත්ව දුම්රිය මාර්ගයක් ලෙස සංවර්ධනය කිරීමේ කටයුතු ඇරඹේ",
+        "summary_si": "කැලණිය පැරණි දුම්රිය පාලම හෙවත් කළු පාලම ද්විත්ව දුම්රිය මාර්ගයක් ලෙස සංවර්ධනය කිරීමේ කටයුතු ඊයේ (15) නිල වශයෙන් ආරම්භ කෙරිණි. ග්‍රාමීය සංවර්ධන, සමාජ ආරක්ෂණ හා ප්‍රජා සවිබලගැන්වීම් අමාත්‍ය ආචාර්ය උපාලි පන්නිල සහ ප්‍රවාහන, මහාමාර්ග හා නාගරික සංවර්ධන නියෝජ්‍ය අමාත්‍ය වෛද්‍ය ප්‍රසන්න ගුණසේනගේ ප්‍රධානත්වයෙන් මෙම ව්‍යාපෘතිය ආරම්භ කර තිබේ. රුපියල් මිලියන 4,867.",
+        "link": "https://siyathanews.lk/archives/175404",
+        "source": "Siyatha News",
+        "published": 1797397504
+      },
+      "status": "queued",
+      "queued_at": 1797426218.0471463
+    },
+    "375530fbcc6d91e573772459": {
+      "article": {
+        "id": "375530fbcc6d91e573772459",
+        "title_si": "ව්‍යවසායකත්ව ප්‍රදර්ශනයක් ලබන 18, 19 අම්බලන්ගොඩදී",
+        "summary_si": "දකුණු පළාත් කෘෂිකර්ම දෙපාර්තමේන්තුව සංවිධානය කරනු ලබන ව්‍යවසායකත්ව ප්‍රදර්ශනයක් දෙසැම්බර් මස 18, 19 දෙදින අම්බලන්ගොඩ ධීවර සංකීර්ණ ශාලාවේදී පැවැත්වේ.",
+        "link": "https://www.lankadeepa.lk/business/ව්‍යවසායකත්ව-ප්‍රදර්ශනයක්-ලබන-18--19-අම්බලන්ගොඩදී/9-702146",
+        "source": "Lankadeepa Business",
+        "published": 1797400320
+      },
+      "status": "queued",
+      "queued_at": 1797426218.0471463
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -47456,7 +47700,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797425906.631888,
+      "checked_at": 1797426448.7973797,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -48298,34 +48542,73 @@
       "thumbnail": "set"
     },
     "3c90fde3a638fcee09e3b667": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797425960.4974122,
+      "checked_at": 1797426456.0194805,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "r7Lf5AJdPuw",
       "submitted_at": 1797425960.3701186,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/r7Lf5AJdPuw",
+      "thumbnail": "set"
     },
     "8fa5d385d55ea4310d29b9e3": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797425972.0416718,
+      "checked_at": 1797426461.383624,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "jn1OOdBjFLU",
       "submitted_at": 1797425971.9274604,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/jn1OOdBjFLU",
+      "thumbnail": "set"
+    },
+    "250e535c61d0a56d32f77d02": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797426464.6505215,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "1OYwAKsLfpE",
+      "submitted_at": 1797425980.6372695,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/1OYwAKsLfpE",
+      "thumbnail": "set"
+    },
+    "375530fbcc6d91e573772459": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797426480.9839106,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ilOMl7QMTik",
+      "submitted_at": 1797426480.8350005,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "250e535c61d0a56d32f77d02": {
+    "cd9b103a3850a22003245a45": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797425980.7501454,
+      "checked_at": 1797426495.8184054,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "1OYwAKsLfpE",
-      "submitted_at": 1797425980.6372695,
+      "post_id": "vWhRB05gbdg",
+      "submitted_at": 1797426495.6763313,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "51aba91b94a785f34273191c": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797426510.650249,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Db27JZlKIhk",
+      "submitted_at": 1797426510.4942849,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
