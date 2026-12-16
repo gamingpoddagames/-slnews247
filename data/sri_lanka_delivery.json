@@ -27318,7 +27318,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797447751.2096515,
+  "last_scan_at": 1797459424.4495878,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29039,6 +29039,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131468833318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "2eaa9ba624bcb8736a693b86": {
+      "telegram": {
+        "id": "2591",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131480389318605",
         "format": "branded_news_graphic"
       }
     }
@@ -43014,8 +43024,18 @@
         "source": "Ada Derana Sinhala",
         "published": 1797417596
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797459424.4495878,
+      "facebook_receipt": {
+        "id": "1712635490307547",
+        "story_accepted": true,
+        "at": 1797459424.4495878
+      }
     },
     "a0001d158244bb824ca8994e": {
       "at": 1797443496.738231,
@@ -43027,8 +43047,18 @@
         "source": "Divaina",
         "published": 1797417680
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797459424.4495878,
+      "facebook_receipt": {
+        "id": "3326545087735885",
+        "story_accepted": true,
+        "at": 1797459424.4495878
+      }
     },
     "a9955a4191100a3fa0b380f4": {
       "at": 1797443496.738231,
@@ -43092,8 +43122,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797416340
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797459424.4495878,
+      "facebook_receipt": {
+        "id": "2082417299088484",
+        "story_accepted": true,
+        "at": 1797459424.4495878
+      }
     },
     "641f00504763e313750a5e03": {
       "at": 1797444008.0927196,
@@ -48220,6 +48260,42 @@
       },
       "status": "queued",
       "queued_at": 1797447751.2096515
+    },
+    "4d6d1e266b354c390f495f2b": {
+      "article": {
+        "id": "4d6d1e266b354c390f495f2b",
+        "title_si": "කොලොම්බියානු නාවික හමුදාව පැසිෆික් සාගරයේදී කොකේන් ටොන් 3.4ක් රැගෙන ගිය යාත්‍රාවක් අල්ලයි",
+        "summary_si": "කොලොම්බියානු නාවික හමුදාව පැසිෆික් සාගරයේදී කොකේන් ටොන් 3.",
+        "link": "https://sinhala.adaderana.lk/news/256279",
+        "source": "Ada Derana Sinhala",
+        "published": 1797417596
+      },
+      "status": "queued",
+      "queued_at": 1797459424.4495878
+    },
+    "a0001d158244bb824ca8994e": {
+      "article": {
+        "id": "a0001d158244bb824ca8994e",
+        "title_si": "යෝෂිතට හෝ ඩේසි ෆොරස්ට් නමැත්තියට ඉඩම් මිලදී ගැනීමට නීත්‍යනුකූල ආදායමක් තිබුණේ නෑලු",
+        "summary_si": "රුපියල් ලක්ෂ 380කට අධික වටිනාකමකින් යුත් ඉඩම් මිල දී ගැනීම සඳහා යෝෂිත රාජපක්ෂට හෝ ඩේසි ෆොරස්ට් නමැත්තියට නීත්‍යනුකූල ආදායමක් නොතිබූ බව පොලිස් මූල්‍ය අපරාධ විමර්ශන කොට්ඨාසයේ හිටපු නිලධාරියෙකු කොළඹ මහාධිකරණය හමුවේ සාක්ෂි දෙමින් සඳහන් කළා. ඒ, මෙම නඩුකරය කොළඹ මහාධිකරණ විනිසුරු උදේශ් රණතුංග ඉදිරියේ ඊයේ (දෙසැම්බර් 15) කැඳවනු ලැබූ අවස්ථාවේදීයි.",
+        "link": "https://www.divaina.lk/breaking-news/121361",
+        "source": "Divaina",
+        "published": 1797417680
+      },
+      "status": "queued",
+      "queued_at": 1797459424.4495878
+    },
+    "83b5a5e46b6ff35ccf700232": {
+      "article": {
+        "id": "83b5a5e46b6ff35ccf700232",
+        "title_si": "මහනුවර නගර සභාවට බිල් ගෙවන්න ඩිජිටල් යෙදවුමක්",
+        "summary_si": "මහනුවර නගර සභාවට අයත් බිල්පත් ගෙවීම සඳහා නව ඩිජිටල් යෙදවුමක් එළි දක්වා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහනුවර-නගර-සභාවට-බිල්-ගෙවන්න-ඩිජිටල්-යෙදවුමක්/1-702160",
+        "source": "Lankadeepa Latest",
+        "published": 1797416340
+      },
+      "status": "queued",
+      "queued_at": 1797459424.4495878
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -50484,7 +50560,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797443718.9481869,
+      "checked_at": 1797459599.537506,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -50496,7 +50572,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797443719.3251476,
+      "checked_at": 1797459610.2329195,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -50662,34 +50738,73 @@
       "thumbnail": "set"
     },
     "b60542b978469f1374b4b237": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797447981.9358656,
+      "checked_at": 1797459620.8685002,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "JpVd9-Mnztk",
       "submitted_at": 1797447981.757278,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/JpVd9-Mnztk",
+      "thumbnail": "set"
     },
     "526be431a057ce8ab31fec41": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797447994.51958,
+      "checked_at": 1797459628.0332162,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "61x29eTFU_8",
       "submitted_at": 1797447994.344167,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/61x29eTFU_8",
+      "thumbnail": "set"
+    },
+    "ba98e44260c172cb682e10f0": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797459635.2365427,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "gJbgXP-Unzw",
+      "submitted_at": 1797448008.3789802,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/gJbgXP-Unzw",
+      "thumbnail": "set"
+    },
+    "a0001d158244bb824ca8994e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797459654.2941258,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "iKw1TWmqmOg",
+      "submitted_at": 1797459654.1010933,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "ba98e44260c172cb682e10f0": {
+    "4d6d1e266b354c390f495f2b": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797448008.561104,
+      "checked_at": 1797459662.9147606,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "gJbgXP-Unzw",
-      "submitted_at": 1797448008.3789802,
+      "post_id": "aK52_uQzfFM",
+      "submitted_at": 1797459662.7944262,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "83b5a5e46b6ff35ccf700232": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797459672.5004406,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dbakMFZUc98",
+      "submitted_at": 1797459672.37997,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
