@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797411083.684083,
+  "checked_at": 1797425698.4370694,
   "configured_feeds": 26,
   "sources": [
     {
@@ -13,7 +13,7 @@
       "source": "Ada Derana Sinhala",
       "http": 200,
       "entries": 25,
-      "fresh_sinhala": 9,
+      "fresh_sinhala": 11,
       "feed_url": "https://sinhala.adaderana.lk/rss.php"
     },
     {
@@ -30,7 +30,7 @@
       "source": "Lankadeepa Latest",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 6,
+      "fresh_sinhala": 12,
       "feed_url": "https://www.lankadeepa.lk/rss/latest_news/1"
     },
     {
@@ -44,7 +44,7 @@
       "source": "Siyatha News",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 9,
+      "fresh_sinhala": 17,
       "feed_url": "https://siyathanews.lk/feed/"
     },
     {
@@ -80,7 +80,7 @@
       "source": "Lankadeepa Video News",
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 0,
+      "fresh_sinhala": 8,
       "feed_url": "https://www.lankadeepa.lk/rss/videos/12"
     },
     {
@@ -97,8 +97,10 @@
     },
     {
       "source": "Lanka Truth Sinhala",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 6,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2"
     },
     {
       "source": "Lankadeepa Politics",
@@ -111,7 +113,7 @@
       "source": "Neth Sports",
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 2,
       "feed_url": "https://www.nethnews.lk/sports/feed/"
     },
     {
@@ -132,7 +134,7 @@
       "source": "Siyatha Sports",
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 1,
+      "fresh_sinhala": 2,
       "feed_url": "https://siyathanews.lk/archives/category/sports-news/feed"
     },
     {
@@ -151,18 +153,24 @@
     },
     {
       "source": "Lanka Truth World",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=3"
     },
     {
       "source": "Lanka Truth Economy",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=5"
     },
     {
       "source": "Lanka Truth Sport",
-      "error": "HTTPError",
-      "http": 403
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0,
+      "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6"
     }
   ]
 }
