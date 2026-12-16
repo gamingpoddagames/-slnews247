@@ -39,19 +39,24 @@ def main():
     # Preserve the approved portrait's face, suit, hands and studio without stretching.
     photo=ImageOps.contain(Image.open(portrait).convert("RGB"),(650,485),Image.Resampling.LANCZOS)
     motion=PresenterMotion(photo)
-    x,y=55,210+(485-photo.height)//2
-    # Wide studio monitor on the presenter's left, covering the old small logo.
-    screen_x= x+int(photo.width*.68)
-    screen=(screen_x,218,676,338)
-    screen_font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",36)
-    sub_font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",29)
-    def studio_screen(frame):
-        d=ImageDraw.Draw(frame)
-        d.rounded_rectangle(screen,radius=8,fill="#09294e",outline="#68b5ed",width=3)
-        cx=(screen[0]+screen[2])//2
-        d.text((cx,249),"SL NEWS",font=screen_font,fill="white",anchor="mm")
-        d.rounded_rectangle((cx-53,276,cx+53,318),radius=4,fill="#b71e30")
-        d.text((cx,297),"24/7",font=sub_font,fill="white",anchor="mm")
+    x,y=35+(650-photo.width)//2,210+(485-photo.height)//2
+    # Fill the whole studio with matching blue lighting, not a separate signboard.
+    for yy in range(210,696):
+        q=(yy-210)/486
+        c=(int(4+5*q),int(51+23*q),int(128+35*q))
+        draw.line((35,yy,685,yy),fill=c)
+    for yy in (270,380,490,600):
+        draw.line((35,yy,685,yy-18),fill="#1265b6",width=2)
+    for xx in (65,655):
+        draw.line((xx,210,xx,695),fill="#287bd1",width=3)
+    # Keep the original integrated SL NEWS logo; no overlapping floating panel.
+    # Replace duplicate lower headline with a source credit.
+    from urllib.parse import urlparse
+    source=urlparse(article["link"]).netloc.removeprefix("www.")
+    draw.rectangle((44,1080,676,1217),fill="#a4192e")
+    credit_font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",24)
+    draw.text((57,1100),"SOURCE  |  "+source,font=credit_font,fill="white")
+    draw.text((57,1150),"SL NEWS 24/7  •  AI PRESENTER",font=credit_font,fill="#ffd78a")
     draw.rectangle((35,695,685,735),fill="#102b50")
     draw.text((50,707),"AI NEWS PRESENTER",fill="white")
     dest=out/"news-preview.mp4"
@@ -65,7 +70,7 @@ def main():
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
             emphasis=.85*emphasis+.15*target
             frame.paste(motion.frame(t,level),(x,y))
-            studio_screen(frame)
+            # Original studio branding remains visible inside the portrait.
             proc.stdin.write(frame.tobytes())
             monitor.update(frame,i,len(levels),fps)
         proc.stdin.close()
