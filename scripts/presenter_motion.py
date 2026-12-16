@@ -37,7 +37,7 @@ class PresenterMotion:
     def field(self, center, rx, ry):
         x,y=center
         return np.exp(-2*((self.xx-x)/max(rx,1))**2-2*((self.yy-y)/max(ry,1))**2)
-    def frame(self,t,level,width=1.0):
+    def frame(self,t,level,width=1.0,emphasis=0.0):
         mx,my=self.mouth
         dx=np.zeros_like(self.xx);dy=np.zeros_like(self.yy)
         # Expand lower lip and jaw locally, centered on detected lips.
@@ -70,11 +70,22 @@ class PresenterMotion:
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
             dy+=(self.yy-eye[1])*field*blink*3.1
-        # No side-to-side sway. Small vertical nod and depth-like scale change.
+        # Subtle cheek muscle movement outside the lips and nose.
+        # Compact support keeps the accepted lip mapping untouched.
+        for idx in (205,425):
+            cx,cy=self.face[idx]
+            rr=((self.xx-cx)/(self.mouth_width*.48))**2+((self.yy-cy)/(self.mouth_width*.43))**2
+            cheek=np.maximum(0.,1.-rr)**2
+            cheek*=((self.yy>self.face[2,1]+3)&(~active))
+            direction=1 if cx>mx else -1
+            dx+=cheek*direction*(width-1)*self.mouth_width*.16
+            dy-=cheek*level*self.mouth_width*.018
+        # Independent slow vertical nods and depth motion, with gentle emphasis.
+        # Do not tie head movement to individual syllables.
         center=self.face.mean(axis=0)
         head=self.field(center,self.mouth_width*3.0,self.mouth_width*3.9)
-        nod=math.sin(t*1.7)*.65
-        depth=.003*math.sin(t*1.05)
+        nod=self.mouth_width*(.018*math.sin(t*1.65)+.008*math.sin(t*.73)+.012*max(0.,min(1.,emphasis)))
+        depth=.007*math.sin(t*1.05)+.002*math.sin(t*.49)
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
