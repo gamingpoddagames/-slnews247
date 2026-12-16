@@ -27318,7 +27318,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797445198.2546773,
+  "last_scan_at": 1797447231.0956805,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29019,6 +29019,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131464381318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "925a1984910826020255a3cb": {
+      "telegram": {
+        "id": "2582",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131467507318605",
         "format": "branded_news_graphic"
       }
     }
@@ -42781,8 +42791,18 @@
         "source": "Divaina",
         "published": 1797409172
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447231.0956805,
+      "facebook_receipt": {
+        "id": "2309046329823341",
+        "story_accepted": true,
+        "at": 1797447231.0956805
+      }
     },
     "817d6d8282ad5f58c4494ae4": {
       "at": 1797430137.287585,
@@ -42817,8 +42837,18 @@
         "source": "Neth News",
         "published": 1797409412
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447231.0956805,
+      "facebook_receipt": {
+        "id": "1867854281199448",
+        "story_accepted": true,
+        "at": 1797447231.0956805
+      }
     },
     "ba98e44260c172cb682e10f0": {
       "at": 1797431124.0847092,
@@ -42895,8 +42925,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797410160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447231.0956805,
+      "facebook_receipt": {
+        "id": "2388855768533167",
+        "story_accepted": true,
+        "at": 1797447231.0956805
+      }
     },
     "b60542b978469f1374b4b237": {
       "at": 1797431124.0847092,
@@ -48068,6 +48108,42 @@
       },
       "status": "queued",
       "queued_at": 1797445198.2546773
+    },
+    "c472b44a95e5144fe00503fd": {
+      "article": {
+        "id": "c472b44a95e5144fe00503fd",
+        "title_si": "කාසියේ වාසිය දිනා ලංකාව පන්දු යැවීමට සූදානම්",
+        "summary_si": "ශ්‍රී ලංකාව සහ ඉන්දියාව අතර බැංගලූර්හිදී පැවැත්වෙන දෙවැනි එක්දින ක්‍රිකට් තරගයේ කාසියේ වාසිය දිනාගැනීමට ශ්‍රී ලංකා කණ්ඩායම සමත්ව තිබේ. ඒ අනුව ශ්‍රී ලංකා නායක කුසල් මෙන්ඩිස් පළමුව පන්දු රැකීමට තීරණය කළේය.",
+        "link": "https://www.divaina.lk/breaking-news/121357",
+        "source": "Divaina",
+        "published": 1797409172
+      },
+      "status": "queued",
+      "queued_at": 1797447231.0956805
+    },
+    "c12bc5a8a5091276a2ec9552": {
+      "article": {
+        "id": "c12bc5a8a5091276a2ec9552",
+        "title_si": "දෙවන එක්දින ක්‍රිකට් තරගය කාසියේ වාසිය දිනූ ශ්‍රී ලංකාව පළමුව පන්දු අතට ගනී",
+        "summary_si": "ශ්‍රී ලංකාව හා ඉන්දියාව අතර පැවැත්වෙන දෙවන එක්දින ක්‍රිකට් තරගය මේ වන විට පැවැත්වෙනවා. කාසියේ වාසිය දිනූ ශ්‍රී ලංකාව පළමුව පන්දු යැවීමට තීරණය කලා. පළමු තරගයට ක්‍රීඩා කල ශ්‍රී ලංකා කණ්ඩායම වෙනසකින් තොරව මෙම තරගයටද එක්වන අතර ඉන්දීය කණ්ඩායම මෙම තරගයට එක්වන්නේ සංශෝධන දෙකකින් යුක්තවයි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%99%e0%b7%80%e0%b6%b1-%e0%b6%91%e0%b6%9a%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%b1-%e0%b6%9a%e0%b7%8a%e0%b6%bb%e0%b7%92%e0%b6%9a%e0%b6%a7%e0%b7%8a-%e0%b6%ad%e0%b6%bb%e0%b6%9c/",
+        "source": "Neth News",
+        "published": 1797409412
+      },
+      "status": "queued",
+      "queued_at": 1797447231.0956805
+    },
+    "07f4bdda24263136b3183b72": {
+      "article": {
+        "id": "07f4bdda24263136b3183b72",
+        "title_si": "රන්වල පදනම - ක්ලීන් ශ්‍රී ලංකා අවබෝධතා ගිවිසුමකට",
+        "summary_si": "විදේශගතව වෙසෙන දෙවන හා තෙවන පරම්පරාවල ශ්‍රී ලාංකික දරුවන් සහ තරුණ තරුණියන් මෙරට සංස්කෘතික උරුමයන්, සම්ප්‍රදායන් හා සාරධර්ම සමඟ සම්බන්ධ කිරීමේ අරමුණින් ක්‍රියාත්මක කෙරෙන “Rhythm of Lanka – Cultural Homecoming 2026” වැඩසටහන වෙනුවෙන් ‘ක්ලීන් ශ්‍රී ලංකා’ ලේකම් කාර්යාලය සහ රන්වල පදනම අතර අවබෝධතා ගිවිසුමකට ජනාධිපති ලේකම් කාර්යාලයේදී අත්සන් තැබිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රන්වල-පදනම---ක්ලීන්-ශ්‍රී-ලංකා-අවබෝධතා-ගිවිසුමකට/1-702159",
+        "source": "Lankadeepa Latest",
+        "published": 1797410160
+      },
+      "status": "queued",
+      "queued_at": 1797447231.0956805
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -50432,34 +50508,73 @@
       "thumbnail": "set"
     },
     "817d6d8282ad5f58c4494ae4": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797445444.8294358,
+      "checked_at": 1797447419.6102288,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "3bLHyi_uj1Y",
       "submitted_at": 1797445444.682621,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/3bLHyi_uj1Y",
+      "thumbnail": "set"
     },
     "2eaa9ba624bcb8736a693b86": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797445457.472315,
+      "checked_at": 1797447427.3512175,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "qex2SF0bVyA",
       "submitted_at": 1797445457.3568358,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/qex2SF0bVyA",
+      "thumbnail": "set"
+    },
+    "87a1db240fca33e174cbcfb3": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797447433.4979136,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Gc-hesE8B_M",
+      "submitted_at": 1797445469.1037652,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Gc-hesE8B_M",
+      "thumbnail": "set"
+    },
+    "07f4bdda24263136b3183b72": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797447454.0173767,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Mf1aBNyu6t0",
+      "submitted_at": 1797447453.878817,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "87a1db240fca33e174cbcfb3": {
+    "c12bc5a8a5091276a2ec9552": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797445469.213828,
+      "checked_at": 1797447467.58664,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "Gc-hesE8B_M",
-      "submitted_at": 1797445469.1037652,
+      "post_id": "eonuCsTMCME",
+      "submitted_at": 1797447467.4027505,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "c472b44a95e5144fe00503fd": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797447479.210019,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "x8hpYGMjWds",
+      "submitted_at": 1797447479.08279,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
