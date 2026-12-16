@@ -15,7 +15,15 @@ class PresenterMotion:
         if not result.multi_face_landmarks:
             raise RuntimeError("No presenter face detected; refusing inaccurate mouth animation")
         self.face=np.array([(p.x*self.w,p.y*self.h) for p in result.multi_face_landmarks[0].landmark])
-        self.hands=[]  # Preserve the approved hand pose; no artificial waving.
+        # For the approved portrait only: mirror the resting forearm into the raised-arm
+        # region. Blend the upper sleeve and center seam; retain the original face.
+        u=self.xx/self.w; v=self.yy/self.h
+        mask=np.clip((v-.62)/.045,0,1)*np.clip((.50-u)/.018,0,1)
+        mirrored=self.image[:,::-1].copy()
+        self.image=np.uint8(self.image*(1-mask[...,None])+mirrored*mask[...,None])
+        self.hands=[]
+        self.inner_lip=self.face[[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]]
+        self.lip_color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
         self.mouth=(self.face[13]+self.face[14])/2
         self.mouth_width=np.linalg.norm(self.face[61]-self.face[291])
         self.eyes=[(self.face[a]+self.face[b])/2 for a,b in [(33,133),(362,263)]]
@@ -30,22 +38,29 @@ class PresenterMotion:
         # Expand lower lip and jaw locally, centered on detected lips.
         mouth=self.field(self.mouth,self.mouth_width*.9,self.mouth_width*.55)
         level=max(0.,min(1.,float(level)))
-        # Contract the source's already open mouth in pauses, expand during speech.
-        dy+=mouth*(self.yy-my)*(.62-1.10*level)
+        # Stronger closure at pauses, opening on voiced syllables.
+        level=max(0.,min(1.,(level-.07)/.93))
+        dy+=mouth*(self.yy-my)*(3.2*(1-level)**3-.55*level)
         dx+=mouth*(self.xx-mx)*(.12-.24*level)
-        # Brief blinks using detected eye centers.
-        blink=math.exp(-((t%4.3-2.1)/.085)**2)
+        blink=max(math.exp(-((t%3.1-1.35)/.105)**2),.85*math.exp(-((t%7.3-5.8)/.095)**2))
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
-            dy+=(self.yy-eye[1])*field*blink*2.0
-        # Smooth head and upper torso sway; background remains stationary.
+            dy+=(self.yy-eye[1])*field*blink*3.1
+        # No side-to-side sway. Small vertical nod and depth-like scale change.
         center=self.face.mean(axis=0)
-        head=self.field(center,self.mouth_width*3.8,self.mouth_width*5)
-        dx-=head*math.sin(t*1.6)*2.6
-        dy-=head*math.sin(t*1.1)*1.6
-        for i,(center,rx,ry) in enumerate(self.hands):
-            field=self.field(center,rx*1.6,ry*1.6)
-            dx-=field*math.sin(t*2.0+i)*3.5*level
-            dy-=field*(math.sin(t*1.5+i)*3+2)*level
+        head=self.field(center,self.mouth_width*3.0,self.mouth_width*3.9)
+        nod=math.sin(t*1.7)*1.4+level*1.1
+        depth=.012*math.sin(t*1.05)+.009*level
+        dx-=head*(self.xx-center[0])*depth
+        dy-=head*((self.yy-center[1])*depth+nod)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
+        if level<.12:
+            # Suppress visible source teeth in silent frames with a narrow lip seam.
+            # Sample the actual upper lip instead of drawing a white/black mouth.
+            cy=int(my+nod); cx=int(mx)
+            radius=max(2,int(self.mouth_width*.31))
+            color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
+            overlay=frame.copy()
+            cv2.ellipse(overlay,(cx,cy),(radius,max(1,int(self.mouth_width*.045))),0,0,360,color,-1,cv2.LINE_AA)
+            frame=cv2.addWeighted(overlay,.90,frame,.10,0)
         return Image.fromarray(frame)
