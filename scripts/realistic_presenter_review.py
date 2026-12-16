@@ -35,10 +35,11 @@ def main():
     _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
     base=Image.open(out/"layout.png").convert("RGB")
     draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,735),fill="#07356d")
-    from scripts.broadcast_presenter_v21 import presenter
-    import cairosvg
-    from io import BytesIO
-    x,y=35,210
+    from scripts.presenter_motion import PresenterMotion
+    # Preserve the approved portrait's face, suit, hands and studio without stretching.
+    photo=ImageOps.contain(Image.open(portrait).convert("RGB"),(650,485),Image.Resampling.LANCZOS)
+    motion=PresenterMotion(photo)
+    x,y=35+(650-photo.width)//2,210+(485-photo.height)//2
     draw.rectangle((35,695,685,735),fill="#102b50")
     draw.text((50,707),"AI NEWS PRESENTER",fill="white")
     dest=out/"news-preview.mp4"
@@ -49,15 +50,13 @@ def main():
             t=i/fps
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
             emphasis=.85*emphasis+.15*target
-            svg=presenter(t,level,emphasis)
-            with Image.open(BytesIO(cairosvg.svg2png(bytestring=svg.encode()))) as layer:
-                frame.paste(layer,(x,y),layer)
+            frame.paste(motion.frame(t,level),(x,y))
             proc.stdin.write(frame.tobytes())
         proc.stdin.close()
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"V21 original broadcast 2D actor; 24 fps, audio amplitude driven mouth, smoothed alternating arm gestures and torso sway; not photorealistic"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Approved AI portrait, 24 fps, CPU landmark-based facial animation; stationary hands; approximate audio-amplitude lip motion, not generative video"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
