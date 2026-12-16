@@ -21,6 +21,11 @@ class PresenterMotion:
         mask=np.clip((v-.62)/.045,0,1)*np.clip((.50-u)/.018,0,1)
         mirrored=self.image[:,::-1].copy()
         self.image=np.uint8(self.image*(1-mask[...,None])+mirrored*mask[...,None])
+        # Remove only the duplicate watch introduced by mirroring the resting arm.
+        watch=np.zeros((self.h,self.w),np.uint8)
+        pts=np.array([(.235,.925),(.275,.905),(.305,.929),(.292,.975),(.24,.977)])
+        cv2.fillPoly(watch,[np.int32(pts*[self.w,self.h])],255)
+        self.image=cv2.inpaint(self.image,watch,5,cv2.INPAINT_TELEA)
         self.hands=[]
         self.inner_lip=self.face[[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]]
         self.lip_color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
@@ -40,8 +45,8 @@ class PresenterMotion:
         level=max(0.,min(1.,float(level)))
         # Stronger closure at pauses, opening on voiced syllables.
         level=max(0.,min(1.,(level-.07)/.93))
-        dy+=mouth*(self.yy-my)*(3.2*(1-level)**3-.55*level)
-        dx+=mouth*(self.xx-mx)*(.12-.24*level)
+        dy+=mouth*(self.yy-my)*(1.45*(1-level)**3-.22*level)
+        dx+=mouth*(self.xx-mx)*(.08-.12*level)
         blink=max(math.exp(-((t%3.1-1.35)/.105)**2),.85*math.exp(-((t%7.3-5.8)/.095)**2))
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
@@ -54,13 +59,13 @@ class PresenterMotion:
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
-        if level<.12:
+        if level<.07:
             # Suppress visible source teeth in silent frames with a narrow lip seam.
             # Sample the actual upper lip instead of drawing a white/black mouth.
             cy=int(my+nod); cx=int(mx)
-            radius=max(2,int(self.mouth_width*.31))
+            radius=max(2,int(self.mouth_width*.24))
             color=tuple(int(c) for c in self.image[int(self.face[0,1]),int(self.face[0,0])])
             overlay=frame.copy()
-            cv2.ellipse(overlay,(cx,cy),(radius,max(1,int(self.mouth_width*.045))),0,0,360,color,-1,cv2.LINE_AA)
-            frame=cv2.addWeighted(overlay,.90,frame,.10,0)
+            cv2.ellipse(overlay,(cx,cy),(radius,max(1,int(self.mouth_width*.025))),0,0,360,color,-1,cv2.LINE_AA)
+            frame=cv2.addWeighted(overlay,.65,frame,.35,0)
         return Image.fromarray(frame)
