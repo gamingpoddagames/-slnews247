@@ -31,34 +31,31 @@ def main():
     samples=array("h");samples.frombytes(pcm)
     fps=24;levels=speech_levels(samples,fps)
     emphasis=0.0
-    # Build the existing branded layout once, without embedding the portrait twice.
-    _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
-    base=Image.open(out/"layout.png").convert("RGB")
-    draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,735),fill="#07356d")
-    from scripts.presenter_motion import PresenterMotion
-    # Preserve the approved portrait's face, suit, hands and studio without stretching.
-    photo=ImageOps.contain(Image.open(portrait).convert("RGB"),(650,485),Image.Resampling.LANCZOS)
-    motion=PresenterMotion(photo)
-    x,y=35+(650-photo.width)//2,210+(485-photo.height)//2
-    # Fill the whole studio with matching blue lighting, not a separate signboard.
-    for yy in range(210,696):
-        q=(yy-210)/486
-        c=(int(4+5*q),int(51+23*q),int(128+35*q))
-        draw.line((35,yy,685,yy),fill=c)
-    for yy in (270,380,490,600):
-        draw.line((35,yy,685,yy-18),fill="#1265b6",width=2)
-    for xx in (65,655):
-        draw.line((xx,210,xx,695),fill="#287bd1",width=3)
-    # Keep the original integrated SL NEWS logo; no overlapping floating panel.
-    # Replace duplicate lower headline with a source credit.
+    # A single full-width original studio shot, with no artificial side panels.
+    from image import draw_mixed, fit_headline, latin_font
     from urllib.parse import urlparse
+    from scripts.presenter_motion import PresenterMotion
+    base=Image.new("RGB",(720,1280),"#071b36")
+    draw=ImageDraw.Draw(base)
+    draw.rectangle((0,0,720,132),fill="#a71930")
+    draw.text((30,27),"SL NEWS 24/7",font=latin_font(46,bold=True),fill="white")
+    draw_mixed(draw,(32,112),"පැය විසිහතර පුරාම",22,fill="#ffe1a2",bold=True)
+    photo=ImageOps.contain(Image.open(portrait).convert("RGB"),(720,790),Image.Resampling.LANCZOS)
+    motion=PresenterMotion(photo)
+    x,y=(720-photo.width)//2,132
+    end_y=y+photo.height
+    draw.rectangle((0,end_y,720,end_y+34),fill="#102c50")
+    draw.text((22,end_y+7),"AI NEWS PRESENTER",font=latin_font(17,bold=True),fill="white")
+    draw.rectangle((0,end_y+34,720,1280),fill="#a71930")
+    headline=article["title_si"]
+    size,lines,step=fit_headline(draw,headline,width=650,max_height=1200-(end_y+65),start_size=34,min_size=18,bold=True)
+    baseline=end_y+66
+    for j,line in enumerate(lines):
+        draw_mixed(draw,(32,baseline),line,size,bold=True,fill="#ffe1a2" if j==0 else "white")
+        baseline+=step
     source=urlparse(article["link"]).netloc.removeprefix("www.")
-    draw.rectangle((44,1080,676,1217),fill="#a4192e")
-    credit_font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",24)
-    draw.text((57,1100),"SOURCE  |  "+source,font=credit_font,fill="white")
-    draw.text((57,1150),"SL NEWS 24/7  •  AI PRESENTER",font=credit_font,fill="#ffd78a")
-    draw.rectangle((35,695,685,735),fill="#102b50")
-    draw.text((50,707),"AI NEWS PRESENTER",fill="white")
+    draw.line((30,1210,690,1210),fill="#e3a765",width=2)
+    draw.text((30,1225),"SOURCE  |  "+source,font=latin_font(21,bold=True),fill="white")
     dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     from scripts.live_render_monitor import LiveMonitor
