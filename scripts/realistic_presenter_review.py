@@ -35,7 +35,7 @@ def main():
     _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
     base=Image.open(out/"layout.png").convert("RGB")
     draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,735),fill="#07356d")
-    from scripts.cartoon_motion_v19 import actor
+    from scripts.broadcast_presenter_v21 import presenter
     import cairosvg
     from io import BytesIO
     x,y=35,210
@@ -49,8 +49,7 @@ def main():
             t=i/fps
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
             emphasis=.85*emphasis+.15*target
-            figure=actor(325,745,2.0,kind="male",pose="talk",t=t,shirt="#193754",speech=level,emphasis=emphasis,look=.5)
-            svg='<svg xmlns="http://www.w3.org/2000/svg" width="650" height="485" viewBox="0 0 650 485">'+figure+'</svg>'
+            svg=presenter(t,level,emphasis)
             with Image.open(BytesIO(cairosvg.svg2png(bytestring=svg.encode()))) as layer:
                 frame.paste(layer,(x,y),layer)
             proc.stdin.write(frame.tobytes())
@@ -58,7 +57,7 @@ def main():
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Real-Cartoon-Cloud V19 articulated 2D actor; 24 fps, audio amplitude driven mouth, smoothed alternating arm gestures and torso sway; not photorealistic"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"V21 original broadcast 2D actor; 24 fps, audio amplitude driven mouth, smoothed alternating arm gestures and torso sway; not photorealistic"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
