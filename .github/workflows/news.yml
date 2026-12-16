@@ -74,6 +74,8 @@ jobs:
           mkdir -p data
           test_dir=$(mktemp -d)
           git archive HEAD | tar -x -C "$test_dir"
+          mkdir -p "$test_dir/assets/sinhala_fonts"
+          cp assets/sinhala_fonts/NotoSansSinhala-Variable.ttf "$test_dir/assets/sinhala_fonts/"
           set +e
           (cd "$test_dir" && python -m unittest discover -s tests -v) > data/ci_test_results.txt 2>&1
           status=$?

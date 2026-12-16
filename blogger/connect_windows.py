@@ -63,7 +63,7 @@ def main():
     if args.enable:
         for name in ("SLNEWS_BLOGGER_PUBLISH_ENABLED","SLNEWS_BLOGGER_CATEGORY_ENABLED"):
             gh("variable","set",name,"--repo",REPO,"--body","true")
-        gh("workflow","run","blogger-mirror.yml","--repo",REPO)
+        gh("workflow","run","blogger-mirror.yml","--repo",REPO,"--ref","main","-f","publish=true")
         print("Publishing requested. Check GitHub Actions for actual Blogger receipts.")
     else:
         print("Connection verified. Run again with --enable to activate publishing.")
