@@ -68,8 +68,8 @@ def main():
             frame=base.copy()
             t=i/fps
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
-            emphasis=.85*emphasis+.15*target
-            frame.paste(motion.frame(t,*shapes[i]),(x,y))
+            emphasis=.94*emphasis+.06*target
+            frame.paste(motion.frame(t,*shapes[i],emphasis=emphasis),(x,y))
             # Original studio branding remains visible inside the portrait.
             proc.stdin.write(frame.tobytes())
             monitor.update(frame,i,len(levels),fps)
