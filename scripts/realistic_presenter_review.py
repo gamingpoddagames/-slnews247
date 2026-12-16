@@ -59,7 +59,6 @@ def main():
     source=urlparse(article["link"]).netloc.removeprefix("www.")
     draw.line((30,1210,690,1210),fill="#e3a765",width=2)
     draw.text((30,1225),"SOURCE  |  "+source,font=latin_font(21,bold=True),fill="white")
-    draw.text((690,1256),"AI-generated anchor",font=latin_font(12),fill="#ffe1a2",anchor="ra")
     dest=out/"news-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     from scripts.live_render_monitor import LiveMonitor
