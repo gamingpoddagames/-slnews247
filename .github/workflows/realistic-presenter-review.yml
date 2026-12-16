@@ -67,3 +67,31 @@ jobs:
             output/realistic_presenter_review/source.json
             output/realistic_presenter_review/contact.jpg
           retention-days: 3
+      - name: Build browser preview
+        run: python -m scripts.build_preview_site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: browser-preview
+          path: preview-site/
+          retention-days: 3
+      - name: Upload preview website for Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: preview-site
+  preview:
+    needs: render
+    if: github.ref == 'refs/heads/review/ai-news-presenter'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: slnews-preview-pages
+      cancel-in-progress: false
+    steps:
+      - name: Deploy review-only preview website
+        id: deployment
+        uses: actions/deploy-pages@v4
