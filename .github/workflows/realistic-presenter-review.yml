@@ -1,4 +1,4 @@
-name: Realistic news presenter review (no AI credits)
+name: Reused Cartoon V19 news presenter review (no AI credits)
 on:
   push:
     branches: [review/ai-news-presenter]
@@ -30,8 +30,9 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install 'TTS==0.21.1' 'numpy<2' 'huggingface_hub<1'
-          python -m pip install 'mediapipe==0.10.21' 'opencv-contrib-python==4.11.0.86' 'numpy<2'
-          python -c 'import mediapipe, cv2; print(mediapipe.__version__, cv2.__version__)'
+          sudo apt-get install -y libcairo2
+          python -m pip install cairosvg
+          python -m py_compile scripts/cartoon_motion_v19.py scripts/realistic_presenter_review.py
           mkdir -p assets/sinhala_fonts
           curl -fLsS --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
       - name: Render recent sourced news
@@ -41,7 +42,7 @@ jobs:
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: realistic-sinhala-news-review
+          name: cartoon-v19-sinhala-news-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
