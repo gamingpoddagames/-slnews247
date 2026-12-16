@@ -34,9 +34,9 @@ def main():
     _slide(article,article["title_si"],0,None,out/"layout.png",photo_label="AI NEWS PRESENTER")
     base=Image.open(out/"layout.png").convert("RGB")
     draw=ImageDraw.Draw(base);draw.rectangle((35,210,685,735),fill="#07356d")
-    photo=ImageOps.fit(Image.open(portrait).convert("RGB"),(650,485),centering=(.5,.42))
-    from scripts.presenter_motion import PresenterMotion
-    motion=PresenterMotion(photo)
+    from scripts.cartoon_motion_v19 import actor
+    import cairosvg
+    from io import BytesIO
     x,y=35,210
     draw.rectangle((35,695,685,735),fill="#102b50")
     draw.text((50,707),"AI NEWS PRESENTER",fill="white")
@@ -45,13 +45,17 @@ def main():
     try:
         for i,level in enumerate(levels):
             frame=base.copy()
-            frame.paste(motion.frame(i/fps,level),(x,y))
+            t=i/fps
+            figure=actor(325,745,2.0,kind="male",pose="talk",t=t,shirt="#193754",speech=level,look=.5)
+            svg='<svg xmlns="http://www.w3.org/2000/svg" width="650" height="485" viewBox="0 0 650 485">'+figure+'</svg>'
+            with Image.open(BytesIO(cairosvg.svg2png(bytestring=svg.encode()))) as layer:
+                frame.paste(layer,(x,y),layer)
             proc.stdin.write(frame.tobytes())
         proc.stdin.close()
         if proc.wait(timeout=120):raise RuntimeError("Video encoding failed")
     except BaseException:
         proc.kill();proc.wait();dest.unlink(missing_ok=True);raise
-    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"landmark-driven face, blink, head and detected hand deformation; amplitude sync, not phoneme-level or generative motion"},ensure_ascii=False,indent=2))
+    (out/"source.json").write_text(json.dumps({"article":article,"narration":script,"animation":"Real-Cartoon-Cloud V19 articulated 2D actor; audio amplitude driven mouth and arm gestures; not photorealistic"},ensure_ascii=False,indent=2))
     print(dest)
 
 if __name__=="__main__":main()
