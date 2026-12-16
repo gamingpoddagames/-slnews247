@@ -38,6 +38,10 @@ def make_caption(news):
 # ==========================================
 
 def upload_video(video_path, caption):
+    return bool(upload_video_receipt(video_path, caption))
+
+
+def upload_video_receipt(video_path, caption):
 
     if not PAGE_ID or not PAGE_TOKEN:
 
@@ -89,8 +93,8 @@ def upload_video(video_path, caption):
 
         if response.status_code == 200 and response.json().get("id"):
 
-            share_video_story(video_path)
-            return True
+            video_id = str(response.json()["id"])
+            return {"id": video_id, "story_accepted": share_video_story(video_path)}
 
 
         return False

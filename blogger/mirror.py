@@ -21,6 +21,14 @@ def request(url, method="GET", data=None, token=None, form=False):
         with urlopen(Request(url, data=data, headers=headers, method=method),timeout=30) as r:
             return json.load(r)
     except HTTPError as e:
+        if url == "https://oauth2.googleapis.com/token":
+            try:
+                reason = json.load(e).get("error")
+            except (ValueError, AttributeError):
+                reason = None
+            if reason not in ("invalid_grant", "invalid_client", "unauthorized_client", "invalid_request"):
+                reason = "refresh_failed"
+            raise RuntimeError(f"Blogger OAuth HTTP {e.code} {reason} — check existing authorization") from None
         raise RuntimeError("Remote HTTP "+str(e.code)) from None
 
 def norm(s):
@@ -62,10 +70,10 @@ def main():
     if os.getenv("SLNEWS_BLOGGER_URL","").rstrip("/")!=HOME.rstrip("/"):
         print("Expected SL News site URL not configured; nothing changed.");return
     token=request("https://oauth2.googleapis.com/token","POST",{
-        "client_id":os.environ[names[0]],"client_secret":os.environ[names[1]],
-        "refresh_token":os.environ[names[2]],"grant_type":"refresh_token"},form=True)["access_token"]
+        "client_id":os.environ[names[0]].strip(),"client_secret":os.environ[names[1]].strip(),
+        "refresh_token":os.environ[names[2]].strip(),"grant_type":"refresh_token"},form=True)["access_token"]
     def api(path,params=None,method="GET",body=None):
-        return request("https://www.googleapis.com/blogger/v3"+path+("?"+urlencode(params) if params else ""),method,body,token)
+        return request("https://www.googleapis.com/blogger/v3"+path+("?"+urlencode(params, doseq=True) if params else ""),method,body,token)
     blog=api("/blogs/byurl",{"url":HOME})
     if blog.get("url","").rstrip("/")!=HOME.rstrip("/") or "slnews" not in norm(blog.get("name","")):
         raise SystemExit("Wrong Blogger site; no writes.")
@@ -73,7 +81,7 @@ def main():
     titles=set(); known=set(); page=None
     # Include drafts so uncertain prior writes are not repeated.
     while True:
-        params={"view":"ADMIN","maxResults":100,"fetchBodies":"true"}
+        params={"view":"ADMIN","status":["live","draft","scheduled"],"maxResults":100,"fetchBodies":"true"}
         if page:params["pageToken"]=page
         result=api(path,params)
         for p in result.get("items",[]):
@@ -82,8 +90,9 @@ def main():
         page=result.get("nextPageToken")
         if not page:break
     state=json.loads(Path("data/sri_lanka_delivery.json").read_text())
+    known.update(state.get("blogger_posts", {}))
     records=state.get("stories",{})
-    candidates=sorted(records.values(),key=lambda r:r.get("article",{}).get("published",0))
+    candidates=sorted(records.values(),key=lambda r:r.get("article",{}).get("published",0), reverse=True)
     apply=os.getenv("SLNEWS_BLOGGER_PUBLISH_ENABLED","").lower()=="true"
     total=0
     for record in candidates:
@@ -122,7 +131,7 @@ def main():
         except RuntimeError as exc:
             if str(exc)=="Remote HTTP 429":
                 print("Blogger rate limit: remaining posts retained for scheduled reconciliation.")
-                break
+                raise RuntimeError("Blogger quota exhausted; deferred") from None
             raise
         if not result.get("id"):raise RuntimeError("Unconfirmed Blogger response; stop run")
         known.add(ident);titles.add(norm(title))

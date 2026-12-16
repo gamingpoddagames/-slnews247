@@ -19,7 +19,7 @@ SOURCES = [
     (OFFICIAL_WEATHER_SOURCE, OFFICIAL_WEATHER_FEED),
     ('Ada Derana Sinhala', 'https://sinhala.adaderana.lk/rss.php'),
     ('Dinamina', 'https://www.dinamina.lk/feed/'),
-    ('Divaina', 'https://divaina.lk/feed/'),
+    ('Divaina', 'https://www.divaina.lk/feed'),
     ('Lankadeepa Latest', 'https://www.lankadeepa.lk/rss/latest_news/1'),
     ('Lankadeepa Business', 'https://www.lankadeepa.lk/rss/business/9'),
     ('Siyatha News', 'https://siyathanews.lk/feed/'),
@@ -31,7 +31,7 @@ SOURCES = [
     ('Lankadeepa World', 'https://www.lankadeepa.lk/rss/world_news/14'),
     ('Lankadeepa Video News', 'https://www.lankadeepa.lk/rss/videos/12'),
     ('Lankadeepa National', 'https://www.lankadeepa.lk/rss/news/48'),
-    ('Neth News', 'https://nethnews.lk/feed/'),
+    ('Neth News', 'https://www.nethnews.lk/feed/'),
     ('Lanka Truth Sinhala', 'https://lankatruth.com/si/?feed=rss2'),
     ('Lankadeepa Politics', 'https://www.lankadeepa.lk/rss/politics/13'),
     ('Neth Sports', 'https://www.nethnews.lk/sports/feed/'),
@@ -112,13 +112,16 @@ def parse_feed(content, source, now):
     feed = feedparser.parse(content)
     articles = []
     for item in feed.entries[:100]:
-        title, link = clean(item.get('title')), item.get('link', '')
+        title, link = clean(item.get('title')), str(item.get('link') or '').strip()
         if not re.search('[\u0d80-\u0dff]', title) or not link.startswith('https://'):
             continue
         parsed = item.get('published_parsed') or item.get('updated_parsed')
         if parsed:
             import calendar
-            published = calendar.timegm(parsed)
+            try:
+                published = calendar.timegm(parsed)
+            except (ValueError, TypeError, OverflowError, IndexError):
+                continue
         else:
             try:
                 published = datetime.fromisoformat(item.get('published', '').replace('Z', '+00:00')).timestamp()
@@ -144,14 +147,30 @@ def parse_feed(content, source, now):
 def collect(now):
     def fetch(pair):
         source, url = pair
-        try:
-            response = requests.get(url, timeout=(5, 15))
-            response.raise_for_status()
-            articles, total = parse_feed(response.content, source, now)
-            return articles, {'source': source, 'http': response.status_code,
-                              'entries': total, 'fresh_sinhala': len(articles), 'feed_url': url}
-        except Exception as exc:
-            return [], {'source': source, 'error': type(exc).__name__, 'http': getattr(getattr(exc, 'response', None), 'status_code', None)}
+        urls = [url]
+        if url == 'https://www.nethnews.lk/feed/':
+            urls.append('https://nethnews.lk/feed/')
+        else:
+            urls.append(url)
+        for attempt, endpoint in enumerate(urls, 1):
+            status = {'source': source, 'feed_url': endpoint, 'attempts': attempt, 'http': None}
+            try:
+                response = requests.get(endpoint, timeout=(5, 12), headers={
+                    'User-Agent': 'SLNews247/1.0 (+https://slnews247live.blogspot.com/)',
+                    'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml'})
+                status['http'] = response.status_code
+                response.raise_for_status()
+                articles, total = parse_feed(response.content, source, now)
+                status.update(entries=total, fresh_sinhala=len(articles))
+                if not total:
+                    status['error'] = 'empty_or_invalid_feed'
+                return articles, status
+            except Exception as exc:
+                status['error'] = type(exc).__name__
+                if attempt == 2 or not (isinstance(exc, (requests.Timeout, requests.ConnectionError))
+                                        or status['http'] in (502, 503, 504)):
+                    return [], status
+                time.sleep(1)
     articles, health = [], []
     with ThreadPoolExecutor(max_workers=10) as pool:
         for items, status in pool.map(fetch, SOURCES):
@@ -746,8 +765,8 @@ def main():
                        if now - val['at'] < 7 * 24 * 3600}
     report = {'preview': preview, 'feeds': health, 'fresh_unique_articles': len(articles),
               'configured_feeds': len(SOURCES),
-              'working_feeds': sum(h.get('http') == 200 for h in health),
-              'failed_feeds': [h['source'] for h in health if h.get('http') != 200],
+              'working_feeds': sum(bool(h.get('entries')) for h in health),
+              'failed_feeds': [h['source'] for h in health if not h.get('entries')],
               'publishable_articles': sum(publishable(a) for a in articles),
               'tiktok': 'enabled' if os.getenv('TIKTOK_ENABLED', 'false').lower() == 'true' else 'blocked_authorization_required'}
     # Find actual incident video links for permission review, without copying
@@ -817,7 +836,7 @@ def main():
         report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
     try:
         from slnews_buffer import publish_buffer
-        report['tiktok_buffer'] = publish_buffer(state, now, preview=preview, save=save)
+        report['tiktok_buffer'] = publish_buffer(state, time.time(), preview=preview, save=save)
     except Exception as exc:
         report['tiktok_buffer'] = {'status': 'integration_error', 'error': type(exc).__name__}
     try:

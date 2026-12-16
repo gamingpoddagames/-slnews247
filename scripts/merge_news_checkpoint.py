@@ -31,7 +31,11 @@ def merge_state(remote, local):
             continue
         old = dict(stories[key])
         receipts = dict(old.get('receipts') or {})
-        receipts.update(record.get('receipts') or {})
+        for platform, receipt in (record.get('receipts') or {}).items():
+            if not receipts.get(platform, {}).get('id'):
+                receipts[platform] = receipt
+            elif receipt.get('id') and receipts[platform]['id'] != receipt['id']:
+                old.setdefault('receipt_conflicts', {})[platform] = receipt
         uncertain = dict(old.get('uncertain') or {})
         uncertain.update(record.get('uncertain') or {})
         for destination in receipts:
@@ -62,7 +66,11 @@ def merge_state(remote, local):
                 continue
             older = merged[article_id]
             if isinstance(older, dict) and isinstance(local_entry, dict):
+                if key == 'blogger_posts' and older.get('id'):
+                    continue
                 updated = {**older, **local_entry}
+                if key == 'reels' and older.get('status') in ('delivered', 'delivered_earlier', 'delivery_needs_review') and local_entry.get('status') in ('queued', 'render_failed'):
+                    updated = dict(older)
                 if 'destinations' in older or 'destinations' in local_entry:
                     destinations = dict(older.get('destinations') or {})
                     for platform, incoming in (local_entry.get('destinations') or {}).items():
@@ -121,7 +129,7 @@ def merge_state(remote, local):
     buffer = dict(remote.get('buffer_tiktok') or {})
     for ident, incoming in (local.get('buffer_tiktok') or {}).items():
         old = buffer.get(ident, {})
-        ranks_buffer = {'uncertain': 1, 'submitted': 2, 'completed': 3}
+        ranks_buffer = {'uncertain': 1, 'submitted': 2, 'failed_review_required': 3, 'completed': 4}
         if old.get('post_id') and incoming.get('post_id') and old['post_id'] != incoming['post_id']:
             buffer[ident] = {**old, 'merge_conflict': True}
         elif ranks_buffer.get(old.get('status'), 0) > ranks_buffer.get(incoming.get('status'), 0):
@@ -132,7 +140,7 @@ def merge_state(remote, local):
     buffer = dict(remote.get('buffer_youtube') or {})
     for ident, incoming in (local.get('buffer_youtube') or {}).items():
         old = buffer.get(ident, {})
-        ranks_buffer = {'uncertain': 1, 'submitted': 2, 'completed': 3}
+        ranks_buffer = {'uncertain': 1, 'submitted': 2, 'failed_review_required': 3, 'completed': 4}
         if old.get('post_id') and incoming.get('post_id') and old['post_id'] != incoming['post_id']:
             buffer[ident] = {**old, 'merge_conflict': True}
         elif ranks_buffer.get(old.get('status'), 0) > ranks_buffer.get(incoming.get('status'), 0):
@@ -144,7 +152,7 @@ def merge_state(remote, local):
                          local.get('tiktok_started_at')) if v is not None]
     if times:
         result['tiktok_started_at'] = min(times)
-    for key in ('last_video_at', 'last_bulletin_at', 'vidiq_tiktok_limit_at'):
+    for key in ('last_video_at', 'last_bulletin_at', 'vidiq_tiktok_limit_at', 'buffer_retry_at'):
         result[key] = max(remote.get(key, 0), local.get(key, 0))
     # Preserve the rollout boundary: queued per-story reels must not be
     # silently lost when a delayed GitHub scan merges its checkpoint.

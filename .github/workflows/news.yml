@@ -2,33 +2,30 @@ name: Auto News Bot
 on:
   schedule:
     - cron: '2-59/5 * * * *'  # Off the crowded top-of-hour boundary
+  # Only the existing editorial and heartbeat events may wake production.
   push:
+    branches: [main]
     paths:
-      - '*.py'
-      - 'tests/**'
-      - 'scripts/**'
-      - 'assets/verified_photos/**'
-      - 'requirements.txt'
       - 'data/urgent_news.json'
       - 'data/editorial_briefs.json'
       - 'data/verified_event_media.json'
       - 'data/news_heartbeat.json'
-      - '.github/workflows/news.yml'
   workflow_dispatch:
     inputs:
       publish:
         description: 'Publish to configured news accounts (disable for preview only)'
         type: boolean
-        default: true
+        default: false
 permissions:
   contents: write
   actions: read
   id-token: write
 concurrency:
-  group: sinhala-news-production
+  group: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && 'slnews-preview' || 'sinhala-news-production' }}
   cancel-in-progress: false
 jobs:
   run:
+    if: github.ref == 'refs/heads/main'
     # Stable LTS image prevents slow / inconsistent development Ubuntu package mirrors.
     runs-on: ubuntu-24.04
     timeout-minutes: 55
@@ -75,13 +72,15 @@ jobs:
       - name: Verify feed parsing and delivery checkpoints
         run: |
           mkdir -p data
+          test_dir=$(mktemp -d)
+          git archive HEAD | tar -x -C "$test_dir"
           set +e
-          python -m unittest discover -s tests -v > data/ci_test_results.txt 2>&1
+          (cd "$test_dir" && python -m unittest discover -s tests -v) > data/ci_test_results.txt 2>&1
           status=$?
           tail -n 150 data/ci_test_results.txt
           exit "$status"
       - name: Smoke-test real three-scene video encoding
-        if: github.event_name == 'push'
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
         timeout-minutes: 3
         run: python -m scripts.video_smoke
       - name: Refresh remote delivery state immediately before publishing
@@ -99,27 +98,9 @@ jobs:
           print('Fresh production state: {} article receipts, {} video bulletin journals'.format(
               len(state.get('stories', {})), len(state.get('bulletins', {}))))
           PY
-      - name: Verify Buffer news connection without exposing API key
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
-        env:
-          SLNEWS_BUFFER_API_KEY: ${{ secrets.SLNEWS_BUFFER_API_KEY }}
-        run: |
-          python - <<'PY'
-          import os
-          from slnews_buffer import channel_for, BufferError
-          key = os.getenv('SLNEWS_BUFFER_API_KEY', '').strip()
-          if not key:
-              print('BUFFER: setup_required (secret missing)')
-          else:
-              try:
-                  channel_for(key)
-                  print('BUFFER: verified automatic SL NEWS 24/7 TikTok channel')
-              except BufferError as exc:
-                  print('BUFFER: connection error:', str(exc))
-              except Exception as exc:
-                  print('BUFFER: connection error:', type(exc).__name__)
-          PY
       - name: Run news pipeline
+        id: scan
+        continue-on-error: true
         env:
           PREVIEW_ONLY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
           SLNEWS_VIDIQ_BRIDGE_URL: 'https://everydaykit.gamingpoddagames.workers.dev/slnews247/vidiq'
@@ -157,16 +138,17 @@ jobs:
           REELS_ALLOW_LABELED_CONTEXT: 'true'
           SLNEWS_EXACT_EVENT_ONLY: 'false'
           NEWS_ALLOW_FACTUAL_GRAPHICS: 'true'
-        run: python -u fast_news.py
+        run: |
+          python -u fast_news.py
       - name: Prepare offline news video previews
-        if: success()
+        if: success() && steps.scan.outcome == 'success'
         continue-on-error: true
         timeout-minutes: 8
         env:
           SLNEWS_EXACT_EVENT_ONLY: 'false'
         run: python -m scripts.export_news_previews
       - name: Deliver fresh individual HD news reports
-        if: ${{ success() && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
+        if: ${{ success() && hashFiles('output/delivery_report.json') != '' && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
         timeout-minutes: 20
         env:
           SLNEWS_YOUTUBE_HD_PER_RUN: '3'
@@ -177,7 +159,7 @@ jobs:
           SLNEWS_EXACT_EVENT_ONLY: 'false'
         run: python -m scripts.publish_news_hd hd
       - name: Preserve delivery checkpoints and translation cache
-        if: always() && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        if: always() && steps.scan.outcome != 'skipped' && steps.scan.outcome != '' && (github.event_name != 'workflow_dispatch' || inputs.publish)
         run: |
           mkdir -p data
           git config user.name 'github-actions[bot]'
@@ -207,3 +189,11 @@ jobs:
           name: sinhala-news-${{ github.run_id }}
           path: output/
           retention-days: 7
+
+      - name: Surface scan and provider failures after saving receipts
+        if: always() && steps.scan.outcome != 'skipped'
+        env:
+          SCAN_RESULT: ${{ steps.scan.outcome }}
+        run: |
+          test "$SCAN_RESULT" = success
+          python -m scripts.check_news_delivery

@@ -68,9 +68,11 @@ def status_for(headers, entry):
     if not items:
         return dict(entry,status='submitted')
     item=items[0]
-    if item.get('snippet',{}).get('channelId')!=TARGET_CHANNEL_ID:
+    if item.get('id') != entry['video_id'] or item.get('snippet',{}).get('channelId')!=TARGET_CHANNEL_ID:
         raise ValueError('Video identity mismatch')
     status=item.get('status',{})
+    if status.get('uploadStatus') in ('failed','rejected','deleted'):
+        return dict(entry,status='failed_review_required',provider_status=status['uploadStatus'])
     return dict(entry,privacy=status.get('privacyStatus'),provider_status=status.get('uploadStatus'),
         status='completed' if status.get('privacyStatus')=='public' and status.get('uploadStatus')=='processed' else 'submitted',
         url='https://www.youtube.com/watch?v='+entry['video_id'])
@@ -193,6 +195,9 @@ def publish_hd_queue(headers, now):
         prior = read_marker(key)
         if prior:
             entry = prior[1]
+            if entry.get('status') == 'failed_review_required':
+                report['results'].append(entry)
+                continue
             if entry.get('status') == 'completed':
                 continue
             if entry.get('video_id') and entry.get('channel_id') == TARGET_CHANNEL_ID:

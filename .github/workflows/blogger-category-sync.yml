@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '19,49 * * * *'
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Allow live changes on main'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -10,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   categorize:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -40,7 +46,13 @@ jobs:
               with urllib.request.urlopen(urllib.request.Request('https://oauth2.googleapis.com/token',data=data),timeout=30) as r:
                   token=json.load(r)['access_token']
           except HTTPError as e:
-              raise SystemExit('OAuth refresh failed: HTTP '+str(e.code))
+              try:
+                  reason=json.load(e).get('error')
+              except (ValueError, AttributeError):
+                  reason=None
+              if reason not in ('invalid_grant','invalid_client','unauthorized_client','invalid_request'):
+                  reason='refresh_failed'
+              raise SystemExit('Blogger OAuth HTTP '+str(e.code)+' '+reason+' — check existing authorization')
           def call(method,path,params=None,body=None):
               url='https://www.googleapis.com/blogger/v3'+path
               if params: url+='?'+urllib.parse.urlencode(params)
