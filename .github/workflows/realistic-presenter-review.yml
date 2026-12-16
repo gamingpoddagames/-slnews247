@@ -62,12 +62,24 @@ jobs:
       - name: Render recent sourced news
         run: |
           python -c "from PIL import Image; Image.open('assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png').convert('RGB').save('assets/news_presenter.webp')"
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          import numpy as np
+          from scripts.presenter_motion import PresenterMotion
+          m=PresenterMotion(ImageOps.contain(Image.open("assets/news_presenter.webp"),(720,790)))
+          a=np.asarray(m.frame(0.5,0.0))
+          b=np.asarray(m.frame(0.5,1.0))
+          x,y=map(int,m.face[2])
+          assert np.array_equal(a[y-2:y+2,x-2:x+2],b[y-2:y+2,x-2:x+2]), "Nose changes with speech"
+          assert np.any(a!=b), "No speech movement"
+          print("Nose protection and speech motion checks passed")
+          PY
           python -m scripts.realistic_presenter_review
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: studio-refined-v2-review
+          name: studio-lip-protected-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
