@@ -47604,7 +47604,15 @@
       "at": 1797012456.0927398
     }
   },
-  "vidiq_tiktok": {},
+  "vidiq_tiktok": {
+    "ae7722d0f4c54ecb17e3c2a3": {
+      "status": "reconciliationRequired",
+      "kind": "reel",
+      "source": "vidiq_owner_review",
+      "provider_status": "draft",
+      "checked_at": 1797432325.062
+    }
+  },
   "vidiq_tiktok_limit_at": 0,
   "buffer_tiktok": {
     "033b8f64f44e624b3fc7f524": {
