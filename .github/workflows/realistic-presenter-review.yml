@@ -2,7 +2,7 @@ name: Realistic news presenter review (no AI credits)
 on:
   push:
     branches: [review/ai-news-presenter]
-    paths: [assets/news_presenter.webp]
+    paths: [assets/news_presenter.webp, assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png, .github/workflows/realistic-presenter-review.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,6 +27,7 @@ jobs:
           curl -fLsS --retry 3 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
       - name: Render recent sourced news
         run: |
+          python -c "from PIL import Image; Image.open('assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png').convert('RGB').save('assets/news_presenter.webp')"
           python -m scripts.realistic_presenter_review
           ffprobe -v error -show_streams output/realistic_presenter_review/news-preview.mp4
       - uses: actions/upload-artifact@v4
