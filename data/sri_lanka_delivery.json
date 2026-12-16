@@ -27318,7 +27318,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797447231.0956805,
+  "last_scan_at": 1797447751.2096515,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29029,6 +29029,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131467507318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "11a93444b91010394f302c55": {
+      "telegram": {
+        "id": "2586",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131468833318605",
         "format": "branded_news_graphic"
       }
     }
@@ -42860,8 +42870,18 @@
         "source": "Siyatha News",
         "published": 1797412312
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447751.2096515,
+      "facebook_receipt": {
+        "id": "1518235613550566",
+        "story_accepted": true,
+        "at": 1797447751.2096515
+      }
     },
     "526be431a057ce8ab31fec41": {
       "at": 1797431124.0847092,
@@ -42873,8 +42893,18 @@
         "source": "Siyatha News",
         "published": 1797412630
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447751.2096515,
+      "facebook_receipt": {
+        "id": "2371867416944784",
+        "story_accepted": true,
+        "at": 1797447751.2096515
+      }
     },
     "c11867b099d51c5d1f703b8a": {
       "at": 1797431124.0847092,
@@ -42948,8 +42978,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797412800
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797447751.2096515,
+      "facebook_receipt": {
+        "id": "1182948594219629",
+        "story_accepted": true,
+        "at": 1797447751.2096515
+      }
     },
     "37845295bb75fede8b99498e": {
       "at": 1797443496.738231,
@@ -48144,6 +48184,42 @@
       },
       "status": "queued",
       "queued_at": 1797447231.0956805
+    },
+    "ba98e44260c172cb682e10f0": {
+      "article": {
+        "id": "ba98e44260c172cb682e10f0",
+        "title_si": "හානි වූ වගාවන්ට ඉක්මනින්ම වන්දි – අක්කරයකට රු. 40,000ක් (VIDEO)",
+        "summary_si": "පැවැති අයහපත් කාලගුණය හමුවේ හානි වූ වගාබිම් සඳහා වන්දි ලබා දීමට රජය තීරණය කර තිබෙනවා. ඒ අනුව අක්කරයකට රුපියල් 40,000 බැගින් වන්දි ලබා දීමටයි තීරණය කර ඇත්තේ. මේ වනවිට අයහපත් කාලගුණයෙන් අක්කර 71,000 කට පමණ හානි සිදුව ඇති බවටයි තොරතුරු වාර්තා වන්නේ.",
+        "link": "https://siyathanews.lk/archives/175416",
+        "source": "Siyatha News",
+        "published": 1797412312
+      },
+      "status": "queued",
+      "queued_at": 1797447751.2096515
+    },
+    "526be431a057ce8ab31fec41": {
+      "article": {
+        "id": "526be431a057ce8ab31fec41",
+        "title_si": "ඇමති විජිත රුසියාවට (VIDEO)",
+        "summary_si": "විදේශ කටයුතු අමාත්‍ය විජිත හේරත් තුන්දින නිල සංචාරයක් සඳහා රුසියාව බලා පිටත්ව ගොස් තිබෙනවා. මොස්කව් නුවර වෙත ළඟා වූ අමාත්‍යවරයා, මහත් හරසරින් පිළිගෙන ඇති බවයි වාර්තා වන්නේ.",
+        "link": "https://siyathanews.lk/archives/175418",
+        "source": "Siyatha News",
+        "published": 1797412630
+      },
+      "status": "queued",
+      "queued_at": 1797447751.2096515
+    },
+    "b60542b978469f1374b4b237": {
+      "article": {
+        "id": "b60542b978469f1374b4b237",
+        "title_si": "රත්මලාන ගුවන්තොට ජාත්‍යන්තර මට්ටමට",
+        "summary_si": "රත්මලාන ගුවන්තොටුපල ජාත්‍යාන්තර මට්ටමට ගෙන ඒමට සියළුම පියවර ගන්නා බව වරාය සහ සිවිල් ගුවන්සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රත්මලාන-ගුවන්තොට-ජාත්‍යන්තර-මට්ටමට/1-702163",
+        "source": "Lankadeepa Latest",
+        "published": 1797412800
+      },
+      "status": "queued",
+      "queued_at": 1797447751.2096515
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -49396,7 +49472,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797443718.0787241,
+      "checked_at": 1797447933.1645892,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -50396,7 +50472,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797443718.563968,
+      "checked_at": 1797447942.026608,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -50547,34 +50623,73 @@
       "thumbnail": "set"
     },
     "07f4bdda24263136b3183b72": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797447454.0173767,
+      "checked_at": 1797447951.4822764,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Mf1aBNyu6t0",
       "submitted_at": 1797447453.878817,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Mf1aBNyu6t0",
+      "thumbnail": "set"
     },
     "c12bc5a8a5091276a2ec9552": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797447467.58664,
+      "checked_at": 1797447957.5657976,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "eonuCsTMCME",
       "submitted_at": 1797447467.4027505,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/eonuCsTMCME",
+      "thumbnail": "set"
+    },
+    "c472b44a95e5144fe00503fd": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797447964.0185814,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "x8hpYGMjWds",
+      "submitted_at": 1797447479.08279,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/x8hpYGMjWds",
+      "thumbnail": "set"
+    },
+    "b60542b978469f1374b4b237": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797447981.9358656,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "JpVd9-Mnztk",
+      "submitted_at": 1797447981.757278,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "c472b44a95e5144fe00503fd": {
+    "526be431a057ce8ab31fec41": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797447479.210019,
+      "checked_at": 1797447994.51958,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "x8hpYGMjWds",
-      "submitted_at": 1797447479.08279,
+      "post_id": "61x29eTFU_8",
+      "submitted_at": 1797447994.344167,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ba98e44260c172cb682e10f0": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797448008.561104,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "gJbgXP-Unzw",
+      "submitted_at": 1797448008.3789802,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
