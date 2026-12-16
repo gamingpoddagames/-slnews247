@@ -396,6 +396,11 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
             if not path.is_file() and not recover_media(ident, kind, path):
                 result["pending"] += 1
                 continue
+            if kind == "reel":
+                from event_media_policy import verified_asset
+                if not verified_asset(path, ident):
+                    result["pending"] += 1
+                    continue
             # Locate earlier connector delivery before creating anything new.
             history = matching_history(client, article["title_si"], now)
             found = next((p for p in history if p.get("status") == "completed"), None)

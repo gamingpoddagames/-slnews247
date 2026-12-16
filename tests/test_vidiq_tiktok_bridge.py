@@ -234,3 +234,31 @@ class DirectPublishingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class NewsRouteTests(unittest.TestCase):
+    def test_only_confirmed_telegram_reels_use_vidiq_even_when_disconnected(self):
+        from fast_news import route_tiktok
+        article = {'id': ID, 'published': time.time() - 60}
+        state = {'reels': {ID: {'article': article, 'destinations': {'telegram': 'accepted'}},
+                           'other': {'article': {'id': 'other'}, 'destinations': {'facebook': 'accepted'}}}}
+        report = {}
+        with patch.dict(os.environ, {'SLNEWS_TIKTOK_PROVIDER': 'vidiq'}), \
+             patch.object(direct, 'publish_tiktok', return_value={'status': 'connection_required'}) as send, \
+             patch('slnews_buffer.publish_buffer') as buffer:
+            route_tiktok(state, [{'id': 'photo'}], time.time(), False, report)
+            self.assertEqual(send.call_args.args[1], [article])
+            self.assertEqual(report['tiktok_direct']['status'], 'connection_required')
+            self.assertEqual(report['tiktok_buffer']['status'], 'standby')
+            buffer.assert_not_called()
+
+    def test_no_retry_of_previous_buffer_attempts(self):
+        now = time.time()
+        article = {'id': ID, 'published': now - 60}
+        with patch.dict(os.environ, {'SLNEWS_VIDIQ_BRIDGE_URL': direct.BRIDGE,
+                                     'SLNEWS_VIDIQ_PUBLISH_ENABLED': 'true'}), \
+             patch.object(direct, 'Publisher') as client:
+            for status in ('uncertain', 'submitted', 'completed', 'failed_review_required'):
+                state = {'buffer_tiktok': {ID: {'status': status}},
+                         'stories': {ID: {'receipts': {'telegram': {'id': '123'}}}}}
+                self.assertEqual(direct.publish_tiktok(state, [article], now)['status'], 'no_new_items')
+            client.assert_not_called()

@@ -758,6 +758,39 @@ def reconcile_stories(state, articles, now):
     }
 
 
+def route_tiktok(state, articles, now, preview, report):
+    # The same production run sends the same original media to Public TikTok.
+    # This has no separate schedule and never delivers to the creator's inbox.
+    use_vidiq = os.getenv('SLNEWS_TIKTOK_PROVIDER', 'buffer') == 'vidiq'
+    try:
+        from vidiq_tiktok_bridge import publish_tiktok
+        tiktok_articles = {a['id']: a for a in articles}
+        for item in state.get('reels', {}).values():
+            a = item.get('article', {})
+            if a.get('id'):
+                tiktok_articles.setdefault(a['id'], a)
+        if use_vidiq:
+            # Preserve Buffer's video-only policy and exact Telegram delivery gate.
+            tiktok_articles = {
+                ident: item['article'] for ident, item in state.get('reels', {}).items()
+                if (item.get('article') or {}).get('id') == ident
+                and item.get('destinations', {}).get('telegram') == 'accepted'
+            }
+        report['tiktok_direct'] = publish_tiktok(
+            state, list(tiktok_articles.values()), now, preview=preview, save=save,
+            max_items=2 if use_vidiq else 3)
+    except Exception as exc:
+        report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
+    if use_vidiq:
+        report['tiktok_buffer'] = dict(status='standby', sent=0, submitted=0, errors=[])
+        return
+    try:
+        from slnews_buffer import publish_buffer
+        report['tiktok_buffer'] = publish_buffer(state, time.time(), preview=preview, save=save)
+    except Exception as exc:
+        report['tiktok_buffer'] = {'status': 'integration_error', 'error': type(exc).__name__}
+
+
 def main():
     # Real media first, but never hold verified news solely for missing images.
     from event_media_policy import required
@@ -845,24 +878,7 @@ def main():
         report['tiktok_delivery'] = {'status': 'integration_error',
                                      'error': type(exc).__name__}
         print('TikTok integration:', type(exc).__name__)
-    # The same production run sends the same original media to Public TikTok.
-    # This has no separate schedule and never delivers to the creator's inbox.
-    try:
-        from vidiq_tiktok_bridge import publish_tiktok
-        tiktok_articles = {a['id']: a for a in articles}
-        for item in state.get('reels', {}).values():
-            a = item.get('article', {})
-            if a.get('id'):
-                tiktok_articles.setdefault(a['id'], a)
-        report['tiktok_direct'] = publish_tiktok(
-            state, list(tiktok_articles.values()), now, preview=preview, save=save)
-    except Exception as exc:
-        report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
-    try:
-        from slnews_buffer import publish_buffer
-        report['tiktok_buffer'] = publish_buffer(state, time.time(), preview=preview, save=save)
-    except Exception as exc:
-        report['tiktok_buffer'] = {'status': 'integration_error', 'error': type(exc).__name__}
+    route_tiktok(state, articles, now, preview, report)
     try:
         from slnews_youtube_direct import publish_news_youtube
         report['youtube_shorts'] = publish_news_youtube(state, now, preview=preview, save=save)

@@ -6,7 +6,6 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/news.yml'
       - 'data/urgent_news.json'
       - 'data/editorial_briefs.json'
       - 'data/verified_event_media.json'
@@ -22,38 +21,11 @@ permissions:
   actions: read
   id-token: write
 concurrency:
-  group: ${{ github.event.head_commit.message == 'Verify existing SL News vidIQ authorization' && 'vidiq-read-only' || github.event_name == 'workflow_dispatch' && !inputs.publish && 'slnews-preview' || 'sinhala-news-production' }}
+  group: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && 'slnews-preview' || 'sinhala-news-production' }}
   cancel-in-progress: false
 jobs:
-  check-vidiq:
-    if: github.event_name == 'push' && github.event.head_commit.message == 'Verify existing SL News vidIQ authorization'
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    permissions:
-      contents: read
-      id-token: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Verify news account without posting
-        run: |
-          python -m pip install -q requests==2.32.4
-          python - <<'PY'
-          from vidiq_tiktok_bridge import Publisher, BridgeError
-          client = Publisher("46ca827eecb3842ff5d80d1c:reel")
-          try:
-              if not client.connected():
-                  raise SystemExit("SLNEWS_VIDIQ: owner_connection_required")
-              client.start()
-              print("SLNEWS_VIDIQ: verified_news_account")
-          except BridgeError as exc:
-              raise SystemExit("SLNEWS_VIDIQ: " + str(exc)) from None
-          except Exception as exc:
-              raise SystemExit("SLNEWS_VIDIQ: " + type(exc).__name__ + " " + str(getattr(getattr(exc, "response", None), "status_code", ""))) from None
-          PY
   run:
-    if: github.ref == 'refs/heads/main' && github.event.head_commit.message != 'Verify existing SL News vidIQ authorization'
+    if: github.ref == 'refs/heads/main'
     # Stable LTS image prevents slow / inconsistent development Ubuntu package mirrors.
     runs-on: ubuntu-24.04
     timeout-minutes: 55
@@ -134,7 +106,8 @@ jobs:
         env:
           PREVIEW_ONLY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
           SLNEWS_VIDIQ_BRIDGE_URL: 'https://everydaykit.gamingpoddagames.workers.dev/slnews247/vidiq'
-          SLNEWS_VIDIQ_PUBLISH_ENABLED: 'false'
+          SLNEWS_VIDIQ_PUBLISH_ENABLED: 'true'
+          SLNEWS_TIKTOK_PROVIDER: 'vidiq'
           SLNEWS_BUFFER_API_KEY: ${{ secrets.SLNEWS_BUFFER_API_KEY }}
           SLNEWS_ARTIFACT_READ_TOKEN: ${{ github.token }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
