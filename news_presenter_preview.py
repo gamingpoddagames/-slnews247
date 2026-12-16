@@ -47,8 +47,8 @@ def render(source, destination, gender="woman", topic="general"):
     fps = 15
     levels = speech_levels(samples,fps)
     destination.parent.mkdir(parents=True,exist_ok=True)
-    args = ["ffmpeg","-n","-v","error","-i",str(source),"-f","rawvideo","-pix_fmt","rgba","-s","290x470","-r",str(fps),"-i","pipe:0",
-            "-filter_complex","[0:v][1:v]overlay=180:240:shortest=1[v]","-map","[v]","-map","0:a:0","-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-movflags","+faststart","-shortest",str(destination)]
+    args = ["ffmpeg","-n","-v","error","-filter_complex_threads","1","-i",str(source),"-f","rawvideo","-pix_fmt","rgba","-s","290x470","-r",str(fps),"-i","pipe:0",
+            "-filter_complex","[0:v][1:v]overlay=215:240:shortest=1[v]","-map","[v]","-map","0:a:0","-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-movflags","+faststart","-shortest",str(destination)]
     proc = subprocess.Popen(args,stdin=subprocess.PIPE)
     try:
         for i,level in enumerate(levels):
