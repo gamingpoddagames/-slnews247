@@ -6,13 +6,19 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: slnews-presenter-review
+  cancel-in-progress: false
 jobs:
   render:
     if: github.ref == 'refs/heads/review/ai-news-presenter'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    permissions:
+      contents: write
     env:
       SLNEWS_VOICE: m1
+      SLNEWS_LIVE_MONITOR: '1'
       HF_HOME: ${{ github.workspace }}/.production-cache/huggingface
     steps:
       - uses: actions/checkout@v4
@@ -51,7 +57,7 @@ jobs:
           fi
       - name: Validate restored production resources
         run: |
-          python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py
+          python -m py_compile scripts/presenter_motion.py scripts/realistic_presenter_review.py scripts/live_render_monitor.py
           python -c 'from scripts.presenter_motion import PresenterMotion'
       - name: Render recent sourced news
         run: |
