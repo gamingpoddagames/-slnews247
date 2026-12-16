@@ -1,4 +1,4 @@
-name: Cached news presenter production review (no AI credits)
+name: Cached human presenter motion refinement (no AI credits)
 on:
   push:
     branches: [review/ai-news-presenter]
@@ -67,7 +67,7 @@ jobs:
           ffmpeg -v error -y -i output/realistic_presenter_review/news-preview.mp4 -vf 'fps=1/4,scale=360:640,tile=4x2' -frames:v 1 output/realistic_presenter_review/contact.jpg
       - uses: actions/upload-artifact@v4
         with:
-          name: approved-portrait-sinhala-news-review
+          name: refined-portrait-sinhala-news-review
           path: |
             output/realistic_presenter_review/news-preview.mp4
             output/realistic_presenter_review/source.json
