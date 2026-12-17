@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T04:46:34Z",
+  "timestamp": "2026-12-17T15:47:10.000Z",
   "reason": "stale_production_run",
-  "last_success_run_id": 49812750281,
-  "note": "Last scan 02:31:10 UTC. No active production run at recheck."
+  "last_success_run_id": null,
+  "note": "No successful Auto News Bot production run in the last 75 minutes; latest scan timestamp was 2026-12-17T15:26:19Z. One recovery push only."
 }
