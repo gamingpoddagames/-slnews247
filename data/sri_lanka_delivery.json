@@ -27790,7 +27790,42 @@
         "source": "Lankadeepa Latest",
         "published": 1797479820
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2639",
+          "at": 1797483494.353091,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131544331318605",
+          "at": 1797483494.353091,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "0764241d8dcb3acc289a572d": {
+      "article": {
+        "id": "0764241d8dcb3acc289a572d",
+        "title_si": "දැනුමෙන් කුසලතාවෙන් පිරිපුන් වගකීම් සහගත මානුෂීය පුද්ගලයන් බිහිකිරීම අධ්‍යාපනයේ මූලික අරමුණ විය යුතුයි",
+        "summary_si": "අගමැතිනි ආචාර්ය හරිනි අමරසූරියශ්‍රී ලංකා සාගර විශ්වවිද්‍යාලයේ උපාධි ප්‍රදානෝත්සවයේදී කියයි සැබෑ ලෝකයේ අභියෝගවලට මුහුණ දිය හැකි දැනුමෙන්, කුසලතාවලින් පිරිපුන්, වගකීම් සහගත හා මානුෂීය පුද්ගලයන් බිහිකිරීම, අධ්‍යාපනයේ මූලික අරමුණ විය යුතු බව අධ්‍යාපන උසස් අධ්‍යාපන සහ වෘත්තිය අධ්‍යාපන අමාත්‍ය, අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය අවධාරණය කළාය.",
+        "link": "https://www.divaina.lk/main-news/121535",
+        "source": "Divaina",
+        "published": 1797464700
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2638",
+          "at": 1797483494.353091,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131544175318605",
+          "at": 1797483494.353091,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -27812,7 +27847,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797482913.1291182,
+  "last_scan_at": 1797483494.353091,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29583,6 +29618,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131491225318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "f19c04ae446270e1d3de0cb5": {
+      "telegram": {
+        "id": "2640",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131544421318605",
         "format": "branded_news_graphic"
       }
     }
@@ -43998,8 +44043,18 @@
         "source": "Divaina",
         "published": 1797464700
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797483494.353091,
+      "facebook_receipt": {
+        "id": "1424331296327647",
+        "story_accepted": true,
+        "at": 1797483494.353091
+      }
     },
     "2c7dbbaace85856df57e6a4e": {
       "at": 1797465307.6431842,
@@ -44184,8 +44239,18 @@
         "source": "Divaina",
         "published": 1797464700
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797483494.353091,
+      "facebook_receipt": {
+        "id": "940686009039104",
+        "story_accepted": true,
+        "at": 1797483494.353091
+      }
     },
     "bed0e0d4ba5e711b1db098e9": {
       "at": 1797482913.1291182,
@@ -44261,6 +44326,42 @@
         "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%9c%e0%b6%bb%e0%b6%ad%e0%b7%99%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%bd-%e0%b6%ba%e0%b7%85%e0%b7%92-%e0%b6%89%e0%b7%84%e0%b7%85%e0%b6%a7-3/",
         "source": "Neth News",
         "published": 1797478167
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0764241d8dcb3acc289a572d": {
+      "at": 1797483494.353091,
+      "article": {
+        "id": "0764241d8dcb3acc289a572d",
+        "title_si": "දැනුමෙන් කුසලතාවෙන් පිරිපුන් වගකීම් සහගත මානුෂීය පුද්ගලයන් බිහිකිරීම අධ්‍යාපනයේ මූලික අරමුණ විය යුතුයි",
+        "summary_si": "අගමැතිනි ආචාර්ය හරිනි අමරසූරියශ්‍රී ලංකා සාගර විශ්වවිද්‍යාලයේ උපාධි ප්‍රදානෝත්සවයේදී කියයි සැබෑ ලෝකයේ අභියෝගවලට මුහුණ දිය හැකි දැනුමෙන්, කුසලතාවලින් පිරිපුන්, වගකීම් සහගත හා මානුෂීය පුද්ගලයන් බිහිකිරීම, අධ්‍යාපනයේ මූලික අරමුණ විය යුතු බව අධ්‍යාපන උසස් අධ්‍යාපන සහ වෘත්තිය අධ්‍යාපන අමාත්‍ය, අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය අවධාරණය කළාය.",
+        "link": "https://www.divaina.lk/main-news/121535",
+        "source": "Divaina",
+        "published": 1797464700
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797483494.353091,
+      "facebook_receipt": {
+        "id": "1922296505794236",
+        "story_accepted": true,
+        "at": 1797483494.353091
+      }
+    },
+    "3e613bc0c4d0fe552cf04380": {
+      "at": 1797483494.353091,
+      "article": {
+        "id": "3e613bc0c4d0fe552cf04380",
+        "title_si": "ඊශ්‍රායෙල කාලතුවක්කු ප්‍රහාරයකින් සාම සාධක භටයින් සිවු දෙනෙක් මරුට",
+        "summary_si": "ඊශ්‍රායෙලය එල්ල කළ කාලතුවක්කු ප්‍රහාරයකින් එක්සත් ජාතින්ගේ සංවිධානයට අනියුක්ත සාම සාධක භටයින් සිවු දෙනෙක් මිය ගොස් තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊශ්‍රායෙල-කාලතුවක්කු-ප්‍රහාරයකින්-සාම-සාධක-භටයින්-සිවු-දෙනෙක්-මරුට/1-702199",
+        "source": "Lankadeepa Latest",
+        "published": 1797479820
       },
       "status": "queued",
       "destinations": {}
@@ -49499,6 +49600,42 @@
       },
       "status": "queued",
       "queued_at": 1797482913.1291182
+    },
+    "ca50ff1f56d846e073b2478a": {
+      "article": {
+        "id": "ca50ff1f56d846e073b2478a",
+        "title_si": "ඉන්දීය ජනරජ දින සැමරුමේ ප්‍රධාන ආරාධිතයා වන ශ්‍රී ලංකා ජනපතිට තමිල්නාඩුවේ විරෝධය",
+        "summary_si": "2027 ජනවාරි 26 වැනිදා පැවැත්වෙන ඉන්දියාවේ 78 වන ජනරජ දින සැමරුම් උත්සවයට ප්‍රධාන ආරාධිත අමුත්තා ලෙස ශ්‍රී ලංකා ජනාධිපති අනුර කුමාර දිසානායක මහතා සහභාගි වීමට නියමිත බවට වාර්තා පළවීමත් සමග තමිල්නාඩුවේ විවිධ දේශපාලන පක්ෂ නියෝජනය කරන නායකයින්ගෙන් විරෝධයක් එල්ල වී තිබේ.",
+        "link": "https://www.divaina.lk/main-news/121463",
+        "source": "Divaina",
+        "published": 1797464700
+      },
+      "status": "queued",
+      "queued_at": 1797483494.353091
+    },
+    "0714c857dfafe084e51a0be7": {
+      "article": {
+        "id": "0714c857dfafe084e51a0be7",
+        "title_si": "අයවැයෙන් සරසවි අනධ්‍යයන සේවකයින් හිතාමතාම කොන් කරලා",
+        "summary_si": "විපක්ෂ නායක සජිත් ප්‍රේමදාසගෙන් විශේෂ ප්‍රකාශයක් අප රටේ විශ්වවිද්‍යාල අනධ්‍යයන ක්⁣ෂේත්‍රය රජය හිතාමතාම කොන් කර ඇති බවත් මෙරට නිදහස් අධ්‍යාපනයේ විශ්වවිද්‍යාල පද්ධතියේ 14000කට වැඩි අනධ්‍යයන සේවකයන් සිටියත් මෙවර අයවැයෙන් මොවුන්ට ලබා දිය යුතු සහන නොදී විශ්වවිද්‍යාල අනධ්‍යන සේවක සහන කපා හැර ඇති බවත් විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා විශේෂ ප්‍රකාශයක් සිදු කරමින් පැවසීය.",
+        "link": "https://www.divaina.lk/main-news/121533",
+        "source": "Divaina",
+        "published": 1797464700
+      },
+      "status": "queued",
+      "queued_at": 1797483494.353091
+    },
+    "0764241d8dcb3acc289a572d": {
+      "article": {
+        "id": "0764241d8dcb3acc289a572d",
+        "title_si": "දැනුමෙන් කුසලතාවෙන් පිරිපුන් වගකීම් සහගත මානුෂීය පුද්ගලයන් බිහිකිරීම අධ්‍යාපනයේ මූලික අරමුණ විය යුතුයි",
+        "summary_si": "අගමැතිනි ආචාර්ය හරිනි අමරසූරියශ්‍රී ලංකා සාගර විශ්වවිද්‍යාලයේ උපාධි ප්‍රදානෝත්සවයේදී කියයි සැබෑ ලෝකයේ අභියෝගවලට මුහුණ දිය හැකි දැනුමෙන්, කුසලතාවලින් පිරිපුන්, වගකීම් සහගත හා මානුෂීය පුද්ගලයන් බිහිකිරීම, අධ්‍යාපනයේ මූලික අරමුණ විය යුතු බව අධ්‍යාපන උසස් අධ්‍යාපන සහ වෘත්තිය අධ්‍යාපන අමාත්‍ය, අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය අවධාරණය කළාය.",
+        "link": "https://www.divaina.lk/main-news/121535",
+        "source": "Divaina",
+        "published": 1797464700
+      },
+      "status": "queued",
+      "queued_at": 1797483494.353091
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -50751,7 +50888,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797474990.1397667,
+      "checked_at": 1797483769.1126165,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -51751,7 +51888,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797474995.9481814,
+      "checked_at": 1797483776.3919706,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -52201,34 +52338,51 @@
       "thumbnail": "set"
     },
     "757643d9704ef438a1913612": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797483268.9187658,
+      "checked_at": 1797483783.4722593,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "M9FZE5699HQ",
       "submitted_at": 1797483268.7969515,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/M9FZE5699HQ",
+      "thumbnail": "set"
     },
     "90309a361c86f6bed9541fac": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797483278.591868,
+      "checked_at": 1797483787.2827961,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "UgrnJ_J7BdU",
       "submitted_at": 1797483278.4824066,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/UgrnJ_J7BdU",
+      "thumbnail": "set"
     },
     "127183dcbfce3ab220da4e63": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797483288.0794532,
+      "checked_at": 1797483790.9699075,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "_1lw64lxF04",
       "submitted_at": 1797483287.9651537,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/_1lw64lxF04",
+      "thumbnail": "set"
+    },
+    "ca50ff1f56d846e073b2478a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797483805.7929144,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xNeRp2ghgRg",
+      "submitted_at": 1797483805.6884415,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
