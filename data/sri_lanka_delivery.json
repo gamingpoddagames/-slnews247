@@ -29055,7 +29055,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797519420
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2722",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131649703318605",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2799d90e8ba0cf961897aa22": {
@@ -29067,7 +29078,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797520140
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2723",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131649781318605",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "780b87db43d47539183b670c": {
@@ -29079,7 +29101,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797522600
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2724",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131649889318605",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "827d32bc7763c4ffdbee9352": {
@@ -29091,7 +29124,18 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797522838
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2725",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131649949318605",
+          "at": 1797530674.9387136,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     }
   },
@@ -29114,7 +29158,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797530049.2758858,
+  "last_scan_at": 1797530674.9387136,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -30925,6 +30969,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131648365318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "53d1b8a96884e0a01a344787": {
+      "telegram": {
+        "id": "2726",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131650075318605",
         "format": "branded_news_graphic"
       }
     }
@@ -46000,8 +46054,18 @@
         "source": "Siyatha News",
         "published": 1797489321
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530674.9387136,
+      "facebook_receipt": {
+        "id": "1482418267371718",
+        "story_accepted": true,
+        "at": 1797530674.9387136
+      }
     },
     "29164c737a302950c90e2ae0": {
       "at": 1797497221.8512998,
@@ -46013,8 +46077,18 @@
         "source": "Siyatha News",
         "published": 1797489370
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530674.9387136,
+      "facebook_receipt": {
+        "id": "1205105692202715",
+        "story_accepted": true,
+        "at": 1797530674.9387136
+      }
     },
     "7df0250ce6405a19c02dbd6a": {
       "at": 1797497221.8512998,
@@ -46026,8 +46100,18 @@
         "source": "Siyatha News",
         "published": 1797489489
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530674.9387136,
+      "facebook_receipt": {
+        "id": "1467894825322855",
+        "story_accepted": true,
+        "at": 1797530674.9387136
+      }
     },
     "e857b61ab5c53a94a7840bdd": {
       "at": 1797497221.8512998,
@@ -46558,6 +46642,58 @@
         "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවකයන්ට-පැවරුණු-වගකීමක්-ජනපති-සිහිපත්-කරයි/1-702259",
         "source": "Lankadeepa Latest",
         "published": 1797518280
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "53d1b8a96884e0a01a344787": {
+      "at": 1797530674.9387136,
+      "article": {
+        "id": "53d1b8a96884e0a01a344787",
+        "title_si": "ලිපියක අවුලක්: පුංචි සභාවල ආදායම් හිරවෙලා",
+        "summary_si": "ඉකුත් 2020 වසරේ අර්බුද සමයේ නිකුත් කරන ලද ලිපියක් හේතුවෙන් පළාත් පාලන ආයතනවල ආදායම් උපයා ගත හැකි මාර්ග රැසක් අවහිර වී ඇති හෙයින් එම නීති වර්තමානයට ගැලෙපන ලෙස වහා වෙනස් කරන ලෙස මුදල් කොමිෂන් සභාව රජයෙන් ඉල්ලීමක් කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලිපියක-අවුලක්:-පුංචි-සභාවල-ආදායම්-හිරවෙලා/1-702262",
+        "source": "Lankadeepa Latest",
+        "published": 1797519420
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2799d90e8ba0cf961897aa22": {
+      "at": 1797530674.9387136,
+      "article": {
+        "id": "2799d90e8ba0cf961897aa22",
+        "title_si": "ටික් ටොක් වෙත යුරෝ බිලියන 1.91ක දැවැන්ත දඩයක්",
+        "summary_si": "TikTok සමාගමට යුරෝ බිලියන 1. 91 ක දැවැන්ත දඩයක පැනවීමට යුරෝපා සංගමය නියෝග කර තිබේ. මෙහිදි ටික් ටොක් සමාජ මාධ්‍ය වේදිකාවේ ඇති ’’ඇබ්බැහි කරවන විශේෂාංග’’ ඉවත් කරන ලෙසටද දන්වා ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ටික්-ටොක්-වෙත-යුරෝ-බිලියන-1-91ක-දැවැන්ත-දඩයක්/1-702257",
+        "source": "Lankadeepa Latest",
+        "published": 1797520140
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "780b87db43d47539183b670c": {
+      "at": 1797530674.9387136,
+      "article": {
+        "id": "780b87db43d47539183b670c",
+        "title_si": "පුංචි සභාවල පඩි ගෙවන්න රජයෙන් ප්‍රදානයක්: මුදල් කොමිසමෙන් නියෝගයක්",
+        "summary_si": "පළාත් සභාවල පුනරාවර්තන වියදම්වලින් වැඩිම කොටසක් සේවක වැටුප් හා දීමනා වෙනුවෙන් වැය වන බව මුදල් කොමිසමේ නිලධාරීහු රජයේ මුදල් පිළිබඳ කාරකසභාවට දැනුම් දුන්හ.",
+        "link": "https://www.lankadeepa.lk/latest_news/පුංචි-සභාවල-පඩි-ගෙවන්න-රජයෙන්-ප්‍රදානයක්:-මුදල්-කොමිසමෙන්-නියෝගයක්/1-702261",
+        "source": "Lankadeepa Latest",
+        "published": 1797522600
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "827d32bc7763c4ffdbee9352": {
+      "at": 1797530674.9387136,
+      "article": {
+        "id": "827d32bc7763c4ffdbee9352",
+        "title_si": "ජනපති සහ රජයේ විධායක නිලධාරීන්ගේ ඒකාබද්ධ කමිටුවේ නියෝජිතයින් අතර හමුවක්",
+        "summary_si": "ජනාධිපති අනුර දිසානායක සහ රජයේ විධායක නිලධාරීන්ගේ ඒකාබද්ධ කමිටුවේ නියෝජිතයින් අතර හමුවක් අද (17) පෙරවරුවේ ජනාධිපති කාර්යාලයේදී පැවැත්විණි.",
+        "link": "https://lankatruth.com/si/?p=207846",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797522838
       },
       "status": "queued",
       "destinations": {}
@@ -52084,6 +52220,42 @@
       },
       "status": "queued",
       "queued_at": 1797530049.2758858
+    },
+    "bfc09199b3be2a0cb45b6bae": {
+      "article": {
+        "id": "bfc09199b3be2a0cb45b6bae",
+        "title_si": "Trumpගේ පෞද්ගලික ගොල්ෆ් නිකේතනයේ G20 සමුළුව පැවැත්වීම ගැන සදාචාරාත්මක විවාදයක්",
+        "summary_si": "2024 වසරේදී සිදු වූ ඝාතන ප්‍රයත්නයකින් අනතුරුව, හස්තය ඔසවා සිටින ඇමරිකානු ජනාධිපති Donald Trump නිරූපණය කරන රන් පැහැති ප්‍රතිමාවක්, මෙවර G20 සමුළුව සඳහා Miami හි Trump National Doral සංකීර්ණයට පැමිණි ලෝක නායකයන් පිළිගැනීමට තබා තිබිණි. වසර 17කට පසු පළමු වරට ඇමරිකා එක්සත් ජනපදයේ සත්කාරකත්වයෙන් පැවැත්වුණු G20 සමුළුව, Trump සතු දැවැන්ත ගොල්ෆ් නිකේතනයේදී පැවැත්විණි.",
+        "link": "https://siyathanews.lk/archives/175461",
+        "source": "Siyatha News",
+        "published": 1797489321
+      },
+      "status": "queued",
+      "queued_at": 1797530674.9387136
+    },
+    "29164c737a302950c90e2ae0": {
+      "article": {
+        "id": "29164c737a302950c90e2ae0",
+        "title_si": "ජීව අවි තහනම් කිරීමේ සම්මුතිය ශක්තිමත් කිරීම වෙනුවෙන් ජිනිවා හිදී සාකච්ඡා",
+        "summary_si": "ජීව අවි තහනම් කිරීමේ සම්මුතිය ශක්තිමත් කිරීමේ ක්‍රියාකාරී කණ්ඩායමේ 10වන සැසිය හා එම සම්මුතියේ පාර්ශ්වකරුවන්ගේ සම්මන්ත්‍රණය ස්විට්සර්ලන්තයේ ජිනිවා හිදී පැවැත්විණ.",
+        "link": "https://siyathanews.lk/archives/175464",
+        "source": "Siyatha News",
+        "published": 1797489370
+      },
+      "status": "queued",
+      "queued_at": 1797530674.9387136
+    },
+    "7df0250ce6405a19c02dbd6a": {
+      "article": {
+        "id": "7df0250ce6405a19c02dbd6a",
+        "title_si": "දකුණු සිරියාවේ එක්සත් ජාතීන්ගේ සාම සාධක කඳවුරකට ඊශ්‍රායල ෂෙල් ප්‍රහාරයක් – නේපාල ජාතික භටයන් සිව්දෙනෙකු ජීවිතක්ෂයට",
+        "summary_si": "දකුණු සිරියාවේ එක්සත් ජාතීන්ගේ සාම සාධක හමුදා කඳවුරකට ඊශ්‍රායල හමුදාව එල්ල කළ ෂෙල් ප්‍රහාරයකින් නේපාල ජාතික සාම සාධක භටයන් සිව්දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ. තවත් සාම සාධක භටයන් දසදෙනෙකු මෙම ප්‍රහාරයෙන් තුවාල ලබා ඇති බව එක්සත් ජාතීන්ගේ සංවිධානය තහවුරු කරයි.",
+        "link": "https://siyathanews.lk/archives/175468",
+        "source": "Siyatha News",
+        "published": 1797489489
+      },
+      "status": "queued",
+      "queued_at": 1797530674.9387136
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -54348,7 +54520,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797522959.4179053,
+      "checked_at": 1797530944.0998158,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -54360,7 +54532,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797522978.7159271,
+      "checked_at": 1797530968.220187,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -54994,34 +55166,73 @@
       "thumbnail": "set"
     },
     "13e22ee7c1661a7c60189d1a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797530421.0230172,
+      "checked_at": 1797530990.4370892,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "kW1qWtTRvnc",
       "submitted_at": 1797530420.8048115,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/kW1qWtTRvnc",
+      "thumbnail": "set"
     },
     "b353c8d7ab3512302d571225": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797530432.0018156,
+      "checked_at": 1797530996.2992036,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Rfmvut1REeA",
       "submitted_at": 1797530431.8611202,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Rfmvut1REeA",
+      "thumbnail": "set"
+    },
+    "1d9128f046f5d8b4f926d9ae": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797531002.1044655,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xhrR63kMRIw",
+      "submitted_at": 1797530442.1018844,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xhrR63kMRIw",
+      "thumbnail": "set"
+    },
+    "7df0250ce6405a19c02dbd6a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797531018.4907115,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "u6WB9FFrwFg",
+      "submitted_at": 1797531018.2704785,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "1d9128f046f5d8b4f926d9ae": {
+    "29164c737a302950c90e2ae0": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797530442.2097085,
+      "checked_at": 1797531029.2048206,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "xhrR63kMRIw",
-      "submitted_at": 1797530442.1018844,
+      "post_id": "euhTGqMjLtk",
+      "submitted_at": 1797531028.9391146,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "bfc09199b3be2a0cb45b6bae": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797531042.503099,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "M13d-Y0L3c8",
+      "submitted_at": 1797531042.2960436,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
