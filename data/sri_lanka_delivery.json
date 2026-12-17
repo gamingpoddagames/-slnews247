@@ -28135,7 +28135,19 @@
         "source": "Lankadeepa Latest",
         "published": 1797490260
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2665",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605519318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "8274db0088388109da544b33": {
       "article": {
@@ -28146,7 +28158,19 @@
         "source": "Lankadeepa Latest",
         "published": 1797490440
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2666",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605615318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "4a3ea79ed8b3c8b00e7746b9": {
       "article": {
@@ -28157,7 +28181,19 @@
         "source": "Lankadeepa Latest",
         "published": 1797490500
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2667",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605711318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "75e606555aad25dfb5674da6": {
       "article": {
@@ -28168,7 +28204,19 @@
         "source": "Lankadeepa Business",
         "published": 1797491760
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2668",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605795318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "3109e3e40697ba6e59371d02": {
       "article": {
@@ -28179,7 +28227,19 @@
         "source": "Lankadeepa Business",
         "published": 1797491880
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2669",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605903318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "2491da0d7108a6be04fd6326": {
       "article": {
@@ -28190,7 +28250,19 @@
         "source": "Lankadeepa Business",
         "published": 1797491940
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2670",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131605999318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "5a24a0455270544874225a92": {
       "article": {
@@ -28201,7 +28273,19 @@
         "source": "Lankadeepa Business",
         "published": 1797492000
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2671",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131606101318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ae2b0b6f797571413e1b5771": {
       "article": {
@@ -28212,7 +28296,19 @@
         "source": "Neth News",
         "published": 1797492157
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2672",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131606179318605",
+          "at": 1797511922.1308932,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "35e04e30b8d310dfea5e0136": {
       "article": {
@@ -28223,7 +28319,8 @@
         "source": "Neth News",
         "published": 1797492327
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5b88cd7bc26c42a3ba8df168": {
       "article": {
@@ -28234,7 +28331,8 @@
         "source": "Lankadeepa Business",
         "published": 1797492600
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fad257c41db63620ac66c975": {
       "article": {
@@ -28245,7 +28343,8 @@
         "source": "Lankadeepa Business",
         "published": 1797492780
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "265f6b48f2e6965153b9a3cb": {
       "article": {
@@ -28256,7 +28355,8 @@
         "source": "Lankadeepa Business",
         "published": 1797492960
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "093777914b6ee8cdac268378": {
       "article": {
@@ -28267,7 +28367,8 @@
         "source": "Neth News",
         "published": 1797492967
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "19cce255c66184479f5e127b": {
       "article": {
@@ -28278,7 +28379,8 @@
         "source": "Lankadeepa Business",
         "published": 1797493080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d1afa2347fe1fff66d3b6bdc": {
       "article": {
@@ -28289,7 +28391,8 @@
         "source": "Lankadeepa Business",
         "published": 1797493320
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "88112449d43d591ee1a3eac3": {
       "article": {
@@ -28300,7 +28403,8 @@
         "source": "Lankadeepa Business",
         "published": 1797493500
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ce97b659d8806f974c63d1d4": {
       "article": {
@@ -28311,7 +28415,8 @@
         "source": "Lankadeepa Business",
         "published": 1797493680
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b984a5ff6324e012243d4098": {
       "article": {
@@ -28322,7 +28427,8 @@
         "source": "Neth News",
         "published": 1797495717
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1d3019782e58380f64031e05": {
       "article": {
@@ -28333,7 +28439,8 @@
         "source": "Neth News",
         "published": 1797496256
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "01692d41146ed706b331f0b2": {
       "article": {
@@ -28343,6 +28450,183 @@
         "link": "https://www.nethnews.lk/breaking-news/local-news/2027-%e0%b6%85%e0%b6%ba%e0%b7%80%e0%b7%90%e0%b6%ba-%e0%b6%9c%e0%b7%90%e0%b6%a7%e0%b6%bd%e0%b7%94-%e0%b6%9c%e0%b7%90%e0%b6%b1-%e0%b6%bb%e0%b6%a2%e0%b6%ba%e0%b7%9a-%e0%b7%80%e0%b7%92%e0%b6%b0%e0%b7%8f/",
         "source": "Neth News",
         "published": 1797496356
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "ce4b8d39d8b084e7375b645e": {
+      "article": {
+        "id": "ce4b8d39d8b084e7375b645e",
+        "title_si": "පහරදිමක් සම්බන්ධයෙන් හෝමාගම කොස්තාපල් අත්අඩංගුවට",
+        "summary_si": "හෝමාගම පොලිසියේ සිරමැදිරියේ සිටියදී ඉෂාර හර්ෂ කුමාර නැමැත්තා මියයාමේ සිද්ධියට අදාලව තවත් පුද්ගලයකුට පහර දුන් බව කියන හෝමාගම පොලිසියේ පොලිස් කොස්තාපල්වරයකු අත්අඩංගුවට ගත් බව බස්නාහිර පළාත් දකුණ අපරාධ කොට්ඨාසය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පහරදිමක්-සම්බන්ධයෙන්-හෝමාගම-කොස්තාපල්-අත්අඩංගුවට/1-702251",
+        "source": "Lankadeepa Latest",
+        "published": 1797497400
+      },
+      "receipts": {}
+    },
+    "ea3dbb59080a542e575868e5": {
+      "article": {
+        "id": "ea3dbb59080a542e575868e5",
+        "title_si": "RDB පඬුවස්නුවර ශාඛාව නව පරිශ්‍රයකට",
+        "summary_si": "ශාඛා දෙසිය හැත්තෑ දෙකකින් සමන්විත දිවයිනේ ප්‍රමුඛතම රාජ්‍ය බැංකුව වන RDB බැංකුවේ පඬුවස්නුවර ශාඛාව, ගනුදෙනුකරුවන්ට තවත් පුළුල් සහ වඩාත් කාර්යක්ෂම සේවාවක් ලබාදීමේ අරමුණින් නව පරිශ්‍රයක විවෘත කර තිබෙනවා. පසුගිය දෙසැම්බර් මස 14 වැනි දින මෙම නව ශාඛාව විවෘත කෙරුණේ කුරුණෑගල පාර, හෙට්ටිපොල, ගනේගම සාප්පු සංකීර්ණයේදීයි. RDB බැංකුවේ සාමාන්‍යාධිකාරී / ප්‍රධාන විධායක නිලධාරී ආචාර්ය අසංඛ තෙන්නකෝන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/rdb-%e0%b6%b4%e0%b6%ac%e0%b7%94%e0%b7%80%e0%b7%83%e0%b7%8a%e0%b6%b1%e0%b7%94%e0%b7%80%e0%b6%bb-%e0%b7%81%e0%b7%8f%e0%b6%9b%e0%b7%8f%e0%b7%80-%e0%b6%b1%e0%b7%80-%e0%b6%b4%e0%b6%bb%e0%b7%92%e0%b7%81/",
+        "source": "Neth News",
+        "published": 1797500439
+      },
+      "receipts": {}
+    },
+    "88680c2f6aebbb128026b8cf": {
+      "article": {
+        "id": "88680c2f6aebbb128026b8cf",
+        "title_si": "කෝටි අටක අයිස් සමග ඇල්ලූ පුද්ගලයාට රැඳවුම් නියෝග",
+        "summary_si": "රුපියල් කෝටි 08 කට ආසන්න වටිනා අයිස් මත්ද්‍රව‍ය තොගයක් සහ කොකේන් මත්ද්‍රව සමග අත්අඩංගුවට ගත් සැකකරු හොරණ අධිකරණය වෙත ඉදිරිපත් කිරීමෙන් අනතුරුව දින 07 ක කාලයකට රැඳවූ නියෝග ලබාගෙන වැඩිදුරටත් ප්‍රශ්න කරන බව පොලිස් මාධ්‍ය ප්‍රකාශක සහකාර පොලිස් අධිකාරී නීතිවේදී උදය කුමාර වුට්ලර් මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෝටි-අටක-අයිස්-සමග-ඇල්ලූ-පුද්ගලයාට-රැඳවුම්-නියෝග/1-702250",
+        "source": "Lankadeepa Latest",
+        "published": 1797500520
+      },
+      "receipts": {}
+    },
+    "947b32274b9a020fedbbde08": {
+      "article": {
+        "id": "947b32274b9a020fedbbde08",
+        "title_si": "සුළු භූ කම්පන ප්‍රදේශ කිහිපයකට දැනෙයි – අවධානයෙන් සිටින්න (VIDEO)",
+        "summary_si": "බදුල්ල හාලිඇළ ප්‍රදේශයේ ඊයේ පස්වරුවේ සුළු භූ කම්පන 02 ක් සිදුව තිබුණා. එය මධ්‍යම කඳුකරය ආශ්‍රිතව ප්‍රදේශ කිහිපයකටම දැනී ඇති බවයි ආපදා කළමනාකරණ මධ්‍යස්ථානය සඳහන් කළේ. කෙසේ වෙතත් මේ පිළිබඳව අනියත බියක් ඇති කර ගත යුතු නැති නමුත්, අවධානයෙන් පසුවිය යුතු බවයි භූ විද්‍යා හා පතල් කාර්යාංශය සඳහන් කළේ.",
+        "link": "https://siyathanews.lk/archives/175471",
+        "source": "Siyatha News",
+        "published": 1797500684
+      },
+      "receipts": {}
+    },
+    "276083dba99c2818634690a9": {
+      "article": {
+        "id": "276083dba99c2818634690a9",
+        "title_si": "ජනපති ප්‍රධානත්වයෙන් රජයේ ඉඩම් ගැන සාකච්ඡාවක් (VIDEO)",
+        "summary_si": "කොළඹ නගරයේ රජයේ ඉඩම් ආර්ථික ක්‍රියාවලිය සඳහා ඵලදායීව සහ කාර්යක්ෂමව උපයෝජනය කිරීම පිළිබඳ සාකච්ඡාවක් ඊයේ පැවැත්වුණා. ඒ ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙනුයි.",
+        "link": "https://siyathanews.lk/archives/175474",
+        "source": "Siyatha News",
+        "published": 1797501025
+      },
+      "receipts": {}
+    },
+    "7efce94b6a0c1fea284dba74": {
+      "article": {
+        "id": "7efce94b6a0c1fea284dba74",
+        "title_si": "කිලෝ 9ක අයිස් හොරණින් – කෝටි 14ක දුම්වැටි (VIDEO)",
+        "summary_si": "හොරණ ගෝනපොළ ප්‍රදේශයේ නිවසක තිබී අයිස් මත්ද්‍රව්‍ය කිලෝ 09 කට අධික ප්‍රමාණයක් සොයා ගෙන තිබෙනවා. ඒ පොලිස් මත්ද්‍රව්‍ය නාශක කාර්යාංශයට ලද තොරතුරකට අනුවයි. මේ අතර රුපියල් කෝටි 14 කට අධික වටිනාකමකින් යුත් දුම්වැඩි තොගයක් සන්තකයේ තබා ගෙන සිටි පුද්ගලයෙකු අත්අඩංගුවට ගෙන තිබෙනවා. මෙම වැටලීම සිදු කර ඇත්තේ පොලිස් විශේෂ කාර්ය බලකාය මගිනුයි.",
+        "link": "https://siyathanews.lk/archives/175477",
+        "source": "Siyatha News",
+        "published": 1797501229
+      },
+      "receipts": {}
+    },
+    "47d3a80d691e1d00bfbc80f1": {
+      "article": {
+        "id": "47d3a80d691e1d00bfbc80f1",
+        "title_si": "යෝෂිත රාජපක්ෂට එරෙහි මුදල් විශුද්ධිකරණ නඩුව මාර්තු 29 විභාගයට (VIDEO)",
+        "summary_si": "මුදල් විශුද්ධිකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂට එරෙහිව ඉදිරිපත් කර තිබෙන තවත් නඩුවක් මාර්තු 29 කැඳවන ලෙසට කොළඹ මහාධිකරණය නියම කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175480",
+        "source": "Siyatha News",
+        "published": 1797501495
+      },
+      "receipts": {}
+    },
+    "2949a9aa983fda1b89e109e3": {
+      "article": {
+        "id": "2949a9aa983fda1b89e109e3",
+        "title_si": "පවුලේ තිදෙනෙකුට එකට නර්තනයේ යෙදීමට අවස්ථාවක් සියතෙන් (VIDEO)",
+        "summary_si": "සියත කියන්නේ ඔබේ පවුලේ නාලිකාව, ඕනම සමාජයක, පවුල තරම් වටින සම්පතක් තවත් නැහැ. පවුලක සාමය සමගිය වර්ධනය කරන්න වගේම, දක්ෂතා ලෝකයට පෙන්වන්නත් සියත අපි කටයුතු කළා. සියත ටී. වී ගෙන එන අලුත්ම රියැලිටි වැඩසටහන “සියත ඩාන්සින් ෆැමිලි”ළඟදීම ජනගත කරන්නට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175483",
+        "source": "Siyatha News",
+        "published": 1797501937
+      },
+      "receipts": {}
+    },
+    "6f9a03e1a4020e7e2416cf55": {
+      "article": {
+        "id": "6f9a03e1a4020e7e2416cf55",
+        "title_si": "ජාතික රෝහලේ හත්වැනි මහලෙන් පුද්ගලයෙක් වැටෙයි",
+        "summary_si": "කොළඹ ජාතික රෝහලේ 7 වැනි මහලෙන් වැටුණු පුද්ගලයෙකු බරපතල තුවාල ලබා දැඩි සත්කාර ඒකකයේ ප්‍රතිකාර ලබන බව ඇති බව මරදාන පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාතික-රෝහලේ-හත්වැනි-මහලෙන්-පුද්ගලයෙක්-වැටෙයි/1-702249",
+        "source": "Lankadeepa Latest",
+        "published": 1797503520
+      },
+      "receipts": {}
+    },
+    "3bc04f26ea3faaadb12f44dd": {
+      "article": {
+        "id": "3bc04f26ea3faaadb12f44dd",
+        "title_si": "රු. බිලියන 5ක අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය භාරයට",
+        "summary_si": "නිසි රේගු ක්‍රියාපටිපාටි අනුගමනය නොකර සහ මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවේ ලියාපදිංචි කිරීම් සිදු නොකර මෙරටට ගෙන්වූ රුපියල් බිලියන 5ක් පමණ වටිනා අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය (TID) විසින් සිය භාරයට ගෙන තිබේ. පොලිසිය සඳහන් කළේ එලෙස සිය භාරයට ගත් වාහන තොගය අතර යතුරුපැදි 8ක් ද වන බවයි.",
+        "link": "https://www.divaina.lk/breaking-news/121566",
+        "source": "Divaina",
+        "published": 1797503544
+      },
+      "receipts": {}
+    },
+    "dbb818f3d34c5e04ec82b0f1": {
+      "article": {
+        "id": "dbb818f3d34c5e04ec82b0f1",
+        "title_si": "ජාතික රෝහලේ 7වන මහලෙන් රෝගියෙකු බිමට ඇද වැටෙයි (VIDEO)",
+        "summary_si": "කොළඹ ජාතික රෝහලේ නේවාසිකව ප්‍රතිකාර ලබමින් සිටි රෝගියෙකු එහි 7 වැනි මහලෙන් බිමට ඇද වැටී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175486",
+        "source": "Siyatha News",
+        "published": 1797503742
+      },
+      "receipts": {}
+    },
+    "a662c3c0bd8631f43c1e3072": {
+      "article": {
+        "id": "a662c3c0bd8631f43c1e3072",
+        "title_si": "කැලණිය සරසවියේ ‘සංජනනී 2026’ 20වන වරටත් පැවැත්වෙයි (VIDEO)",
+        "summary_si": "කැළණිය විශ්ව විද්‍යාල‍යේ ජනසන්නිවේදන අංශය සංවිධානය කරන “සංජනනී 2026” 20 වෙනි වරටත් පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175489",
+        "source": "Siyatha News",
+        "published": 1797504484
+      },
+      "receipts": {}
+    },
+    "7d4791edce5d45e53ae90830": {
+      "article": {
+        "id": "7d4791edce5d45e53ae90830",
+        "title_si": "රැසියාවෙන් නව රැකියා 500ක්",
+        "summary_si": "මෙරටට නව රැකියා අවස්ථා 500ක් ලබා දීමට රුසියාව එකඟතාව පල කර තිබේ. ඒ , විදේශ කටයුතු , විදේශ රැකියා සහ සංචාරක අමාත්‍ය විජිත හේරත්, ටාටර්ස්තාන් ජනරජයේ කම්කරු ,රැකියා සහ සමාජ ආරක්ෂණ අමාත්‍ය එල්මිරා සරිපෝවා හමුවු අවස්ථාවේදිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රැසියාවෙන්-නව-රැකියා-500ක්/1-702252",
+        "source": "Lankadeepa Latest",
+        "published": 1797505920
+      },
+      "receipts": {}
+    },
+    "2f734f9687b897aec1351b49": {
+      "article": {
+        "id": "2f734f9687b897aec1351b49",
+        "title_si": "හෝමාගම පොලිස් සිර මැදිරියේ සැකකරු මියයාමේ සිද්ධිය – පොලිස් නිලධාරීන් තිදෙනා ලබන 29 දක්වා යළි රිමාන්ඩ්",
+        "summary_si": "හෝමාගම මූලස්ථාන පොලිසියේ සිර මැදිරිය තුළ සැකකරුවෙකු මියයාමේ සිද්ධිය සම්බන්ධයෙන් රක්ෂිත බන්ධනාගාරගත කර සිටින උප පොලිස් පරීක්ෂකවරයෙකු ඇතුළු පොලිස් නිලධාරීන් තිදෙනා ලබන 29 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාරගත කිරීමට හෝමාගම මහේස්ත්‍රාත් අධිකරණය අද (17) නියෝග කළේය. අදාළ නඩුව අද හෝමාගම මහේස්ත්‍රාත් අධිකරණය හමුවේ කැඳවූ අවස්ථාවේදී මෙම නියෝගය ලබාදී තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/121568",
+        "source": "Divaina",
+        "published": 1797508549
+      },
+      "receipts": {}
+    },
+    "dbb319ffa46ddf8d34569801": {
+      "article": {
+        "id": "dbb319ffa46ddf8d34569801",
+        "title_si": "සන්තෝෂ් ජා ලංකාවේන් සමුගනී",
+        "summary_si": "ශ්‍රී ලංකාවේ ඉන්දීය මහකොමසාරිස් ධුරයෙන් සමුගැනීමට නියමිත සන්තෝෂ් ජා මහතා අද (17) පාර්ලිමේන්තු පරිශ්‍රයේදී පාර්ලිමේන්තුවේ කථානායක වෛද්‍ය ජගත් වික්‍රමරත්න මහතා හමු වී සමුගැනීමේ නිල හමුවකට එක්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සන්තෝෂ්-ජා-ලංකාවේන්--සමුගනී/1-702253",
+        "source": "Lankadeepa Latest",
+        "published": 1797508560
+      },
+      "receipts": {}
+    },
+    "8dc1c3f4aea87361ac08a8a9": {
+      "article": {
+        "id": "8dc1c3f4aea87361ac08a8a9",
+        "title_si": "අනීතිකව භාවිත කළ වාහන රැසක් ටී.අයි.ඩී. භාරයට",
+        "summary_si": "මෙරට තුළ අනීතකව භාවිත කරන ලද වාහන රැසක් සම්බන්ධයෙන් ලද තොරතුරක් මත ත්‍රස්ත මර්දන හා විමර්ශන කොට්ඨාසය මගින්කරන ලද විමර්ශනයකට අදාළව වාහන කිහිපයක් පොලිස් භාරයට ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනීතිකව-භාවිත-කළ-වාහන-රැසක්-ටී-අයි-ඩී--භාරයට/1-702254",
+        "source": "Lankadeepa Latest",
+        "published": 1797510600
       },
       "receipts": {}
     }
@@ -28366,7 +28650,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797497221.8512998,
+  "last_scan_at": 1797511922.1308932,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -44779,8 +45063,18 @@
         "source": "Neth News",
         "published": 1797474310
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797511922.1308932,
+      "facebook_receipt": {
+        "id": "1911962243320472",
+        "story_accepted": true,
+        "at": 1797511922.1308932
+      }
     },
     "b5c0f1a2ef0a946f36d1711a": {
       "at": 1797474670.0670383,
@@ -44851,8 +45145,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797473940
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797511922.1308932,
+      "facebook_receipt": {
+        "id": "1659428535920119",
+        "story_accepted": true,
+        "at": 1797511922.1308932
+      }
     },
     "6061139e301582d7f7b14a48": {
       "at": 1797482913.1291182,
@@ -44864,8 +45168,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797474240
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797511922.1308932,
+      "facebook_receipt": {
+        "id": "2996477667359803",
+        "story_accepted": true,
+        "at": 1797511922.1308932
+      }
     },
     "a07af934169c67657898bf35": {
       "at": 1797482913.1291182,
@@ -45120,6 +45434,110 @@
         "link": "https://www.nethnews.lk/top-news/%e0%b6%8a%e0%b6%ba%e0%b7%9a-%e0%b7%80%e0%b7%94%e0%b6%ab%e0%b7%9a-%e0%b6%af%e0%b7%99%e0%b6%9a%e0%b6%9a%e0%b7%8a-%e0%b7%80%e0%b7%92%e0%b6%ad%e0%b6%bb%e0%b6%ba%e0%b7%92-%e0%b6%89%e0%b6%af%e0%b7%92/",
         "source": "Neth News",
         "published": 1797489995
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "547fd7009bc42e7d5a7358ae": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "547fd7009bc42e7d5a7358ae",
+        "title_si": "රාජකාරී ගිනි අවියෙන් වෙඩි තබාගෙන ලාන්ස් කෝප්‍රල් මරුට",
+        "summary_si": "දෙණියාය විහාරහේන පිහිටි මාතර ගැමුණු හේවා බල ඇණියේ යුද හමුදා බ්‍රාවෝ අනුකන්ඩ කඳවුරේ ප්‍රධාන පිවිසුමේ රාජකාරියේ යෙදී සිටි සෙබළෙකු රාජකාරි ගිණි අවියෙන් හිසට වෙඩි තබා ගෙන අද (17) උදෑසන 07. 55 ට පමණ ජීවිතක්ෂයට පත්ව ඇතැයි දෙණියාය පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජකාරී-ගිනි-අවියෙන්-වෙඩි-තබාගෙන-ලාන්ස්-කෝප්‍රල්-මරුට/1-702218",
+        "source": "Lankadeepa Latest",
+        "published": 1797490260
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8274db0088388109da544b33": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "8274db0088388109da544b33",
+        "title_si": "‘‘සිරිලිය‘‘ හිටපු භාණ්ඩාගාරික අත්අඩංගුවට",
+        "summary_si": "හිටපු ජනපති බිරිඳ ශිරන්ති රාජපක්ෂ මහත්මිය ආරම්භ කළ ’’සිරිලිය සවිය’’ සමාජ සත්කාරක ආයතනයේ චෙක්පත් අත්සන් කළේ යැයි කියන හිටපු භාණ්ඩාගාරික වරිය අල්ලස් කොමිෂන් සභාව මගින් අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/‘‘සිරිලිය‘‘-හිටපු-භාණ්ඩාගාරික-අත්අඩංගුවට/1-702220",
+        "source": "Lankadeepa Latest",
+        "published": 1797490440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4a3ea79ed8b3c8b00e7746b9": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "4a3ea79ed8b3c8b00e7746b9",
+        "title_si": "කොළඹ නගරයේ ’’සුදු අලි’’ ඉඩම් ගැන වාර්තාවක් ඉල්ලයි",
+        "summary_si": "කොළඹ නගරයේ ආර්ථික කටයුතු සඳහා ඵලදායීව යොදා නොගන්නා ඉඩම් හඳුනාගෙන ඒ පිළිබඳ වාර්තාවක් ලබා දෙන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා නාගරික සංවර්ධන අධිකාරියට උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-නගරයේ-’’සුදු-අලි’’-ඉඩම්-ගැන-වාර්තාවක්-ඉල්ලයි/1-702210",
+        "source": "Lankadeepa Latest",
+        "published": 1797490500
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "75e606555aad25dfb5674da6": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "75e606555aad25dfb5674da6",
+        "title_si": "Home Lands සමූහය Property Guru Asia Property Awards 2026 දී සිව්වැනි වසරටත් “Best Developer – Sri Lanka” කිරුළ හිමිකරගනී",
+        "summary_si": "Home Lands සමූහය ස්වකීය විශිෂ්ටත්වය නැවත තහවුරු කරමින් 2026 දෙසැම්බර් මස 11 වන දා තායිලන්තයේ බැංකොක් නුවර The Athenee හිදී පැවති සුප්‍රසිද්ධ PropertyGuru Asia Property Awards 2026 සම්මාන උළෙලේදී සිව්වන වසරටත් “Best Developer – Sri Lanka” සම්මානයට පාත්‍ර විය. සමූහය මීට පෙර 2021, 2024 සහ 2025 වසරවල ද මෙම සම්මානය හිමිකරගෙන ඇති අතර, මෙම සුවිශේෂී සන්ධිස්ථානයට ළඟාවූ ලංකාවේ එකම දේපළ වෙළෙඳාම් හා සංවර්ධන සන්නාමය බවටHome Lands සමූහය පත් විය.",
+        "link": "https://www.lankadeepa.lk/business/Home-Lands--සමූහය-Property-Guru-Asia-Property-Awards--2026-දී-සිව්වැනි-වසරටත්--“Best-Developer-–-Sri-Lanka”--කිරුළ-හිමිකරගනී/9-702230",
+        "source": "Lankadeepa Business",
+        "published": 1797491760
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3109e3e40697ba6e59371d02": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "3109e3e40697ba6e59371d02",
+        "title_si": "Global Synergy සම්මානයෙන් Dr. Skin Lab පිදුම් ලබයි",
+        "summary_si": "ශ්‍රී ලංකාවේ ශාඛා 12කින් සමන්විත විශාලම සම ආරක්ෂණ සායන ජාලය වන Dr. Skin Lab සම ආරක්ෂණ හා රූපලාවණ්‍ය වෛද්‍ය ක්ෂේත්‍රයේ උන්නතියට දැක්වූ සුවිශේෂ දායකත්වය අගයමින් Global Synergy 2026 සම්මාන උළෙලේදී ගෞරවයට පාත්‍ර විය. සම්මාන උළෙල බත්තරමුල්ල වෝටර්ස් එජ් හෝටලයේදී පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/business/Global-Synergy-සම්මානයෙන්-Dr--Skin-Lab-පිදුම්-ලබයි/9-702231",
+        "source": "Lankadeepa Business",
+        "published": 1797491880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2491da0d7108a6be04fd6326": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "2491da0d7108a6be04fd6326",
+        "title_si": "ශ්‍රී ලංකා ජාතික තත්ව සම්මානය පස් වතාවක් දිනාගත් මෙරට ප්‍රථම සමාගම මැලිබන්",
+        "summary_si": "ශ්‍රී ලංකා ජාතික තත්ව සම්මාන උළෙලේදී (SLNQA) පස්වැනි වරටත් මෙම සම්මානය දිනා ගනිමින් Maliban Biscuit Manufactories සමාගම ඓතිහාසික සන්ධිස්ථානයක් සනිටුහන් කර තිබේ. මැලිබන් සමාගම සම්මාන වට හතරකදී මෙම සම්මානය දිනාගත් අතර, දශක හතකට අධික කාලයක් පුරා සමාගමේ ගමන්මගෙහි මූලික පදනම වූ ගුණාත්මකභාවය පිළිබඳ කැපවීම මෙමගින් යළිත් තහවුරු වේ.",
+        "link": "https://www.lankadeepa.lk/business/ශ්‍රී-ලංකා-ජාතික-තත්ව-සම්මානය-පස්-වතාවක්-දිනාගත්-මෙරට-ප්‍රථම-සමාගම-මැලිබන්/9-702232",
+        "source": "Lankadeepa Business",
+        "published": 1797491940
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5a24a0455270544874225a92": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "5a24a0455270544874225a92",
+        "title_si": "අයවැය 2027:",
+        "summary_si": "රාජ්‍ය 2027 අයවැය යෝජනා මගින් ආයෝජන, ව්‍යවසාය සංවර්ධනය සහ ප්‍රාදේශීය ආර්ථික අවස්ථා කෙරෙහි දක්වා ඇති අවධානය ශ්‍රී ලංකා වාණිජ හා කර්මාන්ත මණ්ඩල සම්මේලනය (FCCISL) අගය කරයි.",
+        "link": "https://www.lankadeepa.lk/business/අයවැය-2027:/9-702233",
+        "source": "Lankadeepa Business",
+        "published": 1797492000
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ae2b0b6f797571413e1b5771": {
+      "at": 1797511922.1308932,
+      "article": {
+        "id": "ae2b0b6f797571413e1b5771",
+        "title_si": "යුද හමුදා සෙබළෙක් කදවුර තුළදී සියදිවි හානි කර ගනී",
+        "summary_si": "දෙනියාය යුද හමුදා කඳවුරට අනුයුක්තව සේවය කරමින් සිටි සෙබළෙකු රාජකාරි ගිනි අවියෙන් වෙඩි තබාගෙන අද සිය දිවි හානි කරගෙන තිබෙනවා. මෙලෙස සිය දිවි හානි කරගෙන ඇත්තේ 3 වැනි ගැමුණු හේවා බලකායට අයත්, දෙනියාය යුද හමුදා කඳවුරේ සේවය කළ හම්බන්තොට, සූරියවැව ප්‍රදේශයේ පදිංචි 39 හැවිරිදි ලාන්ස් කෝප්‍රල්වරයෙක්. කඳවුරේ ප්‍රධාන මුරපොළේ රාජකාරියේ නිරතව සිටි ඔහු විවේක කාමරයට ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%ba%e0%b7%94%e0%b6%af-%e0%b7%84%e0%b6%b8%e0%b7%94%e0%b6%af%e0%b7%8f-%e0%b7%83%e0%b7%99%e0%b6%b6%e0%b7%85%e0%b7%99%e0%b6%9a%e0%b7%8a-%e0%b6%9a%e0%b6%af%e0%b7%80%e0%b7%94%e0%b6%bb-%e0%b6%ad/",
+        "source": "Neth News",
+        "published": 1797492157
       },
       "status": "queued",
       "destinations": {}
@@ -50466,6 +50884,42 @@
       },
       "status": "queued",
       "queued_at": 1797497221.8512998
+    },
+    "f19c04ae446270e1d3de0cb5": {
+      "article": {
+        "id": "f19c04ae446270e1d3de0cb5",
+        "title_si": "ක්ෂේත්‍ර හතරක මූලික ප්‍රතිපත්ති රාමු ජනපතිට භාරදෙයි -නව අධ්‍යාපන ප්‍රතිපත්තිය ගැන විශේෂ සාකච්ඡාවකුත් ජනපති ප්‍රධානත්වයෙන්",
+        "summary_si": "පෙර පාසල් අධ්‍යාපනය, සාමාන්‍ය අධ්‍යාපනය, පෞද්ගලික අධ්‍යාපනය සහ ඩිජිටල් අධ්‍යාපනය යන ක්ෂේත්‍ර හතරට අදාළව සකස් කර අවසන් කර ඇති මූලික ප්‍රතිපත්ති රාමු ජනාධිපති අනුර කුමාර දිසානායක මහතා වෙත නිල වශයෙන් භාරදී තිබෙනවා. එමෙන්ම නව අධ්‍යාපන ප්‍රතිපත්තිය යටතේ පෙර පාසල්, සාමාන්‍ය, උසස්, වෘත්තීය, පිරිවෙන්, අන්තර්කරණ සහ නොවිධිමත් අධ්‍යාපනය මෙන්ම ජාත්‍යන්තර සහ පෞද්ගලික පාසල් අධ්‍යාපනයට අදාළ ප්‍රතිපත්ති ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%8a%e0%b7%82%e0%b7%9a%e0%b6%ad%e0%b7%8a%e0%b6%bb-%e0%b7%84%e0%b6%ad%e0%b6%bb%e0%b6%9a-%e0%b6%b8%e0%b7%96%e0%b6%bd%e0%b7%92%e0%b6%9a-%e0%b6%b4%e0%b7%8a%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1797474310
+      },
+      "status": "queued",
+      "queued_at": 1797511922.1308932
+    },
+    "bed0e0d4ba5e711b1db098e9": {
+      "article": {
+        "id": "bed0e0d4ba5e711b1db098e9",
+        "title_si": "රජයට කෝටි 10ක් පාඩු කර ගෙනා දුම්වැටි තොගයක් අල්ලයි",
+        "summary_si": "නීති විරෝධී ලෙස මෙරටට ගෙන්වන ලද දුම්වැටි 912,000ක් සන්තකයේ තබාගෙන සිටි පුද්ගලයකු අත්අඩංගුවට ගත් බව පොලිස් විශේෂ කාර්ය බළකාය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රජයට-කෝටි-10ක්-පාඩු-කර-ගෙනා-දුම්වැටි-තොගයක්-අල්ලයි/1-702196",
+        "source": "Lankadeepa Latest",
+        "published": 1797473940
+      },
+      "status": "queued",
+      "queued_at": 1797511922.1308932
+    },
+    "6061139e301582d7f7b14a48": {
+      "article": {
+        "id": "6061139e301582d7f7b14a48",
+        "title_si": "උත්සව සමයේ රථ වාහන නිතිය බලන්න පොලීසියේ 9000ක්",
+        "summary_si": "උත්සව සමයේ රථ වාහන නිතිය ක්‍රියාත්මක කිරිම සඳහා දිවා රාත්‍රී ආවරණය වන අයුරින් පොලිස් නිලධාරින් 9000ක පමණ බලඇණියක් යොදවා ඇති බව පොලිස් මූලස්ථානය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/උත්සව-සමයේ-රථ-වාහන-නිතිය-බලන්න-පොලීසියේ-9000ක්/1-702195",
+        "source": "Lankadeepa Latest",
+        "published": 1797474240
+      },
+      "status": "queued",
+      "queued_at": 1797511922.1308932
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -52730,7 +53184,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797487765.0637743,
+      "checked_at": 1797512195.5302975,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -52742,7 +53196,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797487778.6135643,
+      "checked_at": 1797512213.892267,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -53259,15 +53713,17 @@
       "thumbnail": "set"
     },
     "7741a565bd609888524c491f": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797497552.3323896,
+      "checked_at": 1797512231.9118443,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "CqhY_VthMLw",
       "submitted_at": 1797497552.1886182,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/CqhY_VthMLw",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
