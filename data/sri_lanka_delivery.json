@@ -29158,7 +29158,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797530674.9387136,
+  "last_scan_at": 1797533214.8412704,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -30979,6 +30979,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131650075318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "7af4171ae9f54866f79fdd8a": {
+      "telegram": {
+        "id": "2730",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131652901318605",
         "format": "branded_news_graphic"
       }
     }
@@ -46136,8 +46146,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797490260
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797533214.8412704,
+      "facebook_receipt": {
+        "id": "2282217069011981",
+        "story_accepted": true,
+        "at": 1797533214.8412704
+      }
     },
     "8274db0088388109da544b33": {
       "at": 1797511922.1308932,
@@ -46149,8 +46169,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797490440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797533214.8412704,
+      "facebook_receipt": {
+        "id": "1489451932608586",
+        "story_accepted": true,
+        "at": 1797533214.8412704
+      }
     },
     "4a3ea79ed8b3c8b00e7746b9": {
       "at": 1797511922.1308932,
@@ -46162,8 +46192,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797490500
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797533214.8412704,
+      "facebook_receipt": {
+        "id": "1680487673097907",
+        "story_accepted": true,
+        "at": 1797533214.8412704
+      }
     },
     "75e606555aad25dfb5674da6": {
       "at": 1797511922.1308932,
@@ -52256,6 +52296,42 @@
       },
       "status": "queued",
       "queued_at": 1797530674.9387136
+    },
+    "547fd7009bc42e7d5a7358ae": {
+      "article": {
+        "id": "547fd7009bc42e7d5a7358ae",
+        "title_si": "රාජකාරී ගිනි අවියෙන් වෙඩි තබාගෙන ලාන්ස් කෝප්‍රල් මරුට",
+        "summary_si": "දෙණියාය විහාරහේන පිහිටි මාතර ගැමුණු හේවා බල ඇණියේ යුද හමුදා බ්‍රාවෝ අනුකන්ඩ කඳවුරේ ප්‍රධාන පිවිසුමේ රාජකාරියේ යෙදී සිටි සෙබළෙකු රාජකාරි ගිණි අවියෙන් හිසට වෙඩි තබා ගෙන අද (17) උදෑසන 07. 55 ට පමණ ජීවිතක්ෂයට පත්ව ඇතැයි දෙණියාය පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජකාරී-ගිනි-අවියෙන්-වෙඩි-තබාගෙන-ලාන්ස්-කෝප්‍රල්-මරුට/1-702218",
+        "source": "Lankadeepa Latest",
+        "published": 1797490260
+      },
+      "status": "queued",
+      "queued_at": 1797533214.8412704
+    },
+    "8274db0088388109da544b33": {
+      "article": {
+        "id": "8274db0088388109da544b33",
+        "title_si": "‘‘සිරිලිය‘‘ හිටපු භාණ්ඩාගාරික අත්අඩංගුවට",
+        "summary_si": "හිටපු ජනපති බිරිඳ ශිරන්ති රාජපක්ෂ මහත්මිය ආරම්භ කළ ’’සිරිලිය සවිය’’ සමාජ සත්කාරක ආයතනයේ චෙක්පත් අත්සන් කළේ යැයි කියන හිටපු භාණ්ඩාගාරික වරිය අල්ලස් කොමිෂන් සභාව මගින් අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/‘‘සිරිලිය‘‘-හිටපු-භාණ්ඩාගාරික-අත්අඩංගුවට/1-702220",
+        "source": "Lankadeepa Latest",
+        "published": 1797490440
+      },
+      "status": "queued",
+      "queued_at": 1797533214.8412704
+    },
+    "4a3ea79ed8b3c8b00e7746b9": {
+      "article": {
+        "id": "4a3ea79ed8b3c8b00e7746b9",
+        "title_si": "කොළඹ නගරයේ ’’සුදු අලි’’ ඉඩම් ගැන වාර්තාවක් ඉල්ලයි",
+        "summary_si": "කොළඹ නගරයේ ආර්ථික කටයුතු සඳහා ඵලදායීව යොදා නොගන්නා ඉඩම් හඳුනාගෙන ඒ පිළිබඳ වාර්තාවක් ලබා දෙන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා නාගරික සංවර්ධන අධිකාරියට උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-නගරයේ-’’සුදු-අලි’’-ඉඩම්-ගැන-වාර්තාවක්-ඉල්ලයි/1-702210",
+        "source": "Lankadeepa Latest",
+        "published": 1797490500
+      },
+      "status": "queued",
+      "queued_at": 1797533214.8412704
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -55205,34 +55281,73 @@
       "thumbnail": "set"
     },
     "7df0250ce6405a19c02dbd6a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797531018.4907115,
+      "checked_at": 1797533401.6755433,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "u6WB9FFrwFg",
       "submitted_at": 1797531018.2704785,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/u6WB9FFrwFg",
+      "thumbnail": "set"
     },
     "29164c737a302950c90e2ae0": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797531029.2048206,
+      "checked_at": 1797533406.5001745,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "euhTGqMjLtk",
       "submitted_at": 1797531028.9391146,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/euhTGqMjLtk",
+      "thumbnail": "set"
+    },
+    "bfc09199b3be2a0cb45b6bae": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797533413.5123386,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "M13d-Y0L3c8",
+      "submitted_at": 1797531042.2960436,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/M13d-Y0L3c8",
+      "thumbnail": "set"
+    },
+    "4a3ea79ed8b3c8b00e7746b9": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797533429.3624158,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "AMHsiX98IY4",
+      "submitted_at": 1797533429.2373502,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "bfc09199b3be2a0cb45b6bae": {
+    "8274db0088388109da544b33": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797531042.503099,
+      "checked_at": 1797533438.5875642,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "M13d-Y0L3c8",
-      "submitted_at": 1797531042.2960436,
+      "post_id": "nRxEZ4nuKLQ",
+      "submitted_at": 1797533438.4247215,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "547fd7009bc42e7d5a7358ae": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797533448.5103197,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Ms71BE_HFJA",
+      "submitted_at": 1797533448.36122,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
