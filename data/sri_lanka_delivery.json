@@ -28687,7 +28687,18 @@
         "source": "Siyatha News",
         "published": 1797501025
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2698",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131626465318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7efce94b6a0c1fea284dba74": {
@@ -28699,7 +28710,18 @@
         "source": "Siyatha News",
         "published": 1797501229
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2699",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131626609318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "47d3a80d691e1d00bfbc80f1": {
@@ -28711,7 +28733,18 @@
         "source": "Siyatha News",
         "published": 1797501495
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2700",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131626717318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2949a9aa983fda1b89e109e3": {
@@ -28723,7 +28756,18 @@
         "source": "Siyatha News",
         "published": 1797501937
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2701",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131626873318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6f9a03e1a4020e7e2416cf55": {
@@ -28735,7 +28779,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797503520
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2702",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131627011318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3bc04f26ea3faaadb12f44dd": {
@@ -28747,7 +28802,18 @@
         "source": "Divaina",
         "published": 1797503544
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2703",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131627107318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "dbb818f3d34c5e04ec82b0f1": {
@@ -28759,7 +28825,18 @@
         "source": "Siyatha News",
         "published": 1797503742
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2704",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131627221318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a662c3c0bd8631f43c1e3072": {
@@ -28771,7 +28848,18 @@
         "source": "Siyatha News",
         "published": 1797504484
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2705",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131627335318605",
+          "at": 1797523245.7760985,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7d4791edce5d45e53ae90830": {
@@ -28903,6 +28991,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797522600
       },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "827d32bc7763c4ffdbee9352": {
+      "article": {
+        "id": "827d32bc7763c4ffdbee9352",
+        "title_si": "ජනපති සහ රජයේ විධායක නිලධාරීන්ගේ ඒකාබද්ධ කමිටුවේ නියෝජිතයින් අතර හමුවක්",
+        "summary_si": "ජනාධිපති අනුර දිසානායක සහ රජයේ විධායක නිලධාරීන්ගේ ඒකාබද්ධ කමිටුවේ නියෝජිතයින් අතර හමුවක් අද (17) පෙරවරුවේ ජනාධිපති කාර්යාලයේදී පැවැත්විණි.",
+        "link": "https://lankatruth.com/si/?p=207846",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797522838
+      },
       "receipts": {}
     }
   },
@@ -28925,7 +29025,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797522683.3749743,
+  "last_scan_at": 1797523245.7760985,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -30716,6 +30816,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131548021318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "2799d90e8ba0cf961897aa22": {
+      "telegram": {
+        "id": "2706",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131627443318605",
         "format": "branded_news_graphic"
       }
     }
@@ -45653,8 +45763,18 @@
         "source": "Divaina",
         "published": 1797486623
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797523245.7760985,
+      "facebook_receipt": {
+        "id": "1825190735363019",
+        "story_accepted": true,
+        "at": 1797523245.7760985
+      }
     },
     "f04324f55446190b9b743a96": {
       "at": 1797487515.0069096,
@@ -45666,8 +45786,18 @@
         "source": "Divaina",
         "published": 1797487285
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797523245.7760985,
+      "facebook_receipt": {
+        "id": "1740865427617325",
+        "story_accepted": true,
+        "at": 1797523245.7760985
+      }
     },
     "fe81092203a08c24897165a2": {
       "at": 1797497221.8512998,
@@ -45679,8 +45809,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797487020
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797523245.7760985,
+      "facebook_receipt": {
+        "id": "1555649349755626",
+        "story_accepted": true,
+        "at": 1797523245.7760985
+      }
     },
     "1d9128f046f5d8b4f926d9ae": {
       "at": 1797497221.8512998,
@@ -46081,6 +46221,110 @@
         "link": "https://www.lankadeepa.lk/latest_news/කෝටි-අටක-අයිස්-සමග-ඇල්ලූ-පුද්ගලයාට-රැඳවුම්-නියෝග/1-702250",
         "source": "Lankadeepa Latest",
         "published": 1797500520
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "276083dba99c2818634690a9": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "276083dba99c2818634690a9",
+        "title_si": "ජනපති ප්‍රධානත්වයෙන් රජයේ ඉඩම් ගැන සාකච්ඡාවක් (VIDEO)",
+        "summary_si": "කොළඹ නගරයේ රජයේ ඉඩම් ආර්ථික ක්‍රියාවලිය සඳහා ඵලදායීව සහ කාර්යක්ෂමව උපයෝජනය කිරීම පිළිබඳ සාකච්ඡාවක් ඊයේ පැවැත්වුණා. ඒ ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙනුයි.",
+        "link": "https://siyathanews.lk/archives/175474",
+        "source": "Siyatha News",
+        "published": 1797501025
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7efce94b6a0c1fea284dba74": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "7efce94b6a0c1fea284dba74",
+        "title_si": "කිලෝ 9ක අයිස් හොරණින් – කෝටි 14ක දුම්වැටි (VIDEO)",
+        "summary_si": "හොරණ ගෝනපොළ ප්‍රදේශයේ නිවසක තිබී අයිස් මත්ද්‍රව්‍ය කිලෝ 09 කට අධික ප්‍රමාණයක් සොයා ගෙන තිබෙනවා. ඒ පොලිස් මත්ද්‍රව්‍ය නාශක කාර්යාංශයට ලද තොරතුරකට අනුවයි. මේ අතර රුපියල් කෝටි 14 කට අධික වටිනාකමකින් යුත් දුම්වැඩි තොගයක් සන්තකයේ තබා ගෙන සිටි පුද්ගලයෙකු අත්අඩංගුවට ගෙන තිබෙනවා. මෙම වැටලීම සිදු කර ඇත්තේ පොලිස් විශේෂ කාර්ය බලකාය මගිනුයි.",
+        "link": "https://siyathanews.lk/archives/175477",
+        "source": "Siyatha News",
+        "published": 1797501229
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "47d3a80d691e1d00bfbc80f1": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "47d3a80d691e1d00bfbc80f1",
+        "title_si": "යෝෂිත රාජපක්ෂට එරෙහි මුදල් විශුද්ධිකරණ නඩුව මාර්තු 29 විභාගයට (VIDEO)",
+        "summary_si": "මුදල් විශුද්ධිකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂට එරෙහිව ඉදිරිපත් කර තිබෙන තවත් නඩුවක් මාර්තු 29 කැඳවන ලෙසට කොළඹ මහාධිකරණය නියම කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175480",
+        "source": "Siyatha News",
+        "published": 1797501495
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2949a9aa983fda1b89e109e3": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "2949a9aa983fda1b89e109e3",
+        "title_si": "පවුලේ තිදෙනෙකුට එකට නර්තනයේ යෙදීමට අවස්ථාවක් සියතෙන් (VIDEO)",
+        "summary_si": "සියත කියන්නේ ඔබේ පවුලේ නාලිකාව, ඕනම සමාජයක, පවුල තරම් වටින සම්පතක් තවත් නැහැ. පවුලක සාමය සමගිය වර්ධනය කරන්න වගේම, දක්ෂතා ලෝකයට පෙන්වන්නත් සියත අපි කටයුතු කළා. සියත ටී. වී ගෙන එන අලුත්ම රියැලිටි වැඩසටහන “සියත ඩාන්සින් ෆැමිලි”ළඟදීම ජනගත කරන්නට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175483",
+        "source": "Siyatha News",
+        "published": 1797501937
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6f9a03e1a4020e7e2416cf55": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "6f9a03e1a4020e7e2416cf55",
+        "title_si": "ජාතික රෝහලේ හත්වැනි මහලෙන් පුද්ගලයෙක් වැටෙයි",
+        "summary_si": "කොළඹ ජාතික රෝහලේ 7 වැනි මහලෙන් වැටුණු පුද්ගලයෙකු බරපතල තුවාල ලබා දැඩි සත්කාර ඒකකයේ ප්‍රතිකාර ලබන බව ඇති බව මරදාන පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාතික-රෝහලේ-හත්වැනි-මහලෙන්-පුද්ගලයෙක්-වැටෙයි/1-702249",
+        "source": "Lankadeepa Latest",
+        "published": 1797503520
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3bc04f26ea3faaadb12f44dd": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "3bc04f26ea3faaadb12f44dd",
+        "title_si": "රු. බිලියන 5ක අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය භාරයට",
+        "summary_si": "නිසි රේගු ක්‍රියාපටිපාටි අනුගමනය නොකර සහ මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවේ ලියාපදිංචි කිරීම් සිදු නොකර මෙරටට ගෙන්වූ රුපියල් බිලියන 5ක් පමණ වටිනා අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය (TID) විසින් සිය භාරයට ගෙන තිබේ. පොලිසිය සඳහන් කළේ එලෙස සිය භාරයට ගත් වාහන තොගය අතර යතුරුපැදි 8ක් ද වන බවයි.",
+        "link": "https://www.divaina.lk/breaking-news/121566",
+        "source": "Divaina",
+        "published": 1797503544
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "dbb818f3d34c5e04ec82b0f1": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "dbb818f3d34c5e04ec82b0f1",
+        "title_si": "ජාතික රෝහලේ 7වන මහලෙන් රෝගියෙකු බිමට ඇද වැටෙයි (VIDEO)",
+        "summary_si": "කොළඹ ජාතික රෝහලේ නේවාසිකව ප්‍රතිකාර ලබමින් සිටි රෝගියෙකු එහි 7 වැනි මහලෙන් බිමට ඇද වැටී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175486",
+        "source": "Siyatha News",
+        "published": 1797503742
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a662c3c0bd8631f43c1e3072": {
+      "at": 1797523245.7760985,
+      "article": {
+        "id": "a662c3c0bd8631f43c1e3072",
+        "title_si": "කැලණිය සරසවියේ ‘සංජනනී 2026’ 20වන වරටත් පැවැත්වෙයි (VIDEO)",
+        "summary_si": "කැළණිය විශ්ව විද්‍යාල‍යේ ජනසන්නිවේදන අංශය සංවිධානය කරන “සංජනනී 2026” 20 වෙනි වරටත් පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175489",
+        "source": "Siyatha News",
+        "published": 1797504484
       },
       "status": "queued",
       "destinations": {}
@@ -51535,6 +51779,42 @@
       },
       "status": "queued",
       "queued_at": 1797522683.3749743
+    },
+    "5b661a762b1f590147032bba": {
+      "article": {
+        "id": "5b661a762b1f590147032bba",
+        "title_si": "විනය කඩකළ ශ්‍රීලනිප සභිකවරියන් තිදෙනකුගේ පෙත්සම් ප්‍රතික්ෂේප වෙයි",
+        "summary_si": "ශ්‍රී ලංකා නිදහස් පක්ෂයේ විනය කඩ කිරීම හේතුවෙන් පක්ෂ සාමාජිකත්වය අහෝසි කිරීමට ගත් තීරණයට එරෙහිව පළාත් පාලන සභිකවරියන් තිදෙනකු ගොනු කළ පෙත්සම් ප්‍රතික්ෂේප කිරීමට බස්නාහිර පළාත් සිවිල් අභියාචනා මහාධිකරණය තීරණය කර තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/121555",
+        "source": "Divaina",
+        "published": 1797486623
+      },
+      "status": "queued",
+      "queued_at": 1797523245.7760985
+    },
+    "f04324f55446190b9b743a96": {
+      "article": {
+        "id": "f04324f55446190b9b743a96",
+        "title_si": "යෝෂිත රාජපක්ෂට එරෙහි තවත් මුදල් විශුද්ධීකරණ නඩුවක් මාර්තු 29දා විභාගයට",
+        "summary_si": "මුදල් විශුද්ධීකරණය වැළැක්වීමේ පනත යටතේ යෝෂිත රාජපක්ෂ මහතාට එරෙහිව ගොනු කර ඇති තවත් නඩුවක් ලබන මාර්තු මස 29 වැනිදා විභාගයට ගැනීමට කොළඹ මහාධිකරණය අද (17) දින නියම කළේය. කොළඹ මහාධිකරණ විනිසුරු රශ්මි සිංගප්පුලි මහතා ඉදිරියේ අද මෙම නඩුව කැඳවූ අවස්ථාවේදී පූර්ව නඩු විභාග සම්මන්ත්‍රණය අවසන් කිරීමෙන් අනතුරුව විනිසුරුවරයා මෙම නියෝගය කළේය.",
+        "link": "https://www.divaina.lk/breaking-news/121558",
+        "source": "Divaina",
+        "published": 1797487285
+      },
+      "status": "queued",
+      "queued_at": 1797523245.7760985
+    },
+    "fe81092203a08c24897165a2": {
+      "article": {
+        "id": "fe81092203a08c24897165a2",
+        "title_si": "පෞද්ගලික අංශයෙන් ඊශ්‍රායලයට ශ්‍රමිකයන් යැවීම නවතී",
+        "summary_si": "ඊශ්‍රායලයට පෞද්ගලික අංශය හරහා ශ්‍රමිකයන් යැවීම නතර කිරීමට එරට රජය ගෙන ඇති තීන්දුව හේතුවෙන් රටට විශාල විදේශ විනිමයක් අහිමි වීමේ අවදානමක් මතුව අැතැයි ඊශ්‍රායල් ලංකා මිත්‍රත්ව සංවර්ධන සංගමය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පෞද්ගලික-අංශයෙන්--ඊශ්‍රායලයට-ශ්‍රමිකයන්-යැවීම-නවතී/1-702213",
+        "source": "Lankadeepa Latest",
+        "published": 1797487020
+      },
+      "status": "queued",
+      "queued_at": 1797523245.7760985
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -54380,34 +54660,62 @@
       "thumbnail": "set"
     },
     "cda4a4316d326da06d3c39cb": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797523017.1265159,
+      "checked_at": 1797523516.367722,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "YM_nkq0Kaxk",
       "submitted_at": 1797523016.953825,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/YM_nkq0Kaxk",
+      "thumbnail": "set"
     },
     "4802a5f5cb05262bd8d614d7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797523029.1736283,
+      "checked_at": 1797523522.201323,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "a9hedeXgDwU",
       "submitted_at": 1797523029.0309336,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/a9hedeXgDwU",
+      "thumbnail": "set"
+    },
+    "75a356aa6353db788c05e64a": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797523526.9991777,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "rLcf0s2FLr0",
+      "submitted_at": 1797523037.9999166,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/rLcf0s2FLr0",
+      "thumbnail": "set"
+    },
+    "fe81092203a08c24897165a2": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797523557.317255,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "yp4ZARxSzNo",
+      "submitted_at": 1797523557.1602407,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "75a356aa6353db788c05e64a": {
+    "5b661a762b1f590147032bba": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797523038.1549008,
+      "checked_at": 1797523568.8091302,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "rLcf0s2FLr0",
-      "submitted_at": 1797523037.9999166,
+      "post_id": "lzOgytxQV98",
+      "submitted_at": 1797523568.6517365,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
