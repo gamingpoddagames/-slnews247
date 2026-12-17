@@ -56,7 +56,7 @@ class PresenterMotion:
         # Piecewise lip mapping: move the two inner lip edges together at
         # pauses instead of stretching the whole face or painting over teeth.
         level=max(0.,min(1.,float(level)))
-        width=max(.86,min(1.09,float(width)))
+        width=max(.78,min(1.14,float(width)))
         upper=self.face[[78,191,80,81,82,13,312,311,310,415,308]]
         lower=self.face[[78,95,88,178,87,14,317,402,318,324,308]]
         upper=upper[np.argsort(upper[:,0])]
@@ -66,18 +66,30 @@ class PresenterMotion:
         l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
         mid=(u+l)*.5
         half=(l-u)*.5
-        factor=.025+1.20*level
-        tu=mid-half*factor; tl=mid+half*factor
-        top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
-        bottom=l+self.mouth_width*.14
+        # Absolute, landmark-scaled aperture instead of multiplying the
+        # nearly closed source mouth. Taper to zero at the lip corners.
+        left=max(upper[0,0],lower[0,0])
+        right=min(upper[-1,0],lower[-1,0])
+        q=np.clip((xs-left)/max(right-left,1.),0.,1.)[None,:]
+        taper=np.sin(np.pi*q)**1.2
+        opening=max(0.,min(1.,level))
+        target_gap=.025*(l-u)+opening*np.maximum(1.35*(l-u),self.mouth_width*.28*taper)
+        # Jaw opens further than the upper lip; retain a stable nose.
+        top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.13))
+        bottom=l+self.mouth_width*.33
+        tu=np.maximum(top+.25,mid-target_gap*.35)
+        tl=np.minimum(bottom-.25,mid+target_gap*.65)
+        tl=np.maximum(tu+.025,tl)
         Y=self.yy
         mapped=np.where(Y<tu,top+(Y-top)*(u-top)/np.maximum(tu-top,.1),
                   np.where(Y<=tl,u+(Y-tu)*(l-u)/np.maximum(tl-tu,.1),
                   l+(Y-tl)*(bottom-l)/np.maximum(bottom-tl,.1)))
         active=(self.xx>=max(upper[0,0],lower[0,0]))&(self.xx<=min(upper[-1,0],lower[-1,0]))&(Y>top)&(Y<bottom)&(Y>self.face[2,1]+2)
         dy+=np.where(active,mapped-Y,0).astype(np.float32)
-        lipfield=self.field(self.mouth,self.mouth_width*.60,self.mouth_width*.18)
-        dx+=np.where(active,(self.xx-mx)*(1/width-1)*lipfield,0).astype(np.float32)
+        # Smooth lateral rounding/spreading with support beyond lip corners.
+        lipfield=self.field(self.mouth,self.mouth_width*.78,self.mouth_width*.29)
+        lipfield*=np.clip((Y-self.face[2,1]-2)/max(self.mouth_width*.08,1.),0.,1.)
+        dx+=((self.xx-mx)*(1/width-1)*lipfield).astype(np.float32)
         blink=max(math.exp(-((t%3.1-1.35)/.105)**2),.85*math.exp(-((t%7.3-5.8)/.095)**2))
         for eye in self.eyes:
             field=self.field(eye,self.eye_width*.65,self.eye_width*.28)
