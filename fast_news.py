@@ -210,7 +210,8 @@ def caption(article):
     from editorial import brief_for
     reviewed = brief_for(article) if article.get('id') and article.get('link') else {}
     body = reviewed.get('body_si', '') if reviewed else article.get('summary_si', '')
-    body = complete_sentences(body, 3500)
+    from newsroom_speech import neutral_news_copy
+    body = complete_sentences(neutral_news_copy(body), 3500)
     attribution = ('\n\n📷 සංකේතාත්මක ඡායාරූපයක්: Dhanuja Menaka / Wikimedia Commons (CC0). '
                    'මෙය රුවන්පුර අධිවේගී මාර්ගයේ ඉදිකිරීම් ස්ථානය නොවේ.'
                    if article.get('illustrative_photo') == 'sri_lanka_expressway_cc0' else '')

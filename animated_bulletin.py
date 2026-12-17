@@ -19,7 +19,8 @@ def narration_for(article):
     from editorial import brief_for
     reviewed = brief_for(article) if article.get('id') and article.get('link') else {}
     source_text = reviewed.get('body_si') or article.get('summary_si', '')
-    summary = complete_sentences(source_text, 1250)
+    from newsroom_speech import neutral_news_copy
+    summary = complete_sentences(neutral_news_copy(source_text), 1250)
     if not summary or not relevant_summary(title, summary):
         raise ValueError('Factual, matching Sinhala narration required')
     # The lead is a complete reported fact, not a headline read aloud twice.
