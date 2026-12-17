@@ -28871,7 +28871,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797505920
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2710",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131647627318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2f734f9687b897aec1351b49": {
@@ -28883,7 +28894,18 @@
         "source": "Divaina",
         "published": 1797508549
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2711",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131647705318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "dbb319ffa46ddf8d34569801": {
@@ -28895,7 +28917,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797508560
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2712",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131647795318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8dc1c3f4aea87361ac08a8a9": {
@@ -28907,7 +28940,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797510600
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2713",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131647891318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d448d08e4464b4aca1adcb7b": {
@@ -28919,7 +28963,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797514740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2714",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131647987318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7af4171ae9f54866f79fdd8a": {
@@ -28931,7 +28986,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797516780
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2715",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131648089318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "32c2fb906b746926cf7309e0": {
@@ -28943,7 +29009,18 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797517608
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2716",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131648185318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e7d2aa258567f6dd814e4816": {
@@ -28955,7 +29032,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797518280
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2717",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131648269318605",
+          "at": 1797530049.2758858,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "53d1b8a96884e0a01a344787": {
@@ -29003,7 +29091,8 @@
         "source": "Lanka Truth Sinhala",
         "published": 1797522838
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -29025,7 +29114,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797523245.7760985,
+  "last_scan_at": 1797530049.2758858,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -30826,6 +30915,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131627443318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "780b87db43d47539183b670c": {
+      "telegram": {
+        "id": "2718",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131648365318605",
         "format": "branded_news_graphic"
       }
     }
@@ -45832,8 +45931,18 @@
         "source": "Divaina",
         "published": 1797487821
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530049.2758858,
+      "facebook_receipt": {
+        "id": "1229097339781336",
+        "story_accepted": true,
+        "at": 1797530049.2758858
+      }
     },
     "b353c8d7ab3512302d571225": {
       "at": 1797497221.8512998,
@@ -45845,8 +45954,18 @@
         "source": "Divaina",
         "published": 1797488524
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530049.2758858,
+      "facebook_receipt": {
+        "id": "1180348004542359",
+        "story_accepted": true,
+        "at": 1797530049.2758858
+      }
     },
     "13e22ee7c1661a7c60189d1a": {
       "at": 1797497221.8512998,
@@ -45858,8 +45977,18 @@
         "source": "Siyatha News",
         "published": 1797489237
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797530049.2758858,
+      "facebook_receipt": {
+        "id": "2285417475368028",
+        "story_accepted": true,
+        "at": 1797530049.2758858
+      }
     },
     "bfc09199b3be2a0cb45b6bae": {
       "at": 1797497221.8512998,
@@ -46325,6 +46454,110 @@
         "link": "https://siyathanews.lk/archives/175489",
         "source": "Siyatha News",
         "published": 1797504484
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7d4791edce5d45e53ae90830": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "7d4791edce5d45e53ae90830",
+        "title_si": "රැසියාවෙන් නව රැකියා 500ක්",
+        "summary_si": "මෙරටට නව රැකියා අවස්ථා 500ක් ලබා දීමට රුසියාව එකඟතාව පල කර තිබේ. ඒ , විදේශ කටයුතු , විදේශ රැකියා සහ සංචාරක අමාත්‍ය විජිත හේරත්, ටාටර්ස්තාන් ජනරජයේ කම්කරු ,රැකියා සහ සමාජ ආරක්ෂණ අමාත්‍ය එල්මිරා සරිපෝවා හමුවු අවස්ථාවේදිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රැසියාවෙන්-නව-රැකියා-500ක්/1-702252",
+        "source": "Lankadeepa Latest",
+        "published": 1797505920
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2f734f9687b897aec1351b49": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "2f734f9687b897aec1351b49",
+        "title_si": "හෝමාගම පොලිස් සිර මැදිරියේ සැකකරු මියයාමේ සිද්ධිය – පොලිස් නිලධාරීන් තිදෙනා ලබන 29 දක්වා යළි රිමාන්ඩ්",
+        "summary_si": "හෝමාගම මූලස්ථාන පොලිසියේ සිර මැදිරිය තුළ සැකකරුවෙකු මියයාමේ සිද්ධිය සම්බන්ධයෙන් රක්ෂිත බන්ධනාගාරගත කර සිටින උප පොලිස් පරීක්ෂකවරයෙකු ඇතුළු පොලිස් නිලධාරීන් තිදෙනා ලබන 29 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාරගත කිරීමට හෝමාගම මහේස්ත්‍රාත් අධිකරණය අද (17) නියෝග කළේය. අදාළ නඩුව අද හෝමාගම මහේස්ත්‍රාත් අධිකරණය හමුවේ කැඳවූ අවස්ථාවේදී මෙම නියෝගය ලබාදී තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/121568",
+        "source": "Divaina",
+        "published": 1797508549
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "dbb319ffa46ddf8d34569801": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "dbb319ffa46ddf8d34569801",
+        "title_si": "සන්තෝෂ් ජා ලංකාවේන් සමුගනී",
+        "summary_si": "ශ්‍රී ලංකාවේ ඉන්දීය මහකොමසාරිස් ධුරයෙන් සමුගැනීමට නියමිත සන්තෝෂ් ජා මහතා අද (17) පාර්ලිමේන්තු පරිශ්‍රයේදී පාර්ලිමේන්තුවේ කථානායක වෛද්‍ය ජගත් වික්‍රමරත්න මහතා හමු වී සමුගැනීමේ නිල හමුවකට එක්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සන්තෝෂ්-ජා-ලංකාවේන්--සමුගනී/1-702253",
+        "source": "Lankadeepa Latest",
+        "published": 1797508560
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8dc1c3f4aea87361ac08a8a9": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "8dc1c3f4aea87361ac08a8a9",
+        "title_si": "අනීතිකව භාවිත කළ වාහන රැසක් ටී.අයි.ඩී. භාරයට",
+        "summary_si": "මෙරට තුළ අනීතකව භාවිත කරන ලද වාහන රැසක් සම්බන්ධයෙන් ලද තොරතුරක් මත ත්‍රස්ත මර්දන හා විමර්ශන කොට්ඨාසය මගින්කරන ලද විමර්ශනයකට අදාළව වාහන කිහිපයක් පොලිස් භාරයට ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනීතිකව-භාවිත-කළ-වාහන-රැසක්-ටී-අයි-ඩී--භාරයට/1-702254",
+        "source": "Lankadeepa Latest",
+        "published": 1797510600
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "d448d08e4464b4aca1adcb7b": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "d448d08e4464b4aca1adcb7b",
+        "title_si": "සරසවි සිසුන් අතර සියදිවි නසා ගැනීම් ඉහළට",
+        "summary_si": "විශ්වවිද්‍යාල සිසුන් අතර මානසික සෞඛ්‍ය ගැටලු සහ සියදිවි නසාගැනීම් ඉහළ යාමේ ප්‍රවණතාවක් නිරීක්ෂණය වී ඇති බව පැවසූ නියෝජ්‍ය අමාත්‍යවරයා, විශ්වවිද්‍යාල වෛද්‍ය මධ්‍යස්ථාන සෞඛ්‍ය අමාත්‍යාංශය යටතට පවරාගෙන මනෝවිද්‍යාත්මක උපදේශන සේවා ශක්තිමත් කිරීම කෙරෙහි අවධානය යොමුව ඇති බව ද සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සරසවි-සිසුන්-අතර-සියදිවි-නසා-ගැනීම්-ඉහළට/1-702255",
+        "source": "Lankadeepa Latest",
+        "published": 1797514740
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7af4171ae9f54866f79fdd8a": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "7af4171ae9f54866f79fdd8a",
+        "title_si": "ඉන්දියාව සහ යුරෝපා සංගමය තීරණාත්මක වෙළඳ ගිවිසුමට අත්සන් තබයි",
+        "summary_si": "සියලු ගිවිසුම්වල මව යනුවෙන් හැ දින්වෙන ගිවිසුමට ඉන්දියාව හා යුරෝපා සංගමය අත්සන් තබා තිබේ. බෙල්ජියමේ බ්‍රසල්ස් නුවර පැවති යුරෝපා සංගම්-ඉන්දියා සමුළුවේදී මෙම ගිවිසුමට අත්සන් තැබිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉන්දියාව-සහ-යුරෝපා-සංගමය-තීරණාත්මක-වෙළඳ-ගිවිසුමට-අත්සන්-තබයි/1-702256",
+        "source": "Lankadeepa Latest",
+        "published": 1797516780
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "32c2fb906b746926cf7309e0": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "32c2fb906b746926cf7309e0",
+        "title_si": "ජනපති සහ ශ්‍රී ලංකා පරිපාලන සේවා සංගමය අතර සාකච්ඡාවක්",
+        "summary_si": "ජනාධිපති අනුර දිසානායක සහ ශ්‍රී ලංකා පරිපාලන සේවා සංගමයේ නියෝජිතයන් අතර සාකච්ඡාවක් අද (17) පෙරවරුවේ ජනාධිපති ලේකම් කාර්යාලයේදී පැවැත්විණි.",
+        "link": "https://lankatruth.com/si/?p=207830",
+        "source": "Lanka Truth Sinhala",
+        "published": 1797517608
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e7d2aa258567f6dd814e4816": {
+      "at": 1797530049.2758858,
+      "article": {
+        "id": "e7d2aa258567f6dd814e4816",
+        "title_si": "රාජ්‍ය සේවකයන්ට පැවරුණු වගකීමක් ජනපති සිහිපත් කරයි",
+        "summary_si": "අනාගත පරපුර වෙනුවෙන් අයවැය සාර්ථකව ක්‍රියාත්මක කිරීමට රාජ්‍ය සේවයේ සියලු දෙනා වෙත පුළුල් වගකීමක් පැවරී ඇති බව ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රාජ්‍ය-සේවකයන්ට-පැවරුණු-වගකීමක්-ජනපති-සිහිපත්-කරයි/1-702259",
+        "source": "Lankadeepa Latest",
+        "published": 1797518280
       },
       "status": "queued",
       "destinations": {}
@@ -51815,6 +52048,42 @@
       },
       "status": "queued",
       "queued_at": 1797523245.7760985
+    },
+    "1d9128f046f5d8b4f926d9ae": {
+      "article": {
+        "id": "1d9128f046f5d8b4f926d9ae",
+        "title_si": "හොරණදී හෙරොයින් කිලෝ 9කට අධික තොගයක් සමඟ සැකකරුවෙකු අත්අඩංගුවට",
+        "summary_si": "හොරණ ප්‍රදේශයේදී හෙරොයින් කිලෝ 9යි ග්‍රෑම් 55ක තොගයක් සමඟ සැකකරුවෙකු අත්අඩංගුවට ගෙන තිබේ. පොලිස් මාධ්‍ය ප්‍රකාශක සහකාර පොලිස් අධිකාරි එෆ්. යූ. වුට්ලර් මහතා නෙත් නිවුස් කළ විමසීමකදී සඳහන් කර ඇත්තේ පොලිස් විශේෂ කාර්ය බළකායේ මහනුවර කඳවුරේ නිලධාරීන් කණ්ඩායමක් විසින් මෙම වැටලීම සිදුකරනු ලැබූ බවයි. එහිදී සැකකරු සන්තකයේ තිබී අදාළ හෙරොයින් තොගය සොයාගෙන තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/121560",
+        "source": "Divaina",
+        "published": 1797487821
+      },
+      "status": "queued",
+      "queued_at": 1797530049.2758858
+    },
+    "b353c8d7ab3512302d571225": {
+      "article": {
+        "id": "b353c8d7ab3512302d571225",
+        "title_si": "හරක් කටා ඇතුළු විත්තිකරුවන් තිදෙනෙකු CIDයට ඉදිරිපත් කරන්නැයි මහාධිකරණයෙන් නියෝගයක්",
+        "summary_si": "කොළඹ මහාධිකරණයේ මේ වනවිට රක්ෂිත බන්ධනාගාරගත කර සිටින නඳුන් චින්තක වික්‍රමරත්න හෙවත් ‘හරක් කටා’ ඇතුළු විත්තිකරුවන් තිදෙනෙකු අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව (CID) වෙත ඉදිරිපත් කරන ලෙස මහාධිකරණය නියෝග කර තිබේ. පොලිස් නිලධාරියෙකු සම්බන්ධයෙන් පැවැත්වෙන විනය පරීක්ෂණයකදී සාක්ෂි ලබාදීම සඳහා මෙම විත්තිකරුවන් තිදෙනා CID වෙත ඉදිරිපත් කිරීමට නියමිත බව වාර්තා වේ.",
+        "link": "https://www.divaina.lk/breaking-news/121563",
+        "source": "Divaina",
+        "published": 1797488524
+      },
+      "status": "queued",
+      "queued_at": 1797530049.2758858
+    },
+    "13e22ee7c1661a7c60189d1a": {
+      "article": {
+        "id": "13e22ee7c1661a7c60189d1a",
+        "title_si": "G20 ජයග්‍රහණ සම්බන්ධයෙන් චීනයෙන් පැහැදිලි කිරීමක්",
+        "summary_si": "චීන ජනාධිපති ෂී ජින්පිං මහතා ජී20 කණ්ඩායමේ 21වැනි නායක සමුළුවට එක් වෙමින් ලබා ගත් ජයග්‍රහණ සම්බන්ධයෙන් චීන විදේශ අමාත්‍ය වං යී මහතා කරුණු පැහැදිලි කළේය. ඇමරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් මහතාගේ ආරාධනාවට අනුව, චීන ජනාධිපති ෂී ජින්පිං මහතා පසුගිය 13වැනිදා සිට 16වැනිදා දක්වා ඇමරිකාවේ Miami නගරයේ පැවති ජී20 කණ්ඩායමේ 21වැනි නායක සමුළුවට එක් විය.",
+        "link": "https://siyathanews.lk/archives/175458",
+        "source": "Siyatha News",
+        "published": 1797489237
+      },
+      "status": "queued",
+      "queued_at": 1797530049.2758858
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -53067,7 +53336,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797521448.404505,
+      "checked_at": 1797530353.9386265,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -54067,7 +54336,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797521522.2119217,
+      "checked_at": 1797530376.4783516,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -54699,23 +54968,60 @@
       "thumbnail": "set"
     },
     "fe81092203a08c24897165a2": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797523557.317255,
+      "checked_at": 1797530397.9681435,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yp4ZARxSzNo",
       "submitted_at": 1797523557.1602407,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yp4ZARxSzNo",
+      "thumbnail": "set"
+    },
+    "5b661a762b1f590147032bba": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797530403.8885708,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "lzOgytxQV98",
+      "submitted_at": 1797523568.6517365,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/lzOgytxQV98",
+      "thumbnail": "set"
+    },
+    "13e22ee7c1661a7c60189d1a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797530421.0230172,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "kW1qWtTRvnc",
+      "submitted_at": 1797530420.8048115,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "5b661a762b1f590147032bba": {
+    "b353c8d7ab3512302d571225": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797523568.8091302,
+      "checked_at": 1797530432.0018156,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "lzOgytxQV98",
-      "submitted_at": 1797523568.6517365,
+      "post_id": "Rfmvut1REeA",
+      "submitted_at": 1797530431.8611202,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "1d9128f046f5d8b4f926d9ae": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797530442.2097085,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xhrR63kMRIw",
+      "submitted_at": 1797530442.1018844,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
