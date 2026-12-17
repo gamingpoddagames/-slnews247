@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797468602.2960668,
+  "checked_at": 1797469097.7515106,
   "configured_feeds": 26,
   "sources": [
     {
@@ -15,8 +15,9 @@
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 403,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 5
     },
     {
       "source": "Dinamina",
@@ -117,7 +118,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 2
     },
     {
       "source": "Lanka Truth Sinhala",
@@ -141,7 +142,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 1
     },
     {
       "source": "Neth International",

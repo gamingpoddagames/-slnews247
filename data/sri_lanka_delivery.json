@@ -27479,7 +27479,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797468602.2960668,
+  "last_scan_at": 1797469097.7515106,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29240,6 +29240,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131490337318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "937fe2b0464546ee45f22a38": {
+      "telegram": {
+        "id": "2614",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131491225318605",
         "format": "branded_news_graphic"
       }
     }
@@ -43517,8 +43527,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797437340
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797469097.7515106,
+      "facebook_receipt": {
+        "id": "1202786658925562",
+        "story_accepted": true,
+        "at": 1797469097.7515106
+      }
     },
     "e3f44459b81b4f4b9682fdd3": {
       "at": 1797445198.2546773,
@@ -43530,8 +43550,18 @@
         "source": "Divaina",
         "published": 1797439214
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797469097.7515106,
+      "facebook_receipt": {
+        "id": "2228762064378761",
+        "story_accepted": true,
+        "at": 1797469097.7515106
+      }
     },
     "a3889995812235fb5fdf571e": {
       "at": 1797445198.2546773,
@@ -43543,8 +43573,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797439740
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797469097.7515106,
+      "facebook_receipt": {
+        "id": "1213286154895736",
+        "story_accepted": true,
+        "at": 1797469097.7515106
+      }
     },
     "ed3b0cef2c58f4c1eebd6178": {
       "at": 1797445198.2546773,
@@ -48776,6 +48816,42 @@
       },
       "status": "queued",
       "queued_at": 1797468602.2960668
+    },
+    "db86a9beed18145da10f5d8b": {
+      "article": {
+        "id": "db86a9beed18145da10f5d8b",
+        "title_si": "කුකුල් මස්- බිත්තර පිරිවැය අඩු කරන්න කඩිනම් පියවර",
+        "summary_si": "කුකුල් මස් සහ බිත්තර නිෂ්පාදකයින්ගේ නිෂ්පාදන පිරිවැය අවම කිරීම ඇතුළු එම කර්මාන්තයේදී ඔවුන් මුහුණ දෙන ගැටලු විසඳීමට කඩිනම් පියවර ගන්නා ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා කෘෂිකර්ම, පශු සම්පත්, ඉඩම් සහ වාරිමාර්ග අමාත්‍යාංශයේ නිලධාරීන්ට උපදෙස් ලබා දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුකුල්-මස්--බිත්තර-පිරිවැය-අඩු-කරන්න-කඩිනම්-පියවර/1-702188",
+        "source": "Lankadeepa Latest",
+        "published": 1797437340
+      },
+      "status": "queued",
+      "queued_at": 1797469097.7515106
+    },
+    "e3f44459b81b4f4b9682fdd3": {
+      "article": {
+        "id": "e3f44459b81b4f4b9682fdd3",
+        "title_si": "රෝහිත්ගේ 179න් ඉන්දියාවට ලකුණු 96ක ජයක්",
+        "summary_si": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර පැවැති දෙවැනි එක්දින ක්‍රිකට් තරගයෙන් ලකුණු 96ක ජයක් වාර්තා කිරීමට ඉන්දීය කණ්ඩායම සමත් විය. ඒ අනුව අද (16) වැනිදා බැංගලෝරයේ එම්. චින්නස්වාමි ක්‍රීඩාංගණයේ පැවැති මෙම තරගයේදී පළමුව පන්දුවට පහරදුන් ඉන්දීය කණ්ඩායම නියමිත පන්දුවාර 50 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 397ක් රැස් කළේය.",
+        "link": "https://www.divaina.lk/breaking-news/121414",
+        "source": "Divaina",
+        "published": 1797439214
+      },
+      "status": "queued",
+      "queued_at": 1797469097.7515106
+    },
+    "a3889995812235fb5fdf571e": {
+      "article": {
+        "id": "a3889995812235fb5fdf571e",
+        "title_si": "මේ වසරේ මාරක රිය අනතුරු 2496කින් 2631ක් මරුට",
+        "summary_si": "2026 වසරේ ජනවාරි 01 වන දින සිට දෙසැම්බර් 15 දින දක්වා මාරක රිය අනතුරු 2496 ක් වාර්තා වී ඇති බවත් එම අනතුරුවලින් පුද්ගලයින් 2631 දෙනෙකු ලෙස මිය ගොස් ඇති බවත් පොලීසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මේ-වසරේ-මාරක-රිය-අනතුරු-2496කින්-2631ක්-මරුට/1-702191",
+        "source": "Lankadeepa Latest",
+        "published": 1797439740
+      },
+      "status": "queued",
+      "queued_at": 1797469097.7515106
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -51374,23 +51450,60 @@
       "thumbnail": "set"
     },
     "4bc625dd9e35df636ae94881": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797468900.4389772,
+      "checked_at": 1797469301.0789554,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "3KpoOM1QHDA",
       "submitted_at": 1797468900.3117929,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/3KpoOM1QHDA",
+      "thumbnail": "set"
+    },
+    "9f78ec26d5e1ddb8cf1ec9e6": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797469309.9631634,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "am22991cUOA",
+      "submitted_at": 1797468911.3090312,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/am22991cUOA",
+      "thumbnail": "set"
+    },
+    "a3889995812235fb5fdf571e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797469326.4715025,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "_lxS7MDJC7Q",
+      "submitted_at": 1797469326.356017,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "9f78ec26d5e1ddb8cf1ec9e6": {
+    "e3f44459b81b4f4b9682fdd3": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797468911.5024335,
+      "checked_at": 1797469336.1145282,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "am22991cUOA",
-      "submitted_at": 1797468911.3090312,
+      "post_id": "P3N6mUqm92M",
+      "submitted_at": 1797469335.9980052,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "db86a9beed18145da10f5d8b": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797469344.679764,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "bwj0BIhwhj0",
+      "submitted_at": 1797469344.569067,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
