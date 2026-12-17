@@ -49,7 +49,14 @@ jobs:
           review.render_presenter({'title_si':'පුවත් ඉදිරිපත් කිරීමේ පරීක්ෂාව', 'link':'https://example.com/'}, out/'presenter-preview.mp4')
           assert (out/'presenter-preview.mp4').stat().st_size > 10000
           PY
-          ffprobe -v error -show_entries stream=codec_type,width,height,duration -of json output/presenter-lips-review/presenter-preview.mp4
+          # The portable imageio FFmpeg build is installed; ffprobe is optional.
+          # Decode both required streams completely and fail on corrupt output.
+          ffmpeg -v error -xerror -i output/presenter-lips-review/presenter-preview.mp4 -map 0:v:0 -map 0:a:0 -f null -
+          if command -v ffprobe >/dev/null 2>&1; then
+            ffprobe -v error -show_entries stream=codec_type,width,height,duration -of json output/presenter-lips-review/presenter-preview.mp4
+          else
+            echo "FFprobe unavailable; full video and audio decode passed."
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: presenter-lips-review
