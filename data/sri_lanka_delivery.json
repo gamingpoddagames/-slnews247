@@ -29160,6 +29160,52 @@
         }
       },
       "uncertain": {}
+    },
+    "7f2842831971a00b7bbb3907": {
+      "article": {
+        "id": "7f2842831971a00b7bbb3907",
+        "title_si": "ආරක්‍ෂිත ගේට්ටුවක් හෝ සංඥා නෑ: යතුරුපැදියේ ගිය තරුණයා කිළිනොච්චියේ දී දුම්රියට බිලි",
+        "summary_si": "කිළිනොච්චියේ කන්දසාමී කෝවිල අසලදී දුම්රියක ගැටීමෙන් 16 දා රාත්‍රී තරුණයකු මියගොස් තිබේ. යාපනයේ සිට කොළඹ බලා ධාවනය වෙමින් තිබූ රාත්‍රී තැපැල් දුම්රියේ මෙම තරුණයා ගැටී තිබුණේ ඔහු පදවමින් සිටි යතුරු පැදිය දුම්රියේ ගැටී තරුණයා දුම්රිය මාර්ගයට වීසි වී යෑමේ ප්‍රතිපලයක් වශයෙනි. මෙම ස්ථානයේ දුම්රිය සංඥා පද්ධතියක් හෝ ගේට්ටු සවි කොට නැත.",
+        "link": "https://www.divaina.lk/provincial-news/121636",
+        "source": "Divaina",
+        "published": 1797543480
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2739",
+          "at": 1797544763.5725904,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131664775318605",
+          "at": 1797544763.5725904,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "0c65f38745f9b51a2cf30237": {
+      "article": {
+        "id": "0c65f38745f9b51a2cf30237",
+        "title_si": "පුත්‍රයාට එරෙහි රැඳවුම් නියෝගය නීති විරෝධී බවට පද්මේගේ මව අභියාචනාධිකරණයට ගොනුකළ පෙත්සම ඉල්ලා අස්කර ගනී",
+        "summary_si": "ඉන්දුනීසියාවේදී අත්අඩංගුවට ගෙන මෙරටට රැගෙන ආ බව පැවසෙන මනුදිනු පද්මසිරි පෙරේරා හෙවත් ‘කෙහෙල්බද්දර පද්මේ‘ නමැති සංවිධානාත්මක අපරාධකරු රැඳවුම් නියෝග මත අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව භාරයේ තබා ගැනීමට එරෙහිව ගොනුකර තිබූ පෙත්සමක්, අභියාචනාධිකරණයේදී පෙරේදා (16 දා) ඉල්ලා අස්කර ගනු ලැබීය.",
+        "link": "https://www.divaina.lk/main-news/121710",
+        "source": "Divaina",
+        "published": 1797544500
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2740",
+          "at": 1797544763.5725904,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131664871318605",
+          "at": 1797544763.5725904,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -29181,7 +29227,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797537134.8742557,
+  "last_scan_at": 1797544763.5725904,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -31022,6 +31068,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131657017318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "32c2fb906b746926cf7309e0": {
+      "telegram": {
+        "id": "2741",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131664961318605",
         "format": "branded_news_graphic"
       }
     }
@@ -46590,8 +46646,18 @@
         "source": "Siyatha News",
         "published": 1797501937
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797544763.5725904,
+      "facebook_receipt": {
+        "id": "2691428417956102",
+        "story_accepted": true,
+        "at": 1797544763.5725904
+      }
     },
     "6f9a03e1a4020e7e2416cf55": {
       "at": 1797523245.7760985,
@@ -46603,8 +46669,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797503520
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797544763.5725904,
+      "facebook_receipt": {
+        "id": "1962863735476539",
+        "story_accepted": true,
+        "at": 1797544763.5725904
+      }
     },
     "3bc04f26ea3faaadb12f44dd": {
       "at": 1797523245.7760985,
@@ -46616,8 +46692,18 @@
         "source": "Divaina",
         "published": 1797503544
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797544763.5725904,
+      "facebook_receipt": {
+        "id": "1863555931442491",
+        "story_accepted": true,
+        "at": 1797544763.5725904
+      }
     },
     "dbb818f3d34c5e04ec82b0f1": {
       "at": 1797523245.7760985,
@@ -46810,6 +46896,32 @@
         "link": "https://sinhala.adaderana.lk/news/256339",
         "source": "Ada Derana Sinhala",
         "published": 1797510947
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7f2842831971a00b7bbb3907": {
+      "at": 1797544763.5725904,
+      "article": {
+        "id": "7f2842831971a00b7bbb3907",
+        "title_si": "ආරක්‍ෂිත ගේට්ටුවක් හෝ සංඥා නෑ: යතුරුපැදියේ ගිය තරුණයා කිළිනොච්චියේ දී දුම්රියට බිලි",
+        "summary_si": "කිළිනොච්චියේ කන්දසාමී කෝවිල අසලදී දුම්රියක ගැටීමෙන් 16 දා රාත්‍රී තරුණයකු මියගොස් තිබේ. යාපනයේ සිට කොළඹ බලා ධාවනය වෙමින් තිබූ රාත්‍රී තැපැල් දුම්රියේ මෙම තරුණයා ගැටී තිබුණේ ඔහු පදවමින් සිටි යතුරු පැදිය දුම්රියේ ගැටී තරුණයා දුම්රිය මාර්ගයට වීසි වී යෑමේ ප්‍රතිපලයක් වශයෙනි. මෙම ස්ථානයේ දුම්රිය සංඥා පද්ධතියක් හෝ ගේට්ටු සවි කොට නැත.",
+        "link": "https://www.divaina.lk/provincial-news/121636",
+        "source": "Divaina",
+        "published": 1797543480
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0c65f38745f9b51a2cf30237": {
+      "at": 1797544763.5725904,
+      "article": {
+        "id": "0c65f38745f9b51a2cf30237",
+        "title_si": "පුත්‍රයාට එරෙහි රැඳවුම් නියෝගය නීති විරෝධී බවට පද්මේගේ මව අභියාචනාධිකරණයට ගොනුකළ පෙත්සම ඉල්ලා අස්කර ගනී",
+        "summary_si": "ඉන්දුනීසියාවේදී අත්අඩංගුවට ගෙන මෙරටට රැගෙන ආ බව පැවසෙන මනුදිනු පද්මසිරි පෙරේරා හෙවත් ‘කෙහෙල්බද්දර පද්මේ‘ නමැති සංවිධානාත්මක අපරාධකරු රැඳවුම් නියෝග මත අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව භාරයේ තබා ගැනීමට එරෙහිව ගොනුකර තිබූ පෙත්සමක්, අභියාචනාධිකරණයේදී පෙරේදා (16 දා) ඉල්ලා අස්කර ගනු ලැබීය.",
+        "link": "https://www.divaina.lk/main-news/121710",
+        "source": "Divaina",
+        "published": 1797544500
       },
       "status": "queued",
       "destinations": {}
@@ -52444,6 +52556,42 @@
       },
       "status": "queued",
       "queued_at": 1797537134.8742557
+    },
+    "2949a9aa983fda1b89e109e3": {
+      "article": {
+        "id": "2949a9aa983fda1b89e109e3",
+        "title_si": "පවුලේ තිදෙනෙකුට එකට නර්තනයේ යෙදීමට අවස්ථාවක් සියතෙන් (VIDEO)",
+        "summary_si": "සියත කියන්නේ ඔබේ පවුලේ නාලිකාව, ඕනම සමාජයක, පවුල තරම් වටින සම්පතක් තවත් නැහැ. පවුලක සාමය සමගිය වර්ධනය කරන්න වගේම, දක්ෂතා ලෝකයට පෙන්වන්නත් සියත අපි කටයුතු කළා. සියත ටී. වී ගෙන එන අලුත්ම රියැලිටි වැඩසටහන “සියත ඩාන්සින් ෆැමිලි”ළඟදීම ජනගත කරන්නට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175483",
+        "source": "Siyatha News",
+        "published": 1797501937
+      },
+      "status": "queued",
+      "queued_at": 1797544763.5725904
+    },
+    "6f9a03e1a4020e7e2416cf55": {
+      "article": {
+        "id": "6f9a03e1a4020e7e2416cf55",
+        "title_si": "ජාතික රෝහලේ හත්වැනි මහලෙන් පුද්ගලයෙක් වැටෙයි",
+        "summary_si": "කොළඹ ජාතික රෝහලේ 7 වැනි මහලෙන් වැටුණු පුද්ගලයෙකු බරපතල තුවාල ලබා දැඩි සත්කාර ඒකකයේ ප්‍රතිකාර ලබන බව ඇති බව මරදාන පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජාතික-රෝහලේ-හත්වැනි-මහලෙන්-පුද්ගලයෙක්-වැටෙයි/1-702249",
+        "source": "Lankadeepa Latest",
+        "published": 1797503520
+      },
+      "status": "queued",
+      "queued_at": 1797544763.5725904
+    },
+    "3bc04f26ea3faaadb12f44dd": {
+      "article": {
+        "id": "3bc04f26ea3faaadb12f44dd",
+        "title_si": "රු. බිලියන 5ක අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය භාරයට",
+        "summary_si": "නිසි රේගු ක්‍රියාපටිපාටි අනුගමනය නොකර සහ මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුවේ ලියාපදිංචි කිරීම් සිදු නොකර මෙරටට ගෙන්වූ රුපියල් බිලියන 5ක් පමණ වටිනා අධි සුඛෝපභෝගී වාහන 26ක් ත්‍රස්ත විමර්ශන කොට්ඨාසය (TID) විසින් සිය භාරයට ගෙන තිබේ. පොලිසිය සඳහන් කළේ එලෙස සිය භාරයට ගත් වාහන තොගය අතර යතුරුපැදි 8ක් ද වන බවයි.",
+        "link": "https://www.divaina.lk/breaking-news/121566",
+        "source": "Divaina",
+        "published": 1797503544
+      },
+      "status": "queued",
+      "queued_at": 1797544763.5725904
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -54708,7 +54856,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797530944.0998158,
+      "checked_at": 1797544920.6492736,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -54720,7 +54868,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797530968.220187,
+      "checked_at": 1797544929.3246198,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -55471,34 +55619,73 @@
       "thumbnail": "set"
     },
     "01692d41146ed706b331f0b2": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797537391.1122513,
+      "checked_at": 1797544937.8815117,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "LVWDBMi41YQ",
       "submitted_at": 1797537390.9511018,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/LVWDBMi41YQ",
+      "thumbnail": "set"
     },
     "1d3019782e58380f64031e05": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797537400.3114834,
+      "checked_at": 1797544942.2042916,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "pBZT0EO9FmU",
       "submitted_at": 1797537400.1750166,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/pBZT0EO9FmU",
+      "thumbnail": "set"
+    },
+    "b984a5ff6324e012243d4098": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797544946.0506124,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "eCK4w4txkM8",
+      "submitted_at": 1797537408.913192,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/eCK4w4txkM8",
+      "thumbnail": "set"
+    },
+    "3bc04f26ea3faaadb12f44dd": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797544958.846817,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dd-kk7rpzgo",
+      "submitted_at": 1797544958.7145076,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "b984a5ff6324e012243d4098": {
+    "6f9a03e1a4020e7e2416cf55": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797537409.0262456,
+      "checked_at": 1797544965.7658534,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "eCK4w4txkM8",
-      "submitted_at": 1797537408.913192,
+      "post_id": "KzsOM9K_oCs",
+      "submitted_at": 1797544965.662589,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "2949a9aa983fda1b89e109e3": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797544973.5006588,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zX7bOuh2qRk",
+      "submitted_at": 1797544973.3696253,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
