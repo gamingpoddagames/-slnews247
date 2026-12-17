@@ -27479,7 +27479,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797466770.028129,
+  "last_scan_at": 1797468602.2960668,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -29230,6 +29230,16 @@
       },
       "facebook": {
         "id": "1020689164470492_122131487823318605",
+        "format": "branded_news_graphic"
+      }
+    },
+    "07f4bdda24263136b3183b72": {
+      "telegram": {
+        "id": "2610",
+        "format": "branded_news_graphic"
+      },
+      "facebook": {
+        "id": "1020689164470492_122131490337318605",
         "format": "branded_news_graphic"
       }
     }
@@ -43438,8 +43448,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797426660
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797468602.2960668,
+      "facebook_receipt": {
+        "id": "1528830162496802",
+        "story_accepted": true,
+        "at": 1797468602.2960668
+      }
     },
     "9f78ec26d5e1ddb8cf1ec9e6": {
       "at": 1797444008.0927196,
@@ -43451,8 +43471,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797432180
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797468602.2960668,
+      "facebook_receipt": {
+        "id": "1918053796274231",
+        "story_accepted": true,
+        "at": 1797468602.2960668
+      }
     },
     "4bc625dd9e35df636ae94881": {
       "at": 1797444008.0927196,
@@ -43464,8 +43494,18 @@
         "source": "Divaina",
         "published": 1797435259
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797468602.2960668,
+      "facebook_receipt": {
+        "id": "4600079973654849",
+        "story_accepted": true,
+        "at": 1797468602.2960668
+      }
     },
     "db86a9beed18145da10f5d8b": {
       "at": 1797444008.0927196,
@@ -48700,6 +48740,42 @@
       },
       "status": "queued",
       "queued_at": 1797466770.028129
+    },
+    "13c5956c84c870146ce3f655": {
+      "article": {
+        "id": "13c5956c84c870146ce3f655",
+        "title_si": "පොල් වලට වෙනමම අපනයන සැකසුම් කලාපයක්",
+        "summary_si": "පොල් ආශ්‍රිත නිෂ්පාදන අපනයනය විධිමත් සහ පුළුල් කිරීමේ අරමුණින් පොල් කර්මාන්තය සඳහාම වෙන් වූ අපනයන සැකසුම් කලාපයක් ස්ථාපිත කිරීමේ හැකියාව පිළිබඳ සොයා බලන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා නිලධාරීන්ට උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොල්-වලට-වෙනමම-අපනයන-සැකසුම්-කලාපයක්/1-702185",
+        "source": "Lankadeepa Latest",
+        "published": 1797426660
+      },
+      "status": "queued",
+      "queued_at": 1797468602.2960668
+    },
+    "9f78ec26d5e1ddb8cf1ec9e6": {
+      "article": {
+        "id": "9f78ec26d5e1ddb8cf1ec9e6",
+        "title_si": "පවන් එක්දින පිතිකරුවන් අතර 10 වැනි ස්ථානයට",
+        "summary_si": "ඉන්දීය කණ්ඩායම සමගින් පැවැති පළමු එක්දින තරගයේදී ශතකයක් රැස් කළ ශ්‍රී ලංකා නවක පිතිකරු පවන් රත්නායක ජාත්‍යන්තර එක්දින පිතිකරුවන් ශ්‍රේණිගත කිරීම් අතර 10 වැනි ස්ථානයට පත්ව තිබේ. ඔහු මෙසේ 10 වැනි ස්ථානයට පත්ව ඇත්තේ ස්ථාන 7ක් ඉදිරියට පැමිණෙමිනි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පවන්-එක්දින-පිතිකරුවන්-අතර-10-වැනි-ස්ථානයට/1-702186",
+        "source": "Lankadeepa Latest",
+        "published": 1797432180
+      },
+      "status": "queued",
+      "queued_at": 1797468602.2960668
+    },
+    "4bc625dd9e35df636ae94881": {
+      "article": {
+        "id": "4bc625dd9e35df636ae94881",
+        "title_si": "මහනුවර මැණික්හින්න ආශ්‍රිත ප්‍රදේශයේ භූ කම්පන දෙකක්",
+        "summary_si": "මහනුවර මැණික්හින්න සිට පහළ ප්‍රදේශයටරික්ටර් මාපකයේ 2. 4 සහ 2. 8 භූ කම්පන දෙකක්සිදුව ඇති බව භූ ගර්භවිද්‍යව පිළිබඳ සම්මානිත මහාචාර්ය අතුල සේනාරත්න මහතා පවසයි උඩුදුම්බර හසලක අංගණය බොරලන්ද දුල්ල සහ බණ්ඩාරවෙල යන ප්‍රදේශවලට මෙම භූ කම්පන තත්ත්වය ඊයේ 16දාපස්වරු හතයි තිස්පහත් හතළිහත් අතර කාලය තුළදී ඇතිවී ඇතැයි මහාචාර්යවරයා කියා සිටියේය.",
+        "link": "https://www.divaina.lk/breaking-news/121388",
+        "source": "Divaina",
+        "published": 1797435259
+      },
+      "status": "queued",
+      "queued_at": 1797468602.2960668
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -51259,34 +51335,62 @@
       "thumbnail": "set"
     },
     "a0e04e0bf9766d3d028dbbbf": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797467071.6269524,
+      "checked_at": 1797468867.028262,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "fz53mPHnf7w",
       "submitted_at": 1797467071.4762378,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/fz53mPHnf7w",
+      "thumbnail": "set"
     },
     "0fd2cf1c7d2da6d4fd88866e": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797467080.1294835,
+      "checked_at": 1797468873.962469,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "aKZikdZ5Bz4",
       "submitted_at": 1797467079.9756074,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/aKZikdZ5Bz4",
+      "thumbnail": "set"
+    },
+    "ea8ce05212360815cf19f5aa": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797468881.004613,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "T5DXH0KyJwE",
+      "submitted_at": 1797467091.149894,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/T5DXH0KyJwE",
+      "thumbnail": "set"
+    },
+    "4bc625dd9e35df636ae94881": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797468900.4389772,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "3KpoOM1QHDA",
+      "submitted_at": 1797468900.3117929,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "ea8ce05212360815cf19f5aa": {
+    "9f78ec26d5e1ddb8cf1ec9e6": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797467091.298636,
+      "checked_at": 1797468911.5024335,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "T5DXH0KyJwE",
-      "submitted_at": 1797467091.149894,
+      "post_id": "am22991cUOA",
+      "submitted_at": 1797468911.3090312,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
