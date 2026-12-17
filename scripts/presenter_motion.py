@@ -72,10 +72,10 @@ class PresenterMotion:
         q=np.clip((xs-left)/max(right-left,1.),0.,1.)[None,:]
         taper=np.maximum(0.,np.sin(np.pi*q))**1.2
         opening=max(0.,min(1.,level))
-        target_gap=.025*(l-u)+opening*np.maximum(1.35*(l-u),self.mouth_width*.28*taper)
+        target_gap=.025*(l-u)+opening*np.maximum(1.35*(l-u),self.mouth_width*.34*taper)
         # Jaw opens further than the upper lip; retain a stable nose.
         top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.13))
-        bottom=l+self.mouth_width*.33
+        bottom=l+self.mouth_width*.37
         tu=np.maximum(top+.25,mid-target_gap*.35)
         tl=np.minimum(bottom-.25,mid+target_gap*.65)
         tl=np.maximum(tu+.025,tl)
