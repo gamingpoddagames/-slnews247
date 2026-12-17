@@ -65,13 +65,12 @@ class PresenterMotion:
         u=np.interp(xs,upper[:,0],upper[:,1])[None,:]
         l=np.maximum(u+.1,np.interp(xs,lower[:,0],lower[:,1])[None,:])
         mid=(u+l)*.5
-        half=(l-u)*.5
         # Absolute, landmark-scaled aperture instead of multiplying the
         # nearly closed source mouth. Taper to zero at the lip corners.
         left=max(upper[0,0],lower[0,0])
         right=min(upper[-1,0],lower[-1,0])
         q=np.clip((xs-left)/max(right-left,1.),0.,1.)[None,:]
-        taper=np.sin(np.pi*q)**1.2
+        taper=np.maximum(0.,np.sin(np.pi*q))**1.2
         opening=max(0.,min(1.,level))
         target_gap=.025*(l-u)+opening*np.maximum(1.35*(l-u),self.mouth_width*.28*taper)
         # Jaw opens further than the upper lip; retain a stable nose.
