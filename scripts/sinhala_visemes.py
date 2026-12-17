@@ -4,9 +4,9 @@ Approximate within-phrase alignment, not a phoneme forced aligner.
 import unicodedata
 
 SHAPES={
-    "REST":(0.,1.), "MBP":(0.,.98), "A":(.78,1.02),
-    "AA":(.96,1.04), "I":(.30,1.09), "U":(.38,.86),
-    "E":(.48,1.06), "O":(.62,.88), "FV":(.16,.98),
+    "REST":(0.,1.), "MBP":(0.,.98), "A":(.86,1.03),
+    "AA":(1.,1.05), "I":(.40,1.14), "U":(.48,.78),
+    "E":(.62,1.11), "O":(.78,.82), "FV":(.20,.98),
     "TD":(.32,1.), "KG":(.48,1.), "SH":(.34,.94),
     "R":(.38,1.), "N":(.28,1.)
 }
@@ -52,7 +52,7 @@ def timeline(phrases,levels,fps):
             for i in range(max(0,round(cursor*fps)),min(len(result),round(stop*fps))):
                 opening,width=SHAPES[name]
                 amp=max(0.,min(1.,float(levels[i])))
-                result[i]=(opening*(.72+.28*amp) if amp>.065 else 0.,width if amp>.065 else 1.)
+                result[i]=(opening*(.85+.15*amp) if amp>.045 else 0.,width if amp>.045 else 1.)
             cursor=stop
     # Gentle transitions, preserving complete closure on MBP and silence.
-    return [(0.,w) if a==0 else ((a*2+result[max(0,i-1)][0]+result[min(len(result)-1,i+1)][0])/4,w) for i,(a,w) in enumerate(result)]
+    return [(0.,w) if a==0 else ((a*6+result[max(0,i-1)][0]+result[min(len(result)-1,i+1)][0])/8,w) for i,(a,w) in enumerate(result)]
