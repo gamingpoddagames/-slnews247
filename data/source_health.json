@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797465307.6431842,
+  "checked_at": 1797466770.028129,
   "configured_feeds": 26,
   "sources": [
     {
@@ -15,9 +15,8 @@
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 200,
-      "entries": 25,
-      "fresh_sinhala": 5
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Dinamina",
@@ -40,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 10
+      "fresh_sinhala": 9
     },
     {
       "source": "Lankadeepa Business",
@@ -118,7 +117,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 4
+      "fresh_sinhala": 3
     },
     {
       "source": "Lanka Truth Sinhala",
