@@ -29791,7 +29791,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797570300
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2789",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131781631318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "71f08d5a5e648df6e0a45daa": {
@@ -29803,7 +29814,18 @@
         "source": "Siyatha News",
         "published": 1797570414
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2790",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131781745318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8ab5a49c737e896409b2794d": {
@@ -29815,7 +29837,18 @@
         "source": "Siyatha News",
         "published": 1797571653
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2791",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131781907318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2f3a15f429af042ed4f5adf9": {
@@ -29827,7 +29860,18 @@
         "source": "Siyatha News",
         "published": 1797571985
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2792",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131782009318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "63f3b931a0b641293f78c412": {
@@ -29839,7 +29883,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797573540
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2793",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131782099318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5183e85671980770fe6f497a": {
@@ -29851,7 +29906,18 @@
         "source": "Divaina",
         "published": 1797574289
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2794",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131782171318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1681a0621cf95b4fab613a66": {
@@ -29863,7 +29929,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797574800
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2795",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131782381318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "890a5ba7c1541c73ffc9dc28": {
@@ -29875,7 +29952,18 @@
         "source": "Neth News",
         "published": 1797576363
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2796",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122131782483318605",
+          "at": 1797600501.690801,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "952169219f456dbe56eeeb76": {
@@ -29945,7 +30033,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797577740
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a7e95784dcefeef8cff13596": {
       "article": {
@@ -29956,7 +30045,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797577740
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b8bf18bd047a4a58e229f0e3": {
       "article": {
@@ -29967,7 +30057,8 @@
         "source": "Neth News",
         "published": 1797577949
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a81a5f43af0bfe035d0ef0b1": {
       "article": {
@@ -29978,7 +30069,8 @@
         "source": "Neth News",
         "published": 1797578048
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b13dbdff3ed97e1bd0edfcd8": {
       "article": {
@@ -29989,7 +30081,8 @@
         "source": "Divaina",
         "published": 1797578682
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "19a995c5b85713f37629ba5f": {
       "article": {
@@ -30000,7 +30093,8 @@
         "source": "Neth News",
         "published": 1797579242
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5421226842dcdc1f48f11459": {
       "article": {
@@ -30011,7 +30105,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797579720
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "05ce08f696cfb862d70db423": {
       "article": {
@@ -30022,7 +30117,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797580140
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fbc256d4b01b461e2b01ece3": {
       "article": {
@@ -30032,6 +30128,249 @@
         "link": "https://www.lankadeepa.lk/latest_news/‘‘ගිනිගත්-කොරියානු-නෞකාවේ-පිරිස-බේරා-ගත්තා‘‘/1-702284",
         "source": "Lankadeepa Latest",
         "published": 1797580560
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "c27475ff1eb144f439353b5d": {
+      "article": {
+        "id": "c27475ff1eb144f439353b5d",
+        "title_si": "වයස අවුරුදු 19න් පහළ කාන්තා විස්සයි විස්ස ආසියානු කුසලාන ක්‍රිකට් තරගාවලියේ අවසන් මහා තරගයට ශ්‍රී ලංකාව",
+        "summary_si": "වයස අවුරුදු 19න් පහළ කාන්තා පන්දුවාර විස්සයි විස්ස ආසියානු කුසලාන ක්‍රිකට් තරගාවලියේ අවසන් මහා තරගයට සුදුසුකම් ලැබිමට ශ්‍රි ලංකා වයස අවුරුදු 19න් පහළ ශ්‍රී ලංකා කාන්තා කණ්ඩායම මීට නොබෝ වේලාවකට පෙර සමත් වුණා. ඒ, එම තරගාවලිය යටතේ පකිස්තාන කණ්ඩායම සමග පැවති තරගය කඩුළු 6කින් ජය ගනිමින්. තරගයේ පළමුවෙන් පන්දුවට පහර දුන් පකිස්තාන කණ්ඩායම නියමිත පන්දුවාර ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%80%e0%b6%ba%e0%b7%83-%e0%b6%85%e0%b7%80%e0%b7%94%e0%b6%bb%e0%b7%94%e0%b6%af%e0%b7%94-19%e0%b6%b1%e0%b7%8a-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%9a%e0%b7%8f%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b7%8f/",
+        "source": "Neth News",
+        "published": 1797582496
+      },
+      "receipts": {}
+    },
+    "8eca79e102ec399ffebdccdb": {
+      "article": {
+        "id": "8eca79e102ec399ffebdccdb",
+        "title_si": "ඉන්දුනීසියාවේ භූ කම්පනයක් – ශ්‍රී ලංකාවට සුනාමි අවදානමක් නැහැ",
+        "summary_si": "ඉන්දුනීසියාවේ සාවු මුහුදු ප්‍රදේශයේ රික්ටර් මාපකයේ ඒකක 6. 8ක ප්‍රබලත්වයෙන් යුත් භූ කම්පනයක් සිදුව තිබෙනවා . කෙසේවෙතත් ඉන් ශ්‍රී ලංකාවට සුනාමි අවදානමක් නොමැති බවයි නෙත් නිවුස් කළ විමසීමකදි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පැවසුවේ. අදාළ භූ ම්පනය කිලෝමීටර් 98ක ගැඹුරින් සිදුව තිබෙනවා.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94%e0%b6%b1%e0%b7%93%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b7%9a-%e0%b6%b7%e0%b7%96-%e0%b6%9a%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b6%b1%e0%b6%ba-2/",
+        "source": "Neth News",
+        "published": 1797583632
+      },
+      "receipts": {}
+    },
+    "62c3920656314553f89416e4": {
+      "article": {
+        "id": "62c3920656314553f89416e4",
+        "title_si": "ලංකාවේ සමස්ත මරණවලින් සියයට 83ක්ම බෝ නොවන රෝග නිසයි",
+        "summary_si": "මෙරට සිදුවන සමස්ත මරණවලින් සියයට 83ක් පමණ බෝ නොවන රෝග හේතුවෙන් සිදුවන බවත් හෘදයාබාධ, අධික රුධිර පීඩනය ඇතුළු රෝග තත්ත්වයන් හේතුවෙන් සිදුවන අකල් මරණ අවම කරගැනීම සඳහා සමස්ත සමාජයේම සාමූහික මැදිහත්වීම අවශ්‍ය බවත් සෞඛ්‍ය අමාත්‍ය නලින්ද ජයතිස්ස මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවේ-සමස්ත-මරණවලින්-සියයට-83ක්ම-බෝ-නොවන-රෝග-නිසයි/1-702297",
+        "source": "Lankadeepa Latest",
+        "published": 1797586860
+      },
+      "receipts": {}
+    },
+    "ca4ce2d100972bfb5dc9e480": {
+      "article": {
+        "id": "ca4ce2d100972bfb5dc9e480",
+        "title_si": "මෙල්වා චැලෙන්ජ් ට්‍රොෆි 2026 මහනුවර දිස්ත්‍රික් ශූරතාව ඩයිනමික් හාඩ්වෙයාර් දිනා ගනී",
+        "summary_si": "කණ්ඩායම් 18ක සහභාගිත්වයෙන් පැවැති මෙල්වා චැලෙන්ජ් ට්‍රොෆි 2026 ක්‍රිකට් තරගාවලියේ මහනුවර දිස්ත්‍රික් අදියරේ ශූරතාව දිනා ගැනීමට ඩයිනමික් හාඩ්වෙයාර් කණ්ඩායම සමත් වූ අතර ජනතා හාඩ්වෙයාර් කණ්ඩායම අනුශූරතාව හිමි කර ගත්තේය.",
+        "link": "https://www.lankadeepa.lk/business/මෙල්වා-චැලෙන්ජ්-ට්‍රොෆි-2026-මහනුවර-දිස්ත්‍රික්-ශූරතාව-ඩයිනමික්-හාඩ්වෙයාර්-දිනා-ගනී/9-702285",
+        "source": "Lankadeepa Business",
+        "published": 1797587100
+      },
+      "receipts": {}
+    },
+    "4e32a644987df4afdc068886": {
+      "article": {
+        "id": "4e32a644987df4afdc068886",
+        "title_si": "එයාර් බස් ගනුදෙණුවේ සමීන්ද්‍රට - ප්‍රියංකාට විවෘත වරෙන්තු",
+        "summary_si": "එයාර් බස් ගුවන් යානා සම්බන්ධ සිද්ධියේ විත්තිකරුවන් වන සමීන්ද්‍ර පුන්සිරි රාජපක්ෂ සහ ප්‍රියංකා නියෝමාලි විජේනායක නැමැත්තන් දුටු තැන අත්අඩංගුවට ගන්නැයි විවෘත වරෙන්තු නිකුත් කළ ත්‍රි පුද්ගල ස්ථිර මහාධිකරණය ඔවුන් දෙදෙනා සහ බිස්නස් සොලූෂන් සමාගම නොමැතිව මෙම සිද්ධිය සම්බන්ධ නඩු විභාගය පැවැත්වීමට තීරණය කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/එයාර්-බස්-ගනුදෙණුවේ-සමීන්ද්‍රට---ප්‍රියංකාට-විවෘත-වරෙන්තු/1-702300",
+        "source": "Lankadeepa Latest",
+        "published": 1797587340
+      },
+      "receipts": {}
+    },
+    "1455fce81c3b012f40b0551b": {
+      "article": {
+        "id": "1455fce81c3b012f40b0551b",
+        "title_si": "Calin Popular Awards 2026 සම්මාන උළෙලේදී වසරේ විශිෂ්ටම අධ්‍යාපනවේදිනිය ආචාර්ය හයේශිකා ප්‍රනාන්දු",
+        "summary_si": "ප්‍රාථමික අධ්‍යාපන ක්ෂේත්‍රයේ වසර 20ක අත්දැකීම් සහිත ප්‍රවීණ අධ්‍යාපනවේදිනියක වන ආචාර්ය හයේශිකා ප්‍රනාන්දු මහත්මිය Calin Popular Awards 2026 සම්මාන උළෙලේදී වසරේ විශිෂ්ටතම කාන්තා අධ්‍යාපනවේදිනිය (Most Outstanding Female Educator of the Year 2026) ලෙස සම්මානයට පාත්‍ර වූවාය.",
+        "link": "https://www.lankadeepa.lk/business/Calin-Popular-Awards-2026-සම්මාන-උළෙලේදී-වසරේ-විශිෂ්ටම-අධ්‍යාපනවේදිනිය-ආචාර්ය-හයේශිකා-ප්‍රනාන්දු/9-702286",
+        "source": "Lankadeepa Business",
+        "published": 1797587460
+      },
+      "receipts": {}
+    },
+    "85fa6a02acc422a68dfeafc2": {
+      "article": {
+        "id": "85fa6a02acc422a68dfeafc2",
+        "title_si": "රූ රැජින තරගාවලිය සංවිධානයට පැමි​ෙණයි",
+        "summary_si": "ශ්‍රී ලංකාවේ පැවැත්වෙන “මිස් ඇන්ඩ් මිසිස් ඉන්ටර්නැෂනල් වුමන් ඔෆ් සබ්ස්ලෑන්ස් - 2026 (Miss and Missis International Woman of Subslance - 2026 ) රූ රැජින තරගාවලිය සංවිධානය කිරීම සදහා මෙම තරගාවලියේ නිර්මාතෘ සහ එහි සංවිධායකවරුන් වන ඉන්දීය ජාතික මධුර් ෂර්මා සහ අන්ෂු මුඞ්ගල් යන මහත්මීන් පෙරේදා රාත්‍රී කටුනායක ගුවන් තොටුපොළ වෙත පැමිණියහ.",
+        "link": "https://www.lankadeepa.lk/business/රූ-රැජින-තරගාවලිය-සංවිධානයට-පැමි​ෙණයි/9-702287",
+        "source": "Lankadeepa Business",
+        "published": 1797587520
+      },
+      "receipts": {}
+    },
+    "a3794eb2e8a825689ac4cb08": {
+      "article": {
+        "id": "a3794eb2e8a825689ac4cb08",
+        "title_si": "HUTCH සහ Hameedia සහයෝගිතාව ශක්තිමත් කරමින් පාරිභෝගිකයන්ට ප්‍රතිලාභ රැසක්",
+        "summary_si": "HUTCH Cheer Points හිමි පාරිභෝගිකයන් වෙත ඇඳුම් පැළඳුම් සහ පාවහන් මිලදී ගැනීමේදී ප්‍රතිලාභ රැසක් හිමි කර දීමට ්HUTCH සහ Hameedia එක්ව පියවර ගෙන තිබේ. මෙම සහයෝගිතාව යටතේ, දිවයින පුරා පිහිටි Hameedia සහ H Sports ප්‍රදර්ශනාගාරවල දී සියයට 15 දක්වා වට්ටම් ලබාගැනීම සඳහා සිය Cheer Points භාවිත කිරීමේ අවස්ථාව Hutch Loyalty සාමාජිකයන්ට හිමි වේ.",
+        "link": "https://www.lankadeepa.lk/business/HUTCH-සහ-Hameedia-සහයෝගිතාව-ශක්තිමත්-කරමින්-පාරිභෝගිකයන්ට-ප්‍රතිලාභ-රැසක්/9-702289",
+        "source": "Lankadeepa Business",
+        "published": 1797588060
+      },
+      "receipts": {}
+    },
+    "cda573a898f33bafc3f04e06": {
+      "article": {
+        "id": "cda573a898f33bafc3f04e06",
+        "title_si": "Doc 990 සේවයට ආයෝජන දායකත්වය සමගින් Sunshine Healthcare ඩිජිටල් සුව සේවා ක්ෂේත්‍රයට පිවිසෙයි",
+        "summary_si": "Sunshine Holdings හි අනුබද්ධ Sunshine Healthcare Lanka Limited (SHL), Doc990 සේවය මෙහෙයවන Digital Health Private Limited (DHPL) හි සියයට 22ක කොටස් ප්‍රමාණයක් හිමි කරගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/business/Doc-990-සේවයට-ආයෝජන-දායකත්වය-සමගින්-Sunshine-Healthcare-ඩිජිටල්-සුව-සේවා-ක්ෂේත්‍රයට-පිවිසෙයි/9-702290",
+        "source": "Lankadeepa Business",
+        "published": 1797588120
+      },
+      "receipts": {}
+    },
+    "c21605c728c6c05227f6cc9c": {
+      "article": {
+        "id": "c21605c728c6c05227f6cc9c",
+        "title_si": "බවර් සමූහයේ විශිෂ්ට සේවා සංස්කෘතියට ‘Great Place to Work’ සහතිකය",
+        "summary_si": "බවර් සමූහයේ සේවකයන්ගේ ප්‍රතිචාර පදනම් කරගනිමින් සිදුකරන ලද සමීක්ෂණයකට අනුව 2027 වසර සඳහා පිරිනමනු ලබන ‘Great Place to Work’ සහතිකය හිමිකර ගැනීමට සමත් වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/බවර්-සමූහයේ-විශිෂ්ට-සේවා-සංස්කෘතියට-‘Great-Place-to-Work’--සහතිකය/9-702291",
+        "source": "Lankadeepa Business",
+        "published": 1797588180
+      },
+      "receipts": {}
+    },
+    "2af748772567a91bd58842e1": {
+      "article": {
+        "id": "2af748772567a91bd58842e1",
+        "title_si": "නවීකරණය වු මහජන බැංකුවේ රත්නපුර නගර ශාඛාව විවෘත කෙරේ",
+        "summary_si": "රත්නපුර ප්‍රදේශයේ ජනතාවට වඩාත් පුළුල් බැංකු පහසුකම් ලබාදීමේ අරමුණින් නවීකරණය කළ මහජන බැංකුවේ රත්නපුර නගර ශාඛාව පසුගියදා විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/නවීකරණය-වු-මහජන-බැංකුවේ-රත්නපුර-නගර-ශාඛාව-විවෘත-කෙරේ/9-702292",
+        "source": "Lankadeepa Business",
+        "published": 1797588240
+      },
+      "receipts": {}
+    },
+    "d6c094ddbf458e0d9c7a51ab": {
+      "article": {
+        "id": "d6c094ddbf458e0d9c7a51ab",
+        "title_si": "ශ්‍රී ලංකාව තිරසාරත්වය කරා යන ගමන ශක්තිමත් කිරීමට කොමර්ෂල් බැංකුවෙන් ප්‍රතිඥා",
+        "summary_si": "තිරසාර සහ වගකීම්සහගත ව්‍යාපාරික භාවිතයන් වෙත ශ්‍රී ලංකාව යොමු කිරීමේ ක්‍රියාවලියට මූල්‍යමය දායකත්වය ලබා දෙමින් උත්ප්‍රේරක කාර්යභාරයක් ඉටු කිරීමටත්, ඒ හරහා තිරසාරත්වය මෙරට සුවිශේෂී තරගකාරී වාසියක් බවට පත් කිරීමටත් කොමර්ෂල් බැංකුව ප්‍රතිඥා දී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/ශ්‍රී-ලංකාව-තිරසාරත්වය-කරා-යන-ගමන-ශක්තිමත්-කිරීමට-කොමර්ෂල්-බැංකුවෙන්-ප්‍රතිඥා/9-702293",
+        "source": "Lankadeepa Business",
+        "published": 1797588360
+      },
+      "receipts": {}
+    },
+    "8ba1a95af67a8309e9d50871": {
+      "article": {
+        "id": "8ba1a95af67a8309e9d50871",
+        "title_si": "සිරිලියේ හිටපු භාණ්ඩාගාරික ජනපති ලේකම් කාර්යාලයේ වැඩ නෑ",
+        "summary_si": "රජයේ මුදල් සාපරාධී සහ සාවද්‍ය ලෙස පරිහරණය කිරීමේ චෝදනාවට ලක්ව සිටින සිරිලිය සවිය” සංවිධානයේ හිටපු භාණ්ඩාගාරික කේ. එච්. නිරෝෂා ජීවනී කුමාරි මහත්මිය ජනපති ලේකම් කාර්යාලයට අනියුක්තව සේවය කරන බවට වාර්තා වන තොරතුරු අසත්‍ය බව ජනපති ලේකම් කාර්යාලය නිවේදනයක් නිකුත් කරමින පැවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සිරිලියේ-හිටපු-භාණ්ඩාගාරික-ජනපති-ලේකම්-කාර්යාලයේ-වැඩ-නෑ/1-702296",
+        "source": "Lankadeepa Latest",
+        "published": 1797589980
+      },
+      "receipts": {}
+    },
+    "f4e1bda479c6a02664662d13": {
+      "article": {
+        "id": "f4e1bda479c6a02664662d13",
+        "title_si": "2026 ඡායාරූප (VIDEO)",
+        "summary_si": "සමහර සිදුවීම් වචනයෙන් විස්තර කරනවාට වඩා, එක් ඡායාරූපයකින් ලෝකයටම කියාපාන්න පුළුවන්. සතුට, විස්මය වගේම සංවේදී බව මෙන්ම ලෝකයම කැළඹුණු සිදුවීම් රැසක් පසුගිය කාලයේ කැමරා කාචවල සටහන් වුණා. මිලියන සංඛ්‍යාත එම ඡායාරූප අතරින් 2026 වසරේ සුවිශේෂී ඡායාරූප 15 ක් පිළිබඳව අද විදෙස් මාධ්‍ය වාර්තා කර තිබුණා.",
+        "link": "https://siyathanews.lk/archives/175521",
+        "source": "Siyatha News",
+        "published": 1797590136
+      },
+      "receipts": {}
+    },
+    "ecf2b958d32af58585c20545": {
+      "article": {
+        "id": "ecf2b958d32af58585c20545",
+        "title_si": "Temple City ගැන ජනපති ප්‍රධානත්වයෙන් සාකච්ඡා – හෙද සංගමයෙන් ජනපතිට තුති (VIDEO)",
+        "summary_si": "රාජ්‍ය සේවා එක්සත් හෙද සංගමය ජනාධිපතිවරයාට සිය ස්තූතිය පළ කර තිබෙනවා. ඒ ඉල්ලීමකින් තොරව පසුගිය දෙවසර තුළ රාජ්‍ය සේවයේ මූලික වැටුප් සැලකිය යුතු ලෙස ඉහළ නැංවීමට ගත් පියවර හේතුවෙනුයි. මේ අතර ටෙම්පල් සිටි ව්‍යාපෘතිය පිළිබඳ සාකච්ඡාවක් ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙන් පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175525",
+        "source": "Siyatha News",
+        "published": 1797590576
+      },
+      "receipts": {}
+    },
+    "ec7b06fa03bbb364f981c465": {
+      "article": {
+        "id": "ec7b06fa03bbb364f981c465",
+        "title_si": "පිළිකා ප්‍රතිකාර සඳහා මිලියන 76ක නව යන්ත්‍ර (VIDEO)",
+        "summary_si": "පිළිකා රෝගීන් වෙනුවෙන් නව යන්ත්‍ර 04 ක් සෞඛ්‍ය පද්ධතියට එක් කිරීම ඊයේ සිදු කෙරුණා. එහි වටිනාකම රුපියල් මිලියන 76 ක් බවයි සෞඛ්‍ය අමාත්‍යාංශය පවසන්නේ.",
+        "link": "https://siyathanews.lk/archives/175528",
+        "source": "Siyatha News",
+        "published": 1797591262
+      },
+      "receipts": {}
+    },
+    "77b090261429a2974744dffa": {
+      "article": {
+        "id": "77b090261429a2974744dffa",
+        "title_si": "නව තාක්ෂණයට වැඩි ඉඩක් ලබා දිය යුතුයි – සජිත් (VIDEO)",
+        "summary_si": "නව තාක්ෂණයට වැඩි ඉඩක් ලබා දිය යුතු බව විපක්ෂ නායක සජිත් ප්‍රේමදාස පවසනවා. ඔහු මේ බව ප්‍රකාශ කළේ කොළඹ පැවැති උත්සවයකට එක්වෙමිනුයි.",
+        "link": "https://siyathanews.lk/archives/175531",
+        "source": "Siyatha News",
+        "published": 1797591572
+      },
+      "receipts": {}
+    },
+    "be5bed6e27c5495bc972113e": {
+      "article": {
+        "id": "be5bed6e27c5495bc972113e",
+        "title_si": "රුසියාවෙන් තෙල් මිලදී ගැනීමට සාකච්ඡා (VIDEO)",
+        "summary_si": "තෙල් මිලදී ගැනීම සම්බන්ධයෙන් ශ්‍රී ලංකා රජයේ එකඟතාවය රුසියානු රජය වෙත දැනටමත් දැනුම් දී ඇති බව අමාත්‍ය විජිත හේරත් පවසනවා. ඒ රුසියානු විදේශ අමාත්‍යවරයා අතර පැවැති සාකච්ඡාවකින් පසුව පැවැති මාධ්‍ය හමුවකට එක්වෙමිනුයි. මේ අතර ඓතිහාසික මොහොතක සනිටුහන් කරමින් ජය ශ්‍රී මහා බෝධීන් වහන්සේගේ අංකුරයක්ද රුසියාවේ රෝපණය කිරීමට සැලසුම් කර ඇති බවයි අමාත්‍යවරයා ප්‍රකාශ කළේ.",
+        "link": "https://siyathanews.lk/archives/175537",
+        "source": "Siyatha News",
+        "published": 1797592086
+      },
+      "receipts": {}
+    },
+    "37f7891faf13fdec55b5ac4e": {
+      "article": {
+        "id": "37f7891faf13fdec55b5ac4e",
+        "title_si": "දක්ෂිණ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා (VIDEO)",
+        "summary_si": "ශ්‍රී ලංකාවට අභිමානයක් ගෙන දෙමින් ජොහාන් පීරිස් නව වාර්තාවක් පිහිටුවා තිබෙනවා. ඒ දක්ෂිණධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා බවට පත්වෙමිනුයි.",
+        "link": "https://siyathanews.lk/archives/175540",
+        "source": "Siyatha News",
+        "published": 1797592400
+      },
+      "receipts": {}
+    },
+    "ab7df28fc8c08d6b77eb8227": {
+      "article": {
+        "id": "ab7df28fc8c08d6b77eb8227",
+        "title_si": "ගල්අඟුරු කොමිසමේ කාලය දික් කරමින් ගැසට්ටුවක්",
+        "summary_si": "ගල්අඟුරු ආනයනය කිරීමේදී සහ විදුලිය නිෂ්පාදනයේදී සිදුව ඇතැයි කියන අක්‍රමිකතා පිළිබඳ විමර්ශනය කිරීමට පත් කෙරැණු විශේෂ ජනාධිපති පර්යේෂණ කොමිෂන් සභාවේ වාර්තාව ඉදිරිපත් කිරිමේ කාලය ජනවාරි 16 දක්වා දීර්ඝ කරමින් අතිවිශේෂ ගැසට් නිවේදනයක් නිකුත් කර ඇත. ඒ , ජනාධිති අනුර කුමාර දිසානායක විසිනි. එම වාර්තාව ඉදිරිපත් කිරිමේ කාලය දෙසැම්බර් 16 දිනයෙන් අවසන් වීමට නියමිතව තිබිණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගල්අඟුරු-කොමිසමේ-කාලය-දික්-කරමින්-ගැසට්ටුවක්/1-702298",
+        "source": "Lankadeepa Latest",
+        "published": 1797593700
+      },
+      "receipts": {}
+    },
+    "dffc4081a098f7364d7772c2": {
+      "article": {
+        "id": "dffc4081a098f7364d7772c2",
+        "title_si": "වසර 37ට පසු අඛණ්ඩව තෙවැනි වතාවටත් ජපානය පොලී අනුපාත ඉහළට",
+        "summary_si": "ජපාන මහ බැංකුව මේ වසරේ තුන්වන වරටත් පොලී අනුපාත ඉහළ නංවා ඇත. ඒ, රට තුළ උද්ධමනය පාලනය කරගැනීම සඳහා දරන උත්සාහයන් මධ්‍යයේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/වසර-37ට-පසු-අඛණ්ඩව-තෙවැනි-වතාවටත්-ජපානය-පොලී-අනුපාත-ඉහළට/1-702299",
+        "source": "Lankadeepa Latest",
+        "published": 1797596940
+      },
+      "receipts": {}
+    },
+    "00fe216fb8b86650bfee0756": {
+      "article": {
+        "id": "00fe216fb8b86650bfee0756",
+        "title_si": "’බෝනසුත්’ සමග අස්වැසුම මුදල් අද සිට බැංකු ගිණුම් මගින්",
+        "summary_si": "දෙසැම්බර් මාසයට අදාළ අස්වැසුම සුබසාධක ප්‍රතිලාභ අද (18) සිට සිය ගිණුම් හරහා ප්‍රතිලාභීන්ට ලබා ගත හැකි බව සුබසාධක ප්‍රතිලාභ මණ්ඩලය නිවේදනය කරයි. මෙම මස අස්වැසුම දීමනාවට අමතරව රජය විසින් ප්‍රකාශයට පත් කළ හදිසි අතිරේක සහන දීමනාව ද එක් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/’බෝනසුත්’-සමග-අස්වැසුම-මුදල්-අද-සිට-බැංකු-ගිණුම්-මගින්/1-702301",
+        "source": "Lankadeepa Latest",
+        "published": 1797599340
       },
       "receipts": {}
     }
@@ -30055,7 +30394,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797581998.2088315,
+  "last_scan_at": 1797600501.690801,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -47985,8 +48324,18 @@
         "source": "Neth News",
         "published": 1797558363
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797600501.690801,
+      "facebook_receipt": {
+        "id": "1152128557595022",
+        "story_accepted": true,
+        "at": 1797600501.690801
+      }
     },
     "802d972cebc3f2d8b1936f2d": {
       "at": 1797560155.542075,
@@ -47998,8 +48347,18 @@
         "source": "Neth News",
         "published": 1797559158
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797600501.690801,
+      "facebook_receipt": {
+        "id": "1175956331645930",
+        "story_accepted": true,
+        "at": 1797600501.690801
+      }
     },
     "f2af3f793702d1fdb173da77": {
       "at": 1797560155.542075,
@@ -48011,8 +48370,18 @@
         "source": "Neth News",
         "published": 1797559514
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797600501.690801,
+      "facebook_receipt": {
+        "id": "1458715343013544",
+        "story_accepted": true,
+        "at": 1797600501.690801
+      }
     },
     "4271451e0c5885cc4ebb7600": {
       "at": 1797560155.542075,
@@ -48261,6 +48630,110 @@
         "link": "https://siyathanews.lk/archives/175504",
         "source": "Siyatha News",
         "published": 1797570268
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "71f08d5a5e648df6e0a45daa": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "71f08d5a5e648df6e0a45daa",
+        "title_si": "මූල්‍ය වංචා චෝදනා විමර්ශනයකට ස්පාඤ්ඤයේ Vox පක්ෂ මූලස්ථානයට පොලිසිය ඇතුළු වෙයි",
+        "summary_si": "යුරෝපා සංගමයේ අරමුදල් අවභාවිත කිරීම සහ මූල්‍ය වංචා සම්බන්ධයෙන් විමර්ශනයක් ආරම්භ කර ඇති බව යුරෝපා රාජ්‍ය අභිචෝදක කාර්යාලය (EPPO) නිවේදනය කිරීමත් සමඟ ස්පාඤ්ඤයේ අන්ත දක්ෂිණාංශික Vox පක්ෂයේ Madrid මූලස්ථානයට පොලිසිය ඇතුළු වී තිබේ. මෙම මෙහෙයුමට හේතු වී ඇත්තේ යුරෝපා පාර්ලිමේන්තුවේ Vox නියෝජිතයන් සඳහා වෙන් කළ අරමුදල් වෙනත් කාර්යයන් සඳහා යොදාගෙන තිබේද යන්න පිළිබඳ සැකයයි.",
+        "link": "https://siyathanews.lk/archives/175507",
+        "source": "Siyatha News",
+        "published": 1797570414
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8ab5a49c737e896409b2794d": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "8ab5a49c737e896409b2794d",
+        "title_si": "මෙම වසරේ මේ දක්වා මෙරටට පැමිණි විදෙස් සංචාරකයින් සංඛ්‍යාව ලක්ෂ 22 ඉක්මවයි.",
+        "summary_si": "මෙම වසරේ මේ දක්වා මෙරටට පැමිණි විදෙස් සංචාරකයින් සංඛ්‍යාව ලක්ෂ 22 (2,221,952) ඉක්මවා ගොස් ඇති බව ශ්‍රී ලංකා සංචාරක සංවර්ධන අධිකාරිය (SLTDA) පවසයි.",
+        "link": "https://siyathanews.lk/archives/175510",
+        "source": "Siyatha News",
+        "published": 1797571653
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2f3a15f429af042ed4f5adf9": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "2f3a15f429af042ed4f5adf9",
+        "title_si": "පැය 24ක් තුළ මැදපෙරදිග තෙල් නෞකා 08කට ඉරානයෙන් ප්‍රහාර",
+        "summary_si": "පැය 24ක කාලයක් තුළ මැදපෙරදිග සහ පර්සියානු ගල්ෆ් කලාපයේ තෙල් නෞකා (Oil Tankers) 08කට ඉරානය විසින් ප්‍රහාර එල්ල කර තිබේ. පසුගිය පෙබරවාරි මාසයේදී යුද ගැටුම් ආරම්භ වීමෙන් පසුව එක් දිනක් තුළ තෙල් නෞකා ඉලක්ක කර ගනිමින් එල්ල වූ දරුණුතම සහ වැඩිම ප්‍රහාර මාලාව මෙය බව ජාත්‍යන්තර සමුද්‍රීය ආරක්ෂක අංශ උපුටා දක්වමින් විදෙස් මාධ්‍ය වාර්තා කරයි.",
+        "link": "https://siyathanews.lk/archives/175513",
+        "source": "Siyatha News",
+        "published": 1797571985
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5183e85671980770fe6f497a": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "5183e85671980770fe6f497a",
+        "title_si": "මහබෝධියේ අංකුරයක් රුසියාවට",
+        "summary_si": "ශ්‍රී ලංකාව සහ රුසියාව අතර තානාපති සබඳතා ඇතිවී වසර 70 ක් සපිරීම වෙනුවෙන් ශ්‍රී මහා බෝධීන්වහන්සේගේ අංකුරයක් රුසියාවේ රෝපණය කිරීමට සැලසුම් කර ඇති බව විදේශ කටයුතු, විදේශ රැකියා සහ සංචාරක අමාත්‍ය විජිත හේරත් පවසයි. නිල සංචාරයක් සඳහා රුසියාවට ගොස් සිටින අතරවාරයේ ඔහු මේ බව ප්‍රකාශ කළේය.",
+        "link": "https://www.divaina.lk/breaking-news/121759",
+        "source": "Divaina",
+        "published": 1797574289
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "1681a0621cf95b4fab613a66": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "1681a0621cf95b4fab613a66",
+        "title_si": "නාමල් යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගණුදෙනුවට අදාළව නාමල් රාජපක්ෂ මහතා යළිත් ලබන 29 දා තෙක් රක්ෂිත බන්ධනාගාර ගත කරන ලෙස කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අධිකරණය අද නියෝග කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නාමල්-යළි-රිමාන්ඩ්/1-702280",
+        "source": "Lankadeepa Latest",
+        "published": 1797574800
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "890a5ba7c1541c73ffc9dc28": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "890a5ba7c1541c73ffc9dc28",
+        "title_si": "හිටපු රාජ්‍ය ඇමති ඩයනාට වසර දෙකක සිරදඬුවම් – රුපියල් 50,000ක දඩයකුත් නියම කෙරේ",
+        "summary_si": "කූඨ ලේඛන ඉදිරිපත් කර ජාතික හැඳුනුම්පතක් සැකසීම ඇතුළු චෝදනා දෙකකට වරදකරු කෙරුණු හිටපු රාජ්‍ය අමාත්‍ය ඩයනා ගමගේ මහත්මියට කොළඹ මහාධිකරණය විසින් වසර දෙකක සිර දඬුවම් නියම කළා. එම සිර දඬුවම වසරකින් ගෙවී යා යුතු බවත් නියෝගයේ සඳහන් වුණා. ඊට අමතරව චෝදනා දෙක සඳහා රුපියල් 25,000 බැගින් දඩ නියම කළ අධිකරණය එම දඩ මුදල් නො ගෙවන්නේ ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%84%e0%b7%92%e0%b6%a7%e0%b6%b4%e0%b7%94-%e0%b6%bb%e0%b7%8f%e0%b6%a2%e0%b7%8a%e0%b6%ba-%e0%b6%87%e0%b6%b8%e0%b6%ad%e0%b7%92-%e0%b6%a9%e0%b6%ba%e0%b6%b1%e0%b7%8f%e0%b6%a7-%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1797576363
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "aca59c015318cfa934d94f9a": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "aca59c015318cfa934d94f9a",
+        "title_si": "නිධන් හාරන්න ගොස් පොලීසියට කොටුවෙයි",
+        "summary_si": "වලස්මුල්ල ඇත්පිටිය ප්‍රදේශයේ ඉඩමක නිධන් ගොඩ ගැනිමක් සිදු කරමින් සිටි සැකකරුවන් තිදෙනෙකු ඊයේ රාත්‍රි පොලිසිය විසින් අත් අඩංගුවට ගත් බව දකුණු පළාත් බාර ජ්‍යෙෂ්ඨ නියෝජ්‍ය පොලිස්පති කාර්යාලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිධන්-හාරන්න-ගොස්-පොලීසියට-කොටුවෙයි/1-702268",
+        "source": "Lankadeepa Latest",
+        "published": 1797570300
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "63f3b931a0b641293f78c412": {
+      "at": 1797600501.690801,
+      "article": {
+        "id": "63f3b931a0b641293f78c412",
+        "title_si": "නිකුත් නොකළ වාහන අංක තහඩු 50000ක් දෙපාර්තමේන්තු ගබඩාවේ",
+        "summary_si": "මෝටර් රථ ප්‍රවාහන දෙපාර්තමෙන්තුව විසින් ලියාපදිංචි කළ වාහන සදහා වාහන හිමියන් වෙත නිකුත් නොකළ වාහන අංක තහඩු පනස්දහසකට (50,000) කට ආසන්න ප්‍රමාණයක් දෙපාර්තමේන්තු පරිශ්‍රයේ අංක තහඩු ගබඩාවේ ඇති බව ජාතික විගණන කාර්යාලය මගින් නිකුත්කොට ඇති විගණන වාර්තාවක් මගින් අනාවරණය වි ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිකුත්-නොකළ-වාහන-අංක-තහඩු-50000ක්-දෙපාර්තමේන්තු-ගබඩාවේ/1-702270",
+        "source": "Lankadeepa Latest",
+        "published": 1797573540
       },
       "status": "queued",
       "destinations": {}
@@ -54111,6 +54584,42 @@
       },
       "status": "queued",
       "queued_at": 1797581998.2088315
+    },
+    "02839348d53d238522a9b837": {
+      "article": {
+        "id": "02839348d53d238522a9b837",
+        "title_si": "පුද්ගලයින් නව දෙනෙකුට මරු කැදවූ පෞද්ගලික ජෙට් යානයක් ෆ්ලොරීඩා මාර්ගයට කඩා වැටුණු හේතුව එළියට",
+        "summary_si": "පුද්ගලයන් නව දෙනෙකුට මරු කැදවමින් පෞද්ගලික ජෙට් යානයක් අමෙරිකාවේ ෆ්ලොරිඩා මහා මාර්ගයකට කඩා වැටීමට පෙර ගුවන් ගමන් පාලකයන් විසින් අයහපත් කාලගුණය පිළිබඳව නියමුවන්ට කලින් අනතුරු අඟවා ඇති බව මූලික වාර්තාවකින් හෙළි වී තිබෙනවා. එමෙන්ම යානය මිනිත්තුවකට අඩි 50,000ක වේගයෙන් පහළට ඇද වැටී ඇති බවයි අමෙරිකානු ජාතික ප්‍රවාහන ආරක්ෂණ මණ්ඩලය පවසන්නේ. ටෙක්සාස් සිට බහමාස් දූපත් බලා ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b4%e0%b7%94%e0%b6%af%e0%b7%8a%e0%b6%9c%e0%b6%bd%e0%b6%ba%e0%b7%92%e0%b6%b1%e0%b7%8a-%e0%b6%b1%e0%b7%80-%e0%b6%af%e0%b7%99%e0%b6%b1%e0%b7%99%e0%b6%9a%e0%b7%94%e0%b6%a7-%e0%b6%b8%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1797558363
+      },
+      "status": "queued",
+      "queued_at": 1797600501.690801
+    },
+    "802d972cebc3f2d8b1936f2d": {
+      "article": {
+        "id": "802d972cebc3f2d8b1936f2d",
+        "title_si": "අවසන් මොහොතේ IPL හැර ගිය ක්‍රීඩකයින් ගැන දැඩි තීරණයක් ගන්න සාකච්ඡා – කුසල් මෙන්ඩිසුත් අවදානම් ලැයිස්තුවේ",
+        "summary_si": "අවසන් මොහොතේ ඉන්දීය ප්‍රිමියර් ලීග් හෙවත් IPL තරගාවලියෙන් ඉවත් වී වෙනත් ක්‍රිකට් ලීග් සඳහා එක්වන ක්‍රීඩකයින්ට, නැවත IPL තරගාවලියට එක්වීමට නොහැකි වන ආකාරයේ තහනමක් පැනවීමට ඉන්දීය ක්‍රිකට් පාලක මණ්ඩලය සලකා බලමින් සිටින බව ඉන්දීය මාධ්‍ය වාර්තා කර තිබෙනවා. එමෙන්ම, එවැනි ක්‍රීඩකයින්ට විශ්‍රාම ගැනීමෙන් පසු IPL තරගාවලියේ පුහුණුකාර සහ විස්තර විචාරක කටයුතුවලට සම්බන්ධ වීමට ද අවස්ථාව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%80%e0%b7%83%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%9c%e0%b7%84%e0%b7%9c%e0%b6%ad%e0%b7%9a-ipl-%e0%b7%84%e0%b7%90%e0%b6%bb-%e0%b6%9c%e0%b7%92%e0%b6%ba-%e0%b6%9a%e0%b7%8a%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1797559158
+      },
+      "status": "queued",
+      "queued_at": 1797600501.690801
+    },
+    "f2af3f793702d1fdb173da77": {
+      "article": {
+        "id": "f2af3f793702d1fdb173da77",
+        "title_si": "ආබාධ සහිත පුද්ගලයන්ගේ දීමනාව රු. 12,500ක් දක්වා ඉහළ දැමිමට කැබිනට් අනුමැතිය",
+        "summary_si": "2027 වසරේ සිට අඩු ආදායම්ලාභී ආබාධ සහිත පුද්ගලයන්ගේ මාසික ජීවනාධාර දීමනාව රුපියල් 12,500 දක්වා ඉහළ නැංවීමට අයවැයෙන් කර තිබූ යෝජනාවට අමාත්‍ය මණ්ඩල අනුමැතිය ද හිමි ව තිබෙනවා. එමෙන්ම එම දීමනාව ලබන ප්‍රතිලාභීන් සංඛ්‍යාව දෙලක්‍ෂ 20,000 දක්වා ඉහළ නැංවීමට ද අමාත්‍ය මණ්ඩල අනුමැතිය හිමිව ඇති බවයි අමාත්‍ය ආචාර්ය උපාලි පන්නිල මහතා පැවසුවේ. මේ අතර පොදු ස්ථානවලට ... ආබාධ සහිත පුද්ගලයන්ගේ දීමනාව රු.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b6%b6%e0%b7%8f%e0%b6%b0-%e0%b7%83%e0%b7%84%e0%b7%92%e0%b6%ad-%e0%b6%b4%e0%b7%94%e0%b6%af%e0%b7%8a%e0%b6%9c%e0%b6%bd%e0%b6%ba%e0%b6%b1%e0%b7%8a%e0%b6%9c%e0%b7%9a-%e0%b6%af%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1797559514
+      },
+      "status": "queued",
+      "queued_at": 1797600501.690801
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -56375,7 +56884,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797576782.2062817,
+      "checked_at": 1797600744.7995734,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -56387,7 +56896,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797576824.98269,
+      "checked_at": 1797600758.861832,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -57372,34 +57881,73 @@
       "thumbnail": "set"
     },
     "09320ae84227ab73b7c2449b": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797582258.2968223,
+      "checked_at": 1797600771.4918458,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "rUvw6HrRoGo",
       "submitted_at": 1797582258.1537082,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/rUvw6HrRoGo",
+      "thumbnail": "set"
     },
     "f7694fa154c8158db98049f1": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797582266.7506158,
+      "checked_at": 1797600776.1676893,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "LvA2PzkUgB0",
       "submitted_at": 1797582266.6396494,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/LvA2PzkUgB0",
+      "thumbnail": "set"
+    },
+    "61c25ea969d4bd1a87a5cf5d": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797600780.4664636,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Lxd0a62brYI",
+      "submitted_at": 1797582275.9542458,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Lxd0a62brYI",
+      "thumbnail": "set"
+    },
+    "f2af3f793702d1fdb173da77": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797600795.4753945,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "UzxfDcNT2Q0",
+      "submitted_at": 1797600795.3280244,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "61c25ea969d4bd1a87a5cf5d": {
+    "802d972cebc3f2d8b1936f2d": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797582276.3166564,
+      "checked_at": 1797600804.0819101,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "Lxd0a62brYI",
-      "submitted_at": 1797582275.9542458,
+      "post_id": "dP2nI-J9rjU",
+      "submitted_at": 1797600803.9343672,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "02839348d53d238522a9b837": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797600813.7629833,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "bto5_AFWL1w",
+      "submitted_at": 1797600813.6021912,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
