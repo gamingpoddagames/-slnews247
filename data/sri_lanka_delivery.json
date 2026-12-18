@@ -30165,7 +30165,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797580140
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2812",
+          "at": 1797618105.1870458,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fbc256d4b01b461e2b01ece3": {
@@ -30177,7 +30183,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797580560
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2813",
+          "at": 1797618105.1870458,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c27475ff1eb144f439353b5d": {
@@ -30189,7 +30201,13 @@
         "source": "Neth News",
         "published": 1797582496
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2814",
+          "at": 1797618105.1870458,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8eca79e102ec399ffebdccdb": {
@@ -30201,7 +30219,13 @@
         "source": "Neth News",
         "published": 1797583632
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2815",
+          "at": 1797618105.1870458,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "62c3920656314553f89416e4": {
@@ -30443,6 +30467,17 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "9d43f6a8abb442ec91e515ed": {
+      "article": {
+        "id": "9d43f6a8abb442ec91e515ed",
+        "title_si": "අයවැය තුලනය බිඳ දාන්න කිසිසේත් සූදානම් නෑ",
+        "summary_si": "අයවැය තුලනය බිඳ දමමින් අතීතයේ අනුගමනය කළ අහිතකර ආර්ථික මාවතට යළි පිවිස රටට අහිතකර ප්‍රතිවිපාක අත්කර දීමට රජය කිසිසේත් සූදානම් නොමැති බවජනාධිපති අනුර කුමාර දිසානායක මහතා රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය හමුවේ අද පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/අයවැය-තුලනය-බිඳ-දාන්න-කිසිසේත්-සූදානම්-නෑ/1-702304",
+        "source": "Lankadeepa Latest",
+        "published": 1797615780
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -30464,7 +30499,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797606525.6104643,
+  "last_scan_at": 1797618105.1870458,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -46970,8 +47005,13 @@
         "source": "Neth News",
         "published": 1797474647
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797618105.1870458
     },
     "757643d9704ef438a1913612": {
       "at": 1797482913.1291182,
@@ -47075,8 +47115,13 @@
         "source": "Neth News",
         "published": 1797474785
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797618105.1870458
     },
     "59fefa47692b0ca96ec87e34": {
       "at": 1797482913.1291182,
@@ -48794,8 +48839,13 @@
         "source": "Neth News",
         "published": 1797576363
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797618105.1870458
     },
     "aca59c015318cfa934d94f9a": {
       "at": 1797600501.690801,
@@ -56969,7 +57019,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797600744.7995734,
+      "checked_at": 1797618414.8231344,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -56981,7 +57031,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797600758.861832,
+      "checked_at": 1797618453.0300026,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
