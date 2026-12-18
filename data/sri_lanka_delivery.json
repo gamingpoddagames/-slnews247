@@ -30514,7 +30514,8 @@
         "source": "Divaina",
         "published": 1797629640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4dc3137450706b6048970e07": {
       "article": {
@@ -30525,7 +30526,8 @@
         "source": "Divaina",
         "published": 1797629700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f516910521a54bdc7231df3d": {
       "article": {
@@ -30536,7 +30538,8 @@
         "source": "Divaina",
         "published": 1797629700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "632fb9a1562fcbee9a77ac87": {
       "article": {
@@ -30547,7 +30550,8 @@
         "source": "Divaina",
         "published": 1797629820
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "adb8ab233c01dd75250b0463": {
       "article": {
@@ -30558,7 +30562,8 @@
         "source": "Divaina",
         "published": 1797629880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "713ec78b5dee686d14206003": {
       "article": {
@@ -30569,7 +30574,8 @@
         "source": "Divaina",
         "published": 1797629940
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8c0de49709491337eaf55b0c": {
       "article": {
@@ -30580,7 +30586,8 @@
         "source": "Divaina",
         "published": 1797629940
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -30602,7 +30609,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797631894.8309364,
+  "last_scan_at": 1797635246.9643476,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -47781,8 +47788,13 @@
         "source": "Neth News",
         "published": 1797492157
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797635246.9643476
     },
     "35e04e30b8d310dfea5e0136": {
       "at": 1797521179.145357,
@@ -47794,8 +47806,13 @@
         "source": "Neth News",
         "published": 1797492327
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797635246.9643476
     },
     "5b88cd7bc26c42a3ba8df168": {
       "at": 1797521179.145357,
@@ -47807,8 +47824,13 @@
         "source": "Lankadeepa Business",
         "published": 1797492600
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "photo_news_reel:licensed_subject_stock",
+      "last_attempt_at": 1797635246.9643476
     },
     "fad257c41db63620ac66c975": {
       "at": 1797521179.145357,
@@ -56140,7 +56162,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797623336.7040586,
+      "checked_at": 1797635400.0051656,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -57140,7 +57162,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797623359.6212091,
+      "checked_at": 1797635416.4775178,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -58289,7 +58311,13 @@
     "sha256:ed5c0de0972754957ce95fe4c6c45fba90008c452966e6c47d2856a30053f586": "8dfb08950b97d1501ad7396b",
     "source:https://commons.wikimedia.org/wiki/File:Sri_lanka2024.png": "8dfb08950b97d1501ad7396b",
     "sha256:5960d08dc6bb5f3ed33a5143565d1219162038f510373bb210a7827a76cf99fd": "d613d986b8f16d537640290d",
-    "source:https://www.pexels.com/photo/photo-of-paper-with-graphs-7947757/": "d613d986b8f16d537640290d"
+    "source:https://www.pexels.com/photo/photo-of-paper-with-graphs-7947757/": "d613d986b8f16d537640290d",
+    "sha256:384cb4a4f987fc9e5fe5ed7f1062687dbe3e7ad0df34beb73c9a6a20f17a0db4": "5b88cd7bc26c42a3ba8df168",
+    "source:https://www.pexels.com/photo/aerial-view-of-colombo-with-port-and-cityscape-40140857/": "5b88cd7bc26c42a3ba8df168",
+    "sha256:82ad86db4547f395a3d0602d4434efead94e3fe667ad48a30a7b171cd520f2f9": "5b88cd7bc26c42a3ba8df168",
+    "source:https://www.pexels.com/photo/aerial-view-of-colombo-cityscape-at-sunset-40140850/": "5b88cd7bc26c42a3ba8df168",
+    "sha256:036f781de7ce5eb9297b6473f56d2bb55e45b7f1927406e77df3be53d622862b": "5b88cd7bc26c42a3ba8df168",
+    "source:https://www.pexels.com/photo/aerial-view-of-colombo-cityscape-from-above-40140863/": "5b88cd7bc26c42a3ba8df168"
   },
   "buffer_retry_at": 1798961301.0940065
 }
