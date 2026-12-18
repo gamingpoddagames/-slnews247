@@ -29975,7 +29975,13 @@
         "source": "Neth News",
         "published": 1797576424
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2800",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f7694fa154c8158db98049f1": {
@@ -30033,7 +30039,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797577740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2801",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a7e95784dcefeef8cff13596": {
@@ -30045,7 +30057,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797577740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2802",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b8bf18bd047a4a58e229f0e3": {
@@ -30057,7 +30075,13 @@
         "source": "Neth News",
         "published": 1797577949
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2803",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a81a5f43af0bfe035d0ef0b1": {
@@ -30069,7 +30093,13 @@
         "source": "Neth News",
         "published": 1797578048
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2804",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b13dbdff3ed97e1bd0edfcd8": {
@@ -30081,7 +30111,13 @@
         "source": "Divaina",
         "published": 1797578682
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2805",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "19a995c5b85713f37629ba5f": {
@@ -30093,7 +30129,13 @@
         "source": "Neth News",
         "published": 1797579242
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2806",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5421226842dcdc1f48f11459": {
@@ -30105,7 +30147,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797579720
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2807",
+          "at": 1797606525.6104643,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "05ce08f696cfb862d70db423": {
@@ -30141,7 +30189,8 @@
         "source": "Neth News",
         "published": 1797582496
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8eca79e102ec399ffebdccdb": {
       "article": {
@@ -30152,7 +30201,8 @@
         "source": "Neth News",
         "published": 1797583632
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "62c3920656314553f89416e4": {
       "article": {
@@ -30163,7 +30213,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797586860
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ca4ce2d100972bfb5dc9e480": {
       "article": {
@@ -30174,7 +30225,8 @@
         "source": "Lankadeepa Business",
         "published": 1797587100
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4e32a644987df4afdc068886": {
       "article": {
@@ -30185,7 +30237,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797587340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1455fce81c3b012f40b0551b": {
       "article": {
@@ -30196,7 +30249,8 @@
         "source": "Lankadeepa Business",
         "published": 1797587460
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "85fa6a02acc422a68dfeafc2": {
       "article": {
@@ -30207,7 +30261,8 @@
         "source": "Lankadeepa Business",
         "published": 1797587520
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a3794eb2e8a825689ac4cb08": {
       "article": {
@@ -30218,7 +30273,8 @@
         "source": "Lankadeepa Business",
         "published": 1797588060
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "cda573a898f33bafc3f04e06": {
       "article": {
@@ -30229,7 +30285,8 @@
         "source": "Lankadeepa Business",
         "published": 1797588120
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c21605c728c6c05227f6cc9c": {
       "article": {
@@ -30240,7 +30297,8 @@
         "source": "Lankadeepa Business",
         "published": 1797588180
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "2af748772567a91bd58842e1": {
       "article": {
@@ -30251,7 +30309,8 @@
         "source": "Lankadeepa Business",
         "published": 1797588240
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d6c094ddbf458e0d9c7a51ab": {
       "article": {
@@ -30262,7 +30321,8 @@
         "source": "Lankadeepa Business",
         "published": 1797588360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8ba1a95af67a8309e9d50871": {
       "article": {
@@ -30273,7 +30333,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797589980
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f4e1bda479c6a02664662d13": {
       "article": {
@@ -30284,7 +30345,8 @@
         "source": "Siyatha News",
         "published": 1797590136
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ecf2b958d32af58585c20545": {
       "article": {
@@ -30295,7 +30357,8 @@
         "source": "Siyatha News",
         "published": 1797590576
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ec7b06fa03bbb364f981c465": {
       "article": {
@@ -30306,7 +30369,8 @@
         "source": "Siyatha News",
         "published": 1797591262
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "77b090261429a2974744dffa": {
       "article": {
@@ -30317,7 +30381,8 @@
         "source": "Siyatha News",
         "published": 1797591572
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "be5bed6e27c5495bc972113e": {
       "article": {
@@ -30328,7 +30393,8 @@
         "source": "Siyatha News",
         "published": 1797592086
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "37f7891faf13fdec55b5ac4e": {
       "article": {
@@ -30339,7 +30405,8 @@
         "source": "Siyatha News",
         "published": 1797592400
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ab7df28fc8c08d6b77eb8227": {
       "article": {
@@ -30350,7 +30417,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797593700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "dffc4081a098f7364d7772c2": {
       "article": {
@@ -30361,7 +30429,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797596940
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "00fe216fb8b86650bfee0756": {
       "article": {
@@ -30372,7 +30441,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797599340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -30394,7 +30464,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797600501.690801,
+  "last_scan_at": 1797606525.6104643,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -48455,8 +48525,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797563460
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797606525.6104643
     },
     "6dc05e073787c31a0c1e7f6c": {
       "at": 1797576537.784466,
@@ -48468,8 +48543,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797566940
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797606525.6104643
     },
     "5d9820a0093a77d2074fee6f": {
       "at": 1797576537.784466,
@@ -48481,8 +48561,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797567060
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797606525.6104643
     },
     "8781adbb8e5fbc2e28d2756d": {
       "at": 1797576537.784466,
@@ -55872,7 +55957,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797582215.8183784,
+      "checked_at": 1797606701.106351,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -56872,7 +56957,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797582223.8143027,
+      "checked_at": 1797606740.2816975,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -57920,37 +58005,43 @@
       "thumbnail": "set"
     },
     "f2af3f793702d1fdb173da77": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797600795.4753945,
+      "checked_at": 1797606790.2396908,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "UzxfDcNT2Q0",
       "submitted_at": 1797600795.3280244,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/UzxfDcNT2Q0",
+      "thumbnail": "set"
     },
     "802d972cebc3f2d8b1936f2d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797600804.0819101,
+      "checked_at": 1797606798.687067,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "dP2nI-J9rjU",
       "submitted_at": 1797600803.9343672,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dP2nI-J9rjU",
+      "thumbnail": "set"
     },
     "02839348d53d238522a9b837": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797600813.7629833,
+      "checked_at": 1797606814.8927274,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "bto5_AFWL1w",
       "submitted_at": 1797600813.6021912,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/bto5_AFWL1w",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
