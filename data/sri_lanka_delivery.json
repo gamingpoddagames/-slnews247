@@ -30477,7 +30477,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797615780
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -30499,7 +30500,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797618105.1870458,
+  "last_scan_at": 1797623093.83012,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -47133,8 +47134,13 @@
         "source": "Divaina",
         "published": 1797475417
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797623093.83012
     },
     "9629c0e8c3e302ba94ffaaa5": {
       "at": 1797482913.1291182,
@@ -47514,8 +47520,13 @@
         "source": "Neth News",
         "published": 1797489995
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797623093.83012
     },
     "547fd7009bc42e7d5a7358ae": {
       "at": 1797511922.1308932,
@@ -47596,8 +47607,13 @@
         "source": "Lankadeepa Business",
         "published": 1797491760
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797623093.83012
     },
     "3109e3e40697ba6e59371d02": {
       "at": 1797511922.1308932,
@@ -56007,7 +56023,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797606701.106351,
+      "checked_at": 1797623336.7040586,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -57007,7 +57023,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797606740.2816975,
+      "checked_at": 1797623359.6212091,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
