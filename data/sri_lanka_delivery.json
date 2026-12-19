@@ -31355,7 +31355,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797721976.3256123,
+  "last_scan_at": 1797722967.2010984,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -49848,8 +49848,13 @@
         "source": "Siyatha News",
         "published": 1797571653
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797722967.2010984
     },
     "2f3a15f429af042ed4f5adf9": {
       "at": 1797600501.690801,
@@ -49861,8 +49866,13 @@
         "source": "Siyatha News",
         "published": 1797571985
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797722967.2010984
     },
     "5183e85671980770fe6f497a": {
       "at": 1797600501.690801,
@@ -49936,8 +49946,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797573540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797722967.2010984
     }
   },
   "reels_started_at": 1795349700,
@@ -57073,7 +57088,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797712805.1900597,
+      "checked_at": 1797723103.147923,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -58073,7 +58088,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797712810.2322247,
+      "checked_at": 1797723116.629463,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
