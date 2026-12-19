@@ -31044,7 +31044,8 @@
         "source": "Divaina",
         "published": 1797684635
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "bd58296e472b89f2977a4dae": {
       "article": {
@@ -31055,7 +31056,8 @@
         "source": "Divaina",
         "published": 1797686580
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "2e0a90a342fd7d7cf22f7f8b": {
       "article": {
@@ -31066,7 +31068,8 @@
         "source": "Divaina",
         "published": 1797686700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b084c7556a46b1a633f82224": {
       "article": {
@@ -31077,7 +31080,8 @@
         "source": "Divaina",
         "published": 1797686760
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6e6f9f7301634f8e526315db": {
       "article": {
@@ -31088,7 +31092,8 @@
         "source": "Divaina",
         "published": 1797686820
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0c6896c1844e0f2c7a8fcb66": {
       "article": {
@@ -31099,7 +31104,8 @@
         "source": "Divaina",
         "published": 1797686880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "04d613f617d1f0b3f214fc16": {
       "article": {
@@ -31110,7 +31116,8 @@
         "source": "Divaina",
         "published": 1797686940
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "672a663cebfc5f5e5e23f7a0": {
       "article": {
@@ -31120,6 +31127,73 @@
         "link": "https://www.divaina.lk/business-news/121829",
         "source": "Divaina",
         "published": 1797687000
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "49d89eeefa1d9d70ef7ef64d": {
+      "article": {
+        "id": "49d89eeefa1d9d70ef7ef64d",
+        "title_si": "බහුදින ධීවර යාත්‍රාවේ රු. කෝටි 280ක හෙරොයින්",
+        "summary_si": "රුපියල් කෝටි 280 කට අධික වටිනාකමකින් යුත් හෙරොයින් මත්ද්‍රව්‍යය කිලෝ 111 ක් ලංකාවට දකුණු දෙසින් ගැඹුරු මුහුදේ ප්‍රවාහනය කරමින් තිබූ ධීවරයාත්‍රාවක් සමග සැකකරුවන් හය දෙනෙකු අත්අඩංගුවට ගත් බව නාවික හමුදාව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බහුදින-ධීවර-යාත්‍රාවේ-රු--කෝටි-280ක-හෙරොයින්/1-702326",
+        "source": "Lankadeepa Latest",
+        "published": 1797687060
+      },
+      "receipts": {}
+    },
+    "9c45e9694e6c9495a8fe5450": {
+      "article": {
+        "id": "9c45e9694e6c9495a8fe5450",
+        "title_si": "රථ වාහන වැරදි කියා මුදල් වංචා කිරීමේ ජාවාරමක්",
+        "summary_si": "රථ වාහන වැරදි සිදුකර ඇති බවට ජංගම දුරකථන වලට කෙටි පණිවිඩ යොමු කර මුදල් වංචා කිරීමේ ජාවාරමක් පිළිබඳ තොරතුරු අනාවරණය වී ඇති බව පොලිස් මූලස්ථානය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රථ-වාහන-වැරදි-කියා-මුදල්-වංචා-කිරීමේ-ජාවාරමක්/1-702328",
+        "source": "Lankadeepa Latest",
+        "published": 1797690900
+      },
+      "receipts": {}
+    },
+    "d4d73f67862e44023cea118b": {
+      "article": {
+        "id": "d4d73f67862e44023cea118b",
+        "title_si": "ගාල්ල දුම්රිය ස්ථාන ආපන ශාලාවට ආ ඝාතකයන්ගේ යතුරු පැදියක් හමුවේ",
+        "summary_si": "ගාල්ල දුම්රිය ස්ථානයේ උඩුමහලේ ආපන ශාලවේදි වෙඩි තබා අද පෙරවරුවේ පුද්ගලයකු ඝාතනය කිරිමට ආ ඝාතකයින්ගේ බවට සැකකරණ යතුරු පැදියක් ගාල්ල දඩල්ල ප්‍රදේශයේ ද මෝටර් රථයක් පිටිගල ආයුර්වේද රෝහල අසලද දමා ගොස් තිබියදි සොයාගත් බව ගාලු දිසාබාර නියෝජ්‍ය පොලිස්පති කාර්යාලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගාල්ල-දුම්රිය-ස්ථාන-ආපන-ශාලාවට-ආ-ඝාතකයන්ගේ-යතුරු-පැදියක්-හමුවේ/1-702330",
+        "source": "Lankadeepa Latest",
+        "published": 1797694080
+      },
+      "receipts": {}
+    },
+    "d8204932009187ef4d30438a": {
+      "article": {
+        "id": "d8204932009187ef4d30438a",
+        "title_si": "ගිල් හා කෝලි ලංකාවේ බලාපොරොත්තු බිඳ දමති",
+        "summary_si": "ඉන්දියාවේදී පළමු එක්දින තරගාවලි ජයග්‍රහණය අපේක්ෂාවෙන් තෙවැනි එක්දින තරගයට පිවිසි ශ්‍රී ලංකා කණ්ඩායමේ බලාපොරොත්තු සුන් කරමින් ඉන්දීය නායක විරාත් කෝලි හා ශුබ්මන් ගිල් ඉන්දියාවට පහසු ජයක් අත්කර දුන්හ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගිල්-හා-කෝලි-ලංකාවේ-බලාපොරොත්තු-බිඳ-දමති/1-702332",
+        "source": "Lankadeepa Latest",
+        "published": 1797696360
+      },
+      "receipts": {}
+    },
+    "7170425536c82ff5b116e1f5": {
+      "article": {
+        "id": "7170425536c82ff5b116e1f5",
+        "title_si": "ප්‍රමාද එපා: ග්‍රාමීය සංවර්ධනය වේගවත් කරන්න",
+        "summary_si": "රට අත්කර ගන්නා ආර්ථික ජයග්‍රහණවල ප්‍රතිලාභ ගමට ගෙන යා හැක්කේ ග්‍රාමීය සංවර්ධන වැඩපිළිවෙළ තුළින් බවත් එබැවින් 2026 වසරේ පැවති බාධා සහ ප්‍රමාද මගහරවා ගනිමින් 2027 වසරේදී ග්‍රාමීය සංවර්ධන වැඩපිළිවෙළ වේගවත් කිරීමට දිස්ත්‍රික් ලේකම්වරුන් ප්‍රමුඛ රාජ්‍ය පරිපාලන යාන්ත්‍රණය සෘජුව මැදිහත් විය යුතු බවත් ජනාධිපති අනුර කුමාර දිසානායක මහතා අවධාරණය කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රමාද-එපා:-ග්‍රාමීය-සංවර්ධනය-වේගවත්-කරන්න/1-702331",
+        "source": "Lankadeepa Latest",
+        "published": 1797696420
+      },
+      "receipts": {}
+    },
+    "ee446dfa57d9a3e7cc6a0918": {
+      "article": {
+        "id": "ee446dfa57d9a3e7cc6a0918",
+        "title_si": "ඉන්දියාවෙන් ශ්‍රී ලංකාවට කඩුලු 9ක දැවැන්ත පරාජයක් – එක්දින තරගාවලියත් 2-1ක් ලෙස ඉන්දියාවට",
+        "summary_si": "ශ්‍රී ලංකා කණ්ඩායම කඩුලු 9කින් පරාජය කර අවසන් එක්දින ක්‍රිකට් තරගයෙන් විශිෂ්ට ජයක් වාර්තා කිරීමට ඉන්දීය කණ්ඩායම අද (19) සමත් විය. ඒ අනුව දෙරට අතර පැවැති එක්දින තරගාවලිය තරග 2-1ක් ලෙස ජය ගැනීමට ඉන්දියාවට හැකි විය.",
+        "link": "https://www.divaina.lk/breaking-news/122152",
+        "source": "Divaina",
+        "published": 1797699544
       },
       "receipts": {}
     }
@@ -31143,7 +31217,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797687281.1497245,
+  "last_scan_at": 1797700961.6549568,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -49192,8 +49266,13 @@
         "source": "Divaina",
         "published": 1797547140
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797700961.6549568
     },
     "b4f4becb6e546655be2dcb09": {
       "at": 1797549073.3353958,
@@ -49205,8 +49284,13 @@
         "source": "Divaina",
         "published": 1797547200
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797700961.6549568
     },
     "02839348d53d238522a9b837": {
       "at": 1797560155.542075,
@@ -49287,8 +49371,13 @@
         "source": "Neth News",
         "published": 1797559987
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797700961.6549568
     },
     "d39090f1e3e7d47bf1ba4901": {
       "at": 1797576537.784466,
@@ -57798,7 +57887,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797684519.2553177,
+      "checked_at": 1797701211.7322962,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -57810,7 +57899,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797684536.2141201,
+      "checked_at": 1797701219.0375223,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,

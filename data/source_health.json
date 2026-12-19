@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797687281.1497245,
+  "checked_at": 1797700961.6549568,
   "configured_feeds": 26,
   "sources": [
     {
@@ -124,7 +124,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 4
+      "fresh_sinhala": 0
     },
     {
       "source": "Lankadeepa Politics",
@@ -140,7 +140,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 2
     },
     {
       "source": "Neth International",
@@ -148,7 +148,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 0
     },
     {
       "source": "Neth Politics",
@@ -204,7 +204,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 0
     }
   ]
 }
