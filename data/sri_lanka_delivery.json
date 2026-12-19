@@ -30646,7 +30646,8 @@
         "source": "Neth News",
         "published": 1797646916
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a2798863d0aa1b5f3a7acc94": {
       "article": {
@@ -30657,7 +30658,8 @@
         "source": "Neth News",
         "published": 1797647217
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4a75a595080534b24da498bf": {
       "article": {
@@ -30668,7 +30670,8 @@
         "source": "Neth News",
         "published": 1797647338
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e4eda74b0047fa8c6b793d7d": {
       "article": {
@@ -30679,7 +30682,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797648000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9675b0906113bd948b3bff03": {
       "article": {
@@ -30690,7 +30694,8 @@
         "source": "Neth News",
         "published": 1797648054
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "717c976c7eecc792c5f34cc1": {
       "article": {
@@ -30701,7 +30706,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797649440
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "435fcd449d2e11a36edbd7c6": {
       "article": {
@@ -30712,7 +30718,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797650760
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "446783c30fd558e1f43d3155": {
       "article": {
@@ -30723,7 +30730,8 @@
         "source": "Neth News",
         "published": 1797651596
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4865a8b4838dcd5336040135": {
       "article": {
@@ -30734,7 +30742,8 @@
         "source": "Neth News",
         "published": 1797651716
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "3aa490ed4965859ce0f20fec": {
       "article": {
@@ -30745,7 +30754,8 @@
         "source": "Neth News",
         "published": 1797651911
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "35f0622b2dd1f04c259c50bc": {
       "article": {
@@ -30756,7 +30766,8 @@
         "source": "Neth News",
         "published": 1797652604
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0e3b17b00b3f609e8750c61e": {
       "article": {
@@ -30766,6 +30777,62 @@
         "link": "https://sinhala.adaderana.lk/news/256414",
         "source": "Ada Derana Sinhala",
         "published": 1797660033
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "3692da888b2b81533f9f9098": {
+      "article": {
+        "id": "3692da888b2b81533f9f9098",
+        "title_si": "ගාල්ල දුම්රිය ස්ථානයේ අවහන්හලකට එල්ල වූ වෙඩි ප්‍රහාරයෙන් තුවාල ලැබු පුද්ගලයා ජීවිතක්‍ෂයට",
+        "summary_si": "ගාල්ල දුම්රිය ස්ථානයේ උඩු මහලේ පිහිටි අවන්හලකට එල්ල වූ වෙඩි ප්‍රහාරයෙන් තුවාල ලැබූ පුද්ගලයා ජිවිතක්‍ෂයට පත්ව තිබෙනවා. ඒ, ඔහු ගාල්ල කරාපිටිය ශික්‍ෂණ රෝහලට ඇතුළත් කිරීමෙන් පසුවයි. වෙඩි තැබූ සැකකරුවන් සොයා පොලිස් කණ්ඩායම් දෙකක් මගින් විමර්ශන ක්‍රියාත්මකයි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9c%e0%b7%8f%e0%b6%bd%e0%b7%8a%e0%b6%bd-%e0%b6%af%e0%b7%94%e0%b6%b8%e0%b7%8a%e0%b6%bb%e0%b7%92%e0%b6%ba-%e0%b7%83%e0%b7%8a%e0%b6%ae%e0%b7%8f%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b6%85%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1797662846
+      },
+      "receipts": {}
+    },
+    "6acaa07b17551609f4faac61": {
+      "article": {
+        "id": "6acaa07b17551609f4faac61",
+        "title_si": "දකුණු මුහුදේදී නාවික හමුදා භාරයට ගත් බහුදින ධීවර යාත්‍රාව ගාල්ල වරායට",
+        "summary_si": "දකුණු මුහුදේ දී නාවික හමුදා භාරයට ගත් බහුදින ධීවර යාත්‍රාව ගාල්ල වරායට රැගෙනවිත් තිබෙනවා. මත්ද්‍රව්‍ය ප්‍රවාහනය කළ බවට සැක කෙරෙන එම බහුදින ධීවර යාත්‍රාවේ සිටි සැකකරුවන් හය දෙනෙකු ද එහිදී සිය භාරයට ගත් බවයි නාවික හමුදාව පැවසුවේ. මත්ද්‍රව්‍ය අඩංගු බවට සැක කෙරෙන උර හතරක් ද එහිදි සොයාගෙන තිබෙනවා. ගාල්ල වරායට රැගෙන ආ එම සැකකරුවන්, යාත්‍රාව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b6%9a%e0%b7%94%e0%b6%ab%e0%b7%94-%e0%b6%b8%e0%b7%94%e0%b7%84%e0%b7%94%e0%b6%af%e0%b7%9a%e0%b6%af%e0%b7%93-%e0%b6%b1%e0%b7%8f%e0%b7%80%e0%b7%92%e0%b6%9a-%e0%b7%84%e0%b6%b8%e0%b7%94/",
+        "source": "Neth News",
+        "published": 1797662978
+      },
+      "receipts": {}
+    },
+    "38d299b88655cf7371417bd0": {
+      "article": {
+        "id": "38d299b88655cf7371417bd0",
+        "title_si": "නව අධ්‍යාපන ප්‍රතිසංස්කරණ නිසා ලබන වසරේ සිට පාසල් නිමා වන වේලාව වෙනස් වනවාද? පළමුවරට විශේෂ අනාවරණයක්",
+        "summary_si": "ලබන වසරේ සිට ක්‍රියාත්මක වන නව අධ්‍යාපන ප්‍රතිසංස්කරණ යටතේ පාසල් නිමා වන වේලාව වෙනස් නොකරන බව අධ්‍යාපන අමාත්‍යංශය පවසනවා. එහි අධ්‍යාපන ප්‍රතිසංස්කරණ ශාඛාවේ නියෝජ්‍ය අධ්‍යාපන අධ්‍යක්ෂ හසිත කේසර වෙත්තමුණි මහතා පැවසුවේ කාල පරිච්ඡේදයක වේලාවද වෙනස් නොවන බවයි. නව අධ්‍යාපන ප්‍රතිසංස්කරණ යටතේ පාසල් නිමා වන වේලාව පස්වරු දෙක දක්වා දීර්ඝ වන බවත් කාල පරිච්ඡේදයක වේලාවද වෙනස් ... නව අධ්‍යාපන ප්‍රතිසංස්කරණ නිසා ලබන වසරේ සිට පාසල් නිමා වන වේලාව වෙනස් වනවාද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%80-%e0%b6%85%e0%b6%b0%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%b4%e0%b6%b1-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%ad%e0%b7%92%e0%b7%83%e0%b6%82%e0%b7%83%e0%b7%8a%e0%b6%9a%e0%b6%bb-12/",
+        "source": "Neth News",
+        "published": 1797663835
+      },
+      "receipts": {}
+    },
+    "3e21e6a9d72747f15e83d4c6": {
+      "article": {
+        "id": "3e21e6a9d72747f15e83d4c6",
+        "title_si": "හෙරොයින් සමග ගාල්ල වරායට රැගෙන ආ බහුදින යාත්‍රාව ගැන තොරතුරු රැසක් එළියට",
+        "summary_si": "දකුණු මුහුදේ දී නාවික හමුදා භාරයට ගත් බහුදින ධීවර යාත්‍රාවේ සිටි සැකකරුවන් හය දෙනා ගාල්ල, තල්පේ සහ අවට ප්‍රදේශ කිහිපයක පදිංචිකරුවන් බවට අනාවරණ වී තිබෙනවා. මධුශාන් 7 නමැති එම බහුදින ධීවර යාත්‍රාවෙන් ඔවුන් පසුගිය 22 වනදා ගාල්ල ධීවර වරායේ සිට මුහුදු ගොස් ඇති බවයි නාවික හමුදාව සිදුකළ මූලික විමර්ශනවදි අනාවරණ වී ඇත්තේ. දකුණු මුහුදේ සිදුකළ ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%84%e0%b7%99%e0%b6%bb%e0%b7%9c%e0%b6%ba%e0%b7%92%e0%b6%b1%e0%b7%8a-%e0%b7%83%e0%b6%b8%e0%b6%9c-%e0%b6%9c%e0%b7%8f%e0%b6%bd%e0%b7%8a%e0%b6%bd-%e0%b7%80%e0%b6%bb%e0%b7%8f%e0%b6%ba%e0%b6%a7/",
+        "source": "Neth News",
+        "published": 1797665428
+      },
+      "receipts": {}
+    },
+    "48406c69587fd847aafc19a0": {
+      "article": {
+        "id": "48406c69587fd847aafc19a0",
+        "title_si": "හොරණ මාර්ගයක තිබි පුද්ගල මළ සිරුරක් සොයා ගැනේ",
+        "summary_si": "හොරණ, පාන්කඩේ හන්දිය, දකුණු මාහේන ප්‍රදේශයේ මාර්ගයක් අසල තිබී හිසෙහි තුවාල සහිතව සැකකටයුතු ලෙස මියගිය පුද්ගලයෙකුගේ මළ සිරුරක් සොයාගෙන තිබෙනවා. බැල්ලපිටිය ප්‍රදේශයේ තිබී ලේ තැවරුණු යතුරුපැදියක් හොරණ පොලිසිය විසින් පළමු සොයාගෙන ඇති අතර, ඉන් අනතුරුව සිදුකළ විමර්ශනවලදීයි දකුණු මාහේන ප්‍රදේශයේ තිබි මෙම පුද්ගල මළ සිරුර සොයාගෙන ඇත්තේ. එහිදී අදාළ පුද්ගලයාගේ කලිසම් සාක්කුවේ තිබූ ජංගම දුරකථනයක්, ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%84%e0%b7%9c%e0%b6%bb%e0%b6%ab-%e0%b6%b8%e0%b7%8f%e0%b6%bb%e0%b7%8a%e0%b6%9c%e0%b6%ba%e0%b6%9a-%e0%b6%ad%e0%b7%92%e0%b6%b6%e0%b7%92-%e0%b6%b4%e0%b7%94%e0%b6%af%e0%b7%8a%e0%b6%9c%e0%b6%bd/",
+        "source": "Neth News",
+        "published": 1797665567
       },
       "receipts": {}
     }
@@ -30789,7 +30856,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797661986.7428336,
+  "last_scan_at": 1797665870.2860284,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -48235,8 +48302,13 @@
         "source": "Siyatha News",
         "published": 1797500684
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797665870.2860284
     },
     "ce4b8d39d8b084e7375b645e": {
       "at": 1797522683.3749743,
@@ -48266,8 +48338,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797500520
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797665870.2860284
     },
     "276083dba99c2818634690a9": {
       "at": 1797523245.7760985,
@@ -48279,8 +48356,13 @@
         "source": "Siyatha News",
         "published": 1797501025
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797665870.2860284
     },
     "7efce94b6a0c1fea284dba74": {
       "at": 1797523245.7760985,
@@ -56387,7 +56469,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797645887.3425705,
+      "checked_at": 1797666016.3073566,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -57387,7 +57469,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797645905.6155715,
+      "checked_at": 1797666022.297692,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
