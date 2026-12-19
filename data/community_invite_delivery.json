@@ -262,5 +262,17 @@
       "id": "2811",
       "url": null
     }
+  },
+  "youtube-invite:2026-12-19": {
+    "facebook": {
+      "status": "rejected",
+      "id": null,
+      "url": null
+    },
+    "telegram": {
+      "status": "accepted",
+      "id": "2851",
+      "url": null
+    }
   }
 }
