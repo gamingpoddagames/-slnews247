@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797635246.9643476,
+  "checked_at": 1797643549.9529204,
   "configured_feeds": 26,
   "sources": [
     {
@@ -39,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 5
+      "fresh_sinhala": 2
     },
     {
       "source": "Lankadeepa Business",
@@ -55,7 +55,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 0
     },
     {
       "source": "ITN News",
@@ -117,7 +117,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Lanka Truth Sinhala",
@@ -149,7 +149,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Neth Politics",

@@ -30588,6 +30588,17 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "7eb67df2d106e02d291d98c4": {
+      "article": {
+        "id": "7eb67df2d106e02d291d98c4",
+        "title_si": "ඉන්දියාවේ බටහිර බෙංගාල ප්‍රාන්තයේ සිදුවූ ගල් අඟුරු පතල් පිපිරීමෙන් මියගිය පිරිස 42 දක්වා ඉහළට",
+        "summary_si": "ඉන්දියාවේ බටහිර බෙංගාල ප්‍රාන්තයේ සිදුවූ ගල් අඟුරු පතල් පිපිරීමෙන් මියගිය පිරිස 42 දක්වා ඉහළ ගොස් තිබෙනවා. පතල තුළ තිබී තවත් මළ සිරුරු 18ක් සොයා ගැනීමත් සමග එලෙස මියගිය පිරිස ඉහළ ගොස් ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. පසුගිය ඉරිදා අසන්සෝල් නගරය ආසන්නයේ පිහිටි චිනාකුරි අංක 03 ගල් අඟුරු පතලේ මෙම පිපිරීම සිදුවී තිබෙනවා. එහිදී විෂ ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b7%9a-%e0%b6%b6%e0%b6%a7%e0%b7%84%e0%b7%92%e0%b6%bb-%e0%b6%b6%e0%b7%99%e0%b6%82%e0%b6%9c%e0%b7%8f%e0%b6%bd-%e0%b6%b4/",
+        "source": "Neth News",
+        "published": 1797637376
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -30609,7 +30620,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797635246.9643476,
+  "last_scan_at": 1797643549.9529204,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -47842,8 +47853,13 @@
         "source": "Lankadeepa Business",
         "published": 1797492780
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797643549.9529204
     },
     "265f6b48f2e6965153b9a3cb": {
       "at": 1797521179.145357,
@@ -47855,8 +47871,13 @@
         "source": "Lankadeepa Business",
         "published": 1797492960
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797643549.9529204
     },
     "093777914b6ee8cdac268378": {
       "at": 1797521179.145357,
@@ -47868,8 +47889,13 @@
         "source": "Neth News",
         "published": 1797492967
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797643549.9529204
     },
     "19cce255c66184479f5e127b": {
       "at": 1797521179.145357,
@@ -57174,7 +57200,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797632059.6054304,
+      "checked_at": 1797643705.0908787,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -57186,7 +57212,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797632066.8053458,
+      "checked_at": 1797643715.0639305,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
