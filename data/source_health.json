@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797665870.2860284,
+  "checked_at": 1797684249.3136635,
   "configured_feeds": 26,
   "sources": [
     {
@@ -14,9 +14,8 @@
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 200,
-      "entries": 25,
-      "fresh_sinhala": 6
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Dinamina",
@@ -39,7 +38,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 7
+      "fresh_sinhala": 12
     },
     {
       "source": "Lankadeepa Business",
@@ -123,8 +122,9 @@
       "source": "Lanka Truth Sinhala",
       "feed_url": "https://lankatruth.com/si/?feed=rss2",
       "attempts": 1,
-      "http": 401,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 4
     },
     {
       "source": "Lankadeepa Politics",
@@ -140,7 +140,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 3
     },
     {
       "source": "Neth International",
@@ -148,7 +148,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 1
     },
     {
       "source": "Neth Politics",
@@ -186,22 +186,25 @@
       "source": "Lanka Truth World",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=3",
       "attempts": 1,
-      "http": 401,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0
     },
     {
       "source": "Lanka Truth Economy",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=5",
       "attempts": 1,
-      "http": 401,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 0
     },
     {
       "source": "Lanka Truth Sport",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6",
       "attempts": 1,
-      "http": 401,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 24,
+      "fresh_sinhala": 1
     }
   ]
 }
