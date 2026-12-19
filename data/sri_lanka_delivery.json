@@ -31284,7 +31284,8 @@
         "source": "Divaina",
         "published": 1797704700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "0e9996fb67793cd70e71f337": {
       "article": {
@@ -31295,7 +31296,8 @@
         "source": "Divaina",
         "published": 1797704760
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "039fb45900d75d28d16e7e2f": {
       "article": {
@@ -31306,7 +31308,8 @@
         "source": "Divaina",
         "published": 1797705000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b089c63e8322e1c09aa8198b": {
       "article": {
@@ -31317,7 +31320,8 @@
         "source": "Divaina",
         "published": 1797705000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b6e232ccbde33bc1122d0201": {
       "article": {
@@ -31328,7 +31332,8 @@
         "source": "Divaina",
         "published": 1797705000
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -31350,7 +31355,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797711770.8550487,
+  "last_scan_at": 1797712665.4163897,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -49753,8 +49758,13 @@
         "source": "Siyatha News",
         "published": 1797569626
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797712665.4163897
     },
     "893a77ecce4bb5ce3012b391": {
       "at": 1797581998.2088315,
@@ -49766,8 +49776,13 @@
         "source": "Siyatha News",
         "published": 1797569802
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797712665.4163897
     },
     "2d751438092276bf5fefe737": {
       "at": 1797581998.2088315,
@@ -49779,8 +49794,13 @@
         "source": "Siyatha News",
         "published": 1797570002
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797712665.4163897
     },
     "e98df55d8adec972e8b05043": {
       "at": 1797581998.2088315,
@@ -57038,7 +57058,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797702835.026388,
+      "checked_at": 1797712805.1900597,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -58038,7 +58058,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797702844.6949532,
+      "checked_at": 1797712810.2322247,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
