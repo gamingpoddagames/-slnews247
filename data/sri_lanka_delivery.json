@@ -30646,7 +30646,13 @@
         "source": "Divaina",
         "published": 1797629940
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2891",
+          "at": 1797789597.5269513,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8c0de49709491337eaf55b0c": {
@@ -30658,7 +30664,13 @@
         "source": "Divaina",
         "published": 1797629940
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2892",
+          "at": 1797789597.5269513,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7eb67df2d106e02d291d98c4": {
@@ -30670,7 +30682,13 @@
         "source": "Neth News",
         "published": 1797637376
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2893",
+          "at": 1797789597.5269513,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "cc87de50df6ade6e6533d714": {
@@ -30682,7 +30700,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797644220
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2894",
+          "at": 1797789597.5269513,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3587869a6298c6870265fdd7": {
@@ -30694,7 +30718,13 @@
         "source": "Neth News",
         "published": 1797645288
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2895",
+          "at": 1797789597.5269513,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c956c043a3961616ca6c0594": {
@@ -31808,6 +31838,50 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "18b620952012bd41a71b034a": {
+      "article": {
+        "id": "18b620952012bd41a71b034a",
+        "title_si": "කළහකාරී ලෙස හැසිරුණු සූර්වූ පාසල් සිසුහු සිව්දෙනා හැටන්හිදී අත්අඩංගුවට",
+        "summary_si": "අධික ලෙස බීමත්ව කලහකාරී ලෙස හැසිරෙමින් පුද්ගලයන්ට පහරදීමට තැත්කළේ යැයි කියන පාසල් ළමුන් සිව් දෙනකු හැටන් පොලිසිය මගින් පෙරේදා (19 දා) පොලිස් භාරයට ගෙන ඇත.",
+        "link": "https://www.divaina.lk/provincial-news/122184",
+        "source": "Divaina",
+        "published": 1797766920
+      },
+      "receipts": {}
+    },
+    "3b65906f2b411de29376014b": {
+      "article": {
+        "id": "3b65906f2b411de29376014b",
+        "title_si": "උත්සව සමයට විශේෂ බස් සේවා හෙට සිට, ලංගම නිවාඩුත් අවලංගුයි",
+        "summary_si": "උත්සව සමය වෙනුවෙන් හෙට සිට විශේෂ ප්‍රවාහන සේවා ක්‍රියාත්මක බව ශ්‍රී ලංකා ගමනාගමන මණ්ඩලය පවසයි. ඒ වෙනුවෙන් අමතර බස් රථ 150 ක් ධාවනයට එක් කර ඇති බව එහි ප්‍රධාන මෙහෙයුම් අධිකාරි සංඛ වීරසූරිය සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/උත්සව-සමයට-විශේෂ-බස්-සේවා-හෙට-සිට--ලංගම-නිවාඩුත්-අවලංගුයි/1-702354",
+        "source": "Lankadeepa Latest",
+        "published": 1797776280
+      },
+      "receipts": {}
+    },
+    "449551f726b2543faba9ed78": {
+      "article": {
+        "id": "449551f726b2543faba9ed78",
+        "title_si": "සරසවි සිසුවිය මහවැලි ගඟේ ගසාන යද්දී බේරා ගැනෙති",
+        "summary_si": "පේරාදෙනිය විශ්ව විද්‍යාලයේ ඉගෙනුම ලබන විසි හතර හැවිරිදිි සිසුවියක මහවැලි ගඟේ ගසාන යද්දී ගඟ මැදට වැටී තිබූ ගසක අත්තක රැඳී සිටියදී නිරුපද්‍රිතව මුදවා ගත් බව පේරාදෙනිය පොලිසිය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සරසවි-සිසුවිය-මහවැලි-ගඟේ-ගසාන-යද්දී-බේරා-ගැනෙති/1-702355",
+        "source": "Lankadeepa Latest",
+        "published": 1797779640
+      },
+      "receipts": {}
+    },
+    "f0f47ff66da37e23dc5b5d9a": {
+      "article": {
+        "id": "f0f47ff66da37e23dc5b5d9a",
+        "title_si": "මහ ථෙරවරු දෙනමකට “සම්මාන පණ්ඩිත’’ උපාධිය",
+        "summary_si": "ශ්‍රී ලංකා ප්‍රාචීන භාෂෝපකාර සමාගමේ ප්‍රාචීන පණ්ඩිත උපාධි ප්‍රදානෝත්සවය ජනාධිපති අනුර කුමාර දිසානායක මහතාගේ ප්‍රධානත්වයෙන් අද (20) පස්වරුවේ කොළඹ බණ්ඩාරනායක අනුස්මරණ ජාත්‍යන්තර සම්මන්ත්‍රණ ශාලාවේදී පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහ-ථෙරවරු-දෙනමකට-“සම්මාන-පණ්ඩිත’’-උපාධිය/1-702356",
+        "source": "Lankadeepa Latest",
+        "published": 1797780000
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -31829,7 +31903,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797775865.709128,
+  "last_scan_at": 1797789597.5269513,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -58584,7 +58658,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797774758.608784,
+      "checked_at": 1797789633.8233733,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -58596,7 +58670,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797774763.841627,
+      "checked_at": 1797789639.136231,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
