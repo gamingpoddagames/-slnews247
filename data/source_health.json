@@ -1,20 +1,22 @@
 {
-  "checked_at": 1797732630.4838128,
+  "checked_at": 1797753329.925243,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "attempts": 1,
-      "http": 429,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 1,
+      "fresh_sinhala": 1
     },
     {
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 403,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 7
     },
     {
       "source": "Dinamina",
@@ -29,7 +31,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 10,
-      "fresh_sinhala": 10
+      "fresh_sinhala": 0
     },
     {
       "source": "Lankadeepa Latest",
@@ -37,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 7
+      "fresh_sinhala": 11
     },
     {
       "source": "Lankadeepa Business",
@@ -115,15 +117,14 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 5
     },
     {
       "source": "Lanka Truth Sinhala",
       "feed_url": "https://lankatruth.com/si/?feed=rss2",
       "attempts": 1,
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Lankadeepa Politics",
@@ -139,7 +140,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Neth International",
@@ -185,25 +186,22 @@
       "source": "Lanka Truth World",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=3",
       "attempts": 1,
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Lanka Truth Economy",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=5",
       "attempts": 1,
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Lanka Truth Sport",
       "feed_url": "https://lankatruth.com/si/?feed=rss2&cat=6",
       "attempts": 1,
-      "http": 200,
-      "entries": 24,
-      "fresh_sinhala": 0
+      "http": 403,
+      "error": "HTTPError"
     }
   ]
 }
