@@ -30309,7 +30309,13 @@
         "source": "Lankadeepa Business",
         "published": 1797587520
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2879",
+          "at": 1797753655.5128212,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a3794eb2e8a825689ac4cb08": {
@@ -30321,7 +30327,13 @@
         "source": "Lankadeepa Business",
         "published": 1797588060
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2880",
+          "at": 1797753655.5128212,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "cda573a898f33bafc3f04e06": {
@@ -31480,7 +31492,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797735720
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "76b864c050258776a2f55da4": {
       "article": {
@@ -31491,7 +31504,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797735840
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d6ea162f6d4fc09187c9f44e": {
       "article": {
@@ -31502,7 +31516,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797740340
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "75ffb01eebbb7ef77165ccb6": {
       "article": {
@@ -31513,7 +31528,8 @@
         "source": "Neth News",
         "published": 1797740382
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "744aa28cae823e53cf1d0706": {
       "article": {
@@ -31524,7 +31540,8 @@
         "source": "Neth News",
         "published": 1797741655
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b3d70ebfea6e7fb0b3e0cd51": {
       "article": {
@@ -31535,7 +31552,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797747060
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a999ec418f4f8cfeb7606839": {
       "article": {
@@ -31546,7 +31564,8 @@
         "source": "Ada Derana Sinhala",
         "published": 1797750375
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "34434cd4071577536bb4a244": {
       "article": {
@@ -31557,7 +31576,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797751680
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -31579,7 +31599,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797753329.925243,
+  "last_scan_at": 1797753655.5128212,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57322,7 +57342,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797732655.5083184,
+      "checked_at": 1797753684.9817092,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -58322,7 +58342,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797732660.1830478,
+      "checked_at": 1797753689.3342795,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
