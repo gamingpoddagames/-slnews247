@@ -31334,6 +31334,17 @@
       },
       "receipts": {},
       "uncertain": {}
+    },
+    "db57b0b4bebce787c5cb104c": {
+      "article": {
+        "id": "db57b0b4bebce787c5cb104c",
+        "title_si": "ළමුන්ට සලකන ආකාරය සමාජ වටිනාකම් පෙන්වන තැනක්",
+        "summary_si": "ළමුන්ට ගරු කිරීම, ඔවුන් ආරක්ෂා කිරීම සහ අවස්ථා සැලසීමෙන් සමාජයක වටිනාකම් පිළිබිඹු වන බවත්, ඒ සඳහා රජයන්, ප්‍රජාවන් සහ රොටරි වැනි සංවිධාන එකට එක්විය යුතු බවත් අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ළමුන්ට-සලකන-ආකාරය-සමාජ-වටිනාකම්-පෙන්වන-තැනක්/1-702333",
+        "source": "Lankadeepa Latest",
+        "published": 1797730560
+      },
+      "receipts": {}
     }
   },
   "videos": {
@@ -31355,7 +31366,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797722967.2010984,
+  "last_scan_at": 1797732021.3042984,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -49884,8 +49895,13 @@
         "source": "Divaina",
         "published": 1797574289
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797732021.3042984
     },
     "1681a0621cf95b4fab613a66": {
       "at": 1797600501.690801,
@@ -49897,8 +49913,13 @@
         "source": "Lankadeepa Latest",
         "published": 1797574800
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivery_needs_review",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "unconfirmed_or_failed"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797732021.3042984
     },
     "890a5ba7c1541c73ffc9dc28": {
       "at": 1797600501.690801,
@@ -58100,7 +58121,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797722135.980813,
+      "checked_at": 1797732126.7138307,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -58112,7 +58133,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797722141.199339,
+      "checked_at": 1797732153.0919473,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
