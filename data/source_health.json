@@ -1,20 +1,22 @@
 {
-  "checked_at": 1797753655.5128212,
+  "checked_at": 1797774725.7267187,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "attempts": 1,
-      "http": 429,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 1,
+      "fresh_sinhala": 1
     },
     {
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 403,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 14
     },
     {
       "source": "Dinamina",
@@ -37,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 11
+      "fresh_sinhala": 12
     },
     {
       "source": "Lankadeepa Business",
@@ -115,7 +117,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 5
+      "fresh_sinhala": 9
     },
     {
       "source": "Lanka Truth Sinhala",
@@ -139,7 +141,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 6
     },
     {
       "source": "Neth International",
