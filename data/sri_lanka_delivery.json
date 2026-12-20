@@ -31674,7 +31674,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797753660
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d57d1f2d351bc106df6f08c8": {
       "article": {
@@ -31685,7 +31686,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797753900
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "aeeef43e98cd95183919358f": {
       "article": {
@@ -31696,7 +31698,8 @@
         "source": "Neth Sports",
         "published": 1797754602
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8f20bbed7c2db61497cb9d5d": {
       "article": {
@@ -31707,7 +31710,8 @@
         "source": "Neth News",
         "published": 1797755007
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9470625d4229c1f762e2ba76": {
       "article": {
@@ -31718,7 +31722,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797755280
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "a6c6f0b7b9ca88646e94c179": {
       "article": {
@@ -31729,7 +31734,8 @@
         "source": "Neth News",
         "published": 1797755817
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7d7fb303ffe69e277c433b88": {
       "article": {
@@ -31740,7 +31746,8 @@
         "source": "Neth News",
         "published": 1797756446
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "246babcb6c3caf252380d8f9": {
       "article": {
@@ -31751,7 +31758,8 @@
         "source": "Neth News",
         "published": 1797760879
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e608ce5db3ddecd86d55c441": {
       "article": {
@@ -31762,7 +31770,8 @@
         "source": "Neth News",
         "published": 1797762114
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "769bd7bbca906f591a89e294": {
       "article": {
@@ -31773,7 +31782,8 @@
         "source": "Neth News",
         "published": 1797763924
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "da71645374f70dc5d9eb2996": {
       "article": {
@@ -31784,7 +31794,8 @@
         "source": "Neth News",
         "published": 1797768642
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c3970d7fdeafbe1013f3f776": {
       "article": {
@@ -31795,7 +31806,8 @@
         "source": "Neth News",
         "published": 1797769011
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -31817,7 +31829,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797774725.7267187,
+  "last_scan_at": 1797775865.709128,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57560,7 +57572,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797753684.9817092,
+      "checked_at": 1797775885.1997902,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -58560,7 +58572,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797753689.3342795,
+      "checked_at": 1797775910.2686398,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
