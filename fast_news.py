@@ -771,15 +771,21 @@ def route_tiktok(state, articles, now, preview, report):
             if a.get('id'):
                 tiktok_articles.setdefault(a['id'], a)
         if use_vidiq:
-            # Preserve Buffer's video-only policy and exact Telegram delivery gate.
+            # Only Telegram-confirmed media may enter the mirror.
             tiktok_articles = {
                 ident: item['article'] for ident, item in state.get('reels', {}).items()
                 if (item.get('article') or {}).get('id') == ident
                 and item.get('destinations', {}).get('telegram') == 'accepted'
             }
+            for ident, record in state.get('stories', {}).items():
+                receipt = record.get('receipts', {}).get('telegram') or {}
+                article = record.get('article') or {}
+                if (receipt.get('id') and article.get('id') == ident
+                        and 0 <= now - receipt.get('at', 0) <= 43200):
+                    tiktok_articles.setdefault(ident, article)
         report['tiktok_direct'] = publish_tiktok(
             state, list(tiktok_articles.values()), now, preview=preview, save=save,
-            max_items=2 if use_vidiq else 3)
+            max_items=12 if use_vidiq else 3)
     except Exception as exc:
         report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
     if use_vidiq:
@@ -883,12 +889,6 @@ def main():
     if os.getenv('SLNEWS_TIKTOK_PROVIDER', 'buffer') == 'vidiq':
         direct = report['tiktok_direct']
         report['tiktok'] = direct.get('status', 'unknown')
-        if direct.get('status') == 'no_new_items':
-            accepted = [r.get('article') or {} for r in state.get('reels', {}).values()
-                        if r.get('destinations', {}).get('telegram') == 'accepted']
-            if accepted and all(isinstance(a.get('published'), (int, float))
-                                and now - a['published'] > 43200 for a in accepted):
-                direct['reason'] = 'all_telegram_reels_older_than_12h'
     try:
         from slnews_youtube_direct import publish_news_youtube
         report['youtube_shorts'] = publish_news_youtube(state, now, preview=preview, save=save)
