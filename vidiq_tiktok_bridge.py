@@ -319,10 +319,11 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
     if 0 <= now - state.get('vidiq_tiktok_limit_at', -86400) < 86400:
         return dict(result, status='platform_limit')
     save = save or (lambda _: None)
+    mirror = os.getenv("SLNEWS_TIKTOK_PROVIDER") == "vidiq"
     candidates = {}
     for article in articles:
         ident = str(article.get("id", ""))
-        if not re.fullmatch(r"[a-f0-9]{24}", ident) or not 0 <= now - article.get("published", 0) <= 43200:
+        if not re.fullmatch(r"[a-f0-9]{24}", ident):
             continue
         official = state.get("tiktok_news", {}).get(ident, {})
         if ident in state.get("buffer_tiktok", {}) or official.get("publish_id") or official.get("status") not in (None, "queued"):
@@ -334,12 +335,23 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         reel = state.get("reels", {}).get(ident, {})
         destinations = reel.get("destinations", {})
         kind = "reel" if any(v == "accepted" for v in destinations.values()) else "photo"
+        timestamp = article.get("published", 0)
+        if mirror:
+            receipt = record.get("receipts", {}).get("telegram") or {}
+            video = destinations.get("telegram") == "accepted" and reel.get("status") != "delivered_earlier"
+            if not video and not receipt.get("id"):
+                continue
+            kind = "reel" if video else "photo"
+            timestamp = max(receipt.get("at", 0) if receipt.get("id") else 0,
+                            reel.get("last_attempt_at", 0) if video else 0)
+        if not 0 <= now - timestamp <= 43200:
+            continue
         from event_media_policy import required, eligible
         if required() and (kind != 'reel' or not eligible(reel)):
             continue
         # The owner wants the actual Telegram video shared. Do not let a photo
         # consume this story's single TikTok receipt while its reel is queued.
-        if kind == "photo" and reel.get("status") in ("queued", "render_failed"):
+        if not mirror and kind == "photo" and reel.get("status") in ("queued", "render_failed"):
             continue
         candidates[ident] = (article, kind)
     if not candidates:
