@@ -880,6 +880,15 @@ def main():
                                      'error': type(exc).__name__}
         print('TikTok integration:', type(exc).__name__)
     route_tiktok(state, articles, now, preview, report)
+    if os.getenv('SLNEWS_TIKTOK_PROVIDER', 'buffer') == 'vidiq':
+        direct = report['tiktok_direct']
+        report['tiktok'] = direct.get('status', 'unknown')
+        if direct.get('status') == 'no_new_items':
+            accepted = [r.get('article') or {} for r in state.get('reels', {}).values()
+                        if r.get('destinations', {}).get('telegram') == 'accepted']
+            if accepted and all(isinstance(a.get('published'), (int, float))
+                                and now - a['published'] > 43200 for a in accepted):
+                direct['reason'] = 'all_telegram_reels_older_than_12h'
     try:
         from slnews_youtube_direct import publish_news_youtube
         report['youtube_shorts'] = publish_news_youtube(state, now, preview=preview, save=save)
