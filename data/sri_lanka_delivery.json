@@ -32164,7 +32164,8 @@
         "source": "Lankadeepa Latest",
         "published": 1797815880
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "8cf856fc590a9cf9eb4bef2d": {
       "article": {
@@ -32175,7 +32176,8 @@
         "source": "Neth News",
         "published": 1797818136
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "2e3f79d53cc8eabe447f190d": {
       "article": {
@@ -32186,7 +32188,8 @@
         "source": "Neth News",
         "published": 1797818619
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "faa20c9dc94de4270a3784ff": {
       "article": {
@@ -32197,7 +32200,8 @@
         "source": "Neth News",
         "published": 1797819210
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "199531d77df09b98c4195e28": {
       "article": {
@@ -32208,7 +32212,19 @@
         "source": "Lankadeepa Latest",
         "published": 1797820380
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2924",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216583318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "9ca9244b012dbfbb67206d29": {
       "article": {
@@ -32219,7 +32235,19 @@
         "source": "Neth News",
         "published": 1797821101
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2923",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216487318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "032e71baba9f5ce2358db2c8": {
       "article": {
@@ -32230,7 +32258,19 @@
         "source": "Neth News",
         "published": 1797823656
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2922",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216391318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "3a9ff16fb26c9b211f89aa96": {
       "article": {
@@ -32241,7 +32281,19 @@
         "source": "Neth News",
         "published": 1797823784
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2921",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216283318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "6de01dd7323ac1a36b80f9d2": {
       "article": {
@@ -32252,7 +32304,19 @@
         "source": "Neth News",
         "published": 1797823939
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2920",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216181318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "126d45af6bee2c26d3763302": {
       "article": {
@@ -32263,7 +32327,19 @@
         "source": "Neth News",
         "published": 1797826612
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2919",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216103318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "95a72e52ea3aa1b30fc5d790": {
       "article": {
@@ -32274,7 +32350,42 @@
         "source": "Lankadeepa Latest",
         "published": 1797830580
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "2918",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132216019318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9b1ea6d5fe5034d767ad8674": {
+      "article": {
+        "id": "9b1ea6d5fe5034d767ad8674",
+        "title_si": "රෝහිත අබේගුණවර්ධන දුව අල්ලස් කොමිසමට",
+        "summary_si": "පාර්ලිමේන්තු මන්ත්‍රී රෝහිත අබේගුණවර්ධන මහතාගේ දියණිය අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිෂන් සභාව වෙත පැමිණ තිබේ. වත්කම් හා බැරකම් සම්බන්ධයෙන් වන ප්‍රකාශයක් ලබාදීම සඳහා අල්ලස් කොමිසම විසින් සිදුකළ කැඳවීමකට අනුව ඇය අද (21) පෙරවරුවේ අල්ලස් කොමිසම වෙත පැමිණි ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122322",
+        "source": "Divaina",
+        "published": 1797831595
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2917",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132215941318605",
+          "at": 1797832732.3849666,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -32296,7 +32407,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797831334.674657,
+  "last_scan_at": 1797832732.3849666,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -51038,6 +51149,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "9b1ea6d5fe5034d767ad8674": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "9b1ea6d5fe5034d767ad8674",
+        "title_si": "රෝහිත අබේගුණවර්ධන දුව අල්ලස් කොමිසමට",
+        "summary_si": "පාර්ලිමේන්තු මන්ත්‍රී රෝහිත අබේගුණවර්ධන මහතාගේ දියණිය අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිෂන් සභාව වෙත පැමිණ තිබේ. වත්කම් හා බැරකම් සම්බන්ධයෙන් වන ප්‍රකාශයක් ලබාදීම සඳහා අල්ලස් කොමිසම විසින් සිදුකළ කැඳවීමකට අනුව ඇය අද (21) පෙරවරුවේ අල්ලස් කොමිසම වෙත පැමිණි ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122322",
+        "source": "Divaina",
+        "published": 1797831595
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797832732.3849666,
+      "facebook_receipt": {
+        "id": "1631514145448372",
+        "story_accepted": true,
+        "at": 1797832732.3849666
+      }
+    },
+    "95a72e52ea3aa1b30fc5d790": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "95a72e52ea3aa1b30fc5d790",
+        "title_si": "බසයක් පෙරළී 9ට තුවාල",
+        "summary_si": "මස්කෙළිය සිට හැටන් බලා ධාවනය කරමින් තිබූ පෞද්ගලික මගී ප්‍රවාහන බස් රථයක් අද (21) පෙ. ව. 09. 15 ට පමණ මස්කෙළිය-හැටන් ප්‍රධාන මාර්ගයේ, ග්ලෙන්ටිල්ට් තේ වතුයායේ 18/05 බෝක්කුව අසලදී මාර්ගයෙන් ඉවතට පෙරළී එහි ගමන් ගත් මගීන් 09 දෙනෙක් තුවාල ලබා මස්කෙළිය ප්‍රාදේශිය රෝහල වෙත ඇතුළත් කළ බව මස්කෙළිය පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බසයක්-පෙරළී-9ට-තුවාල/1-702366",
+        "source": "Lankadeepa Latest",
+        "published": 1797830580
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797832732.3849666,
+      "facebook_receipt": {
+        "id": "994040653549148",
+        "story_accepted": true,
+        "at": 1797832732.3849666
+      }
+    },
+    "126d45af6bee2c26d3763302": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "126d45af6bee2c26d3763302",
+        "title_si": "අනවසර විදුලි රැහැනක ගැටී පුද්ගලයෙකු ජීවිතක්‍ෂයට – සැකකරුවෙකුත් අත්අඩංගුවට",
+        "summary_si": "තිරප්පනේ, පෑතිස්රඹෑව ප්‍රදේශයේදී අනවසර විදුලි රැහැනක ගැටී පුද්ගලයෙකු මියගොස් තිබෙනවා. මියගිය පුද්ගලයා එම ප්‍රදේශයේම පදිංචි 35 හැවිරිදි අයෙකු වන බවයි පොලිසිය පැවසුවේ. අනවසර විදුලි රැහැන ඇද තිබූ 52 හැවිරිදි සැකකරු පොලිසිය මගින් අත්අඩංගුවට ගෙන තිබෙනවා. සිද්ධිය සම්බන්ධයෙන් තිරප්පනේ පොලිසිය වැඩිදුර විමර්ශන සිදු කරනු ලබනවා.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b1%e0%b7%80%e0%b7%83%e0%b6%bb-%e0%b7%80%e0%b7%92%e0%b6%af%e0%b7%94%e0%b6%bd%e0%b7%92-%e0%b6%bb%e0%b7%90%e0%b7%84%e0%b7%90%e0%b6%b1%e0%b6%9a-%e0%b6%9c%e0%b7%90%e0%b6%a7%e0%b7%93-3/",
+        "source": "Neth News",
+        "published": 1797826612
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797832732.3849666,
+      "facebook_receipt": {
+        "id": "2303209140578936",
+        "story_accepted": true,
+        "at": 1797832732.3849666
+      }
+    },
+    "6de01dd7323ac1a36b80f9d2": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "6de01dd7323ac1a36b80f9d2",
+        "title_si": "ඉන්දු-පාකිස්ථාන දේශසීමාවේ ඩ්‍රෝන මත්ද්‍රව්‍ය ජාවාරම ඉහළට — පන්ජාබ්හි හෙරොයින් අත්අඩංගුවට ගැනීම් තුන් ගුණයකින් වැඩියි",
+        "summary_si": "ඉන්දියාවේ පන්ජාබ් ප්‍රාන්තයේ දේශසීමා හරහා ඩ්‍රෝන යානා මඟින් සිදු කෙරෙන හෙරොයින් ජාවාරම ශීඝ්‍රයෙන් ඉහළ ගොස් ඇති බව විදෙස් මාධ්‍ය පවසනවා. 2026 වසරේ මුල් මාස 11 තුළ ඩ්‍රෝන මඟින් හෙළු හෙරොයින් තොගවලින්, 2025 මුළු වසරටම වඩා තුන් ගුණයකට වැඩි ප්‍රමාණයක් අත්අඩංගුවට ගෙන ඇති බව ඉන්දීය දේශසීමා ආරක්ෂක බලකා දත්ත පෙන්වා දෙනවා. එමෙන්ම අටාරි ප්‍රදේශයේ වැටලීමකදී හෙරොයින් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94-%e0%b6%b4%e0%b7%8f%e0%b6%9a%e0%b7%92%e0%b7%83%e0%b7%8a%e0%b6%ae%e0%b7%8f%e0%b6%b1-%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%83%e0%b7%93%e0%b6%b8%e0%b7%8f%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1797823939
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3a9ff16fb26c9b211f89aa96": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "3a9ff16fb26c9b211f89aa96",
+        "title_si": "ගොඩකවෙල රිය අනතුරක් – තරුණයෙකුට දිවි අහිමි වෙයි",
+        "summary_si": "රත්නපුර – ඇඹිලිපිටිය මාර්ගයේ ගොඩකවෙල ප්‍රදේශයේදී සිදු වූ රිය අනතුරකින් තරුණයෙකු මියගොස් තිබෙනවා. කිලෝමීටර් 31 කණුව ආසන්නයේදී රත්නපුර දෙසට ධාවනය වූ මෝටර් රථයක්, මාර්ගය අයිනේ නවතා තිබූ ලොරි රථයක ගැටීමෙන් මෙම අනතුර සිදුව ඇති බවයි පොලීසිය පැවසුවේ. අනතුරෙන් තුවාල ලැබූ මෝටර් රථයේ ගමන්ගත් තරුණයෙකු පල්ලේබැද්ද රෝහලට ඇතුළත් කිරීමෙන් පසු මියගොස් තිබෙනවා. ඔහු ඉබ්බාගමුව ප්‍රදේශයේ පදිංචි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9c%e0%b7%9c%e0%b6%a9%e0%b6%9a%e0%b7%80%e0%b7%99%e0%b6%bd-%e0%b6%bb%e0%b7%92%e0%b6%ba-%e0%b6%85%e0%b6%b1%e0%b6%ad%e0%b7%94%e0%b6%bb%e0%b6%9a%e0%b7%8a-%e0%b6%ad%e0%b6%bb%e0%b7%94%e0%b6%ab/",
+        "source": "Neth News",
+        "published": 1797823784
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "032e71baba9f5ce2358db2c8": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "032e71baba9f5ce2358db2c8",
+        "title_si": "මැදපෙරදිග ප්‍රහාර අවදානම හේතුවෙන් ලෝක වෙළෙඳපොළේ බොරතෙල් මිල ඉහළට – බ්‍රෙන්ට් බැරලයක් ඩොලර් 90.50ක් වෙයි",
+        "summary_si": "මැදපෙරදිග කලාපයේ තෙල් හා ගෑස් පහසුකම් සහ ඉන්ධන ප්‍රවාහන නෞකාවලට එල්ල වන ප්‍රහාර අවදානම හේතුවෙන් ලෝක වෙළෙඳපොළේ බොරතෙල් මිල ඉහළ ගොස් තිබෙනවා. අද (21) ගනුදෙනු ආරම්භයේදී බ්‍රෙන්ට් බොරතෙල් බැරලයක මිල සියයට 0. 53කින් ඉහළ ගොස් ඩොලර් 90. 50ක් වූ අතර, අමෙරිකානු WTI බොරතෙල් බැරලයක් සියයට 0. 62ක වැඩිවීමක් සමඟ ඩොලර් 81. 19ක් ලෙස සටහන් වුණා. පසුගිය සතියේදී බ්‍රෙන්ට් මිල ... මැදපෙරදිග ප්‍රහාර අවදානම හේතුවෙන් ලෝක වෙළෙඳපොළේ බොරතෙල් මිල ඉහළට – බ්‍රෙන්ට් බැරලයක් ඩොලර් 90.",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b8%e0%b7%90%e0%b6%af%e0%b6%b4%e0%b7%99%e0%b6%bb%e0%b6%af%e0%b7%92%e0%b6%9c-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%84%e0%b7%8f%e0%b6%bb-%e0%b6%85%e0%b7%80%e0%b6%af%e0%b7%8f%e0%b6%b1%e0%b6%b8/",
+        "source": "Neth News",
+        "published": 1797823656
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9ca9244b012dbfbb67206d29": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "9ca9244b012dbfbb67206d29",
+        "title_si": "එළඹෙන උත්සව සමය වෙනුවෙන් මව්පියන්ට විශේෂ දැනුම් දීමක්",
+        "summary_si": "එළඹෙන උත්සව සමයේදී ගිනිකෙළි භාවිතය ඇතුළු විවිධ හේතු නිසා දරුවන්ට සිදුවිය හැකි අනතුරු වළක්වා ගැනීමට විශේෂ අවධානයක් යොමු කරන ලෙස සෞඛ්‍ය අංශ මව්පියන්ගෙන් ඉල්ලීමක් කරනවා. කුඩා දරුවන්ට රතිඤ්ඤා සහ අනෙකුත් ගිනිකෙළි භාවිත කිරීමට ඉඩ නොදෙන ලෙසයි කොළඹ රිජ්වේ ආර්යා ළමා රෝහලේ විශේෂඥ වෛද්‍ය දීපාල් පෙරේරා මහතා පැවසුවේ. ඒවායින් දරුවන්ගේ ඇඟිලි සහ අත්වලට තුවාල, පිළිස්සුම් මෙන්ම ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%91%e0%b7%85%e0%b6%b9%e0%b7%99%e0%b6%b1-%e0%b6%8b%e0%b6%ad%e0%b7%8a%e0%b7%83%e0%b7%80-%e0%b7%83%e0%b6%b8%e0%b6%ba-%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b7%94%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1797821101
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "199531d77df09b98c4195e28": {
+      "at": 1797832732.3849666,
+      "article": {
+        "id": "199531d77df09b98c4195e28",
+        "title_si": "මුහුදේ දිය නෑමට ගිය තරුණයෙක් අතුරුදන්",
+        "summary_si": "මුලතිව් මාතලන් මුහුදු තීරයේ දිය නෑමට ගිය තරුණයෙකු මුහුදේ ගිලි අතුරුදන්ව තිබේ. මෙලෙස අතුරුදන්ව ඇත්තේ වයස අවුරුදු 19 ක්‌ පමණ වන ජිවසුදන් දනුෂ්දරන් නැමති තරුණයෙකි. අදාළ තරුණයා මුලතිව් පුඩුකුඩියිරිප්පු කයිවේලි ප්‍රදේශයේ පදිංචි කරුවෙකු වන අතර එම ප්‍රදේශයේ තරුණයින් පිරිසක් සමග මෙසේ දිය නෑමට ගොස් තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/මුහුදේ-දිය-නෑමට-ගිය-තරුණයෙක්-අතුරුදන්/1-702365",
+        "source": "Lankadeepa Latest",
+        "published": 1797820380
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -56957,6 +57202,42 @@
       },
       "status": "queued",
       "queued_at": 1797831334.674657
+    },
+    "9b1ea6d5fe5034d767ad8674": {
+      "article": {
+        "id": "9b1ea6d5fe5034d767ad8674",
+        "title_si": "රෝහිත අබේගුණවර්ධන දුව අල්ලස් කොමිසමට",
+        "summary_si": "පාර්ලිමේන්තු මන්ත්‍රී රෝහිත අබේගුණවර්ධන මහතාගේ දියණිය අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිෂන් සභාව වෙත පැමිණ තිබේ. වත්කම් හා බැරකම් සම්බන්ධයෙන් වන ප්‍රකාශයක් ලබාදීම සඳහා අල්ලස් කොමිසම විසින් සිදුකළ කැඳවීමකට අනුව ඇය අද (21) පෙරවරුවේ අල්ලස් කොමිසම වෙත පැමිණි ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122322",
+        "source": "Divaina",
+        "published": 1797831595
+      },
+      "status": "queued",
+      "queued_at": 1797832732.3849666
+    },
+    "95a72e52ea3aa1b30fc5d790": {
+      "article": {
+        "id": "95a72e52ea3aa1b30fc5d790",
+        "title_si": "බසයක් පෙරළී 9ට තුවාල",
+        "summary_si": "මස්කෙළිය සිට හැටන් බලා ධාවනය කරමින් තිබූ පෞද්ගලික මගී ප්‍රවාහන බස් රථයක් අද (21) පෙ. ව. 09. 15 ට පමණ මස්කෙළිය-හැටන් ප්‍රධාන මාර්ගයේ, ග්ලෙන්ටිල්ට් තේ වතුයායේ 18/05 බෝක්කුව අසලදී මාර්ගයෙන් ඉවතට පෙරළී එහි ගමන් ගත් මගීන් 09 දෙනෙක් තුවාල ලබා මස්කෙළිය ප්‍රාදේශිය රෝහල වෙත ඇතුළත් කළ බව මස්කෙළිය පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බසයක්-පෙරළී-9ට-තුවාල/1-702366",
+        "source": "Lankadeepa Latest",
+        "published": 1797830580
+      },
+      "status": "queued",
+      "queued_at": 1797832732.3849666
+    },
+    "126d45af6bee2c26d3763302": {
+      "article": {
+        "id": "126d45af6bee2c26d3763302",
+        "title_si": "අනවසර විදුලි රැහැනක ගැටී පුද්ගලයෙකු ජීවිතක්‍ෂයට – සැකකරුවෙකුත් අත්අඩංගුවට",
+        "summary_si": "තිරප්පනේ, පෑතිස්රඹෑව ප්‍රදේශයේදී අනවසර විදුලි රැහැනක ගැටී පුද්ගලයෙකු මියගොස් තිබෙනවා. මියගිය පුද්ගලයා එම ප්‍රදේශයේම පදිංචි 35 හැවිරිදි අයෙකු වන බවයි පොලිසිය පැවසුවේ. අනවසර විදුලි රැහැන ඇද තිබූ 52 හැවිරිදි සැකකරු පොලිසිය මගින් අත්අඩංගුවට ගෙන තිබෙනවා. සිද්ධිය සම්බන්ධයෙන් තිරප්පනේ පොලිසිය වැඩිදුර විමර්ශන සිදු කරනු ලබනවා.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b1%e0%b7%80%e0%b7%83%e0%b6%bb-%e0%b7%80%e0%b7%92%e0%b6%af%e0%b7%94%e0%b6%bd%e0%b7%92-%e0%b6%bb%e0%b7%90%e0%b7%84%e0%b7%90%e0%b6%b1%e0%b6%9a-%e0%b6%9c%e0%b7%90%e0%b6%a7%e0%b7%93-3/",
+        "source": "Neth News",
+        "published": 1797826612
+      },
+      "status": "queued",
+      "queued_at": 1797832732.3849666
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -58209,7 +58490,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797814052.878972,
+      "checked_at": 1797832941.2718894,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -59209,7 +59490,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797814065.6560798,
+      "checked_at": 1797832948.2700179,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -60294,6 +60575,39 @@
       "processing_status": "succeeded",
       "post_url": "https://www.youtube.com/shorts/bto5_AFWL1w",
       "thumbnail": "set"
+    },
+    "9b1ea6d5fe5034d767ad8674": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797832963.3731055,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "GE9d-G1xBrQ",
+      "submitted_at": 1797832963.2588925,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "95a72e52ea3aa1b30fc5d790": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797832972.1952903,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "6sNKDJZpQPo",
+      "submitted_at": 1797832972.075639,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "126d45af6bee2c26d3763302": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797832981.1033745,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "DPiqJ8jv-U8",
+      "submitted_at": 1797832980.9453375,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
     }
   },
   "event_photo_owners": {
