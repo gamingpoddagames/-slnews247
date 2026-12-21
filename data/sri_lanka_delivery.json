@@ -32116,7 +32116,18 @@
         "source": "Divaina",
         "published": 1797810420
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2935",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132219145318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "aab0eea9b55ba83be8eef95d": {
@@ -32140,7 +32151,18 @@
         "source": "Divaina",
         "published": 1797810480
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2934",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132219013318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "292cd9c18177b1d57383b458": {
@@ -32152,7 +32174,18 @@
         "source": "Divaina",
         "published": 1797810600
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2933",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218953318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "ca014676ba789a9b3aeb640a": {
@@ -32164,7 +32197,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797815880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2932",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218857318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8cf856fc590a9cf9eb4bef2d": {
@@ -32176,7 +32220,18 @@
         "source": "Neth News",
         "published": 1797818136
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2931",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218731318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2e3f79d53cc8eabe447f190d": {
@@ -32188,7 +32243,18 @@
         "source": "Neth News",
         "published": 1797818619
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2930",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218659318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "faa20c9dc94de4270a3784ff": {
@@ -32200,7 +32266,18 @@
         "source": "Neth News",
         "published": 1797819210
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2929",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218557318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "199531d77df09b98c4195e28": {
@@ -32386,6 +32463,29 @@
         }
       },
       "uncertain": {}
+    },
+    "b79f89e32f864723bc1eb2b1": {
+      "article": {
+        "id": "b79f89e32f864723bc1eb2b1",
+        "title_si": "මස්කෙළියේ බස් රථයක් ප්‍රපාතයකට පෙරළී 9ක් රෝහලේ",
+        "summary_si": "මස්කෙළිය සිට හැටන් දක්වා ධාවනය වූ පෞද්ගලික බස් රථයක් මාර්ගයෙන් ඉවතට පැන අනතුරට ලක්වීමෙන් එහි ගමන් ගත් පුද්ගලයන් 9 දෙනෙකු තුවාල ලබා රෝහල්ගත කර තිබේ. අද (21) උදෑසන 9. 30ට පමණ මස්කෙළිය – හැටන් ප්‍රධාන මාර්ගයේ මස්කෙළිය රෝහල ආසන්නයේදී මෙම අනතුර සිදුව ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122331",
+        "source": "Divaina",
+        "published": 1797833517
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2928",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132218473318605",
+          "at": 1797834415.9630656,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -32407,7 +32507,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797832732.3849666,
+  "last_scan_at": 1797834415.9630656,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -51229,8 +51329,18 @@
         "source": "Neth News",
         "published": 1797823939
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797834415.9630656,
+      "facebook_receipt": {
+        "id": "1977254440105960",
+        "story_accepted": true,
+        "at": 1797834415.9630656
+      }
     },
     "3a9ff16fb26c9b211f89aa96": {
       "at": 1797832732.3849666,
@@ -51242,8 +51352,18 @@
         "source": "Neth News",
         "published": 1797823784
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797834415.9630656,
+      "facebook_receipt": {
+        "id": "1050197761448470",
+        "story_accepted": true,
+        "at": 1797834415.9630656
+      }
     },
     "032e71baba9f5ce2358db2c8": {
       "at": 1797832732.3849666,
@@ -51280,6 +51400,120 @@
         "link": "https://www.lankadeepa.lk/latest_news/මුහුදේ-දිය-නෑමට-ගිය-තරුණයෙක්-අතුරුදන්/1-702365",
         "source": "Lankadeepa Latest",
         "published": 1797820380
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b79f89e32f864723bc1eb2b1": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "b79f89e32f864723bc1eb2b1",
+        "title_si": "මස්කෙළියේ බස් රථයක් ප්‍රපාතයකට පෙරළී 9ක් රෝහලේ",
+        "summary_si": "මස්කෙළිය සිට හැටන් දක්වා ධාවනය වූ පෞද්ගලික බස් රථයක් මාර්ගයෙන් ඉවතට පැන අනතුරට ලක්වීමෙන් එහි ගමන් ගත් පුද්ගලයන් 9 දෙනෙකු තුවාල ලබා රෝහල්ගත කර තිබේ. අද (21) උදෑසන 9. 30ට පමණ මස්කෙළිය – හැටන් ප්‍රධාන මාර්ගයේ මස්කෙළිය රෝහල ආසන්නයේදී මෙම අනතුර සිදුව ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122331",
+        "source": "Divaina",
+        "published": 1797833517
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797834415.9630656,
+      "facebook_receipt": {
+        "id": "41026858136961377",
+        "story_accepted": true,
+        "at": 1797834415.9630656
+      }
+    },
+    "faa20c9dc94de4270a3784ff": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "faa20c9dc94de4270a3784ff",
+        "title_si": "උත්සවය සමය වෙනුවෙන් ලංගම විශේෂ ප්‍රවාහන සේවා අද සිට අරඹයි",
+        "summary_si": "එළැඹෙන උත්සව සමය වෙනුවෙන් අද සිට විශේෂ ප්‍රවාහන සේවාවක් ක්‍රියාත්මක කිරීමට ලංකා ගමනාගමන මණ්ඩලය සැලසුම් කර තිබෙනවා. ඒ සඳහා අමතර බස් රථ 150ක් ධාවනයට එක් කරන බවයි එහි ප්‍රධාන මෙහෙයුම් අධිකාරි සංඛ වීරසූරිය මහතා සඳහන් කළේ. සාමාන්‍ය ගමන් වාරවලට අමතරව අතිරේක ගමන් වාර ක්‍රියාත්මක කිරීමටද නියමිතයි. අද සිට ලබන 28 වන දින දක්වා විශේෂ හේතුවක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%8b%e0%b6%ad%e0%b7%8a%e0%b7%83%e0%b7%80%e0%b6%ba-%e0%b7%83%e0%b6%b8%e0%b6%ba-%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b7%94%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%bd%e0%b6%82%e0%b6%9c%e0%b6%b8/",
+        "source": "Neth News",
+        "published": 1797819210
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2e3f79d53cc8eabe447f190d": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "2e3f79d53cc8eabe447f190d",
+        "title_si": "උත්සව සමයේ බස් රථ පරීක්ෂාවට විශේෂ මෙහෙයුමක් – ආරක්ෂාවට පොලිස් නිලධාරීන් 2,000ක් සීරුවෙන්",
+        "summary_si": "උත්සව සමයේ බස් රථ විශේෂ පරීක්ෂාවකට ලක් කරන බව පොලීසිය පවසනවා. මගීන්ගේ ජීවිත ආරක්‍ෂා කර ගැනීම සදහා එම වැඩපිළිවෙල ක්‍රියාත්මක බවයි රථවාහන පාලන සහ මාර්ග ආරක්ෂාව පිළිබඳ නියෝජ්‍ය පොලිස්පති W P J සේනාධිර මහතා පැවසුවේ. ”අවුරුදු සමයේදී මත්ද්‍රව්‍ය පරීක්ෂණ තීව්‍ර කරලා තියෙනවා. යම්කිසි සැකයක් නම් අපි අනිවාර්යයෙන්ම අධිකරණ වෛද්‍යවරුන්ට යොමු කරලා ඒ සම්බන්ධ ක්‍රියාත්මක කරනවා ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%8b%e0%b6%ad%e0%b7%8a%e0%b7%83%e0%b7%80-%e0%b7%83%e0%b6%b8%e0%b6%ba%e0%b7%9a-%e0%b6%b6%e0%b7%83%e0%b7%8a-%e0%b6%bb%e0%b6%ae-%e0%b6%b4%e0%b6%bb%e0%b7%93%e0%b6%9a%e0%b7%8a%e0%b7%82%e0%b7%8f/",
+        "source": "Neth News",
+        "published": 1797818619
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8cf856fc590a9cf9eb4bef2d": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "8cf856fc590a9cf9eb4bef2d",
+        "title_si": "ජලාශ ගැන වාරිමාර්ග දෙපාර්තමේන්තුවෙන් විශේෂ දැනුම් දීමක්",
+        "summary_si": "දිවයිනේ ඇතැම් ප්‍රදේශවලට වැසි ඇද හැළුණද ජලාශවල වාන් දැමීම ක්‍රමයෙන් අඩුකර ඇති බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසනවා. මේ, ඒ සම්බන්ධයෙන් කරුණු දැක්වූ එම දෙපාර්තමේන්තුවේ ජල විද්‍යා හා ආපදා කළමණාකරණ අධ්‍යක්‍ෂ ඉංජිනේරු එල් එස් සූරියබණ්ඩාර මහතා. ”පහුගිය පැය 24 තුළ වර්ෂාපතනය සැලකුවොත්, විශේෂයෙන්ම වර්ෂාපතනය ලැබිලා තියෙනවා අම්පාර, මඩකලපුව දිස්ත්‍රික්කයේ, ඒ වගේම ඌව, දකුණ සහ මධ්‍යම පළාතේ නුවර, ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%a2%e0%b6%bd%e0%b7%8f%e0%b7%81-%e0%b6%9c%e0%b7%90%e0%b6%b1-%e0%b7%80%e0%b7%8f%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b7%8f%e0%b6%bb%e0%b7%8a%e0%b6%9c-%e0%b6%af%e0%b7%99%e0%b6%b4%e0%b7%8f%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1797818136
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ca014676ba789a9b3aeb640a": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "ca014676ba789a9b3aeb640a",
+        "title_si": "උත්සව සමයට විශේෂ ආරක්ෂක වැඩසටහන්",
+        "summary_si": "එළැඹෙන නත්තල් උත්සවය හා නව වසර උදාව වෙනුවෙන් ආගමික ස්ථානයන්හි හා මහජනතාව ගැවසෙන ස්ථානවල ආරක්ෂාව තහවුරු කිරීම වෙනුවෙන් විශේෂ ආරක්ෂක වැඩසටහනක් සකස් කිරීම වෙනුවෙන් පොලිස්පතිවරයා සියලුම පොලිස් ස්ථාන දැනුවත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/උත්සව-සමයට-විශේෂ-ආරක්ෂක-වැඩසටහන්/1-702363",
+        "source": "Lankadeepa Latest",
+        "published": 1797815880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "292cd9c18177b1d57383b458": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "292cd9c18177b1d57383b458",
+        "title_si": "පාස්කු ප්‍රහාරයට ආධාර කළැයි ඇල්ලූ ලුතිනන් කර්නල් පැය 72ක් රැඳවුම් භාරයට",
+        "summary_si": "අත්අඩංගුවට ගන්නා විට ගල්කිරියාගම සිවිල් ආරක්‍ෂක අණදෙන නිලධාරියා පාස්කු ප්‍රහාරයට ආධාර අනුබල දුන් බවට එල්ල වූ චෝදනා මත අපරාධ පරීක්‍ෂණ දෙපාර්තමේන්තුව මගින් පෙරේදා (19දා) අත්අඩංගුවට ගත් යුද හමුදා ලුතිනන් කර්නල්වරයා ත්‍රස්තවාදය වැළැක්වීමේ පනත යටතේ පැය 72ක් රඳවාගෙන ප්‍රශ්න කිරීමට අවසර ලබාගෙන ඇත.",
+        "link": "https://www.divaina.lk/main-news/122247",
+        "source": "Divaina",
+        "published": 1797810600
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "59be8a62c01941def7e51516": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "59be8a62c01941def7e51516",
+        "title_si": "දෙවුන්දර මුහුදෙන් ඇල්ලූ කෝටි 280ක කුඩු තොගය ලංකාවට එව්වේ කවුද?",
+        "summary_si": "යාත්‍රාව සමග ඇල්ලූ 6 දෙනා නාකොටික් භාරයේ රඳවාගෙන ප්‍රශ්න කෙරෙති දෙවුන්දරට දකුණින් වූ ගැඹුරු මුහුදේදී නාවික හමුදාව විසින් අත්අඩංගුවට ගත් රුපියල් කෝටි 280 කට අධික වටිනාකමෙන් යුත් හෙරොයින් මත්ද්‍රව්‍ය තොගය ශ්‍රී ලංකාවට එවා ඇත්තේ රත්ගම චාමර නමැති මත්ද්‍රව්‍ය ජාවාරම්කරුවකු විසින් බව මූලික විමර්ශනවලින් අනාවරණයවී ඇත.",
+        "link": "https://www.divaina.lk/main-news/122248",
+        "source": "Divaina",
+        "published": 1797810480
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "924891739e6350a9598f742c": {
+      "at": 1797834415.9630656,
+      "article": {
+        "id": "924891739e6350a9598f742c",
+        "title_si": "ගාල්ලේදී ‘බ්‍රිටෝ’ ඝාතනය කරන්දෙණිය සුද්දාගේ ඕඩරයක් – පොලිසිය කියයි",
+        "summary_si": "හය හැවිරිදි පුතු ඉදිරිපිටදීම පියාට වෙඩි ගාල්ල දුම්රියපළේ උඩුමහලේ ආපන ශාලාවක් තුළදී සිය 06 හැවිරිදි දරුවා ඉදිරිපිටදීම ‘බ්‍රිටෝ’ නමැති පුද්ගලයාට පාතාල කුලී ඝාතකයකු විසින් හිසට වෙඩිතබා ඝාතනය කර ඇත්තේ ‘කරන්දෙණියේ සුද්දා’ නමැති පාතාල නායකයාගේ නියෝගයක් මත බව විමර්ශනවලින් අනාවරණය වී ඇත.",
+        "link": "https://www.divaina.lk/main-news/122249",
+        "source": "Divaina",
+        "published": 1797810420
       },
       "status": "queued",
       "destinations": {}
@@ -57238,6 +57472,42 @@
       },
       "status": "queued",
       "queued_at": 1797832732.3849666
+    },
+    "6de01dd7323ac1a36b80f9d2": {
+      "article": {
+        "id": "6de01dd7323ac1a36b80f9d2",
+        "title_si": "ඉන්දු-පාකිස්ථාන දේශසීමාවේ ඩ්‍රෝන මත්ද්‍රව්‍ය ජාවාරම ඉහළට — පන්ජාබ්හි හෙරොයින් අත්අඩංගුවට ගැනීම් තුන් ගුණයකින් වැඩියි",
+        "summary_si": "ඉන්දියාවේ පන්ජාබ් ප්‍රාන්තයේ දේශසීමා හරහා ඩ්‍රෝන යානා මඟින් සිදු කෙරෙන හෙරොයින් ජාවාරම ශීඝ්‍රයෙන් ඉහළ ගොස් ඇති බව විදෙස් මාධ්‍ය පවසනවා. 2026 වසරේ මුල් මාස 11 තුළ ඩ්‍රෝන මඟින් හෙළු හෙරොයින් තොගවලින්, 2025 මුළු වසරටම වඩා තුන් ගුණයකට වැඩි ප්‍රමාණයක් අත්අඩංගුවට ගෙන ඇති බව ඉන්දීය දේශසීමා ආරක්ෂක බලකා දත්ත පෙන්වා දෙනවා. එමෙන්ම අටාරි ප්‍රදේශයේ වැටලීමකදී හෙරොයින් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94-%e0%b6%b4%e0%b7%8f%e0%b6%9a%e0%b7%92%e0%b7%83%e0%b7%8a%e0%b6%ae%e0%b7%8f%e0%b6%b1-%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%83%e0%b7%93%e0%b6%b8%e0%b7%8f%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1797823939
+      },
+      "status": "queued",
+      "queued_at": 1797834415.9630656
+    },
+    "3a9ff16fb26c9b211f89aa96": {
+      "article": {
+        "id": "3a9ff16fb26c9b211f89aa96",
+        "title_si": "ගොඩකවෙල රිය අනතුරක් – තරුණයෙකුට දිවි අහිමි වෙයි",
+        "summary_si": "රත්නපුර – ඇඹිලිපිටිය මාර්ගයේ ගොඩකවෙල ප්‍රදේශයේදී සිදු වූ රිය අනතුරකින් තරුණයෙකු මියගොස් තිබෙනවා. කිලෝමීටර් 31 කණුව ආසන්නයේදී රත්නපුර දෙසට ධාවනය වූ මෝටර් රථයක්, මාර්ගය අයිනේ නවතා තිබූ ලොරි රථයක ගැටීමෙන් මෙම අනතුර සිදුව ඇති බවයි පොලීසිය පැවසුවේ. අනතුරෙන් තුවාල ලැබූ මෝටර් රථයේ ගමන්ගත් තරුණයෙකු පල්ලේබැද්ද රෝහලට ඇතුළත් කිරීමෙන් පසු මියගොස් තිබෙනවා. ඔහු ඉබ්බාගමුව ප්‍රදේශයේ පදිංචි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9c%e0%b7%9c%e0%b6%a9%e0%b6%9a%e0%b7%80%e0%b7%99%e0%b6%bd-%e0%b6%bb%e0%b7%92%e0%b6%ba-%e0%b6%85%e0%b6%b1%e0%b6%ad%e0%b7%94%e0%b6%bb%e0%b6%9a%e0%b7%8a-%e0%b6%ad%e0%b6%bb%e0%b7%94%e0%b6%ab/",
+        "source": "Neth News",
+        "published": 1797823784
+      },
+      "status": "queued",
+      "queued_at": 1797834415.9630656
+    },
+    "b79f89e32f864723bc1eb2b1": {
+      "article": {
+        "id": "b79f89e32f864723bc1eb2b1",
+        "title_si": "මස්කෙළියේ බස් රථයක් ප්‍රපාතයකට පෙරළී 9ක් රෝහලේ",
+        "summary_si": "මස්කෙළිය සිට හැටන් දක්වා ධාවනය වූ පෞද්ගලික බස් රථයක් මාර්ගයෙන් ඉවතට පැන අනතුරට ලක්වීමෙන් එහි ගමන් ගත් පුද්ගලයන් 9 දෙනෙකු තුවාල ලබා රෝහල්ගත කර තිබේ. අද (21) උදෑසන 9. 30ට පමණ මස්කෙළිය – හැටන් ප්‍රධාන මාර්ගයේ මස්කෙළිය රෝහල ආසන්නයේදී මෙම අනතුර සිදුව ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122331",
+        "source": "Divaina",
+        "published": 1797833517
+      },
+      "status": "queued",
+      "queued_at": 1797834415.9630656
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -60577,34 +60847,73 @@
       "thumbnail": "set"
     },
     "9b1ea6d5fe5034d767ad8674": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797832963.3731055,
+      "checked_at": 1797834708.8084133,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "GE9d-G1xBrQ",
       "submitted_at": 1797832963.2588925,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/GE9d-G1xBrQ",
+      "thumbnail": "set"
     },
     "95a72e52ea3aa1b30fc5d790": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797832972.1952903,
+      "checked_at": 1797834712.3331785,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "6sNKDJZpQPo",
       "submitted_at": 1797832972.075639,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/6sNKDJZpQPo",
+      "thumbnail": "set"
+    },
+    "126d45af6bee2c26d3763302": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797834715.9031563,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "DPiqJ8jv-U8",
+      "submitted_at": 1797832980.9453375,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/DPiqJ8jv-U8",
+      "thumbnail": "set"
+    },
+    "b79f89e32f864723bc1eb2b1": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797834731.5370467,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "6whmgcbBUNo",
+      "submitted_at": 1797834731.374019,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "126d45af6bee2c26d3763302": {
+    "6de01dd7323ac1a36b80f9d2": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797832981.1033745,
+      "checked_at": 1797834743.111978,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "DPiqJ8jv-U8",
-      "submitted_at": 1797832980.9453375,
+      "post_id": "-GSOaEPfjfw",
+      "submitted_at": 1797834742.9523792,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "3a9ff16fb26c9b211f89aa96": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797834755.0047631,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "CeYR2b3bT_c",
+      "submitted_at": 1797834754.8398182,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
