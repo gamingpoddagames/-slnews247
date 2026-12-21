@@ -22,6 +22,9 @@ BRIDGE = "https://everydaykit.gamingpoddagames.workers.dev/slnews247/vidiq"
 ACCOUNT = "_000pSUDUpUO5p3zoi4neSwWWUIyukn4lGIr"
 REPO = "gamingpoddagames/-slnews247"
 LEGACY = {
+    "6251efae5b2ce31abe99bf86": ("695b8cff-02ad-4c81-84e9-bb8ea74ba9af",
+        "595a23bb-5217-417e-902f-dca6047fd668",
+        "https://www.tiktok.com/@slnewstwentyfourseven/photo/7721631475799444743"),
     "46ca827eecb3842ff5d80d1c": ("72d2017c-43a2-4a5d-8061-961d29b31063",
         "376032b9-ec0a-471a-b827-3e1221aa3507",
         "https://www.tiktok.com/@slnewstwentyfourseven/video/7712911133153185044"),
@@ -337,6 +340,8 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
         kind = "reel" if any(v == "accepted" for v in destinations.values()) else "photo"
         timestamp = article.get("published", 0)
         if mirror:
+            if not 0 <= now - article.get("published", 0) <= 43200:
+                continue
             receipt = record.get("receipts", {}).get("telegram") or {}
             video = destinations.get("telegram") == "accepted" and reel.get("status") != "delivered_earlier"
             if not video and not receipt.get("id"):
@@ -369,6 +374,8 @@ def publish_tiktok(state, articles, now, preview=False, save=None, max_items=3):
     def delivery_priority(item):
         ident, (article, kind) = item
         telegram_confirmed = state.get("reels", {}).get(ident, {}).get("destinations", {}).get("telegram") == "accepted"
+        if mirror:
+            return (article["published"], telegram_confirmed)
         return (kind == "reel" and telegram_confirmed, kind == "reel", article["published"])
 
     for ident, (article, kind) in sorted(candidates.items(), key=delivery_priority, reverse=True):

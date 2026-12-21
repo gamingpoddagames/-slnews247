@@ -7,8 +7,8 @@ class PriorityTests(unittest.TestCase):
               {'id':'weather','title_si':'තද වැසි','published':2},
               {'id':'breaking','title_si':'හදිසි පුවත','published':3},
               {'id':'official','title_si':'අකුණු','source':OFFICIAL_WEATHER_SOURCE,'published':4}]
-        self.assertEqual([a['id'] for a in ordered(rows)],['official','breaking','weather','old','new'])
-        self.assertEqual([a for a,_ in queue_order([(a['id'],{'article':a}) for a in rows])],['official','breaking','weather','old','new'])
+        self.assertEqual([a['id'] for a in ordered(rows)],['official','breaking','weather','new','old'])
+        self.assertEqual([a for a,_ in queue_order([(a['id'],{'article':a}) for a in rows])],['official','breaking','weather','new','old'])
         self.assertEqual(OFFICIAL_WEATHER_FEED,'https://was.meteo.gov.lk/cap/si/rss.xml')
     def test_backlog_without_republishing_stale_alert(self):
         self.assertTrue(still_eligible({'title_si':'අයවැය','published':1},50000,43200,172800))

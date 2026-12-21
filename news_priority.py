@@ -15,10 +15,10 @@ def tier(article):
     return 3
 
 def order_key(article):
-    # Urgent updates newest first; ordinary backlog oldest first.
+    # Newest first within each editorial priority.
     p=tier(article)
     stamp=article.get('published',0)
-    return p,(-stamp if p<3 else stamp),str(article.get('id',''))
+    return p,-stamp,str(article.get('id',''))
 
 def ordered(articles):
     return sorted(articles,key=order_key)

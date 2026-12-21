@@ -1,6 +1,5 @@
 {
-  "timestamp": "2026-12-17T17:51:10.000Z",
-  "reason": "stale_production_run",
-  "last_success_run_id": 49812750281,
-  "note": "No successful Auto News Bot production run in the last 75 minutes across push, schedule, or dispatch; last_scan_at was 2026-12-17T16:00:45Z. One recovery push only."
+  "reason": "latest_news_auto_delivery",
+  "last_success_run_id": 50702900828,
+  "note": "Start the normal news scan after enabling latest-first TikTok delivery."
 }
