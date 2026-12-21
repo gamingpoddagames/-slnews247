@@ -31956,7 +31956,8 @@
         "source": "Divaina",
         "published": 1797810300
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ed3c1f840607cc2bbbb171c5": {
       "article": {
@@ -31967,7 +31968,8 @@
         "source": "Divaina",
         "published": 1797810300
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "19c241c9819c21506516de17": {
       "article": {
@@ -31978,7 +31980,8 @@
         "source": "Neth News",
         "published": 1797810313
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "93ce0bc54ee2757fbbb199b9": {
       "article": {
@@ -31989,7 +31992,8 @@
         "source": "Divaina",
         "published": 1797810360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "d371d127e85cd2e58833694f": {
       "article": {
@@ -32000,7 +32004,8 @@
         "source": "Divaina",
         "published": 1797810360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f4c9860a07092c1d42da2a84": {
       "article": {
@@ -32011,7 +32016,8 @@
         "source": "Divaina",
         "published": 1797810360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "924891739e6350a9598f742c": {
       "article": {
@@ -32022,7 +32028,8 @@
         "source": "Divaina",
         "published": 1797810420
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "aab0eea9b55ba83be8eef95d": {
       "article": {
@@ -32033,7 +32040,8 @@
         "source": "Divaina",
         "published": 1797810420
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "59be8a62c01941def7e51516": {
       "article": {
@@ -32044,7 +32052,8 @@
         "source": "Divaina",
         "published": 1797810480
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "292cd9c18177b1d57383b458": {
       "article": {
@@ -32055,7 +32064,8 @@
         "source": "Divaina",
         "published": 1797810600
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -32077,7 +32087,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797813726.8864245,
+  "last_scan_at": 1797814027.4013672,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57820,7 +57830,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797803274.5113297,
+      "checked_at": 1797814052.878972,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -58820,7 +58830,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797803281.193144,
+      "checked_at": 1797814065.6560798,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
