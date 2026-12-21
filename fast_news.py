@@ -788,7 +788,12 @@ def route_tiktok(state, articles, now, preview, report):
             max_items=12 if use_vidiq else 3)
     except Exception as exc:
         report['tiktok_direct'] = {'status': 'integration_error', 'error': type(exc).__name__}
-    if use_vidiq:
+    # Fall back only before any vidIQ submission. Both routes consult each
+    # other's delivery journals. Buffer enforces its own retry deadline.
+    direct = report['tiktok_direct']
+    disconnected = (direct.get('status') == 'connection_required'
+                    and not direct.get('sent') and not direct.get('pending'))
+    if use_vidiq and not disconnected:
         report['tiktok_buffer'] = dict(status='standby', sent=0, submitted=0, errors=[])
         return
     try:
