@@ -67,9 +67,11 @@ class PresenterMotion:
         mid=(u+l)*.5
         half=(l-u)*.5
         factor=.025+1.20*level
-        tu=mid-half*factor; tl=mid+half*factor
-        top=np.minimum(u-1,np.maximum(self.face[2,1]+3,u-self.mouth_width*.10))
-        bottom=l+self.mouth_width*.14
+        # Give a nearly closed source portrait a visible speech aperture.
+        aperture=np.maximum(half*factor, self.mouth_width*.105*level*np.sqrt(np.clip(1-((xs[None,:]-mx)/(self.mouth_width*.48))**2,0,1)))
+        tu=mid-aperture*.65; tl=mid+aperture*1.35
+        top=np.minimum(np.minimum(u-1,tu-2),np.maximum(self.face[2,1]+3,u-self.mouth_width*.13))
+        bottom=np.maximum(l+self.mouth_width*.22,tl+2)
         Y=self.yy
         mapped=np.where(Y<tu,top+(Y-top)*(u-top)/np.maximum(tu-top,.1),
                   np.where(Y<=tl,u+(Y-tu)*(l-u)/np.maximum(tl-tu,.1),
@@ -104,6 +106,12 @@ class PresenterMotion:
         dx+=self.map_mask*(2.8*math.sin(t*.55)+1.1*math.sin(t*.23))
         dy+=self.map_mask*.9*math.sin(t*.48)
         frame=cv2.remap(self.image,self.xx+dx,self.yy+dy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
+        # Reveal a shaded oral cavity when the source lips contain no usable interior.
+        if level>.12:
+            cavity=((Y>tu+1)&(Y<tl-1)&active).astype(np.float32)
+            cavity=cv2.GaussianBlur(cavity,(0,0),.65)*min(.92,level*2.8)
+            shade=np.array([48,23,27],dtype=np.float32)
+            frame=np.uint8(frame*(1-cavity[...,None])+shade*cavity[...,None])
         phase=(self.xx/self.w+.20*self.yy/self.h-t*.12)%1.
         sweep=np.exp(-((phase-.5)/.085)**2)
         glow=self.map_mask*(.045*math.sin(t*.8)+.12*sweep)
