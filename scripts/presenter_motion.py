@@ -92,8 +92,13 @@ class PresenterMotion:
             cheek=np.maximum(0.,1.-rr)**2
             cheek*=((self.yy>self.face[2,1]+3)&(~active))
             direction=1 if cx>mx else -1
-            dx+=cheek*direction*(width-1)*self.mouth_width*.21
-            dy-=cheek*level*self.mouth_width*.025
+            dx+=cheek*direction*((width-1)*.32+level*.055)*self.mouth_width
+            dy+=cheek*level*self.mouth_width*.065
+        # Lower-face muscles follow the jaw, while the nose stays fixed.
+        chin=self.face[152]
+        jaw=self.field(chin,self.mouth_width*.95,self.mouth_width*.65)
+        jaw*=((self.yy>my+self.mouth_width*.12)&(~active))
+        dy-=jaw*level*self.mouth_width*.075
         # Independent slow vertical nods and depth motion, with gentle emphasis.
         # Do not tie head movement to individual syllables.
         center=self.face.mean(axis=0)
