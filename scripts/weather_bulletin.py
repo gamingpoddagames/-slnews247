@@ -13,10 +13,10 @@ def sinhala_number(value):
     tens=["","","විස්ස","තිහ","හතළිහ","පනහ","හැට","හැත්තෑව","අසූව","අනූව"]
     stems=["","","විසි","තිස්","හතළිස්","පනස්","හැට","හැත්තෑ","අසූ","අනූ"]
     if n<20: return small[n]
-    if n<100: return tens[n//10] if n%10==0 else stems[n//10]+" "+small[n%10]
+    if n<100: return tens[n//10] if n%10==0 else stems[n//10]+small[n%10]
     if n<1000:
         prefix=["","සියය","දෙසිය","තුන්සිය","හාරසිය","පන්සිය","හයසිය","හත්සිය","අටසිය","නවසිය"][n//100]
-        return prefix if n%100==0 else ("සිය" if n//100==1 else prefix)+" "+sinhala_number(n%100)
+        return prefix if n%100==0 else ("එකසිය" if n//100==1 else prefix)+" "+sinhala_number(n%100)
     raise ValueError("Forecast number outside supported range")
 
 def main():
@@ -31,9 +31,9 @@ def main():
     if any(v is None for row in rows for v in row): raise ValueError("Missing forecast values")
     wet=max(rows,key=lambda x:x[3]); rain=max(rows,key=lambda x:x[4]); wind=max(rows,key=lambda x:x[5])
     low=min(x[1] for x in rows); high=max(x[2] for x in rows)
-    script=f"අද දිවයිනේ තෝරාගත් නගර නවයක කාලගුණ අනාවැකිය අනුව උෂ්ණත්වය සෙල්සියස් අංශක {sinhala_number(low)} සිට {sinhala_number(high)} දක්වා පවතී. {wet[0]} ප්‍රදේශයේ වැසි ඇතිවීමේ සම්භාවිතාව සියයට {sinhala_number(wet[3])} කි. වැඩිම අපේක්ෂිත වර්ෂාපතනය {rain[0]} ප්‍රදේශයේ මිලිමීටර් {sinhala_number(rain[4])} කි. {wind[0]} ප්‍රදේශයේ උපරිම සුළං වේගය පැයට කිලෝමීටර් {sinhala_number(wind[5])} ක් ලෙස පුරෝකථනය කර ඇත. මෙම තත්ත්වයන් වෙනස් විය හැකි බැවින් නිල කාලගුණ අනතුරු ඇඟවීම් පිළිබඳ අවධානයෙන් සිටින්න. මේ එස් එල් නිවුස් කාලගුණ විකාශයයි."
+    script=f"අද දිවයිනේ කාලගුණ අනාවැකිය අනුව උෂ්ණත්වය සෙල්සියස් අංශක {sinhala_number(low)} සිට {sinhala_number(high)} දක්වා පවතී. {wet[0]} ප්‍රදේශයේ වැසි ඇතිවීමේ සම්භාවිතාව සියයට {sinhala_number(wet[3])} කි. වැඩිම අපේක්ෂිත වර්ෂාපතනය {rain[0]} ප්‍රදේශයේ මිලිමීටර් {sinhala_number(rain[4])} කි. {wind[0]} ප්‍රදේශයේ උපරිම සුළං වේගය පැයට කිලෝමීටර් {sinhala_number(wind[5])} ක් ලෙස පුරෝකථනය කර ඇත. මෙම තත්ත්වයන් වෙනස් විය හැකි බැවින් නිල කාලගුණ අනතුරු ඇඟවීම් පිළිබඳ අවධානයෙන් සිටින්න. මේ එස් එල් නිවුස් කාලගුණ විකාශයයි."
     out=Path("output");out.mkdir(exist_ok=True)
     (out/"weather-analysis.json").write_text(json.dumps({"source":url,"retrieved":datetime.now(ZoneInfo("Asia/Colombo")).isoformat(),"cities":[c[0] for c in cities],"forecast":data},ensure_ascii=False,indent=2))
     from scripts.realistic_presenter_review import render_presenter
-    render_presenter({"title_si":"දිවයිනේ කාලගුණ අනාවැකිය","link":"https://open-meteo.com/"},"output/weather-bulletin.mp4",narration_override=script, weather_cards=[(f"{sinhala_number(low)} සිට {sinhala_number(high)}",f"{round(low)}–{round(high)} °C","තෝරාගත් නගර නවය"),(wet[0],f"{round(wet[3])}%","වැසි සම්භාවිතාව"),(rain[0],f"{round(rain[4])} mm","වර්ෂාපතනය"),(wind[0],f"{round(wind[5])} km/h","උපරිම සුළං වේගය")])
+    render_presenter({"title_si":"දිවයිනේ කාලගුණ අනාවැකිය","link":"https://open-meteo.com/"},"output/weather-bulletin.mp4",narration_override=script, weather_cards=[("",f"{round(low)}–{round(high)} °C",""),(wet[0],f"{round(wet[3])}%","වැසි සම්භාවිතාව"),(rain[0],f"{round(rain[4])} mm","වර්ෂාපතනය"),(wind[0],f"{round(wind[5])} km/h","උපරිම සුළං වේගය")])
 if __name__=="__main__": main()
