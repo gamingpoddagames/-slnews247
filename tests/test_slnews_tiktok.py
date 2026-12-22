@@ -157,12 +157,12 @@ class TikTokNewsTests(unittest.TestCase):
             tt._put_video("https://malicious.example/upload","video.mp4")
         self.assertEqual(err.exception.code,"unsafe_upload_destination")
 
-    def test_caption_only_contains_actual_news_and_brand(self):
+    def test_caption_contains_news_without_promotional_links_or_branding(self):
         public=tt.build_caption(self.article,"📷 Creator / CC BY 4.0")
         self.assertIn("නොවැම්බර් 30", public)
-        self.assertIn("#SLNews247", public)
+        self.assertIn("#SinhalaNews", public)
         self.assertIn("Creator / CC BY 4.0", public)
-        self.assertNotIn("example.com",public)
+        self.assertNotIn("example.com",public)\n        self.assertNotIn("asiafilm.org", public)\n        self.assertNotIn("@highlight", public)\n        self.assertNotIn("#SLNews247", public)
 
 
 if __name__ == "__main__":
