@@ -162,7 +162,10 @@ class TikTokNewsTests(unittest.TestCase):
         self.assertIn("නොවැම්බර් 30", public)
         self.assertIn("#SinhalaNews", public)
         self.assertIn("Creator / CC BY 4.0", public)
-        self.assertNotIn("example.com",public)\n        self.assertNotIn("asiafilm.org", public)\n        self.assertNotIn("@highlight", public)\n        self.assertNotIn("#SLNews247", public)
+        self.assertNotIn("example.com",public)
+        self.assertNotIn("asiafilm.org", public)
+        self.assertNotIn("@highlight", public)
+        self.assertNotIn("#SLNews247", public)
 
 
 if __name__ == "__main__":
