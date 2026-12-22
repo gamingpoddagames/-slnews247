@@ -92,13 +92,13 @@ def _file_info(path):
 
 
 def build_caption(article, photo_credit=""):
-    """Only story facts, news brand, optional legally required image credit."""
+    """Only factual story text and required media attribution; no promotion."""
     title = article.get("title_si", "").strip()
     if not title:
         raise TikTokError("empty_headline")
     summary = article.get("summary_si", "").strip()
     extra = str(photo_credit or "").strip()
-    suffix = "\n\n#SLNews247 #SinhalaNews #SriLankaNews\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag"
+    # TikTok sharing rules prohibit promotional links, handles, and branding.\n    suffix = "\\n\\n#SinhalaNews #SriLankaNews"
     # Credits are never truncated. Shorten the editorial summary instead.
     prefix = "🔴 " + title[:180]
     room = max(0, 1500 - len(prefix) - len(suffix) - len(extra) - 8)
