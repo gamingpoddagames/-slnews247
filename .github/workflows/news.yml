@@ -124,6 +124,14 @@ jobs:
           else:
               raise RuntimeError("No recent sourced news for preview")
           PY
+      - name: Render sourced Sri Lanka weather preview
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        timeout-minutes: 8
+        env:
+          SLNEWS_VOICE: v4-ashoka
+        run: |
+          export SLNEWS_V4_MODELS="$RUNNER_TEMP/v4-models"
+          python -m scripts.weather_bulletin
       - name: Smoke-test real three-scene video encoding
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         timeout-minutes: 3
