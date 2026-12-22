@@ -29,7 +29,7 @@ class StudioGlobe:
         lat=90-np.degrees(self.lat)
         land=cv2.remap(self.tex,(lon*2).astype(np.float32),(lat*2).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP)/255.
         grid=np.maximum(np.exp(-((np.sin(np.radians(lon*6)))/.09)**2),np.exp(-((np.sin(np.radians(lat*6)))/.09)**2))
-        rgb=np.stack((8+land*38+grid*20,38+land*113+grid*40,100+land*128+grid*38),axis=-1)*self.light[...,None]
+        rgb=np.stack((24+land*112+grid*15,65+land*105+grid*15,145-land*75+grid*18),axis=-1)*self.light[...,None]
         sl=np.s_[y-r:y+r+1,x-r:x+r+1]
         a=(self.alpha*mask[sl]*.94)[...,None]
         frame[sl]=np.uint8(np.clip(frame[sl]*(1-a)+rgb*a,0,255))
