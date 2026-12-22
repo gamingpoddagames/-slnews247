@@ -98,7 +98,8 @@ def build_caption(article, photo_credit=""):
         raise TikTokError("empty_headline")
     summary = article.get("summary_si", "").strip()
     extra = str(photo_credit or "").strip()
-    # TikTok sharing rules prohibit promotional links, handles, and branding.\n    suffix = "\\n\\n#SinhalaNews #SriLankaNews"
+    # TikTok sharing rules prohibit promotional links, handles, and branding.
+    suffix = "\n\n#SinhalaNews #SriLankaNews"
     # Credits are never truncated. Shorten the editorial summary instead.
     prefix = "🔴 " + title[:180]
     room = max(0, 1500 - len(prefix) - len(suffix) - len(extra) - 8)
