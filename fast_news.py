@@ -760,6 +760,20 @@ def reconcile_stories(state, articles, now):
 
 
 def route_tiktok(state, articles, now, preview, report):
+    # Native Content Posting API draft mode is handled above by
+    # slnews_tiktok.process_tiktok_queue. Do not also send the same story
+    # through legacy vidIQ/Buffer integrations.
+    native_mode = os.getenv('SLNEWS_TIKTOK_MODE', 'off').lower()
+    if native_mode in ('draft', 'direct'):
+        report['tiktok_direct'] = {
+            'status': 'handled_by_native_tiktok_api',
+            'sent': 0, 'submitted': 0, 'pending': 0, 'errors': []
+        }
+        report['tiktok_buffer'] = {
+            'status': 'standby_native_api_mode',
+            'sent': 0, 'submitted': 0, 'errors': []
+        }
+        return
     # The same production run sends the same original media to Public TikTok.
     # This has no separate schedule and never delivers to the creator's inbox.
     use_vidiq = os.getenv('SLNEWS_TIKTOK_PROVIDER', 'buffer') == 'vidiq'
