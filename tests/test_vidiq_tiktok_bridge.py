@@ -244,12 +244,12 @@ class NewsRouteTests(unittest.TestCase):
         report = {}
         with patch.dict(os.environ, {'SLNEWS_TIKTOK_PROVIDER': 'vidiq'}), \
              patch.object(direct, 'publish_tiktok', return_value={'status': 'connection_required'}) as send, \
-             patch('slnews_buffer.publish_buffer') as buffer:
+             patch('slnews_buffer.publish_buffer', return_value={'status': 'standby'}) as buffer:
             route_tiktok(state, [{'id': 'photo'}], time.time(), False, report)
             self.assertEqual(send.call_args.args[1], [article])
             self.assertEqual(report['tiktok_direct']['status'], 'connection_required')
             self.assertEqual(report['tiktok_buffer']['status'], 'standby')
-            buffer.assert_not_called()
+            buffer.assert_called_once()
 
     def test_no_retry_of_previous_buffer_attempts(self):
         now = time.time()
