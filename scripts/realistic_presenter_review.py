@@ -14,14 +14,14 @@ def speech_levels(samples,fps=24,rate=16000):
 from animated_bulletin import _slide, narration_for
 from voice import create_voice
 
-def render_presenter(article, output_path, review=False):
+def render_presenter(article, output_path, review=False, narration_override=None):
     """Reusable studio renderer; never publishes or modifies delivery receipts."""
     portrait=Path("assets/news_presenter.webp")
     if not portrait.exists():
         portrait=Path("assets/c0cfe436-f96c-4623-86f5-cc17975fdef4.png")
     if not portrait.is_file():
         raise RuntimeError("Approved presenter asset missing")
-    script=narration_for(article)
+    script=narration_override if narration_override is not None else narration_for(article)
     dest=Path(output_path)
     out=dest.parent/(dest.stem+"_presenter") if not review else dest.parent
     out.mkdir(parents=True,exist_ok=True)
