@@ -33079,7 +33079,18 @@
         "source": "Siyatha News",
         "published": 1797933975
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2976",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132443953318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5ce50b3f67edbf9dadf9596b": {
@@ -33091,7 +33102,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797933720
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2977",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444067318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "857988f083023f77931dabd3": {
@@ -33103,7 +33125,18 @@
         "source": "Lankadeepa Business",
         "published": 1797933300
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2978",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444229318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4be5a1ade0549f3dfbbc9144": {
@@ -33115,7 +33148,18 @@
         "source": "Lankadeepa Business",
         "published": 1797932880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2979",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444337318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a126e6fb509cb5f149a7c1f4": {
@@ -33127,7 +33171,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797930300
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2980",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444433318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fe91e9caf38b659e1bdc8285": {
@@ -33139,7 +33194,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797929640
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2981",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444529318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "ec1e307d380f4c0293f33f14": {
@@ -33151,7 +33217,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797929340
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "2982",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132444643318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "189ae9dd4078e9085692fb1b": {
@@ -33542,6 +33619,29 @@
         }
       },
       "uncertain": {}
+    },
+    "0e31ea9a90ff8cd5cee7d9f6": {
+      "article": {
+        "id": "0e31ea9a90ff8cd5cee7d9f6",
+        "title_si": "පළමු විස්සයි විස්ස තරගය ජය ගන්න ඉන්දියාවට ලකුණු 169ක ඉලක්කයක්",
+        "summary_si": "ඉන්දියාවේ රාජ්කොට්හි නිරන්ජන් ෂා ක්‍රිකට් ක්‍රීඩාංගණයේ පැවැත්වෙන ඉන්දු – ශ්‍රී ලංකා පළමු විස්සයි විස්ස ක්‍රිකට් තරගයේ පළමුවෙන් පන්දුවට පහර දුන් ශ්‍රී ලංකා කණ්ඩායම නියමිත පන්දුවාර 20 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 168ක් රැස් කළා. කාසියේ වාසිය දිනූ ඉන්දීය කණ්ඩායමේ ආරාධනයෙන් පිටියට පිවිසි ශ්‍රී ලංකා ආරම්භක පිතිකරු පැතුම් නිස්සංක ලකුණු 1කට සහ කුසල් මෙන්ඩිස් ලකුණු නොලබාම ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92-%e0%b6%b4%e0%b7%85%e0%b6%b8%e0%b7%94-%e0%b7%80%e0%b7%92%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1797952598
+      },
+      "receipts": {
+        "telegram": {
+          "id": "2975",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132443887318605",
+          "at": 1797953935.8480117,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -33563,7 +33663,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797951679.9221299,
+  "last_scan_at": 1797953935.8480117,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -52921,8 +53021,18 @@
         "source": "Lankadeepa Business",
         "published": 1797938160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797953935.8480117,
+      "facebook_receipt": {
+        "id": "1688523005981533",
+        "story_accepted": true,
+        "at": 1797953935.8480117
+      }
     },
     "c45bd2621a3f140ecae8270e": {
       "at": 1797951679.9221299,
@@ -52934,8 +53044,18 @@
         "source": "Lankadeepa Business",
         "published": 1797937920
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797953935.8480117,
+      "facebook_receipt": {
+        "id": "1536178091711170",
+        "story_accepted": true,
+        "at": 1797953935.8480117
+      }
     },
     "308f90d343dbca78f044b2ff": {
       "at": 1797951679.9221299,
@@ -52972,6 +53092,120 @@
         "link": "https://siyathanews.lk/archives/175608",
         "source": "Siyatha News",
         "published": 1797934032
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0e31ea9a90ff8cd5cee7d9f6": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "0e31ea9a90ff8cd5cee7d9f6",
+        "title_si": "පළමු විස්සයි විස්ස තරගය ජය ගන්න ඉන්දියාවට ලකුණු 169ක ඉලක්කයක්",
+        "summary_si": "ඉන්දියාවේ රාජ්කොට්හි නිරන්ජන් ෂා ක්‍රිකට් ක්‍රීඩාංගණයේ පැවැත්වෙන ඉන්දු – ශ්‍රී ලංකා පළමු විස්සයි විස්ස ක්‍රිකට් තරගයේ පළමුවෙන් පන්දුවට පහර දුන් ශ්‍රී ලංකා කණ්ඩායම නියමිත පන්දුවාර 20 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 168ක් රැස් කළා. කාසියේ වාසිය දිනූ ඉන්දීය කණ්ඩායමේ ආරාධනයෙන් පිටියට පිවිසි ශ්‍රී ලංකා ආරම්භක පිතිකරු පැතුම් නිස්සංක ලකුණු 1කට සහ කුසල් මෙන්ඩිස් ලකුණු නොලබාම ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92-%e0%b6%b4%e0%b7%85%e0%b6%b8%e0%b7%94-%e0%b7%80%e0%b7%92%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1797952598
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797953935.8480117,
+      "facebook_receipt": {
+        "id": "2315489712353802",
+        "story_accepted": true,
+        "at": 1797953935.8480117
+      }
+    },
+    "fdb36139986eb8d953d07c6a": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "fdb36139986eb8d953d07c6a",
+        "title_si": "පිට පිට ඉලක්ක සපුරන IRD (VIDEO)",
+        "summary_si": "දේශීය ආදායම් දෙපාර්තමේන්තුව දෙවන වරටත් සිය ඉලක්ක ඉක්මවා ආදායම් රැස්කර තිබෙනවා. රුපියල් බිලියන 2645. 5 ක අදායමක් මෙලෙස රැස් කර ගෙන ඇති බවයි මුදල් අමාත්‍යාංශය පවසන්නේ.",
+        "link": "https://siyathanews.lk/archives/175605",
+        "source": "Siyatha News",
+        "published": 1797933975
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5ce50b3f67edbf9dadf9596b": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "5ce50b3f67edbf9dadf9596b",
+        "title_si": "පෙම්වතියගෙන් නිරුවත් ඡායාරූප ගෙන්වා ගත් පෙම්වතා මාට්ටු",
+        "summary_si": "සිය පෙම්වතියගේ නිරුවත් ඡායාරූප හා වීඩියෝ දර්ශන බලෙන් ලබාගෙන අසභ්‍ය වෙබ් අඩිවිවල පළකළ බව කියන ඇගලුම් ආයතනයක පරිගණක ක්‍රියාකරුවකු අත්අඩංගුවට ගත් බව අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පෙම්වතියගෙන්-නිරුවත්-ඡායාරූප-ගෙන්වා-ගත්-පෙම්වතා-මාට්ටු/1-702461",
+        "source": "Lankadeepa Latest",
+        "published": 1797933720
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "857988f083023f77931dabd3": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "857988f083023f77931dabd3",
+        "title_si": "Neil Marine ජාතික අපනයන සම්මාන දෙකකින් පිදුම් ලබයි",
+        "summary_si": "දකුණු ආසියාවේ විශාලතම බෝට්ටු නිෂ්පාදන සමාගම් අතරින් එකක් වන Neil Marine ආයතනය, ශ්‍රී ලංකාවේ වඩාත් ගෞරවනීය අපනයන සම්මාන දෙකක් දිනා ගැනීමට සමත්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/Neil-Marine-ජාතික-අපනයන-සම්මාන-දෙකකින්-පිදුම්-ලබයි/9-702460",
+        "source": "Lankadeepa Business",
+        "published": 1797933300
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4be5a1ade0549f3dfbbc9144": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "4be5a1ade0549f3dfbbc9144",
+        "title_si": "“Sed Super Fair - 2026” අලෙවි ප්‍රදර්ශනය දා..",
+        "summary_si": "මහර ප්‍රාදේශීය ලේකම් කාර්යාලයීය කුඩා ව්‍යාපාර සංවර්ධන අංශය මගින් සංවිධානය කරන ලද “SED Super fair - 2026” මහා අලෙවි ප්‍රදර්ශනය කිරිල්ලවල සතිපොළ භූමියේදී තෙදිනක් පුරා පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/business/“Sed-Super-Fair---2026”-අලෙවි-ප්‍රදර්ශනය-දා--/9-702457",
+        "source": "Lankadeepa Business",
+        "published": 1797932880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a126e6fb509cb5f149a7c1f4": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "a126e6fb509cb5f149a7c1f4",
+        "title_si": "හැමිල්ටන් ණයට කරන වැඩේ ගැන ඉක්මනට කියන්න",
+        "summary_si": "හැමිල්ටන් බැංකුවෙන් ලංකාව ගත් ණය ගැන ඇමරිකා අධිකරණයක් දුන් තීන්දුව සම්බන්ධයෙන් රජය ගන්නා පියවර ගැන කඩිනමින් පාර්ලිමේන්තුව දැනුවත් කළ යුතුව ඇතැයි ජනතාවාදී ඒකාබද්ධ විපක්ෂයේ කැඳවුම්කරු මහාචාර්ය ජී. එල් පීරිස් මහතා මාධ්‍ය හමුවකදී පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/හැමිල්ටන්-ණයට-කරන-වැඩේ-ගැන-ඉක්මනට-කියන්න/1-702451",
+        "source": "Lankadeepa Latest",
+        "published": 1797930300
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "fe91e9caf38b659e1bdc8285": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "fe91e9caf38b659e1bdc8285",
+        "title_si": "දේශීය ආදායම් දෙපාර්තමේන්තුවෙන් පිට පිට වාර්තා",
+        "summary_si": "දේශීය ආදායම් දෙපාර්තමේන්තුව සඳහා 2026 වර්ෂයේ ආදායම් ඉලක්කය ලෙස රු. බිලියන 2402ක් ලබාදී තිබූ අතර එම ඉලක්කය පසුගිය නොවැම්බර් 30 වන දා සම්පූර්ණ කිරීමට දෙපාර්තමේන්තුව සමත් වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/දේශීය-ආදායම්-දෙපාර්තමේන්තුවෙන්-පිට-පිට-වාර්තා/1-702454",
+        "source": "Lankadeepa Latest",
+        "published": 1797929640
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ec1e307d380f4c0293f33f14": {
+      "at": 1797953935.8480117,
+      "article": {
+        "id": "ec1e307d380f4c0293f33f14",
+        "title_si": "උත්සව කාලේ වැඩි මිලට වතුර වික්කොත් අවම දඩය ලක්ෂයයි",
+        "summary_si": "එළඹෙන උත්සව සමය සහ නිවාඩු කාලයේ ගම්බිම් බලා පිටත්ව යන සහ සංචාරයේ නිරත වන මහජනතාව ආරක්ෂා කිරීම සඳහා පාරිභෝගික කටයුතු පිළිබඳ අධිකාරිය විසින් දිවයින පුරා විශේෂ වැටලීම් සහ විමර්ශන වැඩසටහනක් ක්‍රියාත්මක කර ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/උත්සව-කාලේ-වැඩි-මිලට-වතුර-වික්කොත්-අවම-දඩය-ලක්ෂයයි/1-702452",
+        "source": "Lankadeepa Latest",
+        "published": 1797929340
       },
       "status": "queued",
       "destinations": {}
@@ -59074,6 +59308,42 @@
       },
       "status": "queued",
       "queued_at": 1797951679.9221299
+    },
+    "3acf36cb10f98bcfbbac96ad": {
+      "article": {
+        "id": "3acf36cb10f98bcfbbac96ad",
+        "title_si": "දේශීයව එකලස් කරන වාහන ලියාපදිංචිය සියයට 19.6කින් පහළට",
+        "summary_si": "ඔක්තෝබර් මාසයට සාපේක්ෂව නොවැම්බර් මාසයේදී මෙරට දේශීයව එකලස් කරන ලද වාහන ලියාපදිංචිය සියයට 19. 6කින් පහත වැටී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/දේශීයව-එකලස්-කරන-වාහන-ලියාපදිංචිය-සියයට-19-6කින්-පහළට/9-702477",
+        "source": "Lankadeepa Business",
+        "published": 1797938160
+      },
+      "status": "queued",
+      "queued_at": 1797953935.8480117
+    },
+    "c45bd2621a3f140ecae8270e": {
+      "article": {
+        "id": "c45bd2621a3f140ecae8270e",
+        "title_si": "නොවැම්බර් උද්ධමනය සියයට 9.8 දක්වා ඉහළට",
+        "summary_si": "2026 නොවැම්බර් මාසයේදී මෙරට උද්ධමන අනුපාතය සියයට 9. 8ක් දක්වා ඉහළ ගොස් ඇතැයි ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/නොවැම්බර්-උද්ධමනය-සියයට-9-8-දක්වා-ඉහළට/9-702475",
+        "source": "Lankadeepa Business",
+        "published": 1797937920
+      },
+      "status": "queued",
+      "queued_at": 1797953935.8480117
+    },
+    "0e31ea9a90ff8cd5cee7d9f6": {
+      "article": {
+        "id": "0e31ea9a90ff8cd5cee7d9f6",
+        "title_si": "පළමු විස්සයි විස්ස තරගය ජය ගන්න ඉන්දියාවට ලකුණු 169ක ඉලක්කයක්",
+        "summary_si": "ඉන්දියාවේ රාජ්කොට්හි නිරන්ජන් ෂා ක්‍රිකට් ක්‍රීඩාංගණයේ පැවැත්වෙන ඉන්දු – ශ්‍රී ලංකා පළමු විස්සයි විස්ස ක්‍රිකට් තරගයේ පළමුවෙන් පන්දුවට පහර දුන් ශ්‍රී ලංකා කණ්ඩායම නියමිත පන්දුවාර 20 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 168ක් රැස් කළා. කාසියේ වාසිය දිනූ ඉන්දීය කණ්ඩායමේ ආරාධනයෙන් පිටියට පිවිසි ශ්‍රී ලංකා ආරම්භක පිතිකරු පැතුම් නිස්සංක ලකුණු 1කට සහ කුසල් මෙන්ඩිස් ලකුණු නොලබාම ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92-%e0%b6%b4%e0%b7%85%e0%b6%b8%e0%b7%94-%e0%b7%80%e0%b7%92%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1797952598
+      },
+      "status": "queued",
+      "queued_at": 1797953935.8480117
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -60177,6 +60447,20 @@
       "status": "uncertain",
       "caption": "🇱🇰 රාජ්‍ය සේවා කොමිසමේ විභාග අයැදුම් කාලය දිගු කරයි\n\nරාජ්‍ය සේවා කොමිෂන් සභාව විසින් පවත්වන පොදු තරඟ විභාගයක අයැදුම් පත් කැඳවීමේ අවසන් දිනය දීර්ඝ කිරීමට තීරණය කළ බව රාජ්‍ය සේවා කොමිෂන් සභාවේ ලේකම් ඩබ්. එච්. එම්. එම්. සී. කේ. දයාරත්න මහතා පවසයි.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-11 10:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1796979124.090301
+    },
+    "0e31ea9a90ff8cd5cee7d9f6": {
+      "status": "submitted",
+      "caption": "🇱🇰 පළමු විස්සයි විස්ස තරගය ජය ගන්න ඉන්දියාවට ලකුණු 169ක ඉලක්කයක්\n\nඉන්දියාවේ රාජ්කොට්හි නිරන්ජන් ෂා ක්‍රිකට් ක්‍රීඩාංගණයේ පැවැත්වෙන ඉන්දු – ශ්‍රී ලංකා පළමු විස්සයි විස්ස ක්‍රිකට් තරගයේ පළමුවෙන් පන්දුවට පහර දුන් ශ්‍රී ලංකා කණ්ඩායම නියමිත පන්දුවාර 20 අවසානයේ කඩුලු 8ක් දැවී ලකුණු 168ක් රැස් කළා.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-22 20:46\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797954168.0208716,
+      "post_id": "6b2a9a6d73c50221fe6ea92b",
+      "provider_status": "sending"
+    },
+    "01eb195b55b00efc9f9af783": {
+      "status": "submitted",
+      "caption": "🇱🇰 අත්බෝම්බයක් පිපිරි පියා මරුට තවත් හතර දෙනෙක් තුවාල ලබති\n\nකැබිතිගොල්ලෑව කිවුලේකඩ ප්‍රදේශයේදී අද සිදු වූ අත්බෝම්බ පිපිරීමකින් පියකු ජීවිතක්ෂයට පත්ව, මව, දරුවන් දෙදෙනකු සහ තවත් කාන්තාවක් තුවාල ලබා කැබිතිගොල්ලෑව රෝහලට ඇතුළත් කර ඇති අතර සිද්ධිය සම්බන්ධයෙන් කැබිතිගොල්ලෑව මූලස්ථාන පොලිසිය විමර්ශනයක් ආරම්භ කරනු ලැබීය.\n\n🕒 2026-12-22 18:47\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797954181.9844346,
+      "post_id": "6b2a9a7b9a04942bf8a70d1d",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -60326,7 +60610,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797936434.2275715,
+      "checked_at": 1797954182.4694052,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -61326,7 +61610,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797936450.4950433,
+      "checked_at": 1797954193.2752137,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -62569,34 +62853,73 @@
       "thumbnail": "set"
     },
     "01eb195b55b00efc9f9af783": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797951974.345863,
+      "checked_at": 1797954203.7813382,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Hb0WLAZz6Cs",
       "submitted_at": 1797951974.2268286,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Hb0WLAZz6Cs",
+      "thumbnail": "set"
     },
     "168d0fe38d0a0c2f2b53019a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797951984.0522146,
+      "checked_at": 1797954206.2971609,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "WbJRhhKuvko",
       "submitted_at": 1797951983.934236,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/WbJRhhKuvko",
+      "thumbnail": "set"
+    },
+    "6335393a57059ffe4dd15621": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797954210.487618,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "JHz4BU35tyo",
+      "submitted_at": 1797951992.8056083,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/JHz4BU35tyo",
+      "thumbnail": "set"
+    },
+    "0e31ea9a90ff8cd5cee7d9f6": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797954225.3051815,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "cd02OY828i4",
+      "submitted_at": 1797954225.1355588,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "6335393a57059ffe4dd15621": {
+    "3acf36cb10f98bcfbbac96ad": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797951992.9260657,
+      "checked_at": 1797954235.67626,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "JHz4BU35tyo",
-      "submitted_at": 1797951992.8056083,
+      "post_id": "nAgwl5PXDJw",
+      "submitted_at": 1797954235.5273116,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "c45bd2621a3f140ecae8270e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797954245.8525796,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "RvvSAuuXJ6I",
+      "submitted_at": 1797954245.6812446,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
