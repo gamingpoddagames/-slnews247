@@ -121,7 +121,7 @@ def create_voice(script, output_file, timing_path=None):
                 raise RuntimeError('Narration produced no audio')
             encoded = Path(tmp) / 'master.mp3'
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(raw),
-                            '-af', 'highpass=f=65,equalizer=f=2600:t=q:w=1.1:g=1.0,loudnorm=I=-16:TP=-1.5:LRA=7',
+                            '-af', ('highpass=f=65,asetrate='+str(round(rate*2**(-1.5/12)))+',aresample='+str(rate)+',atempo='+str(1/2**(-1.5/12))+',equalizer=f=180:t=q:w=1:g=2,acompressor=threshold=0.12:ratio=2.5,loudnorm=I=-13:TP=-1.5:LRA=5' if v4 and synth.role=='ashoka' else 'highpass=f=65,equalizer=f=2600:t=q:w=1.1:g=1.0,loudnorm=I=-16:TP=-1.5:LRA=7'),
                             '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k',
                             str(encoded)], check=True, timeout=60)
             if encoded.stat().st_size < 10000:
