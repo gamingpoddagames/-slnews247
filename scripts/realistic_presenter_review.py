@@ -68,7 +68,7 @@ def render_presenter(article, output_path, review=False, narration_override=None
             pd.rectangle((0,end_y+34,720,1208),fill="#102c50")
             draw_mixed(pd,(32,end_y+52),label,27,bold=True,fill="#b9e8ff")
             draw_mixed(pd,(32,end_y+95),city,30,bold=True,fill="white")
-            pd.text((32,end_y+145),value,font=latin_font(48,bold=True),fill="#ffe1a2")
+            pd.text((32,end_y+(145 if city or label else 65)),value,font=latin_font(48,bold=True),fill="#ffe1a2")
             weather_panels.append(panel)
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     monitor=None
