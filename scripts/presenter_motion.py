@@ -107,6 +107,26 @@ class PresenterMotion:
         depth=.012*math.sin(t*1.05)+.004*math.sin(t*.49)
         dx-=head*(self.xx-center[0])*depth
         dy-=head*((self.yy-center[1])*depth+nod)
+        # Restrained anchor posture: small independent tilt and shoulder breathing.
+        tilt=.009*math.sin(t*.81)+.005*math.sin(t*1.37)
+        dx+=head*(self.yy-center[1])*tilt
+        dy-=head*(self.xx-center[0])*tilt
+        breath=math.sin(t*1.55)
+        torso=self.field((self.w*.5,self.h*.70),self.w*.33,self.h*.18)
+        torso*=np.clip((self.yy-self.h*.49)/(self.h*.15),0,1)
+        dy-=torso*self.h*.002*breath
+        # Small forearm shifts, not invented finger articulation. Keep motion
+        # inside the approved portrait's lower body and away from the logo.
+        for side in (-1,1):
+            arm=self.field((self.w*(.5+side*.20),self.h*.87),self.w*.16,self.h*.09)
+            arm*=np.clip((self.yy-self.h*.72)/(self.h*.08),0,1)
+            gesture=(.25+.75*emphasis)*math.sin(t*.91+side*.8)
+            dx-=arm*side*self.w*.003*gesture
+            dy-=arm*self.h*.003*gesture
+        # Subtle brow response on emphasized phrases, independent of lip pose.
+        for idx in (105,334):
+            brow=self.field(self.face[idx],self.eye_width*.55,self.eye_width*.24)
+            dy+=brow*self.eye_width*.025*emphasis
         # Slow display motion and travelling light across the original map.
         dx+=self.map_mask*(2.8*math.sin(t*.55)+1.1*math.sin(t*.23))
         dy+=self.map_mask*.9*math.sin(t*.48)
