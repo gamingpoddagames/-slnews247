@@ -97,6 +97,31 @@ jobs:
             done
             SLNEWS_V4_MODELS="$RUNNER_TEMP/v4-models" SLNEWS_VOICE="v4-$role" ROLE="$role" python -c 'import os; from voice import create_voice; assert create_voice("ශ්‍රී ලංකාවේ නවතම පුවත් සඳහා අප සමඟ රැඳී සිටින්න.", "output/v4-"+os.environ["ROLE"]+".mp3")'
           done
+      - name: Render V4 news presenter preview
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        timeout-minutes: 8
+        env:
+          SLNEWS_VOICE: v4-dilu
+        run: |
+          export SLNEWS_V4_MODELS="$RUNNER_TEMP/v4-models"
+          python - <<'PY'
+          from scripts.realistic_presenter_review import render_presenter
+          import json, time
+          from pathlib import Path
+          from animated_bulletin import narration_for
+          state=json.loads(Path("data/sri_lanka_delivery.json").read_text())
+          for article in sorted((x.get("article",{}) for x in state.get("reels",{}).values()),key=lambda x:x.get("published",0),reverse=True):
+              if not article.get("link") or not 0<=time.time()-article.get("published",0)<=86400:
+                  continue
+              try:
+                  narration_for(article)
+              except ValueError:
+                  continue
+              render_presenter(article,"output/v4-news-presenter.mp4")
+              break
+          else:
+              raise RuntimeError("No recent sourced news for preview")
+          PY
       - name: Smoke-test real three-scene video encoding
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         timeout-minutes: 3
