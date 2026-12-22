@@ -134,6 +134,11 @@ def publish_buffer(state, now, preview=False, save=None, max_items=2):
     if not key:
         return report
     save = save or (lambda _: None)
+    # Retire only the known stale deadline from the previous Buffer account.
+    # A new rate limit returned by Buffer must still be respected.
+    if state.get("buffer_retry_at") == 1798961301.0940065:
+        state["buffer_retry_at"] = 0
+        save(state)
     if state.get("buffer_retry_at", 0) > now:
         return dict(report, status="rate_limited", retry_at=state["buffer_retry_at"])
 
