@@ -904,6 +904,12 @@ def main():
         report['tiktok_delivery'] = {'status': 'integration_error',
                                      'error': type(exc).__name__}
         print('TikTok integration:', type(exc).__name__)
+    if not preview and os.getenv('SLNEWS_WEATHER_ENABLED','false') == 'true':
+        try:
+            from scripts.weather_bulletin import publish_scheduled
+            report['weather'] = publish_scheduled(state, now, save)
+        except Exception as exc:
+            report['weather'] = {'status':'failed','error':type(exc).__name__}
     route_tiktok(state, articles, now, preview, report)
     if os.getenv('SLNEWS_TIKTOK_PROVIDER', 'buffer') == 'vidiq':
         direct = report['tiktok_direct']
