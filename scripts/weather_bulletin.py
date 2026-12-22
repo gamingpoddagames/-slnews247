@@ -19,7 +19,7 @@ def sinhala_number(value):
         return prefix if n%100==0 else ("එකසිය" if n//100==1 else prefix)+" "+sinhala_number(n%100)
     raise ValueError("Forecast number outside supported range")
 
-def main():
+def main(output_path='output/weather-bulletin.mp4'):
     cities=[("කොළඹ",6.927,79.861),("මහනුවර",7.29,80.63),("යාපනය",9.66,80.01),("ගාල්ල",6.03,80.22),("ත්‍රිකුණාමලය",8.59,81.22),("අනුරාධපුරය",8.31,80.40),("බදුල්ල",6.99,81.06),("රත්නපුරය",6.68,80.40),("මොනරාගල",6.87,81.35)]
     url="https://api.open-meteo.com/v1/forecast?"+urlencode({"latitude":",".join(str(c[1]) for c in cities),"longitude":",".join(str(c[2]) for c in cities),"daily":"temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max","timezone":"Asia/Colombo","forecast_days":2})
     with urlopen(url,timeout=30) as response: data=json.load(response)
@@ -35,5 +35,39 @@ def main():
     out=Path("output");out.mkdir(exist_ok=True)
     (out/"weather-analysis.json").write_text(json.dumps({"source":url,"retrieved":datetime.now(ZoneInfo("Asia/Colombo")).isoformat(),"cities":[c[0] for c in cities],"forecast":data},ensure_ascii=False,indent=2))
     from scripts.realistic_presenter_review import render_presenter
-    render_presenter({"title_si":"දිවයිනේ කාලගුණ අනාවැකිය","link":"https://open-meteo.com/"},"output/weather-bulletin.mp4",narration_override=script, weather_cards=[("",f"{round(low)}–{round(high)} °C",""),(wet[0],f"{round(wet[3])}%","වැසි සම්භාවිතාව"),(rain[0],f"{round(rain[4])} mm","වර්ෂාපතනය"),(wind[0],f"{round(wind[5])} km/h","උපරිම සුළං වේගය")])
+    render_presenter({"title_si":"දිවයිනේ කාලගුණ අනාවැකිය","link":"https://open-meteo.com/"},output_path,narration_override=script, weather_cards=[("",f"{round(low)}–{round(high)} °C",""),(wet[0],f"{round(wet[3])}%","වැසි සම්භාවිතාව"),(rain[0],f"{round(rain[4])} mm","වර්ෂාපතනය"),(wind[0],f"{round(wind[5])} km/h","උපරිම සුළං වේගය")])
+def publish_scheduled(state, now, save):
+    import hashlib
+    from telegram import upload_video
+    from facebook import upload_video_receipt
+    from event_media_policy import write_receipt
+    local=datetime.fromtimestamp(now,ZoneInfo("Asia/Colombo"))
+    slot=next((h for h in (18,12,6) if h<=local.hour<h+2),None)
+    if slot is None: return {"status":"outside_window"}
+    ident=hashlib.sha256(f"weather:{local.date()}:{slot}".encode()).hexdigest()[:24]
+    journal=state.setdefault("reels",{})
+    if ident in journal: return {"status":"already_recorded"}
+    path=Path("output/reels")/(ident+".mp4")
+    path.parent.mkdir(parents=True,exist_ok=True)
+    main(str(path))
+    article={"id":ident,"title_si":"දිවයිනේ කාලගුණ අනාවැකිය","summary_si":"දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.","link":"https://open-meteo.com/","published":now}
+    format_name="original_news_reel"
+    write_receipt(str(path),ident,format_name,"")
+    entry=journal[ident]={"article":article,"at":now,"format":format_name,"status":"upload_started","destinations":{}}
+    save(state)
+    caption="දිවයිනේ කාලගුණ අනාවැකිය | SL NEWS 24/7"
+    for platform,uploader in (("telegram",upload_video),("facebook",upload_video_receipt)):
+        entry["destinations"][platform]="unconfirmed"
+        save(state)
+        try:
+            result=uploader(str(path),caption)
+            ok=bool(result.get("id")) if isinstance(result,dict) and platform=="facebook" else bool(result)
+        except Exception:
+            ok=False
+        entry["destinations"][platform]="accepted" if ok else "unconfirmed_or_failed"
+        save(state)
+    entry["status"]="delivered" if all(v=="accepted" for v in entry["destinations"].values()) else "delivery_needs_review"
+    save(state)
+    return {"status":entry["status"],"destinations":entry["destinations"]}
+
 if __name__=="__main__": main()
