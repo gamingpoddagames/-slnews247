@@ -54,5 +54,19 @@ def timeline(phrases,levels,fps):
                 amp=max(0.,min(1.,float(levels[i])))
                 result[i]=(opening*(.72+.28*amp) if amp>.065 else 0.,width if amp>.065 else 1.)
             cursor=stop
-    # Gentle transitions, preserving complete closure on MBP and silence.
-    return [(0.,w) if a==0 else ((a*2+result[max(0,i-1)][0]+result[min(len(result)-1,i+1)][0])/4,w) for i,(a,w) in enumerate(result)]
+    # Blend adjacent mouth poses to avoid abrupt lip-width changes.
+    # Keep measured silence and bilabial closures fully closed.
+    blended=[]
+    for i,(a,w) in enumerate(result):
+        if a==0 or levels[i]<=.065:
+            blended.append((0.,1. if levels[i]<=.065 else w))
+            continue
+        prev=result[max(0,i-1)]
+        nxt=result[min(len(result)-1,i+1)]
+        opening=.20*prev[0]+.60*a+.20*nxt[0]
+        width=.20*prev[1]+.60*w+.20*nxt[1]
+        # Quiet consonants retain their shape; stronger syllables open the jaw.
+        energy=max(0.,min(1.,float(levels[i])))
+        opening*=.65+.35*energy
+        blended.append((min(1.,opening),width))
+    return blended
