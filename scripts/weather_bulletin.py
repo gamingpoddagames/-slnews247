@@ -31,7 +31,7 @@ def main():
     if any(v is None for row in rows for v in row): raise ValueError("Missing forecast values")
     wet=max(rows,key=lambda x:x[3]); rain=max(rows,key=lambda x:x[4]); wind=max(rows,key=lambda x:x[5])
     low=min(x[1] for x in rows); high=max(x[2] for x in rows)
-    script=f"අද දිවයිනේ තෝරාගත් නගර නවයක කාලගුණ අනාවැකිය අනුව උෂ්ණත්වය සෙල්සියස් අංශක {sinhala_number(low)} සිට {sinhala_number(high)} දක්වා පවතී. {wet[0]} ප්‍රදේශයේ වැසි ඇතිවීමේ සම්භාවිතාව සියයට {sinhala_number(wet[3])} කි. වැඩිම අපේක්ෂිත වර්ෂාපතනය {rain[0]} ප්‍රදේශයේ මිලිමීටර් {sinhala_number(rain[4])} කි. {wind[0]} ප්‍රදේශයේ උපරිම සුළං වේගය පැයට කිලෝමීටර් {sinhala_number(wind[5])} ක් ලෙස පුරෝකථනය කර ඇත. මෙය කාලගුණ ආකෘති අනාවැකියකි. නිල අනතුරු ඇඟවීම් සඳහා කාලගුණ විද්‍යා දෙපාර්තමේන්තුව වෙත යොමු වන්න."
+    script=f"අද දිවයිනේ තෝරාගත් නගර නවයක කාලගුණ අනාවැකිය අනුව උෂ්ණත්වය සෙල්සියස් අංශක {sinhala_number(low)} සිට {sinhala_number(high)} දක්වා පවතී. {wet[0]} ප්‍රදේශයේ වැසි ඇතිවීමේ සම්භාවිතාව සියයට {sinhala_number(wet[3])} කි. වැඩිම අපේක්ෂිත වර්ෂාපතනය {rain[0]} ප්‍රදේශයේ මිලිමීටර් {sinhala_number(rain[4])} කි. {wind[0]} ප්‍රදේශයේ උපරිම සුළං වේගය පැයට කිලෝමීටර් {sinhala_number(wind[5])} ක් ලෙස පුරෝකථනය කර ඇත. මෙම තත්ත්වයන් වෙනස් විය හැකි බැවින් නිල කාලගුණ අනතුරු ඇඟවීම් පිළිබඳ අවධානයෙන් සිටින්න. මේ එස් එල් නිවුස් කාලගුණ විකාශයයි."
     out=Path("output");out.mkdir(exist_ok=True)
     (out/"weather-analysis.json").write_text(json.dumps({"source":url,"retrieved":datetime.now(ZoneInfo("Asia/Colombo")).isoformat(),"cities":[c[0] for c in cities],"forecast":data},ensure_ascii=False,indent=2))
     from scripts.realistic_presenter_review import render_presenter
