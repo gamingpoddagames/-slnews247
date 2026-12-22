@@ -1,0 +1,36 @@
+name: Cleanup old workflow runs
+on:
+  schedule:
+    - cron: '37 20 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: cleanup-old-workflow-runs
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Keep newest 20 runs per workflow and prune old completed runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          cutoff=$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          # Snapshot before deleting to avoid shifting pagination.
+          gh api --paginate "repos/$REPO/actions/workflows?per_page=100" --jq '.workflows[].id' > workflows.txt
+          while read -r workflow; do
+            gh api --paginate "repos/$REPO/actions/workflows/$workflow/runs?per_page=100" --jq '.workflow_runs[] | {id,status,created_at}' > runs.jsonl
+            jq -sr --arg cutoff "$cutoff" 'sort_by(.created_at) | reverse | .[20:][] | select(.status == "completed" and .created_at < $cutoff) | .id' runs.jsonl > candidates.txt
+            while read -r id; do
+              status=$(gh api "repos/$REPO/actions/runs/$id" --jq '.status')
+              if [ "$status" = completed ]; then
+                gh api --method DELETE "repos/$REPO/actions/runs/$id"
+                echo "Deleted old completed run $id"
+              fi
+            done < candidates.txt
+          done < workflows.txt
