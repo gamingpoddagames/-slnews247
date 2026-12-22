@@ -193,6 +193,7 @@ jobs:
           SLNEWS_EXACT_EVENT_ONLY: 'false'
           NEWS_ALLOW_FACTUAL_GRAPHICS: 'true'
           SLNEWS_STUDIO_PRESENTER: 'true'
+          SLNEWS_WEATHER_ENABLED: 'true'
           SLNEWS_VOICE: v4-ashoka
         run: |
           export SLNEWS_V4_MODELS="$RUNNER_TEMP/v4-models"
