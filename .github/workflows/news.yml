@@ -101,7 +101,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         timeout-minutes: 8
         env:
-          SLNEWS_VOICE: v4-dilu
+          SLNEWS_VOICE: v4-ashoka
         run: |
           export SLNEWS_V4_MODELS="$RUNNER_TEMP/v4-models"
           python - <<'PY'
