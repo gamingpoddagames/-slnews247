@@ -10,6 +10,9 @@ on:
       - 'data/editorial_briefs.json'
       - 'data/verified_event_media.json'
       - 'data/news_heartbeat.json'
+      - 'tests/**'
+      - 'fast_news.py'
+      - 'slnews_buffer.py'
   workflow_dispatch:
     inputs:
       publish:
