@@ -46,6 +46,8 @@ jobs:
             'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf' \
             -o assets/sinhala_fonts/NotoSansSinhala-Variable.ttf
           test "$(wc -c < assets/sinhala_fonts/NotoSansSinhala-Variable.ttf)" -gt 100000
+          curl -fLsS --retry 3 --max-time 45 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson -o assets/ne_110m_land.geojson
+          python -c 'import json; assert json.load(open("assets/ne_110m_land.geojson"))["features"]'
           FFMPEG_BINARY=$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
           ln -sf "$FFMPEG_BINARY" "$RUNNER_TEMP/newsbin/ffmpeg"
           echo "$RUNNER_TEMP/newsbin" >> "$GITHUB_PATH"
