@@ -2,12 +2,20 @@ name: Keep SL News 247 scanning
 on:
   schedule:
     - cron: '9,24,39,54 * * * *'
+  workflow_run:
+    workflows: ['SL News Blogger mirror', 'SL News Blogger category sync', 'SL News Blogger invitations']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
+concurrency:
+  group: slnews-scan-watchdog
+  cancel-in-progress: false
 permissions:
   actions: write
   contents: read
 jobs:
   check-production:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'schedule' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
@@ -36,6 +44,9 @@ jobs:
               data = json.load(response)
           runs = [r for r in data.get('workflow_runs', [])
                   if r.get('head_branch') == 'main']
+          if any(r.get('status') != 'completed' for r in runs):
+              print('News job already active.')
+              raise SystemExit(0)
           now = dt.datetime.now(dt.timezone.utc)
           latest = max(runs, key=lambda r: r.get('created_at', ''), default=None)
           if latest:
@@ -44,7 +55,7 @@ jobs:
               print(f'Latest news scan: {age:.1f} minutes ago; status={latest["status"]}')
               # Avoid duplicate scans. A running or queued job may need a
               # little longer than the watchdog's normal cadence.
-              if age < 20 or latest.get('status') in ('in_progress', 'queued', 'waiting', 'pending'):
+              if age < 15 or latest.get('status') in ('in_progress', 'queued', 'waiting', 'pending'):
                   print('No recovery dispatch necessary.')
                   raise SystemExit(0)
           print('No recent news run; requesting one production dispatch.')
