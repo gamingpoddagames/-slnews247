@@ -32680,7 +32680,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797912660
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3016",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132473005318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "33f7c73a8b817476159ccd5f": {
@@ -33516,7 +33527,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797922560
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3009",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472363318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "81a07de6e53a6c94d6942153": {
@@ -33528,7 +33550,18 @@
         "source": "Divaina",
         "published": 1797921704
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3010",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472447318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "14592bf3a8b2215162520ac9": {
@@ -33540,7 +33573,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797919740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3011",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472531318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "29bac9bdb769e05fcc7874e8": {
@@ -33552,7 +33596,18 @@
         "source": "Divaina",
         "published": 1797919445
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3012",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472615318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "039a79c5fa458c78faf64862": {
@@ -33564,7 +33619,18 @@
         "source": "Siyatha News",
         "published": 1797918528
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3013",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472723318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "def34da9b8ed53316b7376b5": {
@@ -33576,7 +33642,18 @@
         "source": "Divaina",
         "published": 1797917545
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3014",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472807318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7506c5b252f09706756d2942": {
@@ -33588,7 +33665,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797917040
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3015",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132472903318605",
+          "at": 1797977323.301974,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "01eb195b55b00efc9f9af783": {
@@ -33887,7 +33975,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797972814.518715,
+  "last_scan_at": 1797977323.301974,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -53111,8 +53199,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797934440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797977323.301974,
+      "facebook_receipt": {
+        "id": "1956844339091582",
+        "story_accepted": true,
+        "at": 1797977323.301974
+      }
     },
     "5a0ed0423813b749e2c1e35c": {
       "at": 1797936248.2853925,
@@ -53124,8 +53222,18 @@
         "source": "Siyatha News",
         "published": 1797934315
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797977323.301974,
+      "facebook_receipt": {
+        "id": "1648435960303263",
+        "story_accepted": true,
+        "at": 1797977323.301974
+      }
     },
     "97014fad01f932b68405deca": {
       "at": 1797936248.2853925,
@@ -53137,8 +53245,18 @@
         "source": "Siyatha News",
         "published": 1797934156
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797977323.301974,
+      "facebook_receipt": {
+        "id": "1124949280599331",
+        "story_accepted": true,
+        "at": 1797977323.301974
+      }
     },
     "b3dc25d34ccd788c0bef3e48": {
       "at": 1797936248.2853925,
@@ -53698,6 +53816,110 @@
         "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%b4%e0%b7%8f%e0%b6%af-%e0%b7%80%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%b1%e0%b7%8f-%e0%b7%80%e0%b7%8f%e0%b6%bb%e0%b6%ba-%e0%b7%84%e0%b7%99%e0%b6%a7/",
         "source": "Neth News",
         "published": 1797923120
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b633c1c6abaf5b54f6f995f6": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "b633c1c6abaf5b54f6f995f6",
+        "title_si": "දෙන්න බෑ කී චිත්‍රසිරි කමිටු වාර්තාව එළියට",
+        "summary_si": "පාර්ලිමේන්තු මන්ත්‍රීවරුන්ගේ, අමාත්‍යවරුන්ගේ සහ හිටපු ජනාධිපතිවරුන්ගේ හිමිකම් දීමනා සහ වරප්‍රසාද පරීක්ෂා කිරීමට පත් කෙරුණු විනිසුරු කේ. ටී චිත්‍රසිරි කමිටුවේ වාර්තාව අගමැති කාර්යාලය විසින් පළමු වතාවට ඊයේ (21) නිකුත් කෙරිණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙන්න-බෑ-කී-චිත්‍රසිරි-කමිටු-වාර්තාව-එළියට/1-702441",
+        "source": "Lankadeepa Latest",
+        "published": 1797912660
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "92b407ac3f87301aff72a2c4": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "92b407ac3f87301aff72a2c4",
+        "title_si": "කැස්බෑවේ යතුරුපැදී අමතර කොටස් වෙළඳ සැලක ගින්නක්",
+        "summary_si": "කැස්බෑව බණ්ඩාරගම - පාරේ තොරණ විල හන්දිය ආසන්නයේ යතුරුපැදි අමතර කොටස් වෙළඳසැලක ගබඩා කාමරයක හටගත් ගින්නකින් මුළුමනින්ම විනාශ වූ බව කැස්බෑව පොලිසිය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැස්බෑවේ-යතුරුපැදී-අමතර-කොටස්-වෙළඳ-සැලක-ගින්නක්/1-702446",
+        "source": "Lankadeepa Latest",
+        "published": 1797922560
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "81a07de6e53a6c94d6942153": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "81a07de6e53a6c94d6942153",
+        "title_si": "සංචාරක ක්ෂේත්‍රයේ අක්‍රමිකතා මැඩපැවැත්වීමට ඒකාබද්ධ වැඩපිළිවෙලක්",
+        "summary_si": "නීතිවිරෝධී සංචාරක ව්‍යාපාර කටයුතු සහ සංචාරක වීසා උල්ලංඝනය කිරීම්වලට එරෙහිව ශ්‍රී ලංකා සංචාරක සංවර්ධන අධිකාරිය, සංචාරක පොලිසිය සහ ආගමන විගමන බලධාරීන් ඒකාබද්ධ වැඩපිළිවෙලක් ආරම්භ කර ඇත. මේ වැඩපිළිවෙල යටතේ එම උල්ලංගණය වීම් සදහා වන ක්‍රියාමාර්ග එම ආයතන විසින් දැඩිකර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/122486",
+        "source": "Divaina",
+        "published": 1797921704
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "14592bf3a8b2215162520ac9": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "14592bf3a8b2215162520ac9",
+        "title_si": "පාසල් දැරියකට මත්පැන් පොවා අතවර කරලා",
+        "summary_si": "පාසල් දැරියකට මත් පැන් පානය කිරිමට ලබා දී එම දැරියව අතවරයට ලක්කළ බව කියන දික්ඔය මූලික රෝහලේ කම්කරුවෙකු හැටන් පොලිසියේ කාන්තා කාර්යාංශයේ නිළධාරින් (21) දින සැකපිට අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාසල්-දැරියකට-මත්පැන්-පොවා-අතවර-කරලා/1-702444",
+        "source": "Lankadeepa Latest",
+        "published": 1797919740
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "29bac9bdb769e05fcc7874e8": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "29bac9bdb769e05fcc7874e8",
+        "title_si": "දේශීය ආදායම් දෙපාර්තමේන්තුව සංශෝධිත ආදායම් ඉලක්කයත් සපුරයි",
+        "summary_si": "2026 නොවැම්බර් මස 30 වනදා රු. බිලියන 2402ක සිය ආදායම් ඉලක්කය අභිබවූ දේශීය ආදායම් දෙපාර්තමේන්තුව, තම සංශෝධිත ආදායම් ඉලක්කයත් අභිබවා රු. බිලියන 2645. 5ක ආදායමක් රැස් කිරීමට සමත් විය. දේශීය ආදායම් දෙපාර්තමේන්තුව සඳහා 2026 වර්ෂයේ ආදායම් ඉලක්කය ලෙස රු. බිලියන 2402ක් ලබාදී තිබූ අතර එම ඉලක්කය පසුගිය නොවැම්බර් 30 වන දා සම්පූර්ණ කිරීමට එම දෙපාර්තමේන්තුව සමත්විය.",
+        "link": "https://www.divaina.lk/breaking-news/122483",
+        "source": "Divaina",
+        "published": 1797919445
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "039a79c5fa458c78faf64862": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "039a79c5fa458c78faf64862",
+        "title_si": "ගුවන් හමුදාව නියෝජනය කරමින් ජාතික හා ජාත්‍යන්තර ක්‍රීඩා ජයග්‍රහණ ලබාගත් ක‍්‍රීඩක ක‍්‍රීඩිකාවන් ඇගයීමට",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාව නියෝජනය කරමින් ක්‍රීඩා ක්ෂේත්‍රයේ කැපී පෙනෙන ජයග්‍රහණ අත්කරගත් ක්‍රීඩක ක්‍රීඩිකාවන් ඇගයීමේ විශේෂ උත්සවයක් පසුගියදා ගුවන් හමුදා මූලස්ථානයේදී ගුවන් හමුදාපති එයාර් මාර්ෂල් බන්දු එදිරිසිංහ මහතාගේ ප්‍රධානත්වයෙන් පැවැත්විණි. මෙහිදී 2026 වසරේ පැවති ජාත්‍යන්තර තරගාවලීන්හිදී ශ්‍රී ලංකාවට කීර්තියක් අත්කර දුන් ගුවන් හමුදා ක්‍රීඩක ක්‍රීඩිකාවන් ඇගයීමට ලක් විය.",
+        "link": "https://siyathanews.lk/archives/175594",
+        "source": "Siyatha News",
+        "published": 1797918528
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "def34da9b8ed53316b7376b5": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "def34da9b8ed53316b7376b5",
+        "title_si": "නත්තල් සහ නිවාඩුවට හෙට සිට විශේෂ දුම්රිය සේවා",
+        "summary_si": "එළඹෙන නත්තල් උත්සවය සහ වර්ෂාවසාන නිවාඩු කාලසීමාව වෙනුවෙන් මගී ජනතාවගේ පහසුව සඳහා විශේෂ දුම්රිය කිහිපයක් ධාවනයට එක් කිරීමට දුම්රිය දෙපාර්තමේන්තුව පියවර ගෙන තිබේ. ඒ අනුව සාමාන්‍ය දුම්රිය ධාවනයට අමතරව දෙසැම්බර් 23 සිට 27 දක්වා විශේෂ දුම්රිය සේවා ක්‍රියාත්මක කෙරේ. එම කාලසටහනට අනුව මරදාන සිට බෙලිඅත්ත දක්වා දුම්රියක් දෙසැම්බර් 23 සිට 27 දක්වා දිනපතා පෙරවරු 6.",
+        "link": "https://www.divaina.lk/breaking-news/122478",
+        "source": "Divaina",
+        "published": 1797917545
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7506c5b252f09706756d2942": {
+      "at": 1797977323.301974,
+      "article": {
+        "id": "7506c5b252f09706756d2942",
+        "title_si": "පහරදීමක් නිසා මාලිමාවේ පුංචි මන්ත්‍රි අල්ලයි",
+        "summary_si": "පොල්ගහවෙල, දෙනගමුව ප්‍රදේශයේ පදිංචි පුද්ගලයකුට පහර දුන් බව කියන සිද්ධියක් සම්බන්ධයෙන් ජාතික ජන බලවේගයේ ගලිගමුව ප්‍රාදේශීය සභාවේ මන්ත්‍රීවරයකු අත්අඩංගුවට ගත් බව දේවාලේ ගම පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පහරදීමක්-නිසා-මාලිමාවේ-පුංචි-මන්ත්‍රි-අල්ලයි/1-702443",
+        "source": "Lankadeepa Latest",
+        "published": 1797917040
       },
       "status": "queued",
       "destinations": {}
@@ -59908,6 +60130,42 @@
       },
       "status": "queued",
       "queued_at": 1797972814.518715
+    },
+    "feb15119d17a965aab31af29": {
+      "article": {
+        "id": "feb15119d17a965aab31af29",
+        "title_si": "ප්‍රවාහන සුරක්ෂාවට කොමිසමක්",
+        "summary_si": "ජාතික ප්‍රවාහන සුරක්ෂාව පිළිබඳ කොමිෂන් සභාව පිහිටුවීමට කැබිනට් අනුමැතිය ලැබී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ප්‍රවාහන-සුරක්ෂාවට-කොමිසමක්/1-702462",
+        "source": "Lankadeepa Latest",
+        "published": 1797934440
+      },
+      "status": "queued",
+      "queued_at": 1797977323.301974
+    },
+    "5a0ed0423813b749e2c1e35c": {
+      "article": {
+        "id": "5a0ed0423813b749e2c1e35c",
+        "title_si": "වන අලි නිසා පීඩාවට පත් හම්බේගමුව ජනතාව (VIDEO)",
+        "summary_si": "හම්බේගමුව ප්‍රදේශයට දිනපතා වනඅලි පැමිණීම හේතුවෙන් එම ප්‍රදේශයේ ජනතාව පීඩාවට පත්ව තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175620",
+        "source": "Siyatha News",
+        "published": 1797934315
+      },
+      "status": "queued",
+      "queued_at": 1797977323.301974
+    },
+    "97014fad01f932b68405deca": {
+      "article": {
+        "id": "97014fad01f932b68405deca",
+        "title_si": "ශ්‍රීපාද වන්දනා වාරය හෙටින් ඇරඹෙයි (VIDEO)",
+        "summary_si": "2027 ශ්‍රී පාද වන්දනා වාරය හෙටින් ආරම්භ වීමට නියමිතයි. ඊට සමගාමීව සධාතුක කරඬුව, සමන්දේව ප්‍රතිමාව සහ දේවාභරණ ශ්‍රී පාද මළුව වෙත වැඩම කරවීම අද ආරම්භ කෙරුණා.",
+        "link": "https://siyathanews.lk/archives/175617",
+        "source": "Siyatha News",
+        "published": 1797934156
+      },
+      "status": "queued",
+      "queued_at": 1797977323.301974
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -61045,17 +61303,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722186258096737556"
     },
     "a2a32261c7728cb26727c473": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ඩියාගෝ මැරඩෝනාගේ මරණය සම්බන්ධයෙන් වෛද්‍ය කණ්ඩායමේ 6 දෙනෙකුට සිර දඬුවම්\n\nපාපන්දු පුරාවෘත්තය ඩියාගෝ මැරඩෝනාගේ 2020 වසරේ මරණය සම්බන්ධයෙන් ඔහුට ප්‍රතිකාර කළ වෛද්‍ය කණ්ඩායමේ සාමාජිකයින් හය දෙනෙකු අපරාධමය වශයෙන් වගකිව යුතු බවට ආර්ජන්ටිනා අධිකරණයක් තීන්දු කර තිබෙනවා. ඒ අනුව ඔවුන්ට වසර 3ත් 10ත් අතර සිර දඬුවම් නියම කර ඇති අතර, මෙම තීන්දුවට එරෙහිව අභියාචනා කිරීමේ අවස්ථාව ද ඔවුන්ට පවතිනවා.\n\n🕒 2026-12-22 21:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1797973077.4756558,
+      "checked_at": 1797977487.3431082,
       "post_id": "6b2ae44be4cc67a486bb511f",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722235380753239304"
     },
     "355183c05626e0b984dfc9c7": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 2026 උසස් පෙළ සහතිකපත් මාර්ගගත ක්‍රමයට පමණයි – විභාග දෙපාර්තමේන්තුවෙන් නිවේදනයක්\n\n2026 අධ්‍යයන පොදු සහතික පත්‍ර උසස් පෙළ විභාගයේ සහතිකපත් නිකුත් කිරීම මාර්ගගත ක්‍රමයට පමණක් සිදු කරන බව ශ්‍රී ලංකා විභාග දෙපාර්තමේන්තුව දැනුම් දෙනවා. ඒ අනුව, සහතිකපත් ලබා ගැනීම සඳහා විභාග දෙපාර්තමේන්තුව වෙත පැමිණීමෙන් වළකින ලෙසත්, certificate. doenets. lk/certificate යන සබැඳිය ඔස්සේ මාර්ගගතව අයදුම් කර තැපැල් මාර්ගයෙන් සහතිකපත් නිවසටම ගෙන්වා ගත හැකි බවත් විභාග කොමසාරිස් ජනරාල් ඒ. කේ. එස්.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-22 21:12\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1797973090.1101778,
+      "checked_at": 1797977487.4674008,
       "post_id": "6b2ae4570e2d6912eca63053",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722235553806109973"
+    },
+    "3acf36cb10f98bcfbbac96ad": {
+      "status": "submitted",
+      "caption": "🇱🇰 දේශීයව එකලස් කරන වාහන ලියාපදිංචිය සියයට 19.6කින් පහළට\n\nඔක්තෝබර් මාසයට සාපේක්ෂව නොවැම්බර් මාසයේදී මෙරට දේශීයව එකලස් කරන ලද වාහන ලියාපදිංචිය සියයට 19. 6කින් පහත වැටී තිබේ.\n\n🕒 2026-12-22 16:46\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797977513.237563,
+      "post_id": "6b2af59ea30292cd83273773",
+      "provider_status": "sending"
+    },
+    "c45bd2621a3f140ecae8270e": {
+      "status": "submitted",
+      "caption": "🇱🇰 නොවැම්බර් උද්ධමනය සියයට 9.8 දක්වා ඉහළට\n\n2026 නොවැම්බර් මාසයේදී මෙරට උද්ධමන අනුපාතය සියයට 9. 8ක් දක්වා ඉහළ ගොස් ඇතැයි ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.\n\n🕒 2026-12-22 16:42\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797977527.2003932,
+      "post_id": "6b2af5acc966e5f43ce6bfd4",
       "provider_status": "sending"
     }
   },
@@ -62218,7 +62492,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797961618.6806593,
+      "checked_at": 1797977527.5517917,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -62230,7 +62504,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797961638.530182,
+      "checked_at": 1797977532.824846,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -63566,34 +63840,73 @@
       "thumbnail": "set"
     },
     "355183c05626e0b984dfc9c7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797973124.305437,
+      "checked_at": 1797977538.3190606,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "WPfDngAozpM",
       "submitted_at": 1797973124.1287239,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/WPfDngAozpM",
+      "thumbnail": "set"
     },
     "308f90d343dbca78f044b2ff": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797973133.3822162,
+      "checked_at": 1797977543.2850804,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "1G_15Uv4Yzk",
       "submitted_at": 1797973133.1827495,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/1G_15Uv4Yzk",
+      "thumbnail": "set"
+    },
+    "8b25990f7e1063767d1aef97": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797977546.28477,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "z08hzH-86kY",
+      "submitted_at": 1797973142.2611637,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/z08hzH-86kY",
+      "thumbnail": "set"
+    },
+    "feb15119d17a965aab31af29": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797977556.787164,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "8LOHQFFXiSg",
+      "submitted_at": 1797977556.6445253,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "8b25990f7e1063767d1aef97": {
+    "5a0ed0423813b749e2c1e35c": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797973142.4224074,
+      "checked_at": 1797977564.3872643,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "z08hzH-86kY",
-      "submitted_at": 1797973142.2611637,
+      "post_id": "BRZZyOmUTm8",
+      "submitted_at": 1797977564.263904,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "97014fad01f932b68405deca": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797977572.596735,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "7NvdkW6sWDI",
+      "submitted_at": 1797977572.4700606,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
