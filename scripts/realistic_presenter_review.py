@@ -14,7 +14,7 @@ def speech_levels(samples,fps=24,rate=16000):
 from animated_bulletin import _slide, narration_for
 from voice import create_voice
 
-def render_presenter(article, output_path, review=False, narration_override=None):
+def render_presenter(article, output_path, review=False, narration_override=None, weather_cards=None):
     """Reusable studio renderer; never publishes or modifies delivery receipts."""
     portrait=Path("assets/news_presenter.webp")
     if not portrait.exists():
@@ -60,6 +60,16 @@ def render_presenter(article, output_path, review=False, narration_override=None
     source=urlparse(article["link"]).netloc.removeprefix("www.")
     draw.line((30,1210,690,1210),fill="#e3a765",width=2)
     draw.text((30,1225),"SL NEWS 24/7",font=latin_font(21,bold=True),fill="white")
+    weather_panels=[]
+    if weather_cards:
+        for city,value,label in weather_cards:
+            panel=base.copy()
+            pd=ImageDraw.Draw(panel)
+            pd.rectangle((0,end_y+34,720,1208),fill="#102c50")
+            draw_mixed(pd,(32,end_y+52),label,27,bold=True,fill="#b9e8ff")
+            draw_mixed(pd,(32,end_y+95),city,30,bold=True,fill="white")
+            pd.text((32,end_y+145),value,font=latin_font(48,bold=True),fill="#ffe1a2")
+            weather_panels.append(panel)
     proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r",str(fps),"-i","pipe:0","-i",str(audio),"-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-c:a","aac","-shortest",str(dest)],stdin=subprocess.PIPE)
     monitor=None
     if review:
@@ -67,7 +77,7 @@ def render_presenter(article, output_path, review=False, narration_override=None
         monitor=LiveMonitor()
     try:
         for i,level in enumerate(levels):
-            frame=base.copy()
+            frame=(weather_panels[min(len(weather_panels)-1,i*len(weather_panels)//max(1,len(levels)))] if weather_panels else base).copy()
             t=i/fps
             target=max(levels[max(0,i-3):min(len(levels),i+4)])
             emphasis=.94*emphasis+.06*target
