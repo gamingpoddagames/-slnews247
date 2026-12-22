@@ -51,6 +51,23 @@ def m1_pronunciation(text, romanize):
     text = re.sub(r'මංගල්‍ය', 'මංගල්ය', text)
     return romanize(text)
 
+class _PiperV4:
+    output_sample_rate = 22050
+    def __init__(self, role):
+        self.role = role
+        self.tts_model = None
+    def tts(self, text):
+        import soundfile as sf
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / 'voice.wav'
+            model = Path(os.environ['SLNEWS_V4_MODELS']) / f'si_LK-{self.role}-medium.onnx'
+            subprocess.run(['python', '-m', 'piper', '-m', str(model), '-f', str(raw)],
+                           input=text+'\n', text=True, check=True, timeout=90)
+            samples, rate = sf.read(str(raw), dtype='float32')
+            if rate != self.output_sample_rate:
+                raise RuntimeError(f'Unexpected Piper sample rate: {rate}')
+            return samples
+
 def create_voice(script, output_file, timing_path=None):
     script = spoken_text(script)
     if not script:
@@ -59,7 +76,12 @@ def create_voice(script, output_file, timing_path=None):
     output.parent.mkdir(parents=True, exist_ok=True)
     try:
         male = os.getenv('SLNEWS_VOICE', 'm1').lower() == 'm1'
-        synth, convert = _load_m1() if male else (_load_oshadi(), lambda s: s)
+        v4 = os.getenv('SLNEWS_VOICE', '').lower() in ('v4-ashoka', 'v4-dilu')
+        if v4:
+            male = False
+            synth, convert = _PiperV4(os.environ['SLNEWS_VOICE'].lower().split('-')[1]), lambda s: s
+        else:
+            synth, convert = _load_m1() if male else (_load_oshadi(), lambda s: s)
         with tempfile.TemporaryDirectory() as tmp:
             raw = Path(tmp) / 'raw.wav'
             import numpy as np
@@ -108,7 +130,7 @@ def create_voice(script, output_file, timing_path=None):
             if timing_path is not None:
                 import json
                 Path(timing_path).write_text(json.dumps(timing,ensure_ascii=False))
-        print('Sinhala narration engine:', 'M1 Sanjaya' if male else 'Oshadi V2')
+        print('Sinhala narration engine:', ('Sinhala Voice V4 ' + synth.role) if v4 else ('M1 Sanjaya' if male else 'Oshadi V2'))
         return True
     except Exception as exc:
         print('Sinhala narration failed:', type(exc).__name__, str(exc)[:300])
