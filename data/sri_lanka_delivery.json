@@ -34804,7 +34804,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798016991.758545,
+  "last_scan_at": 1798022585.1086323,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -55368,8 +55368,18 @@
         "source": "Divaina",
         "published": 1798004449
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798022585.1086323,
+      "facebook_receipt": {
+        "id": "2370283633706601",
+        "story_accepted": true,
+        "at": 1798022585.1086323
+      }
     },
     "5e373d54894a41cf1fb31771": {
       "at": 1798012382.4478052,
@@ -55381,8 +55391,18 @@
         "source": "Neth News",
         "published": 1798004082
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798022585.1086323,
+      "facebook_receipt": {
+        "id": "4216035362023038",
+        "story_accepted": true,
+        "at": 1798022585.1086323
+      }
     },
     "9daf8a3995d8b467574e6491": {
       "at": 1798012382.4478052,
@@ -55394,8 +55414,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798003140
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798022585.1086323,
+      "facebook_receipt": {
+        "id": "928585023678358",
+        "story_accepted": true,
+        "at": 1798022585.1086323
+      }
     },
     "3aa8260a4b3ed2ccfbe1a6ef": {
       "at": 1798012382.4478052,
@@ -62004,6 +62034,42 @@
       },
       "status": "queued",
       "queued_at": 1798016991.758545
+    },
+    "44205e0b91eca3f3016f9d75": {
+      "article": {
+        "id": "44205e0b91eca3f3016f9d75",
+        "title_si": "උඳුවප් පොහොය අදයි",
+        "summary_si": "සීතල උඳුවප් මස ආශ්චර්යයේ මුදුන්මල්කඩ ජය සිරිමා බෝ සමිඳු මෙරට රාජ්‍ය පාලනය, බුද්ධ ශාසනය, මෙහෙණිසස්න, රාජ්‍යත්වය හා සංස්කෘතිකාංග ඇතුළු සකලවිධ සාමාජීය සාධක බැඳී ඇති ඓතිහාසික කේන්ද්‍රස්ථානය ශ්‍රී මහා බෝධීන් වහන්සේයි. මෙම දෙරණ තුළ බෝධීන් වහන්සේ රෝපණය කෙරෙනුයේ උඳුවප් මාසයේ දීය. ක්‍රිස්තු පූර්ව 236 උඳුවප් පොහෝ දා රෙහෙන නැකතින් බෝධි රෝපණය සිදු කෙරුණු බව මහාවංශය කියයි.",
+        "link": "https://www.divaina.lk/breaking-news/122691",
+        "source": "Divaina",
+        "published": 1798004449
+      },
+      "status": "queued",
+      "queued_at": 1798022585.1086323
+    },
+    "5e373d54894a41cf1fb31771": {
+      "article": {
+        "id": "5e373d54894a41cf1fb31771",
+        "title_si": "ශ්‍රී පාද වන්දනා වාරය ඇරඹෙයි",
+        "summary_si": "2026–2027 ශ්‍රී පාද වන්දනා වාරය අද (23) උදුවප් පොහෝ දින චාරිත්‍රානුකූලව ආරම්භ කළ බව ශ්‍රී පාදස්ථානාධිපති ආචාර්ය බෙන්ගමුවේ ශ්‍රී ධම්මදින්න නාහිමියන් පවසනවා. පැල්මඩුල්ල ශ්‍රී පාද රජමහා විහාරස්ථානයේ සිට රත්නපුර–අවිස්සාවේල්ල–හැටන්, බලංගොඩ–බගවන්තලාව, පලාබද්දර සහ රජමාවත ඔස්සේ අද අලුයම වැඩම කළ සදාතුක කරඩුව, සමන් දේව ප්‍රතිමාව සහ දේවාභරණ උඩ මළුවේ තැන්පත් කෙරුණේ ශ්‍රී පාද පද්මය සුවඳ පැනින් දෝවනය ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%b4%e0%b7%8f%e0%b6%af-%e0%b7%80%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%b1%e0%b7%8f-%e0%b7%80%e0%b7%8f%e0%b6%bb%e0%b6%ba-%e0%b6%87%e0%b6%bb%e0%b6%b9/",
+        "source": "Neth News",
+        "published": 1798004082
+      },
+      "status": "queued",
+      "queued_at": 1798022585.1086323
+    },
+    "9daf8a3995d8b467574e6491": {
+      "article": {
+        "id": "9daf8a3995d8b467574e6491",
+        "title_si": "ලබුදුව උසස් තාක්ෂණ ආයතනයේ සිසුන් පිරිසක් ගුටි ඇණ ගෙන",
+        "summary_si": "ලබුදුව උසස් තාක්ෂණ ආයතනයේ සිසුන් දෙපිරිසක් අතර ඊයේ සවස ඇතිවු ගැටුමකින් තුවාල ලැබු සිසුන් හත් දෙනකු කරාපිටිය රෝහලට ඇතුළත් කළ බව අක්මිමණ පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබුදුව-උසස්-තාක්ෂණ-ආයතනයේ-සිසුන්-පිරිසක්-ගුටි-ඇණ-ගෙන/1-702503",
+        "source": "Lankadeepa Latest",
+        "published": 1798003140
+      },
+      "status": "queued",
+      "queued_at": 1798022585.1086323
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -63262,6 +63328,20 @@
       "checked_at": 1798017247.237715,
       "post_id": "6b2b90ddbb9e79a598e0529e",
       "provider_status": "error"
+    },
+    "ad1c3251386adc9e43b230c1": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 සත් වතාවක් අලුත්වැඩියා කළත් වාහනයේ දෝෂය විසඳුනේ නෑ – පාරිභෝගික අධිකාරියේ මැදිහත්වීමෙන් පාරිභෝගිකයාට රුපියල් 85,000ක වන්දියක්\n\nවාහනයක එන්ජින් දෝෂයක් නිවැරදි කර ගැනීමට මාස අටක් තුළ සත් වතාවක් සේවා මධ්‍යස්ථානයට යොමු කළද ඊට නිසි විසඳුමක් නොලැබුණු පාරිභෝගිකයෙකුට, පාරිභෝගික කටයුතු පිළිබඳ අධිකාරියේ මැදිහත්වීමෙන් රුපියල් 85,000ක වන්දියක් හිමිව තිබෙනවා. සිය මෝටර් රථයේ එන්ජින් දෝෂ සංඥා පහන දැල්වීම හේතුවෙන් පාරිභෝගිකයා එය අදාළ සේවා මධ්‍යස්ථානය වෙත යොමු කර තිබුණා.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-23 12:17\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798022741.581977,
+      "post_id": "6b2ba65417fd51e0afd24dba",
+      "provider_status": "error"
+    },
+    "7c6c1fa8e81d4948522e5de1": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 2025 දී බස්නාහිර, උතුරු, වයඹ සහ දකුණු යන පළාත්වල නිෂ්පාදිතය ඉහළට\n\nගිය වසරේ (2025) දී ශ්‍රී ලංකාවේ සමස්ත දළ දේශීය නිෂ්පාදිතය සඳහා සඳහා බස්නාහිර, උතුරු, වයඹ සහ දකුණු යන පළාත්වලින් ලබා දුන් දායකත්වය, 2024 වසරට සාපේක්ෂව ඉහළ ගොස් ඇතැයි මහ බැංකුව පවසයි. මේ අනුව ගිය වසරේ (2025) දී ශ්‍රී ලංකාවේ මුළු නාමික දළ දේශීය නිෂ්පාදිතය රු.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-23 12:09\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798022746.965324,
+      "post_id": "6b2ba659f246ed45ed12050e",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -63411,7 +63491,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798012837.0310473,
+      "checked_at": 1798022747.4220111,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -64411,7 +64491,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798012871.6901443,
+      "checked_at": 1798022760.0418751,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -66005,34 +66085,73 @@
       "thumbnail": "set"
     },
     "051c0ad84a799549123542f2": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798017363.3713222,
+      "checked_at": 1798022772.859847,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "3c2IjFVZWrY",
       "submitted_at": 1798017363.249956,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/3c2IjFVZWrY",
+      "thumbnail": "set"
     },
     "4bec9759c1cde41e43c26e1f": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798017373.1620474,
+      "checked_at": 1798022777.304177,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "C_UusFMFOCA",
       "submitted_at": 1798017373.0365064,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/C_UusFMFOCA",
+      "thumbnail": "set"
+    },
+    "ad1c3251386adc9e43b230c1": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798022781.688852,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zhnp3OSY4WU",
+      "submitted_at": 1798017436.5674362,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/zhnp3OSY4WU",
+      "thumbnail": "set"
+    },
+    "7c6c1fa8e81d4948522e5de1": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798022794.908491,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "XBP7bTU8UIo",
+      "submitted_at": 1798022794.7253299,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "ad1c3251386adc9e43b230c1": {
+    "44205e0b91eca3f3016f9d75": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798017436.6891584,
+      "checked_at": 1798022805.2335904,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "zhnp3OSY4WU",
-      "submitted_at": 1798017436.5674362,
+      "post_id": "Ijty9eOzZCo",
+      "submitted_at": 1798022805.1014538,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "5e373d54894a41cf1fb31771": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798022814.2753537,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "wF-R-Zt9vXw",
+      "submitted_at": 1798022814.1479425,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
