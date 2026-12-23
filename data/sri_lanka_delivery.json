@@ -35011,7 +35011,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798060879.8176358,
+  "last_scan_at": 1798061445.240271,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -55644,8 +55644,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798002420
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798061445.240271,
+      "facebook_receipt": {
+        "id": "1912137966902871",
+        "story_accepted": true,
+        "at": 1798061445.240271
+      }
     },
     "7bb31105cdb0ef7faa211a9f": {
       "article": {
@@ -55719,8 +55729,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798000020
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798061445.240271,
+      "facebook_receipt": {
+        "id": "1182989724208986",
+        "story_accepted": true,
+        "at": 1798061445.240271
+      }
     },
     "8419064fcb2e3c9096a4c87f": {
       "at": 1798016991.758545,
@@ -55732,8 +55752,18 @@
         "source": "Lankadeepa Latest",
         "published": 1797999900
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798061445.240271,
+      "facebook_receipt": {
+        "id": "967083426359047",
+        "story_accepted": true,
+        "at": 1798061445.240271
+      }
     },
     "578d3addff08473ebef69d48": {
       "at": 1798016991.758545,
@@ -62592,6 +62622,42 @@
       },
       "status": "queued",
       "queued_at": 1798060879.8176358
+    },
+    "3aa8260a4b3ed2ccfbe1a6ef": {
+      "article": {
+        "id": "3aa8260a4b3ed2ccfbe1a6ef",
+        "title_si": "වහල මත සූර්ය විදුලි බලාගාර තාවකාලිකව විසන්ධි කරයි",
+        "summary_si": "නත්තල් නිවාඩු සමය තුළ කාර්මික හා වාණිජ කටයුතු අවම වීම හේතුවෙන් ජාතික විදුලිබල ඉල්ලුම සැලකිය යුතු ලෙස පහළ යනු ඇතැයි අපේක්ෂා කරන බැවින්, ජාතික විදුලිබල පද්ධතියේ සුරක්ෂිත, ස්ථාවර හා විශ්වාසනීය ක්‍රියාකාරීත්වය තහවුරු කිරීම සඳහා, කිලෝවොට් 100 සිට කිලෝවොට් 500 දක්වා ධාරිතාවකින් යුත් වහල මත ස්ථාපිත සූර්ය විදුලි බලාගාර පහත සඳහන් කාලසීමාව තුළ ජාතික විදුලිබල පද්ධතියෙන් තාවකාලිකව විසන්ධි කරන බව ජාතික පද්ධති ක්‍රියාකරු (පුද්ගලික) සමාගම පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වහල-මත-සූර්ය-විදුලි-බලාගාර-තාවකාලිකව-විසන්ධි-කරයි/1-702501",
+        "source": "Lankadeepa Latest",
+        "published": 1798002420
+      },
+      "status": "queued",
+      "queued_at": 1798061445.240271
+    },
+    "d2a3ee116fe32a80aa7545a2": {
+      "article": {
+        "id": "d2a3ee116fe32a80aa7545a2",
+        "title_si": "එල්නිනෝ ඇමති අනු කමිටුව රැස්වෙයි",
+        "summary_si": "එල්නිනෝ දේශගුණික වෙනස්කම් හේතුවෙන් මෙරටට ඇති විය හැකි බලපෑම් අවම කිරීම සහ ඒ සඳහා ගත යුතු පූර්ව සූදානම් ක්‍රියාමාර්ග පිළිබඳව සාකච්ඡා කිරීම සඳහා පිහිටුවා ඇති විශේෂ අමාත්‍ය මණ්ඩල අනුකමිටුව සහ නිලධාරී කමිටුවේ 8 වන රැස්වීම පරිසර අමාත්‍ය වෛද්‍ය දම්මික පටබැඳි මහතාගේ ප්‍රධානත්වයෙන් ජනාධිපති කාර්යාලයේදී රැස්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/එල්නිනෝ-ඇමති-අනු-කමිටුව-රැස්වෙයි/1-702498",
+        "source": "Lankadeepa Latest",
+        "published": 1798000020
+      },
+      "status": "queued",
+      "queued_at": 1798061445.240271
+    },
+    "8419064fcb2e3c9096a4c87f": {
+      "article": {
+        "id": "8419064fcb2e3c9096a4c87f",
+        "title_si": "ත්‍රස්තවාදයට උඩගෙඩි දුන් සංවිධාන 16 ක් පුද්ගලයෝ 208 ක් “බ්ලැක් ලිස්ට්”",
+        "summary_si": "ත්‍රස්තවාදයට ආධාර අනුබල දීමේ චෝදනාව මත තහනම් කෙරුණු සංවිධාන16 ක සහ පුද්ගලයන් 208 දෙනකුගේ ලැයිස්තුවක් ඇතුළත් ගැසට් නිවේදනයක් ආරක්ෂක අමාත්‍යාංශයේ ලේකම් විශ්‍රාමික වයිස් මාර්ෂල් සම්පත් තුයියකොන්තා මහතා විසින් නිකුත් කරනු ලැබ ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ත්‍රස්තවාදයට-උඩගෙඩි-දුන්-සංවිධාන-16-ක්-පුද්ගලයෝ-208-ක්-“බ්ලැක්-ලිස්ට්”/1-702497",
+        "source": "Lankadeepa Latest",
+        "published": 1797999900
+      },
+      "status": "queued",
+      "queued_at": 1798061445.240271
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -63908,6 +63974,20 @@
       "checked_at": 1798061139.307287,
       "post_id": "6b2c3c483bd26f9f13fc8d7a",
       "provider_status": "sending"
+    },
+    "2974cfd2f6d38c846ded1e13": {
+      "status": "submitted",
+      "caption": "🇱🇰 ශ්‍රී සංඝමිත්තා පෙරහර වීදි සරයි\n\nශ්‍රී සංඝමිත්තා තෙරණි ගුණ සමරු ජාතික පෙරහර අද (23) උඳුවප් පුර පසළොස්වක පොහෝ දින අනුරාධපුරයේ දී වීථි සංචාරය කළේ ය. මෙවර පෙරහර පැවැත්වුණේ 63 වන වරටයි.\n\n🕒 2026-12-23 18:35\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798061663.6021214,
+      "post_id": "6b2c3e553503cc1080cbc9b6",
+      "provider_status": "sending"
+    },
+    "178067b48ddf3fa98860f977": {
+      "status": "submitted",
+      "caption": "🇱🇰 පතලට ගලක්වැටී දෙදෙනෙක් සිරවෙති:බේරා ගන්න පැය කීපයක මෙහෙයුමක්\n\nරත්නපුර, කැටලියම්පල්ල බණ්ඩාරහේන ප්‍රදේශයේ පිහිටි පතල් දෝනාවකට ගලක් කඩා වැටීම හේතුවෙන් දෝනාව තුළ සිරවී සිටි පතල් කම්කරුවන් දෙදෙනකු පැය කීපයක මෙහෙයුමකින් ඉන් මුදා ගැනීමට හැකි වූ බව රත්නපුර පොලිසිය පවසයි.\n\n🕒 2026-12-23 18:21\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798061678.3846154,
+      "post_id": "6b2c3e633503cc1080cbcc4e",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -64057,7 +64137,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798043787.7895823,
+      "checked_at": 1798061678.6973205,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -65057,7 +65137,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798043794.2716157,
+      "checked_at": 1798061698.2473247,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -66807,37 +66887,43 @@
       "thumbnail": "set"
     },
     "2974cfd2f6d38c846ded1e13": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798061225.9495685,
+      "checked_at": 1798061719.2963371,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "vXdfZFq6wIE",
       "submitted_at": 1798061225.8212733,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/vXdfZFq6wIE",
+      "thumbnail": "set"
     },
     "178067b48ddf3fa98860f977": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798061234.5523348,
+      "checked_at": 1798061723.0709755,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "4KIkY008ns4",
       "submitted_at": 1798061234.4400065,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/4KIkY008ns4",
+      "thumbnail": "set"
     },
     "46ed3c0f54ea8f66d2b6cb99": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798061244.9225185,
+      "checked_at": 1798061726.3535523,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "dRE0BH_GJm0",
       "submitted_at": 1798061244.8136427,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dRE0BH_GJm0",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
