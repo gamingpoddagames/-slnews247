@@ -34967,6 +34967,29 @@
         }
       },
       "uncertain": {}
+    },
+    "62cf773ca4648b6d8776bdb0": {
+      "article": {
+        "id": "62cf773ca4648b6d8776bdb0",
+        "title_si": "කන්දක්කුලිය මුහුදු ප්‍රදේශයේදී බීඩි කොළ කිලෝ 363ක් නාවික හමුදා භාරයට",
+        "summary_si": "පුත්තලම කන්දක්කුලිය මුහුදු ප්‍රදේශයේ අද (23) සිදු කළ විශේෂ සෝදිසි මෙහෙයුමකදී, නීති විරෝධී ලෙස මෙරටට රැගෙන එන ලද බීඩි කොළ කිලෝග්‍රෑම් 363ක පමණ තොගයක් නාවික හමුදා භාරයට ගෙන තිබෙනවා. වයඹ නාවික විධානයේ ශ්‍රී ලංකා නාවික නෞකා විජය ආයතනයට ලද විශ්වාසනීය තොරතුරකට අනුව සිදු කළ මෙම මෙහෙයුමේදී, එම මුහුදු ප්‍රදේශයේ තිබූ සැකකටයුතු උර 9ක් පරීක්ෂාවට ලක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%9a%e0%b7%8a%e0%b6%9a%e0%b7%94%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b8%e0%b7%94%e0%b7%84%e0%b7%94%e0%b6%af%e0%b7%94-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798042283
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3098",
+          "at": 1798043611.1338778,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132618235318605",
+          "at": 1798043611.1338778,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -34988,7 +35011,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798040917.2802067,
+  "last_scan_at": 1798043611.1338778,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -55817,8 +55840,18 @@
         "source": "Neth News",
         "published": 1798036048
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798043611.1338778,
+      "facebook_receipt": {
+        "id": "1193384949774975",
+        "story_accepted": true,
+        "at": 1798043611.1338778
+      }
     },
     "ab319aff8108ae7d2b044bde": {
       "at": 1798040917.2802067,
@@ -55830,8 +55863,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798031880
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798043611.1338778,
+      "facebook_receipt": {
+        "id": "5135191003382855",
+        "story_accepted": true,
+        "at": 1798043611.1338778
+      }
     },
     "2974cfd2f6d38c846ded1e13": {
       "at": 1798040917.2802067,
@@ -55871,6 +55914,29 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "62cf773ca4648b6d8776bdb0": {
+      "at": 1798043611.1338778,
+      "article": {
+        "id": "62cf773ca4648b6d8776bdb0",
+        "title_si": "කන්දක්කුලිය මුහුදු ප්‍රදේශයේදී බීඩි කොළ කිලෝ 363ක් නාවික හමුදා භාරයට",
+        "summary_si": "පුත්තලම කන්දක්කුලිය මුහුදු ප්‍රදේශයේ අද (23) සිදු කළ විශේෂ සෝදිසි මෙහෙයුමකදී, නීති විරෝධී ලෙස මෙරටට රැගෙන එන ලද බීඩි කොළ කිලෝග්‍රෑම් 363ක පමණ තොගයක් නාවික හමුදා භාරයට ගෙන තිබෙනවා. වයඹ නාවික විධානයේ ශ්‍රී ලංකා නාවික නෞකා විජය ආයතනයට ලද විශ්වාසනීය තොරතුරකට අනුව සිදු කළ මෙම මෙහෙයුමේදී, එම මුහුදු ප්‍රදේශයේ තිබූ සැකකටයුතු උර 9ක් පරීක්ෂාවට ලක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%9a%e0%b7%8a%e0%b6%9a%e0%b7%94%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b8%e0%b7%94%e0%b7%84%e0%b7%94%e0%b6%af%e0%b7%94-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798042283
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798043611.1338778,
+      "facebook_receipt": {
+        "id": "4524284394498190",
+        "story_accepted": true,
+        "at": 1798043611.1338778
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -62424,6 +62490,42 @@
       },
       "status": "queued",
       "queued_at": 1798040917.2802067
+    },
+    "6ada7dccafb305e89b8ea097": {
+      "article": {
+        "id": "6ada7dccafb305e89b8ea097",
+        "title_si": "2026 ජ්‍යෙෂ්ඨ ජාතික දැල්පන්දු ශූරතාවලියේ කිරුළ හැටන් නැෂනල් බැංකු කණ්ඩායමට",
+        "summary_si": "2026 ජ්‍යෙෂ්ඨ ජාතික දැල්පන්දු ශූරතාවලියේ කිරුළ දිනා ගැනීමට හැටන් නැෂනල් බැංකු කණ්ඩායම සමත් වුණා. ශ්‍රී ලංකා දැල්පන්දු සම්මේලනයේ සංවිධානයෙන් සහ SLT-MOBITEL ප්‍රධාන අනුග්‍රාහකත්වයෙන් පැවැත්වුණු මෙම තරගාවලිය පසුගිය දෙසැම්බර් 20 වැනිදා කොළඹ 07, ගුවන් හමුදා ගෘහස්ථ ක්‍රීඩාංගණයේදී නිමාවට පත්වුණා. දෙදිනක් පුරා පැවැති තරගාවලියේ අවසන් මහා තරගයේදී හැටන් නැෂනල් බැංකු කණ්ඩායම, ශ්‍රී ලංකා ගුවන් හමුදා කණ්ඩායම ලකුණු ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/2026-%e0%b6%a2%e0%b7%8a%e0%b6%ba%e0%b7%99%e0%b7%82%e0%b7%8a%e0%b6%a8-%e0%b6%a2%e0%b7%8f%e0%b6%ad%e0%b7%92%e0%b6%9a-%e0%b6%af%e0%b7%90%e0%b6%bd%e0%b7%8a%e0%b6%b4%e0%b6%b1%e0%b7%8a%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798036048
+      },
+      "status": "queued",
+      "queued_at": 1798043611.1338778
+    },
+    "ab319aff8108ae7d2b044bde": {
+      "article": {
+        "id": "ab319aff8108ae7d2b044bde",
+        "title_si": "මහින්දගෙන් සන්තෝෂ් ජා ට සමුගැනීමේ භෝජන සංග්‍රහයක්",
+        "summary_si": "සේවය නිමකර නැවත සිය රටට යාමට සැරසෙන ශ්‍රී ලංකාවේ හිටපු ඉන්දීය මහ කොමසාරිස් සන්තෝෂ් ජා මහතාට හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා කොළඹ දී සමුගැනීමේ භෝජන සංග්‍රහයක් පිරිනැමුවේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහින්දගෙන්-සන්තෝෂ්-ජා-ට-සමුගැනීමේ-භෝජන-සංග්‍රහයක්/1-702514",
+        "source": "Lankadeepa Latest",
+        "published": 1798031880
+      },
+      "status": "queued",
+      "queued_at": 1798043611.1338778
+    },
+    "62cf773ca4648b6d8776bdb0": {
+      "article": {
+        "id": "62cf773ca4648b6d8776bdb0",
+        "title_si": "කන්දක්කුලිය මුහුදු ප්‍රදේශයේදී බීඩි කොළ කිලෝ 363ක් නාවික හමුදා භාරයට",
+        "summary_si": "පුත්තලම කන්දක්කුලිය මුහුදු ප්‍රදේශයේ අද (23) සිදු කළ විශේෂ සෝදිසි මෙහෙයුමකදී, නීති විරෝධී ලෙස මෙරටට රැගෙන එන ලද බීඩි කොළ කිලෝග්‍රෑම් 363ක පමණ තොගයක් නාවික හමුදා භාරයට ගෙන තිබෙනවා. වයඹ නාවික විධානයේ ශ්‍රී ලංකා නාවික නෞකා විජය ආයතනයට ලද විශ්වාසනීය තොරතුරකට අනුව සිදු කළ මෙම මෙහෙයුමේදී, එම මුහුදු ප්‍රදේශයේ තිබූ සැකකටයුතු උර 9ක් පරීක්ෂාවට ලක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%9a%e0%b7%8a%e0%b6%9a%e0%b7%94%e0%b6%bd%e0%b7%92%e0%b6%ba-%e0%b6%b8%e0%b7%94%e0%b7%84%e0%b7%94%e0%b6%af%e0%b7%94-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798042283
+      },
+      "status": "queued",
+      "queued_at": 1798043611.1338778
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -63698,18 +63800,34 @@
       "provider_status": "error"
     },
     "cea8ae458cdbbbf5c3376100": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ලිට්‍රෝ ගෑස් සමාගමෙන් හදිසි නිවේදනයක්\n\nවෙළෙඳපොළේ පවතින ගෑස් හිඟය කඩිනමින් යථා තත්ත්වයට පත් කිරීමේ අරමුණින්, දෛනිකව ගෘහස්ථ ගෑස් සිලින්ඩර් 90,000ක් වෙළෙඳපොළට නිකුත් කිරීමට පියවර ගන්නා බවයි Litro Gas සමාගම පවසනවා. ඒ, එම සමාගම නිවේදනයක් නිකුත් කරමින් නිකුත්.\n\n🕒 2026-12-23 21:14\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798041134.805252,
+      "checked_at": 1798043778.8745205,
       "post_id": "6b2bee242538debd6c6af3dd",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722527838221421845"
     },
     "38e643f2dc47a7e903550db4": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 එල් නිනෝ (El Nino) කාලගුණික සංසිද්ධිය එළඹෙන ජනවාරි මාසයේදී එහි උපරිම තීව්‍රතාවට\n\n1950 වසරෙන් පසු වාර්තා වූ ප්‍රබලතම එල් නිනෝ (El Nino) කාලගුණික සංසිද්ධිය එළඹෙන ජනවාරි මාසයේදී එහි උපරිම තීව්‍රතාවට පත්වන අතර, ඉදිරි මාස තුන පුරා ඉතා ප්‍රබලව පවතිනු ඇති බව ලෝක කාලගුණ විද්‍යා සංවිධානය (WMO) අනතුරු අඟවා තිබෙනවා.\n\n🕒 2026-12-23 18:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798041148.3222072,
+      "checked_at": 1798043779.010428,
       "post_id": "6b2bee31b0bc44edf8c35e4e",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722527839743986964"
+    },
+    "62cf773ca4648b6d8776bdb0": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කන්දක්කුලිය මුහුදු ප්‍රදේශයේදී බීඩි කොළ කිලෝ 363ක් නාවික හමුදා භාරයට\n\nපුත්තලම කන්දක්කුලිය මුහුදු ප්‍රදේශයේ අද (23) සිදු කළ විශේෂ සෝදිසි මෙහෙයුමකදී, නීති විරෝධී ලෙස මෙරටට රැගෙන එන ලද බීඩි කොළ කිලෝග්‍රෑම් 363ක පමණ තොගයක් නාවික හමුදා භාරයට ගෙන තිබෙනවා.\n\n🕒 2026-12-23 21:41\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798043782.8804653,
+      "post_id": "6b2bf885f273329265276349",
+      "provider_status": "error"
+    },
+    "ae6fd1d51414d7d057db65bd": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 යහන්ගල නාය අවදානමක් නිසා පවුල් 21ක් ඉවත් කරති\n\nහසලක, වැල්ගහවාඩිය ගම්මානයට ඉහළින් පිහිටි යහන්ගල ආසන්නයේ පිහිටි කඳුපද්දතියේ නාය යෑමක් පවතින හෙයින් එම ප‍්‍රදේශයට පහළින් පිහිටි බඹුරන්පොළ ගම්මානයේ පවුල් 21ක ජනතාව අද ඉවත් කර ආරක්ෂිත නිවාස කරා යොමු කිරීමට මිනිපේ ප‍්‍රාදේශිය ලේකම් කාර්යාලය පියවර ගෙන තිබේ.\n\n🕒 2026-12-23 18:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798043787.414722,
+      "post_id": "6b2bf88a9bb41d32ab427c99",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -63859,7 +63977,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798022747.4220111,
+      "checked_at": 1798043787.7895823,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -64859,7 +64977,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798022760.0418751,
+      "checked_at": 1798043794.2716157,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -66531,34 +66649,73 @@
       "thumbnail": "set"
     },
     "cea8ae458cdbbbf5c3376100": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798041215.5627108,
+      "checked_at": 1798043800.5564675,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "xtu7VqX9pag",
       "submitted_at": 1798041215.3798892,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xtu7VqX9pag",
+      "thumbnail": "set"
     },
     "38e643f2dc47a7e903550db4": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798041224.971201,
+      "checked_at": 1798043804.6336703,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "fIGOBlXP4YM",
       "submitted_at": 1798041224.8576858,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/fIGOBlXP4YM",
+      "thumbnail": "set"
+    },
+    "ae6fd1d51414d7d057db65bd": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798043808.6464224,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "wFmyonOmtk4",
+      "submitted_at": 1798041233.6797059,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/wFmyonOmtk4",
+      "thumbnail": "set"
+    },
+    "62cf773ca4648b6d8776bdb0": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798043820.4632466,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "VDsDxDRgyq8",
+      "submitted_at": 1798043820.3056092,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "ae6fd1d51414d7d057db65bd": {
+    "6ada7dccafb305e89b8ea097": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798041233.7848384,
+      "checked_at": 1798043830.8497694,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "wFmyonOmtk4",
-      "submitted_at": 1798041233.6797059,
+      "post_id": "_1aXwjl20kw",
+      "submitted_at": 1798043830.6741035,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ab319aff8108ae7d2b044bde": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798043839.8882117,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "6QfSuCzdByg",
+      "submitted_at": 1798043839.7303982,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
