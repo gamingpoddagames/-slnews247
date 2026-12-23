@@ -34635,7 +34635,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798000020
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3076",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132543991318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "8419064fcb2e3c9096a4c87f": {
       "article": {
@@ -34646,7 +34658,19 @@
         "source": "Lankadeepa Latest",
         "published": 1797999900
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3077",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132544087318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "578d3addff08473ebef69d48": {
       "article": {
@@ -34657,7 +34681,19 @@
         "source": "Neth News",
         "published": 1797995064
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3078",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132544183318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "6f93ba9eef8777b4d0cb4171": {
       "article": {
@@ -34668,7 +34704,85 @@
         "source": "Divaina",
         "published": 1797983100
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3079",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132544309318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "051c0ad84a799549123542f2": {
+      "article": {
+        "id": "051c0ad84a799549123542f2",
+        "title_si": "කැනඩා මහ කොමසාරිස් ටිල්වින් හමුවෙයි",
+        "summary_si": "ශ්‍රී ලංකාවේ කැනඩා මහ කොමසාරිස් ඉසබෙලා මාර්ටින් මහත්මිය සහ ජනතා විමුක්ති පෙරමුණේ ප්‍රධාන ලේකම් ටිල්වින් සිල්වා මහතා අතර හමුවක් ජනතා විමුක්ති පෙරමුණේ පැලවත්ත කාර්යාලයේදී සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැනඩා-මහ-කොමසාරිස්-ටිල්වින්-හමුවෙයි/1-702508",
+        "source": "Lankadeepa Latest",
+        "published": 1798014900
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3074",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132543703318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4c54fd7d1177ae08671a7492": {
+      "article": {
+        "id": "4c54fd7d1177ae08671a7492",
+        "title_si": "කැබිතිගොල්ලෑවේ පිපුරුණු අත්බෝම්බය ගැන අධිකරණය වාර්තාවක් ඉල්ලයි",
+        "summary_si": "කැබිතිගොල්ලෑව කිවුලේකඩ ප්‍රදේශයේ බඩ ඉරිගු හේනක පැලක් අසලදී අත් බෝම්බයක් පුපුරා යෑමෙන් පුද්ගලයකු ජීවිතක්ෂයට පත්ව තවත් සිවි දෙනකු තුවාල ලැබීමේ සිද්ධියෙන් සහ අත්බෝම්බය අදාල ප්‍රදේශයට රැගෙන විත් දැමුවේ කවුරුන්ද එම අත්බෝම්බය ත්‍රිවිධ හමුදාවට පොලිසියට හෝ ත්‍රස්ත සංවිධානයකට අයත් එකක්ද යන්න පුලුල් විමර්ශනයක් කර එකී විමර්ශන වල ප්‍රගතිය දැක්වෙන වාර්තාවක් අධිකරණයට ඉදිරිපත් කරන ලෙස කැබිතිගොල්ලෑව මහේස්ත්‍රාත් වී. ඩබි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැබිතිගොල්ලෑවේ-පිපුරුණු-අත්බෝම්බය-ගැන-අධිකරණය-වාර්තාවක්-ඉල්ලයි/1-702509",
+        "source": "Lankadeepa Latest",
+        "published": 1798014420
+      },
+      "receipts": {
+        "facebook": {
+          "id": "1020689164470492_122132543787318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {
+        "telegram": true
+      }
+    },
+    "4bec9759c1cde41e43c26e1f": {
+      "article": {
+        "id": "4bec9759c1cde41e43c26e1f",
+        "title_si": "කෝටි දෙකකට අධික ජරා හාල් පරිප්පු වලාන බාරෙට",
+        "summary_si": "උත්සව සමයේ පාරිභෝගිකයන්ට අලෙවි කිරීමට සූදානම් කර තිබූ කල් ඉකුත් වූ සහල් කිලෝ 35,300 සහ පරිප්පු කිලෝ 45000ක් පෑලියගොඩ ප්‍රදේශයේ ගබඩාවක තිබී වලාන මධ්‍යම දූෂණ ප්‍රහාරක බලකාය අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෝටි-දෙකකට-අධික-ජරා--හාල්-පරිප්පු-වලාන-බාරෙට/1-702506",
+        "source": "Lankadeepa Latest",
+        "published": 1798009980
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3075",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132543871318605",
+          "at": 1798016991.758545,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -34690,7 +34804,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798012382.4478052,
+  "last_scan_at": 1798016991.758545,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -55231,8 +55345,18 @@
         "source": "Divaina",
         "published": 1798007998
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798016991.758545,
+      "facebook_receipt": {
+        "id": "1640450597404401",
+        "story_accepted": true,
+        "at": 1798016991.758545
+      }
     },
     "44205e0b91eca3f3016f9d75": {
       "at": 1798012382.4478052,
@@ -55301,6 +55425,104 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "051c0ad84a799549123542f2": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "051c0ad84a799549123542f2",
+        "title_si": "කැනඩා මහ කොමසාරිස් ටිල්වින් හමුවෙයි",
+        "summary_si": "ශ්‍රී ලංකාවේ කැනඩා මහ කොමසාරිස් ඉසබෙලා මාර්ටින් මහත්මිය සහ ජනතා විමුක්ති පෙරමුණේ ප්‍රධාන ලේකම් ටිල්වින් සිල්වා මහතා අතර හමුවක් ජනතා විමුක්ති පෙරමුණේ පැලවත්ත කාර්යාලයේදී සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැනඩා-මහ-කොමසාරිස්-ටිල්වින්-හමුවෙයි/1-702508",
+        "source": "Lankadeepa Latest",
+        "published": 1798014900
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798016991.758545,
+      "facebook_receipt": {
+        "id": "1105689949149182",
+        "story_accepted": true,
+        "at": 1798016991.758545
+      }
+    },
+    "4bec9759c1cde41e43c26e1f": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "4bec9759c1cde41e43c26e1f",
+        "title_si": "කෝටි දෙකකට අධික ජරා හාල් පරිප්පු වලාන බාරෙට",
+        "summary_si": "උත්සව සමයේ පාරිභෝගිකයන්ට අලෙවි කිරීමට සූදානම් කර තිබූ කල් ඉකුත් වූ සහල් කිලෝ 35,300 සහ පරිප්පු කිලෝ 45000ක් පෑලියගොඩ ප්‍රදේශයේ ගබඩාවක තිබී වලාන මධ්‍යම දූෂණ ප්‍රහාරක බලකාය අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෝටි-දෙකකට-අධික-ජරා--හාල්-පරිප්පු-වලාන-බාරෙට/1-702506",
+        "source": "Lankadeepa Latest",
+        "published": 1798009980
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798016991.758545,
+      "facebook_receipt": {
+        "id": "1583579300247969",
+        "story_accepted": true,
+        "at": 1798016991.758545
+      }
+    },
+    "d2a3ee116fe32a80aa7545a2": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "d2a3ee116fe32a80aa7545a2",
+        "title_si": "එල්නිනෝ ඇමති අනු කමිටුව රැස්වෙයි",
+        "summary_si": "එල්නිනෝ දේශගුණික වෙනස්කම් හේතුවෙන් මෙරටට ඇති විය හැකි බලපෑම් අවම කිරීම සහ ඒ සඳහා ගත යුතු පූර්ව සූදානම් ක්‍රියාමාර්ග පිළිබඳව සාකච්ඡා කිරීම සඳහා පිහිටුවා ඇති විශේෂ අමාත්‍ය මණ්ඩල අනුකමිටුව සහ නිලධාරී කමිටුවේ 8 වන රැස්වීම පරිසර අමාත්‍ය වෛද්‍ය දම්මික පටබැඳි මහතාගේ ප්‍රධානත්වයෙන් ජනාධිපති කාර්යාලයේදී රැස්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/එල්නිනෝ-ඇමති-අනු-කමිටුව-රැස්වෙයි/1-702498",
+        "source": "Lankadeepa Latest",
+        "published": 1798000020
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8419064fcb2e3c9096a4c87f": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "8419064fcb2e3c9096a4c87f",
+        "title_si": "ත්‍රස්තවාදයට උඩගෙඩි දුන් සංවිධාන 16 ක් පුද්ගලයෝ 208 ක් “බ්ලැක් ලිස්ට්”",
+        "summary_si": "ත්‍රස්තවාදයට ආධාර අනුබල දීමේ චෝදනාව මත තහනම් කෙරුණු සංවිධාන16 ක සහ පුද්ගලයන් 208 දෙනකුගේ ලැයිස්තුවක් ඇතුළත් ගැසට් නිවේදනයක් ආරක්ෂක අමාත්‍යාංශයේ ලේකම් විශ්‍රාමික වයිස් මාර්ෂල් සම්පත් තුයියකොන්තා මහතා විසින් නිකුත් කරනු ලැබ ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/ත්‍රස්තවාදයට-උඩගෙඩි-දුන්-සංවිධාන-16-ක්-පුද්ගලයෝ-208-ක්-“බ්ලැක්-ලිස්ට්”/1-702497",
+        "source": "Lankadeepa Latest",
+        "published": 1797999900
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "578d3addff08473ebef69d48": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "578d3addff08473ebef69d48",
+        "title_si": "ශාසන ඉතිහාසයේ අතිශය වැදගත් සිදුවීම් රැසක් සිහිගන්වන උදුවප් පුර පසළොස්වක පොහොය අදයි",
+        "summary_si": "බෞද්ධ සැදැහැවතුන්ට ශාසනික වශයෙන් අතිශය වැදගත් සිදුවීම් රැසක් සිහිගන්වන උදුවප් පුර පසළොස්වක පොහොය අද (23) දිනට යෙදී තිබෙනවා. සම්බුද්ධ ශාසන ඉතිහාසයේ මෙරට කාන්තා පැවිද්දේ ආරම්භය සනිටුහන් කළ අතිශය වැදගත්ම සිදුවීම වන සංඝමිත්තා තෙරණියගේ ලංකාගමනය සිදු වූයේ අද වැනි උදුවප් පොහෝ දිනකයි. ශ්‍රී මහා බෝධීන් වහන්සේගේ දක්ෂිණ ශාඛාව රැගෙන උන්වහන්සේ දඹකොළ පටුනෙන් මෙරටට වැඩම කළ අතර, ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%81%e0%b7%8f%e0%b7%83%e0%b6%b1-%e0%b6%89%e0%b6%ad%e0%b7%92%e0%b7%84%e0%b7%8f%e0%b7%83%e0%b6%ba%e0%b7%9a-%e0%b6%85%e0%b6%ad%e0%b7%92%e0%b7%81%e0%b6%ba-%e0%b7%80%e0%b7%90%e0%b6%af%e0%b6%9c/",
+        "source": "Neth News",
+        "published": 1797995064
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6f93ba9eef8777b4d0cb4171": {
+      "at": 1798016991.758545,
+      "article": {
+        "id": "6f93ba9eef8777b4d0cb4171",
+        "title_si": "සිංගප්පූරු ගිය සජිත් Asian Civilizations Museum (ACM) නැරඹීමට යයි",
+        "summary_si": "විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතාගේ සිංගප්පූරු සංචාරය අතරතුර සිංගප්පූරුවේ ප්‍රසිද්ධ Asian Civilizations Museum (ACM) වෙතද පැමිණෙන ලදි.",
+        "link": "https://www.divaina.lk/main-news/122675",
+        "source": "Divaina",
+        "published": 1797983100
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -61735,6 +61957,53 @@
       },
       "status": "queued",
       "queued_at": 1798012382.4478052
+    },
+    "7c6c1fa8e81d4948522e5de1": {
+      "article": {
+        "id": "7c6c1fa8e81d4948522e5de1",
+        "title_si": "2025 දී බස්නාහිර, උතුරු, වයඹ සහ දකුණු යන පළාත්වල නිෂ්පාදිතය ඉහළට",
+        "summary_si": "ගිය වසරේ (2025) දී ශ්‍රී ලංකාවේ සමස්ත දළ දේශීය නිෂ්පාදිතය සඳහා සඳහා බස්නාහිර, උතුරු, වයඹ සහ දකුණු යන පළාත්වලින් ලබා දුන් දායකත්වය, 2024 වසරට සාපේක්ෂව ඉහළ ගොස් ඇතැයි මහ බැංකුව පවසයි. මේ අනුව ගිය වසරේ (2025) දී ශ්‍රී ලංකාවේ මුළු නාමික දළ දේශීය නිෂ්පාදිතය රු.",
+        "link": "https://www.divaina.lk/breaking-news/122694",
+        "source": "Divaina",
+        "published": 1798007998
+      },
+      "status": "queued",
+      "queued_at": 1798016991.758545
+    },
+    "7bb31105cdb0ef7faa211a9f": {
+      "article": {
+        "id": "7bb31105cdb0ef7faa211a9f",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798012382.4478052
+      },
+      "status": "queued",
+      "queued_at": 1798016991.758545
+    },
+    "051c0ad84a799549123542f2": {
+      "article": {
+        "id": "051c0ad84a799549123542f2",
+        "title_si": "කැනඩා මහ කොමසාරිස් ටිල්වින් හමුවෙයි",
+        "summary_si": "ශ්‍රී ලංකාවේ කැනඩා මහ කොමසාරිස් ඉසබෙලා මාර්ටින් මහත්මිය සහ ජනතා විමුක්ති පෙරමුණේ ප්‍රධාන ලේකම් ටිල්වින් සිල්වා මහතා අතර හමුවක් ජනතා විමුක්ති පෙරමුණේ පැලවත්ත කාර්යාලයේදී සිදුවිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කැනඩා-මහ-කොමසාරිස්-ටිල්වින්-හමුවෙයි/1-702508",
+        "source": "Lankadeepa Latest",
+        "published": 1798014900
+      },
+      "status": "queued",
+      "queued_at": 1798016991.758545
+    },
+    "4bec9759c1cde41e43c26e1f": {
+      "article": {
+        "id": "4bec9759c1cde41e43c26e1f",
+        "title_si": "කෝටි දෙකකට අධික ජරා හාල් පරිප්පු වලාන බාරෙට",
+        "summary_si": "උත්සව සමයේ පාරිභෝගිකයන්ට අලෙවි කිරීමට සූදානම් කර තිබූ කල් ඉකුත් වූ සහල් කිලෝ 35,300 සහ පරිප්පු කිලෝ 45000ක් පෑලියගොඩ ප්‍රදේශයේ ගබඩාවක තිබී වලාන මධ්‍යම දූෂණ ප්‍රහාරක බලකාය අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෝටි-දෙකකට-අධික-ජරා--හාල්-පරිප්පු-වලාන-බාරෙට/1-702506",
+        "source": "Lankadeepa Latest",
+        "published": 1798009980
+      },
+      "status": "queued",
+      "queued_at": 1798016991.758545
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -62979,6 +63248,20 @@
       "checked_at": 1798012836.7019296,
       "post_id": "6b2b7fa17be6ccc734a39a6c",
       "provider_status": "error"
+    },
+    "051c0ad84a799549123542f2": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කැනඩා මහ කොමසාරිස් ටිල්වින් හමුවෙයි\n\nශ්‍රී ලංකාවේ කැනඩා මහ කොමසාරිස් ඉසබෙලා මාර්ටින් මහත්මිය සහ ජනතා විමුක්ති පෙරමුණේ ප්‍රධාන ලේකම් ටිල්වින් සිල්වා මහතා අතර හමුවක් ජනතා විමුක්ති පෙරමුණේ පැලවත්ත කාර්යාලයේදී සිදුවිය.\n\n🕒 2026-12-23 14:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798017242.8841584,
+      "post_id": "6b2b90d9d2c51bc38252f1de",
+      "provider_status": "error"
+    },
+    "4bec9759c1cde41e43c26e1f": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කෝටි දෙකකට අධික ජරා හාල් පරිප්පු වලාන බාරෙට\n\nඋත්සව සමයේ පාරිභෝගිකයන්ට අලෙවි කිරීමට සූදානම් කර තිබූ කල් ඉකුත් වූ සහල් කිලෝ 35,300 සහ පරිප්පු කිලෝ 45000ක් පෑලියගොඩ ප්‍රදේශයේ ගබඩාවක තිබී වලාන මධ්‍යම දූෂණ ප්‍රහාරක බලකාය අත්අඩංගුවට ගෙන ඇත.\n\n🕒 2026-12-23 12:43\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798017247.237715,
+      "post_id": "6b2b90ddbb9e79a598e0529e",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -64140,7 +64423,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797994339.8779771,
+      "checked_at": 1798017247.5290868,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -64152,7 +64435,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797994374.0778494,
+      "checked_at": 1798017290.863578,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -65683,34 +65966,73 @@
       "thumbnail": "set"
     },
     "7bb31105cdb0ef7faa211a9f": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798012946.4512997,
+      "checked_at": 1798017329.7528005,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "s7m8SFP37fI",
       "submitted_at": 1798012946.3304422,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/s7m8SFP37fI",
+      "thumbnail": "set"
     },
     "572c7018d31971f0860d3d08": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798012955.4412966,
+      "checked_at": 1798017338.6642773,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "ZpxdvmbpYPc",
       "submitted_at": 1798012955.323407,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/ZpxdvmbpYPc",
+      "thumbnail": "set"
+    },
+    "2c499f3179ebe7c47ae82612": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798017348.0167594,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Q9NdUBvp8Q0",
+      "submitted_at": 1798012965.8121402,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Q9NdUBvp8Q0",
+      "thumbnail": "set"
+    },
+    "051c0ad84a799549123542f2": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798017363.3713222,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "3c2IjFVZWrY",
+      "submitted_at": 1798017363.249956,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "2c499f3179ebe7c47ae82612": {
+    "4bec9759c1cde41e43c26e1f": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798012965.939133,
+      "checked_at": 1798017373.1620474,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "Q9NdUBvp8Q0",
-      "submitted_at": 1798012965.8121402,
+      "post_id": "C_UusFMFOCA",
+      "submitted_at": 1798017373.0365064,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ad1c3251386adc9e43b230c1": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798017436.6891584,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zhnp3OSY4WU",
+      "submitted_at": 1798017436.5674362,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
