@@ -32887,7 +32887,18 @@
         "source": "Neth News",
         "published": 1797904406
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3048",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488563318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "698a058225ad8d5bfb67fc7e": {
@@ -32899,7 +32910,18 @@
         "source": "Divaina",
         "published": 1797897000
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3049",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488659318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6f12a9920da253cf1c6dd491": {
@@ -32911,7 +32933,18 @@
         "source": "Divaina",
         "published": 1797896940
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3050",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488755318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "02e4c991b4c4ccc541eff919": {
@@ -34236,7 +34269,19 @@
         "source": "Divaina",
         "published": 1797983100
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3044",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488143318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "baf5676dd48e89f3fd7fae2d": {
       "article": {
@@ -34247,7 +34292,19 @@
         "source": "Divaina",
         "published": 1797983100
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3045",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488251318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "7adaa272b730a77e2b132785": {
       "article": {
@@ -34258,7 +34315,19 @@
         "source": "Divaina",
         "published": 1797983040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3046",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488353318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "88235047ecd80d43a7b39db0": {
       "article": {
@@ -34269,7 +34338,42 @@
         "source": "Lankadeepa Latest",
         "published": 1797982320
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3047",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488467318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "5bbb58a79c016f27118d5358": {
+      "article": {
+        "id": "5bbb58a79c016f27118d5358",
+        "title_si": "සාධුකාර හඬ මැද්දේ සිරිපා පෙරහැර ගමන් ගනී",
+        "summary_si": "අද උඳුවප් පොහොය (23) දිනෙන් ආරම්භ වන සිරිපා වන්දනා සමය වෙනුවෙන් සමන් දේව ප්‍රතිමාව, සධාතුක කරඬුව සහ පූජනීය වස්තූන් ශ්‍රී පාදස්ථානයට වැඩම කරවීමේ පෙරහැර හතරක් පැල්මඩුල්ල, ගල්පොත්තාවෙල, ශ්‍රී පාද රජමහා විහාරස්ථානයේ සිට සුබ මොහොතින් ඊයේ (22) ආරම්භකර මාර්ග හතරක් ඔස්සේ ගමන් ගත්තේය.",
+        "link": "https://www.divaina.lk/provincial-news/122644",
+        "source": "Divaina",
+        "published": 1797983100
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3043",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132488077318605",
+          "at": 1797993273.0537188,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -34291,7 +34395,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1797989063.658809,
+  "last_scan_at": 1797993273.0537188,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -54453,8 +54557,18 @@
         "source": "Divaina",
         "published": 1797983280
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797993273.0537188,
+      "facebook_receipt": {
+        "id": "4790892647852787",
+        "story_accepted": true,
+        "at": 1797993273.0537188
+      }
     },
     "6fda1593fd7cd3d3d1e21ad9": {
       "at": 1797989063.658809,
@@ -54466,8 +54580,18 @@
         "source": "Divaina",
         "published": 1797983220
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797993273.0537188,
+      "facebook_receipt": {
+        "id": "1723067522684709",
+        "story_accepted": true,
+        "at": 1797993273.0537188
+      }
     },
     "8eda349383bf4100274068ef": {
       "at": 1797989063.658809,
@@ -54479,8 +54603,18 @@
         "source": "Divaina",
         "published": 1797983220
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1797993273.0537188,
+      "facebook_receipt": {
+        "id": "3247875765579911",
+        "story_accepted": true,
+        "at": 1797993273.0537188
+      }
     },
     "2ba550f7888b9e701be1df13": {
       "at": 1797989063.658809,
@@ -54523,6 +54657,110 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "5bbb58a79c016f27118d5358": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "5bbb58a79c016f27118d5358",
+        "title_si": "සාධුකාර හඬ මැද්දේ සිරිපා පෙරහැර ගමන් ගනී",
+        "summary_si": "අද උඳුවප් පොහොය (23) දිනෙන් ආරම්භ වන සිරිපා වන්දනා සමය වෙනුවෙන් සමන් දේව ප්‍රතිමාව, සධාතුක කරඬුව සහ පූජනීය වස්තූන් ශ්‍රී පාදස්ථානයට වැඩම කරවීමේ පෙරහැර හතරක් පැල්මඩුල්ල, ගල්පොත්තාවෙල, ශ්‍රී පාද රජමහා විහාරස්ථානයේ සිට සුබ මොහොතින් ඊයේ (22) ආරම්භකර මාර්ග හතරක් ඔස්සේ ගමන් ගත්තේය.",
+        "link": "https://www.divaina.lk/provincial-news/122644",
+        "source": "Divaina",
+        "published": 1797983100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6f2e1319cd7a4dadc8862faa": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "6f2e1319cd7a4dadc8862faa",
+        "title_si": "මන්නාරම – යාපනය පාරේ විලන්කුෂිහිදී යතුරුපැදි 2ක් මුහුණට මුහුණ ගැටී කාන්තාවක් ජීවිතක්‍ෂයට",
+        "summary_si": "මන්නාරම – යාපනය ප්‍රධාන මාර්ගයේ විලන්කුෂි ප්‍රදේශයේදී පෙරේදා (21 දා) සවස යතුරුපැදි දෙකක් මුහුණට මුහුණ ගැටීමෙන් එක් යතුරුපැදියක් පැදවූ කාන්තාවක් මියගොස් තිබේ. මෙම අනතුරෙන් යතුරුපැදිවල ගමන් කළ තවත් දෙදෙනකු තුවාල ලබා මන්නාරම රෝහලට ඇතුළත් කොට තිබේ.",
+        "link": "https://www.divaina.lk/provincial-news/122569",
+        "source": "Divaina",
+        "published": 1797983100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "baf5676dd48e89f3fd7fae2d": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "baf5676dd48e89f3fd7fae2d",
+        "title_si": "මහවැලි ආරක්‍ෂක බැම්ම පිළිසකර කිරීම නිරීක්‍ෂණයට යුද හමුදාපති එයි…",
+        "summary_si": "ගංවතුර ආපදාවෙන් කැඩී ගිය මහවැලි ගං ද්‍රෝණියේ ආරක්ෂක බැම්ම පිළිසකර කිරීම නිරීක්‍ෂණයට යුද හමුදාපති ලුතිනන් ජෙනරාල් නිලන්ත ප්‍රේමරත්න මහතා ඊයේ (22) නිලපොල කාංගුවේලි ප්‍රදේශයට පැමිණියේය. කැඩීගිය කොටස මේ වනවිට යුද හමුදාව සහ සිවිල් ආරක්ෂක බළකාය ඇතුළු ආරක්ෂක අංශ සහ ගොවිසංවිධාන නියෝජිතයෝ එක්ව වැලි කොට්ට අතුරා පිළිසකර කරමින් සිටිති.",
+        "link": "https://www.divaina.lk/provincial-news/122607",
+        "source": "Divaina",
+        "published": 1797983100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "88235047ecd80d43a7b39db0": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "88235047ecd80d43a7b39db0",
+        "title_si": "ශ්‍රීපාද වන්දනා සමය අදින් ඇරැඹේ",
+        "summary_si": "මෙවර 2026–2027 ශ්‍රිපාද වන්දනා වාරය අදට (23) යෙදි ඇති උදුවප් පුර පසළොස්වක පොහොය දිනයෙ ආරම්භ කෙරේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රීපාද-වන්දනා-සමය-අදින්-ඇරැඹේ/1-702491",
+        "source": "Lankadeepa Latest",
+        "published": 1797982320
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3a87ca10dc08071f24878b23": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "3a87ca10dc08071f24878b23",
+        "title_si": "දීර්ඝ නිවාඩුවට දුර ගමන් විශේෂ බස් රථ සේවා අද සිට – හෙට සිට විශේෂ දුම්රිය සේවා",
+        "summary_si": "නත්තල් උත්සවය සහ වර්ෂ අවසාන දීර්ඝ නිවාඩු කාල සීමාව නිමිති කර ගනිමින් හෙට සිට විශේෂ දුම්රිය ගමන්වාර කිහිපයක් ධාවනයට එක් කර ඇති බව දුම්රිය දෙපාර්තමේන්තුව පවසනවා. මරදාන – බෙලිඅත්ත සහ කොළඹ කොටුව – අනුරාධපුරය අතර එම විශේෂ දුම්රිය ධාවනයට කටයුතු යොදා ඇති බවයි දුම්රිය ගමනාගමන අධිකාරී අසංක සමරසිංහ මහතා පැවසුවේ. ඇත්තටම පවතින සාමාන්‍ය දුම්රිය ගමන්වාර ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%93%e0%b6%bb%e0%b7%8a%e0%b6%9d-%e0%b6%b1%e0%b7%92%e0%b7%80%e0%b7%8f%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b6%a7-%e0%b6%af%e0%b7%94%e0%b6%bb-%e0%b6%9c%e0%b6%b8%e0%b6%b1%e0%b7%8a-%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1797904406
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "698a058225ad8d5bfb67fc7e": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "698a058225ad8d5bfb67fc7e",
+        "title_si": "ඇසුරුම් කළ බිත්තර සඳහා උපරිම සිල්ලර මිලක් නියම කිරීමෙන් පාරිභෝගික අධිකාරිය බලය ඉක්මවා කටයුතු කරලා",
+        "summary_si": "අභියාචනාධිකරණය තීන්දු කරයි:පෙත්සම්කාර සමාගමට රුපියල් 105,000කනඩු ගාස්තුවක් ගෙවීමටත් නියෝග නීතියෙන් නියම කර ඇති ක්‍රියාපටිපාටිය අනුගමනය නොකර ඇසුරුම් කළ බිත්තර සඳහා උපරිම සිල්ලර මිලක් නියම කිරීමෙන් පාරිභෝගික කටයුතු අධිකාරිය නීතිවිරෝධී ලෙස සහ සිය ව්‍යවස්ථාපිත බලතල ඉක්මවා කටයුතු කර ඇති බව අභියාචනාධිකරණය තීන්දු කළේය. නඩු තීන්දුව ප්‍රකාශයට පත් කරමින් විනිසුරු ආචාර්ය ඩී. එෆ්. එච්.",
+        "link": "https://www.divaina.lk/main-news/122421",
+        "source": "Divaina",
+        "published": 1797897000
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6f12a9920da253cf1c6dd491": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "6f12a9920da253cf1c6dd491",
+        "title_si": "ශ්‍රේෂ්ඨාධිකරණය තැපැල්පතිගේ චක්‍රලේඛයේ කොටසක් බලරහිත කරයි",
+        "summary_si": "පරිපාලන වරදක වගකීම වැටුප් කප්පාදුවකින් සේවකයා මත පැටවිය නොහැක නිසි සාධාරණ හා නීත්‍යානුකූල ක්‍රියාපටිපාටියකින් තොරව තැපැල් සේවකයින්ගේ වැටුපෙන් අධිගෙවීම් ආපසු අයකර ගැනීමට නියෝග කරමින් තැපැල්පතිවරයා නිකුත් කළ චක්‍රලේඛයේ (අංක 05/2019 – P6) අදාළ කොටස බලරහිත කරමින් රිට් ආඥාවක් (Certiorari) නිකුත් කිරීමට ශ්‍රේෂ්ඨාධිකරණය තීන්දු කළේය. ඒ. එච්. එම්. ඩී. නවාස්, ආචාර්ය සෝභිත රාජකරුණා සහ සම්පත් බී.",
+        "link": "https://www.divaina.lk/main-news/122422",
+        "source": "Divaina",
+        "published": 1797896940
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7adaa272b730a77e2b132785": {
+      "at": 1797993273.0537188,
+      "article": {
+        "id": "7adaa272b730a77e2b132785",
+        "title_si": "අඩු පීඩන කලාපය දුරස්වීම සෙමින්",
+        "summary_si": "දකුණේ අහස වලාකුළින් බර වේපළාත් රැසකට කඩින් කඩ වැසි:අලුයම් කාලයේ මීදුම නිරිතදිග බෙංගාල බොක්ක මුහුදු ප්‍රදේශයේ පවතින අඩු පීඩන කලාපය ඊයේ (22දා) පෙරවරුව වනවිට හම්බන්තොටට කිලෝමීටර් 600ක් පමණ ගිනිකොන දෙසින් ස්ථාපිතව සෙමින් ගමන් කරමින් පවතින බැවින් එම මුහුදු ආශ්‍රිත ප්‍රදේශයේ ධීවර හා නාවික කටයුතුවල නොයෙදෙන ලෙස කාලගුණ දෙපාර්තමේන්තුව ඉල්ලයි.",
+        "link": "https://www.divaina.lk/main-news/122593",
+        "source": "Divaina",
+        "published": 1797983040
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -60838,6 +61076,53 @@
       },
       "status": "queued",
       "queued_at": 1797989063.658809
+    },
+    "5ea27f4cd65a085c287aa8f0": {
+      "article": {
+        "id": "5ea27f4cd65a085c287aa8f0",
+        "title_si": "උත්සව සමයේ ජනතාවට කවන්න සූදානම් කළ කල් ඉකුත් වූ සහල්, පරිප්පු වලානෙන් අල්ලයි",
+        "summary_si": "වටිනාකම කෝටි 3 1/2කට අධිකයිපෑලියගොඩ ගබඩාවේ පාලකත් අල්ලයි පෑලියගොඩ ප්‍රදේශයේ පිහිටි ගබඩාවක් ඊයේ (22දා) දහවල් වටලා වලාන දූෂණ මර්දන ප්‍රහාරක බළකාය එහි සඟවා තිබූ රුපියල් කෝටි තුනහමාරකට අධික වටිනාකමෙන් යුත් කල් ඉකුත් වූ සහල් සහ පරිප්පු කිලෝග්‍රෑම් 80,000ක් අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.divaina.lk/main-news/122532",
+        "source": "Divaina",
+        "published": 1797983280
+      },
+      "status": "queued",
+      "queued_at": 1797993273.0537188
+    },
+    "6fda1593fd7cd3d3d1e21ad9": {
+      "article": {
+        "id": "6fda1593fd7cd3d3d1e21ad9",
+        "title_si": "කැබිතිගොල්ලෑවේ ඇළෙන් හමු වූ බෝලය මිනී මරයි",
+        "summary_si": "පියා මරුට: මවට සහ දරු දෙදෙනාට තුවාල කැබිතිගොල්ලෑවේ කිවුලේකඩ ප්‍රදේශයේදී ඇළක තිබී අහුලා ගත් බෝලයක් වැනි වූ දෙයක් පරීක්‍ෂා කරමින් සිටියදී පුපුරා යෑමෙන් 46 හැවිරදි පියා මියගොස් ඔහුගේ බිරිඳ හා දරු දෙදෙනා ඊයේ (22දා) තුවාල ලබා ඇත.",
+        "link": "https://www.divaina.lk/provincial-news/122533",
+        "source": "Divaina",
+        "published": 1797983220
+      },
+      "status": "queued",
+      "queued_at": 1797993273.0537188
+    },
+    "8eda349383bf4100274068ef": {
+      "article": {
+        "id": "8eda349383bf4100274068ef",
+        "title_si": "ලංකාව යාකරන පාලම ගැන ඉන්දියාව දැඩි උනන්දුවෙන්",
+        "summary_si": "එරට පාර්ලිමේන්තු වාර්තාවකින් හෙළි වෙයි ඉන්දියාව සහ ශ්‍රී ලංකාව සම්බන්ධ කරන කිලෝමීටර් 30 ක පාලම ඉදිකිරීම සඳහා ඉන්දියාව දැඩි උනන්දුවකින් සිටින බව එරට පාර්ලිමේන්තු වාර්තාවක් අනුව හෙළිව තිබේ.",
+        "link": "https://www.divaina.lk/main-news/122534",
+        "source": "Divaina",
+        "published": 1797983220
+      },
+      "status": "queued",
+      "queued_at": 1797993273.0537188
+    },
+    "66f69634f73daa0fe5d03ebe": {
+      "article": {
+        "id": "66f69634f73daa0fe5d03ebe",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1797989063.658809
+      },
+      "status": "queued",
+      "queued_at": 1797993273.0537188
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -62023,17 +62308,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722260462041189652"
     },
     "e69d9f016756ce641ffe60c4": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 උ. පෙළ A – 3 විශිෂ්ටයෝ 6,696ක්\n\n32,696ක් සියලු විෂයයන් අසමත්202 කගේ ප්‍රතිඵල අත්හිටුවයිවැඩිම පිරිසක් සමත් කප්එක උතුරටකොළඹ ආනන්ද විදුහලින් ප්‍රථමයෝ දෙදෙනෙක් 2026 උසස් පෙළ විභාගයට පෙනීසිටි අපේක්ෂකයන් 184,148 දෙනෙකු හෙවත් සියයට හැටදෙකයි දශම හයයි අටක් (62. 68%) විශ්වවිද්‍යාල ප්‍රවේශය සඳහා සුදුසුකම් ලබා ඇතැයි විභාග කොමසාරිස් ජනරාල් ඉන්දිකා කුමාරි ලියනගේ මහත්මිය ඊයේ (22දා) ප්‍රකාශ කළාය. ප්‍රතිඵල පෙරේදා (21දා) රාත්‍රි නිකුත් කරන ලදී.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-23 05:20\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1797989415.7539608,
+      "checked_at": 1797993508.2607892,
       "post_id": "6b2b241c26d3a0dbe5565147",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722305678416710919"
     },
     "8ff2a72a7f6d7d3b170750db": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 2026 දී ඩෙංගු මරණ 87ක් – රෝගීන් සංඛ්‍යාව ලක්‍ෂය පනී\n\n2026 ජනවාරි 01 වැනිදා සිට මේ දක්වා කාලය තුළ දිවයිනෙන්ම ඩෙංගු රෝගීන් 1,21,218 දෙනකු වාර්තා වන බවත්, ඩෙංගු මරණ සංඛ්‍යාව 87 දක්වා ඉහළ නැග ඇති බවත් ජාතික ඩෙංගු මර්දන ඒකකය පවසයි. වැඩිම ඩෙංගු රෝගීන් සංඛ්‍යාවක් වාර්තා වී ඇත්තේ බස්නාහිර පළාතෙනි. එම සංඛ්‍යාව 61,533කි.\n\n🕒 2026-12-23 05:19\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1797989428.9086034,
+      "checked_at": 1797993508.532241,
       "post_id": "6b2b242ae4cc67a486d75cbe",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722305762315275521"
+    },
+    "a4d067c3eeddabb627a4fa78": {
+      "status": "submitted",
+      "caption": "🇱🇰 උදුවප් පොහොය අදයි\n\nඋදුවප් පුර පසළොස්වක පොහොය දිනය අදට (23) යෙදී තිබේ.\n\n🕒 2026-12-23 05:19\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797993523.656418,
+      "post_id": "6b2b3429a30292cd834049f2",
+      "provider_status": "sending"
+    },
+    "5ea27f4cd65a085c287aa8f0": {
+      "status": "submitted",
+      "caption": "🇱🇰 උත්සව සමයේ ජනතාවට කවන්න සූදානම් කළ කල් ඉකුත් වූ සහල්, පරිප්පු වලානෙන් අල්ලයි\n\nවටිනාකම කෝටි 3 1/2කට අධිකයිපෑලියගොඩ ගබඩාවේ පාලකත් අල්ලයි පෑලියගොඩ ප්‍රදේශයේ පිහිටි ගබඩාවක් ඊයේ (22දා) දහවල් වටලා වලාන දූෂණ මර්දන ප්‍රහාරක බළකාය එහි සඟවා තිබූ රුපියල් කෝටි තුනහමාරකට අධික වටිනාකමෙන් යුත් කල් ඉකුත් වූ සහල් සහ පරිප්පු කිලෝග්‍රෑම් 80,000ක් අත්අඩංගුවට ගෙන ඇත.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-23 05:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1797993536.7182956,
+      "post_id": "6b2b3436e4cc67a486dd5d83",
       "provider_status": "sending"
     }
   },
@@ -62184,7 +62485,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797978892.4901893,
+      "checked_at": 1797993537.0377352,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -63184,7 +63485,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797978902.5558295,
+      "checked_at": 1797993553.4245768,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -64622,34 +64923,73 @@
       "thumbnail": "set"
     },
     "66f69634f73daa0fe5d03ebe": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797989452.3735263,
+      "checked_at": 1797993569.0276837,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yakvfAEI5cs",
       "submitted_at": 1797989452.2009282,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yakvfAEI5cs",
+      "thumbnail": "set"
     },
     "e69d9f016756ce641ffe60c4": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1797989464.0554676,
+      "checked_at": 1797993573.8712015,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "baFZMzb3QFA",
       "submitted_at": 1797989463.935871,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/baFZMzb3QFA",
+      "thumbnail": "set"
+    },
+    "8ff2a72a7f6d7d3b170750db": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1797993579.4120748,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "OtQDucIBQfc",
+      "submitted_at": 1797989473.7619739,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/OtQDucIBQfc",
+      "thumbnail": "set"
+    },
+    "a4d067c3eeddabb627a4fa78": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797993592.556981,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "FgliwpU-AcY",
+      "submitted_at": 1797993592.4284034,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "8ff2a72a7f6d7d3b170750db": {
+    "5ea27f4cd65a085c287aa8f0": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1797989473.8830595,
+      "checked_at": 1797993603.6326551,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "OtQDucIBQfc",
-      "submitted_at": 1797989473.7619739,
+      "post_id": "j3BS1vsiarM",
+      "submitted_at": 1797993603.5091863,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "6fda1593fd7cd3d3d1e21ad9": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1797993613.629935,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "UNp3H5Wk1ng",
+      "submitted_at": 1797993613.5113847,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
