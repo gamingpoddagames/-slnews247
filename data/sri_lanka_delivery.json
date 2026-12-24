@@ -36163,6 +36163,52 @@
         }
       },
       "uncertain": {}
+    },
+    "725fc06d345399680e3853e1": {
+      "article": {
+        "id": "725fc06d345399680e3853e1",
+        "title_si": "කසකස්තානයේ සිට ‘එන්ටර් එයාර්’ මංගල ගුවන් යානය කටුනායකට",
+        "summary_si": "කසකස්තානයේ අල්මාආටා නුවර සිට ‘එන්ටර් එයාර්’ (Enter Air) ගුවන් සේවය ආරම්භ කළ නව ගුවන් ගමන් සේවයේ මංගල ගුවන් යානය අද (24) පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත ළඟා වුණා. කේ. සී. -167 දරන එම එයාර්බස් ඒ-321 වර්ගයේ ගුවන් යානය අද පස්වරු 4. 45ට පමණ කටුනායකට පැමිණි අතර, එහි කසකස්තාන සංචාරකයන් 189 දෙනෙකු සහ කාර්ය මණ්ඩල සාමාජිකයන් 8 දෙනෙකු සිටි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%83%e0%b6%9a%e0%b7%83%e0%b7%8a%e0%b6%ad%e0%b7%8f%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b7%83%e0%b7%92%e0%b6%a7-%e0%b6%91%e0%b6%b1%e0%b7%8a%e0%b6%a7%e0%b6%bb%e0%b7%8a-%e0%b6%91%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798126765
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3184",
+          "at": 1798129816.3910809,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132771667318605",
+          "at": 1798129816.3910809,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4918d69dfa8b0b5c45cbdbcb": {
+      "article": {
+        "id": "4918d69dfa8b0b5c45cbdbcb",
+        "title_si": "ශීත සෘතුවේ කසකස්තානයෙන් සංචාරකයන් පිරිසක් දිවයිනට",
+        "summary_si": "උදාවී පවතින ශීත ඍතුවත් සමග කසකස්තානයේ අල්මාආටා නුවර සිට එන්ටර් එයාර් ගුවන් සේවය ( Enter Air ) නව ගුවන් ගමන් සේවයක් ආරම්භ කරමින් සංචාරකයන් පිරිසක් රැගත් මංගල ගුවන් යානය ( Inogaral Flight) අද පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත පැමිණියේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ශීත-සෘතුවේ-කසකස්තානයෙන්-සංචාරකයන්-පිරිසක්-දිවයිනට/1-702553",
+        "source": "Lankadeepa Latest",
+        "published": 1798126440
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3185",
+          "at": 1798129816.3910809,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132771757318605",
+          "at": 1798129816.3910809,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -36184,7 +36230,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798126751.3223803,
+  "last_scan_at": 1798129816.3910809,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57972,8 +58018,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798113540
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "photo_news_reel:licensed_subject_stock",
+      "last_attempt_at": 1798129816.3910809,
+      "facebook_receipt": {
+        "id": "1687721376131281",
+        "story_accepted": true,
+        "at": 1798129816.3910809
+      }
     },
     "356c2f461906d5a947359252": {
       "at": 1798125052.7768133,
@@ -58075,6 +58131,52 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "725fc06d345399680e3853e1": {
+      "at": 1798129816.3910809,
+      "article": {
+        "id": "725fc06d345399680e3853e1",
+        "title_si": "කසකස්තානයේ සිට ‘එන්ටර් එයාර්’ මංගල ගුවන් යානය කටුනායකට",
+        "summary_si": "කසකස්තානයේ අල්මාආටා නුවර සිට ‘එන්ටර් එයාර්’ (Enter Air) ගුවන් සේවය ආරම්භ කළ නව ගුවන් ගමන් සේවයේ මංගල ගුවන් යානය අද (24) පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත ළඟා වුණා. කේ. සී. -167 දරන එම එයාර්බස් ඒ-321 වර්ගයේ ගුවන් යානය අද පස්වරු 4. 45ට පමණ කටුනායකට පැමිණි අතර, එහි කසකස්තාන සංචාරකයන් 189 දෙනෙකු සහ කාර්ය මණ්ඩල සාමාජිකයන් 8 දෙනෙකු සිටි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%83%e0%b6%9a%e0%b7%83%e0%b7%8a%e0%b6%ad%e0%b7%8f%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b7%83%e0%b7%92%e0%b6%a7-%e0%b6%91%e0%b6%b1%e0%b7%8a%e0%b6%a7%e0%b6%bb%e0%b7%8a-%e0%b6%91%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798126765
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798129816.3910809,
+      "facebook_receipt": {
+        "id": "1908805500298886",
+        "story_accepted": true,
+        "at": 1798129816.3910809
+      }
+    },
+    "4918d69dfa8b0b5c45cbdbcb": {
+      "at": 1798129816.3910809,
+      "article": {
+        "id": "4918d69dfa8b0b5c45cbdbcb",
+        "title_si": "ශීත සෘතුවේ කසකස්තානයෙන් සංචාරකයන් පිරිසක් දිවයිනට",
+        "summary_si": "උදාවී පවතින ශීත ඍතුවත් සමග කසකස්තානයේ අල්මාආටා නුවර සිට එන්ටර් එයාර් ගුවන් සේවය ( Enter Air ) නව ගුවන් ගමන් සේවයක් ආරම්භ කරමින් සංචාරකයන් පිරිසක් රැගත් මංගල ගුවන් යානය ( Inogaral Flight) අද පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත පැමිණියේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ශීත-සෘතුවේ-කසකස්තානයෙන්-සංචාරකයන්-පිරිසක්-දිවයිනට/1-702553",
+        "source": "Lankadeepa Latest",
+        "published": 1798126440
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798129816.3910809,
+      "facebook_receipt": {
+        "id": "1819292106474689",
+        "story_accepted": true,
+        "at": 1798129816.3910809
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -65010,6 +65112,42 @@
       },
       "status": "queued",
       "queued_at": 1798126751.3223803
+    },
+    "5ad6d19662a33e3c69c79e44": {
+      "article": {
+        "id": "5ad6d19662a33e3c69c79e44",
+        "title_si": "විදුලි බිල නග්ගනවාද? තීරණය එන සතියේ",
+        "summary_si": "ලබන වසරේ මුල් කාර්තුව සඳහා විදුලිය ගාස්තු සංශෝධනය කරවා ගැනීමට විදුලි සමාගම් හතරකින් මහජන උපයෝගීතා කොමිෂන් සභාවට පෙරේදා (22) සිය අාදායම් වියදම් වාර්තා (දත්ත) ඉදිරිපත් කර අැත.",
+        "link": "https://www.lankadeepa.lk/latest_news/විදුලි-බිල-නග්ගනවාද---තීරණය-එන-සතියේ/1-702547",
+        "source": "Lankadeepa Latest",
+        "published": 1798113540
+      },
+      "status": "queued",
+      "queued_at": 1798129816.3910809
+    },
+    "725fc06d345399680e3853e1": {
+      "article": {
+        "id": "725fc06d345399680e3853e1",
+        "title_si": "කසකස්තානයේ සිට ‘එන්ටර් එයාර්’ මංගල ගුවන් යානය කටුනායකට",
+        "summary_si": "කසකස්තානයේ අල්මාආටා නුවර සිට ‘එන්ටර් එයාර්’ (Enter Air) ගුවන් සේවය ආරම්භ කළ නව ගුවන් ගමන් සේවයේ මංගල ගුවන් යානය අද (24) පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත ළඟා වුණා. කේ. සී. -167 දරන එම එයාර්බස් ඒ-321 වර්ගයේ ගුවන් යානය අද පස්වරු 4. 45ට පමණ කටුනායකට පැමිණි අතර, එහි කසකස්තාන සංචාරකයන් 189 දෙනෙකු සහ කාර්ය මණ්ඩල සාමාජිකයන් 8 දෙනෙකු සිටි ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9a%e0%b7%83%e0%b6%9a%e0%b7%83%e0%b7%8a%e0%b6%ad%e0%b7%8f%e0%b6%b1%e0%b6%ba%e0%b7%9a-%e0%b7%83%e0%b7%92%e0%b6%a7-%e0%b6%91%e0%b6%b1%e0%b7%8a%e0%b6%a7%e0%b6%bb%e0%b7%8a-%e0%b6%91%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798126765
+      },
+      "status": "queued",
+      "queued_at": 1798129816.3910809
+    },
+    "4918d69dfa8b0b5c45cbdbcb": {
+      "article": {
+        "id": "4918d69dfa8b0b5c45cbdbcb",
+        "title_si": "ශීත සෘතුවේ කසකස්තානයෙන් සංචාරකයන් පිරිසක් දිවයිනට",
+        "summary_si": "උදාවී පවතින ශීත ඍතුවත් සමග කසකස්තානයේ අල්මාආටා නුවර සිට එන්ටර් එයාර් ගුවන් සේවය ( Enter Air ) නව ගුවන් ගමන් සේවයක් ආරම්භ කරමින් සංචාරකයන් පිරිසක් රැගත් මංගල ගුවන් යානය ( Inogaral Flight) අද පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත පැමිණියේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/ශීත-සෘතුවේ-කසකස්තානයෙන්-සංචාරකයන්-පිරිසක්-දිවයිනට/1-702553",
+        "source": "Lankadeepa Latest",
+        "published": 1798126440
+      },
+      "status": "queued",
+      "queued_at": 1798129816.3910809
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -66451,6 +66589,20 @@
       "checked_at": 1798127025.3386784,
       "post_id": "6b2d3dafd256f8ae322411df",
       "provider_status": "error"
+    },
+    "725fc06d345399680e3853e1": {
+      "status": "submitted",
+      "caption": "🇱🇰 කසකස්තානයේ සිට ‘එන්ටර් එයාර්’ මංගල ගුවන් යානය කටුනායකට\n\nකසකස්තානයේ අල්මාආටා නුවර සිට ‘එන්ටර් එයාර්’ (Enter Air) ගුවන් සේවය ආරම්භ කළ නව ගුවන් ගමන් සේවයේ මංගල ගුවන් යානය අද (24) පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත ළඟා වුණා. කේ. සී. -167 දරන එම එයාර්බස් ඒ-321 වර්ගයේ ගුවන් යානය අද පස්වරු 4.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-24 21:09\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798129997.164298,
+      "post_id": "6b2d494261e424a9f8a42fd9",
+      "provider_status": "sending"
+    },
+    "4918d69dfa8b0b5c45cbdbcb": {
+      "status": "submitted",
+      "caption": "🇱🇰 ශීත සෘතුවේ කසකස්තානයෙන් සංචාරකයන් පිරිසක් දිවයිනට\n\nඋදාවී පවතින ශීත ඍතුවත් සමග කසකස්තානයේ අල්මාආටා නුවර සිට එන්ටර් එයාර් ගුවන් සේවය ( Enter Air ) නව ගුවන් ගමන් සේවයක් ආරම්භ කරමින් සංචාරකයන් පිරිසක් රැගත් මංගල ගුවන් යානය ( Inogaral Flight) අද පස්වරුවේ කටුනායක ගුවන් තොටුපොළ වෙත පැමිණියේය .\n\n🕒 2026-12-24 21:04\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798130010.1155202,
+      "post_id": "6b2d494f9b795f9a8daf2083",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -66600,7 +66752,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798125224.1681013,
+      "checked_at": 1798130010.4368806,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -67600,7 +67752,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798125234.3344624,
+      "checked_at": 1798130016.943603,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -69623,34 +69775,73 @@
       "thumbnail": "set"
     },
     "85675b6ee13c136b50510029": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798127078.6563365,
+      "checked_at": 1798130022.9045587,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "1CHayxtgDQQ",
       "submitted_at": 1798127078.4828055,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/1CHayxtgDQQ",
+      "thumbnail": "set"
     },
     "899bd45d75f79a2e1f642eb0": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798127089.4010878,
+      "checked_at": 1798130028.5516007,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "gtmCmiH9jf0",
       "submitted_at": 1798127089.239184,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/gtmCmiH9jf0",
+      "thumbnail": "set"
+    },
+    "6530da528df5f655c640c55f": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798130033.3008807,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "XUHTwL2fcYk",
+      "submitted_at": 1798127099.5905805,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/XUHTwL2fcYk",
+      "thumbnail": "set"
+    },
+    "725fc06d345399680e3853e1": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798130046.425844,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "7wiLGdCRy_s",
+      "submitted_at": 1798130046.3059714,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "6530da528df5f655c640c55f": {
+    "4918d69dfa8b0b5c45cbdbcb": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798127099.7819216,
+      "checked_at": 1798130055.2238317,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "XUHTwL2fcYk",
-      "submitted_at": 1798127099.5905805,
+      "post_id": "sSIBBR4j0Hw",
+      "submitted_at": 1798130055.0870943,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "5ad6d19662a33e3c69c79e44": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798130065.171026,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "diAt4EBAS0k",
+      "submitted_at": 1798130065.03087,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
@@ -69730,7 +69921,13 @@
     "sha256:60ffaa684a98597e0a75d6834164232c007aff94744acd8b4ef8754c8e24a67b": "4e895f5f01504fb8ed9b979c",
     "source:https://www.pexels.com/photo/public-bus-with-passengers-in-sri-lanka-37892230/": "4e895f5f01504fb8ed9b979c",
     "sha256:3a68230a4f936e1a68fe237e956cdaef7ecf93fcc792e7c7639f04f93216d332": "4e895f5f01504fb8ed9b979c",
-    "source:https://www.pexels.com/photo/colorful-sri-lankan-bus-on-street-at-dusk-37919934/": "4e895f5f01504fb8ed9b979c"
+    "source:https://www.pexels.com/photo/colorful-sri-lankan-bus-on-street-at-dusk-37919934/": "4e895f5f01504fb8ed9b979c",
+    "sha256:e087452c2b3329765dbf71e5449aeaea5c590252f040706cae53d7a3b1fe23d5": "5ad6d19662a33e3c69c79e44",
+    "source:https://www.pexels.com/photo/an-electric-post-under-the-blue-sky-12657190/": "5ad6d19662a33e3c69c79e44",
+    "sha256:39dd2eed788a5bdd2f24efa930e6155f933f5bfc12ef07761359ec48d53def13": "5ad6d19662a33e3c69c79e44",
+    "source:https://www.pexels.com/photo/electricity-pylons-in-countryside-17638906/": "5ad6d19662a33e3c69c79e44",
+    "sha256:3faedc624c745990d9dc87e2c43141bca2444159e922679f32ed6558874e1f0d": "5ad6d19662a33e3c69c79e44",
+    "source:https://www.pexels.com/photo/high-voltage-transmission-tower-against-blue-sky-37588458/": "5ad6d19662a33e3c69c79e44"
   },
   "buffer_retry_at": 1798961301.0940065
 }
