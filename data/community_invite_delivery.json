@@ -322,5 +322,17 @@
       "id": "3102",
       "url": null
     }
+  },
+  "youtube-invite:2026-12-25": {
+    "facebook": {
+      "status": "accepted",
+      "id": "1020689164470492_122132784675318605",
+      "url": "https://www.facebook.com/1020689164470492_122132784675318605"
+    },
+    "telegram": {
+      "status": "accepted",
+      "id": "3189",
+      "url": null
+    }
   }
 }
