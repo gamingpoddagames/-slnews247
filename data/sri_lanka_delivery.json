@@ -35506,7 +35506,19 @@
         "source": "Neth News",
         "published": 1798095611
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3143",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725353318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "29a58b0c88bf625f0bc0bffb": {
       "article": {
@@ -35517,7 +35529,19 @@
         "source": "Neth News",
         "published": 1798095414
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3144",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725467318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "5f94fae879ebfdad56091d23": {
       "article": {
@@ -35528,7 +35552,19 @@
         "source": "Neth News",
         "published": 1798090551
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3145",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725551318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "b2758055d7ba82c32bb8303e": {
       "article": {
@@ -35539,7 +35575,19 @@
         "source": "Neth News",
         "published": 1798090335
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3146",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725653318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "61563c2b8b7b8d1f36827049": {
       "article": {
@@ -35550,7 +35598,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798090320
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3147",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725761318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "830d4eb1c1993f03347bd37f": {
       "article": {
@@ -35561,7 +35621,19 @@
         "source": "Neth News",
         "published": 1798090251
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3148",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725851318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "5bb9300857c7dccf5c41bb47": {
       "article": {
@@ -35572,7 +35644,19 @@
         "source": "Neth International",
         "published": 1798089988
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3149",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725917318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "7dd4b9b961881bc77239cc26": {
       "article": {
@@ -35583,7 +35667,8 @@
         "source": "Divaina",
         "published": 1798089549
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fb40189b4a5c3baa020e5fd0": {
       "article": {
@@ -35594,7 +35679,8 @@
         "source": "Divaina",
         "published": 1798088946
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f5e3b0f7266c5765a63eba92": {
       "article": {
@@ -35605,7 +35691,8 @@
         "source": "Divaina",
         "published": 1798088783
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "30ad3624509bd8b54c495bce": {
       "article": {
@@ -35616,7 +35703,8 @@
         "source": "Neth Politics",
         "published": 1798087363
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "57ffb3bffa8f58601bcab4df": {
       "article": {
@@ -35627,7 +35715,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798080360
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "50cc3e44b16da977d9d42faa": {
       "article": {
@@ -35638,7 +35727,31 @@
         "source": "Neth Politics",
         "published": 1798077664
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "35f16a94258b770610072a66": {
+      "article": {
+        "id": "35f16a94258b770610072a66",
+        "title_si": "බෙත්ලෙහෙමේ උප්පත්ති දේවස්ථානයේ ගුහාව වසර 600කට පසු ප්‍රථම වරට ප්‍රතිසංස්කරණය කෙරේ – වැදගත් පුරාවිද්‍යාත්මක තොරතුරුත් එළියට",
+        "summary_si": "බෙත්ලෙහෙමේ පිහිටි 6 වැනි සියවසට අයත් උප්පත්ති දේවස්ථානයට යටින් ඇති පැරණි ගුහාව ප්‍රතිසංස්කරණය කිරීමේ කටයුතු මේ වසරේ සිදු කෙරෙමින් පවතින අතර, එය 2027 මැද භාගය වන විට අවසන් කිරීමට අපේක්ෂා කෙරෙනවා. වසර 600කට පමණ පසු මෙම ඓතිහාසික ස්ථානයේ සිදු කෙරෙන ප්‍රථම හදිසි ප්‍රතිසංස්කරණය මෙය බවයි සඳහන් වන්නේ. ඉරාන යුද්ධය හේතුවෙන් කම්කරුවන්ට තාවකාලිකව ඉවත් වීමට සිදු ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%99%e0%b6%ad%e0%b7%8a%e0%b6%bd%e0%b7%99%e0%b7%84%e0%b7%99%e0%b6%b8%e0%b7%9a-%e0%b6%8b%e0%b6%b4%e0%b7%8a%e0%b6%b4%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%af%e0%b7%9a%e0%b7%80%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1798100532
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3142",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132725293318605",
+          "at": 1798102212.8285193,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -35660,7 +35773,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798098859.6460078,
+  "last_scan_at": 1798102212.8285193,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -56984,8 +57097,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798097580
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798102212.8285193,
+      "facebook_receipt": {
+        "id": "1725115558961885",
+        "story_accepted": true,
+        "at": 1798102212.8285193
+      }
     },
     "1097a5ca7f48177eb072a91e": {
       "at": 1798098859.6460078,
@@ -56997,8 +57120,18 @@
         "source": "Neth News",
         "published": 1798097222
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798102212.8285193,
+      "facebook_receipt": {
+        "id": "1498648805031064",
+        "story_accepted": true,
+        "at": 1798102212.8285193
+      }
     },
     "03b2409f08545fe979354b2c": {
       "at": 1798098859.6460078,
@@ -57054,6 +57187,120 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "35f16a94258b770610072a66": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "35f16a94258b770610072a66",
+        "title_si": "බෙත්ලෙහෙමේ උප්පත්ති දේවස්ථානයේ ගුහාව වසර 600කට පසු ප්‍රථම වරට ප්‍රතිසංස්කරණය කෙරේ – වැදගත් පුරාවිද්‍යාත්මක තොරතුරුත් එළියට",
+        "summary_si": "බෙත්ලෙහෙමේ පිහිටි 6 වැනි සියවසට අයත් උප්පත්ති දේවස්ථානයට යටින් ඇති පැරණි ගුහාව ප්‍රතිසංස්කරණය කිරීමේ කටයුතු මේ වසරේ සිදු කෙරෙමින් පවතින අතර, එය 2027 මැද භාගය වන විට අවසන් කිරීමට අපේක්ෂා කෙරෙනවා. වසර 600කට පමණ පසු මෙම ඓතිහාසික ස්ථානයේ සිදු කෙරෙන ප්‍රථම හදිසි ප්‍රතිසංස්කරණය මෙය බවයි සඳහන් වන්නේ. ඉරාන යුද්ධය හේතුවෙන් කම්කරුවන්ට තාවකාලිකව ඉවත් වීමට සිදු ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%99%e0%b6%ad%e0%b7%8a%e0%b6%bd%e0%b7%99%e0%b7%84%e0%b7%99%e0%b6%b8%e0%b7%9a-%e0%b6%8b%e0%b6%b4%e0%b7%8a%e0%b6%b4%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%af%e0%b7%9a%e0%b7%80%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1798100532
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798102212.8285193,
+      "facebook_receipt": {
+        "id": "1970685341043304",
+        "story_accepted": true,
+        "at": 1798102212.8285193
+      }
+    },
+    "f56e71edef6f89a2c39166d7": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "f56e71edef6f89a2c39166d7",
+        "title_si": "අසිරිමත් නත්තල සමරන්න සැරසෙන කිතුණුවන්ට කොළඹ අගරදගුරු හිමිගෙන් දැනුම් දීමක්",
+        "summary_si": "මෙරට ප්‍රධාන නත්තල් දේව මෙහෙය අද රාත්‍රියේ මීගමුව මහවීදියේ ශාන්ත මරියා දේවස්ථානයේදී පැවැත්වීමට නියමිතයි. කොළඹ අගරදගුරු අතිඋතුම් මැල්කම් කාදිනල් රංජිත් හිමිපාණන්ගේ ප්‍රධානත්වයෙන් ප්‍රධාන නත්තල් දිව්‍ය පූජාව පැවැත්වෙන අතර, දිවයිනේ සෙසු දේවස්ථානවලද අද මධ්‍යම රාත්‍රියේ නත්තල් දේව මෙහෙයන් සංවිධාන කර තිබෙනවා. කාලාන්තරයක් පුරා මිනිස් සමාජයට මඟපෙන්වූ ආධ්‍යාත්මික හා මානුෂීය අර්ථයක් නත්තල සතුව පවතින බව නත්තල් සුබ ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b6%ad%e0%b7%8a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd-%e0%b7%83%e0%b6%b8%e0%b6%bb%e0%b6%b1%e0%b7%8a%e0%b6%b1-%e0%b7%83%e0%b7%90/",
+        "source": "Neth News",
+        "published": 1798095611
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "29a58b0c88bf625f0bc0bffb": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "29a58b0c88bf625f0bc0bffb",
+        "title_si": "අසිරිමත් නත්තල සැමරීමට සූදානම් වන කිතුණුවන්ගෙන් නගර පිරී යයි",
+        "summary_si": "ජේසුස් ක්‍රිස්තුස් වහන්සේගේ උපත සිහිපත් කෙරෙන අසිරිමත් නත්තල අද මධ්‍යම රාත්‍රියෙන් උදා වනවා. ඒ අනුව සිය අවශ්‍යතා සපුරා ගැනීම සදහා කිතුණුවන් පසුගිය දිනවල මෙන්ම අද දිනයේදී නගර කරා පැමිණෙමින් සිටිනවා. මොරටුව සහ ඒ අවට නගරවලටද අද පෙරවරුවේ සිට එලෙස කිතුණුවන් පැමිණෙමින් සිටින බවයි නෙත් නිවුස් නියෝජිත දර්ශාන් කානිල් පැවසුවේ. ”මේ මොහොතේ නත්තල සිරියෙන් සැරසෙන බවක් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b7%92%e0%b6%b8%e0%b6%ad%e0%b7%8a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd-%e0%b7%83%e0%b7%90%e0%b6%b8%e0%b6%bb%e0%b7%93%e0%b6%b8%e0%b6%a7-%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1798095414
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5f94fae879ebfdad56091d23": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "5f94fae879ebfdad56091d23",
+        "title_si": "සිංගප්පූරුවේ අධිවේගී මාර්ගයක දී පොලිස් වෙඩි පහරින් බස් රථ රියදුරෙකු ජීවිතක්‍ෂයට",
+        "summary_si": "සිංගප්පූරුවේ අධිවේගී මාර්ගයක වාහනවල ගැටෙමින් ධාවනය කළ පෞද්ගලික බස් රථ රියැදුරෙකු පොලිස් වෙඩි පහරින් මියගොස් තිබෙනවා. අදාළ අනතුරෙන් වාහන 45කට හානි සිදුව ඇති බවත් පුද්ගලයන් 21 දෙනෙකුට තුවාල සිදුව ඇති බවත් එරට පොලීසිය පැවසුවා. සැකකාර 40 හැවිරිදි එම රියැදුරු මානසික රෝගයකින් පසුවූ අයෙකු බවටයි අනාවරණ වී ඇත්තේ. එරට පෞද්ගලික සමාගමකට අයත් අදාළ බස් රථය අනාරක්‍ෂිත ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b7%83%e0%b7%92%e0%b6%82%e0%b6%9c%e0%b6%b4%e0%b7%8a%e0%b6%b4%e0%b7%96%e0%b6%bb%e0%b7%94%e0%b7%80%e0%b7%9a-%e0%b6%85%e0%b6%b0%e0%b7%92%e0%b7%80%e0%b7%9a%e0%b6%9c%e0%b7%93-%e0%b6%b8%e0%b7%8f%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1798090551
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b2758055d7ba82c32bb8303e": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "b2758055d7ba82c32bb8303e",
+        "title_si": "හොරණ වෙඩි තැබීමට ආධාර අනුබල දුන් කාන්තාවක් අත්අඩංගුවට",
+        "summary_si": "හොරණ, මාහේන ප්‍රදේශයේ පසුගියදා සිදුවූ වෙඩි තැබීමට ආධාර අනුබල දුන් සැකකාරියක් අත්අඩංගුවට ගෙන තිබෙනවා. ඇය අගුරුවාතොට ප්‍රදේශයේදි අත්අඩංගුවට ගත් බවයි හොරණ පොලීසිය පැවසුවේ. එලෙස අත්අඩංගුවට ගෙන ඇත්තේ එම ප්‍රදේශයේම පදිංචි 45 හැවිරිදි වියේ පසු වූ කාන්තාවක්. මාහේන ප්‍රදේශයේ සිදුවූ එම වෙඩි තැබීමෙන් පුද්ගලයෙකු ජීවිතක්‍ෂයට පත් වුණා. සිද්ධිය සම්බන්ධයෙන් හොරණ පොලිස් ස්ථානය මගින් තවදුරටත් විමර්ශන ක්‍රියාත්මකයි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%84%e0%b7%9c%e0%b6%bb%e0%b6%ab-%e0%b7%80%e0%b7%99%e0%b6%a9%e0%b7%92-%e0%b6%ad%e0%b7%90%e0%b6%b6%e0%b7%93%e0%b6%b8%e0%b6%a7-%e0%b6%86%e0%b6%b0%e0%b7%8f%e0%b6%bb-%e0%b6%85%e0%b6%b1%e0%b7%94/",
+        "source": "Neth News",
+        "published": 1798090335
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "61563c2b8b7b8d1f36827049": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "61563c2b8b7b8d1f36827049",
+        "title_si": "අමාත්‍යාංශ කිහිපයක විෂය පථ වෙනස් කරමින් ජනපතිගෙන් ගැසට් නිවේදනයක්",
+        "summary_si": "අමාත්‍යාංශ කිහපයක විෂය පථ සංශෝධනය කරමින් ජනපති අනුර කුමාර දිසානායක මහතා විසින් ගැසට් නිවේදනයක් ප්‍රකාශයට පත්කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/අමාත්‍යාංශ-කිහිපයක-විෂය-පථ-වෙනස්-කරමින්-ජනපතිගෙන්-ගැසට්-නිවේදනයක්/1-702531",
+        "source": "Lankadeepa Latest",
+        "published": 1798090320
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "830d4eb1c1993f03347bd37f": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "830d4eb1c1993f03347bd37f",
+        "title_si": "බොරතෙල් මිල පහළට",
+        "summary_si": "ඉරානයට එරෙහිව ක්ෂණික මිලිටරි ක්‍රියාමාර්ගයක් ගැනීම අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් බැහැර කිරීමත් සමඟ, මැදපෙරදිග තෙල් සැපයුමට තවදුරටත් බාධා ඇති වේය යන බිය තරමක් සමනය වී, ලෝක වෙළෙඳපොළේ බොරතෙල් මිල අද තවදුරටත් පහළ ගොස් තිබෙනවා. ඒ අනුව බ්‍රෙන්ට් වර්ගයේ බොරතෙල් බැරලයක මිල සියයට 0. 3කින් පහළ ගොස් අමෙරිකානු ඩොලර් 90යි ශත 34ක් ලෙස සටහන් වු බවයි විදෙස් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%9c%e0%b6%bb%e0%b6%ad%e0%b7%99%e0%b6%bd%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%bd-%e0%b6%b4%e0%b7%84%e0%b7%85%e0%b6%a7/",
+        "source": "Neth International",
+        "published": 1798090251
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5bb9300857c7dccf5c41bb47": {
+      "at": 1798102212.8285193,
+      "article": {
+        "id": "5bb9300857c7dccf5c41bb47",
+        "title_si": "දිවයිනට රැගෙන ඒමට සූදානම් කර තිබූ කොකේන් තොගයක් සමග සැකකරුවෙකු තමල්නාඩුවේදි අත්අඩංගුවට",
+        "summary_si": "තමිල්නාඩුවේ තූත්තුකුඩි ප්‍රදේශයේ සිට මුහුදු මාර්ගයෙන් ශ්‍රී ලංකාවට නීතිවිරෝධී ලෙස ප්‍රවාහනය කිරීමට සූදානම් කර තිබූ කොකේන් කිලෝග්‍රෑම් 10ක පමණ තොගයක් අත්අඩංගුවට ගෙන තිබෙනවා. ඉන්දීය රුපියල් කෝටි 100ක වටිනාකමකින් යුත් මෙම තොගය පාර්සල් 10ක අසුරා තිබියදී තිරුචි ප්‍රදේශයේදී රේගු නිලධාරීන් විසින් සිය භාරයට ගෙන ඇති බවයි ඉන්දිය මාද්‍ය වාර්තා කළේ. සිද්ධිය සම්බන්ධයෙන් ඉනිගෝ නගර්හි පදිංචි ‘අමරන්‘ ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%af%e0%b7%92%e0%b7%80%e0%b6%ba%e0%b7%92%e0%b6%b1%e0%b6%a7-%e0%b6%bb%e0%b7%90%e0%b6%9c%e0%b7%99%e0%b6%b1-%e0%b6%92%e0%b6%b8%e0%b6%a7-%e0%b7%83%e0%b7%96%e0%b6%af%e0%b7%8f%e0%b6%b1%e0%b6%b8/",
+        "source": "Neth International",
+        "published": 1798089988
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -63834,6 +64081,53 @@
       },
       "status": "queued",
       "queued_at": 1798098859.6460078
+    },
+    "d290d1cc65e91eb2d30bd5a3": {
+      "article": {
+        "id": "d290d1cc65e91eb2d30bd5a3",
+        "title_si": "ගිනි අවියක් හා උණ්ඩ සමග ගව මස් වෙළෙන්දෙක් අල්ලයි",
+        "summary_si": "බලපත්‍ර නොමැති බෝර 12 වර්ගයේ ගිනි අවියක් සහ එම උණ්ඩ 22 ක් සන්තකයේ තබාගෙන සිටි ගවමස් වෙළෙන්දෙකු ඇතුළු දෙදෙනකු උස්වැටකෙයියාව ප්‍ර දේශයේදී අත්අඩංගුවට ගත් බව ත්‍රස්ත මර්දන හා විමර්ශන කොට්ඨාසය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගිනි-අවියක්-හා-උණ්ඩ-සමග-ගව-මස්-වෙළෙන්දෙක්-අල්ලයි/1-702536",
+        "source": "Lankadeepa Latest",
+        "published": 1798097580
+      },
+      "status": "queued",
+      "queued_at": 1798102212.8285193
+    },
+    "1097a5ca7f48177eb072a91e": {
+      "article": {
+        "id": "1097a5ca7f48177eb072a91e",
+        "title_si": "ගෑස් නැවක් උදෑසන දිවයිනට – තොග අද සවස සිට වෙළෙඳපොළට – ලිට්‍රෝ සභාපති",
+        "summary_si": "ගෑස් නෞකාවක් අද දිවයිනට පැමිණි බවත්, එහි තොග අද සවස වන විට පාරිභෝගිකයන්ට නිකුත් කරන බවත් ලිට්‍රෝ ගෑස් ආයතනයේ සභාපති චන්න ගුණවර්ධන මහතා පවසනවා. දෙසැම්බර් අග භාගයේ සැපයුම් ප්‍රමාදයට හේතුව මුදල් ගෙවීමේ හෝ සැපයුම්කරුවන්ගේ ගැටලුවක් නොව, කාලගුණික තත්ත්වයන් සහ ගබඩා පහසුකම්වල සීමාවන් බවයි ඔහු සඳහන් කරන්නේ. විශාල නෞකා මඟින් මාලදිවයිනට ගෙන එන ගෑස්, එතැන් සිට ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%9c%e0%b7%91%e0%b7%83%e0%b7%8a-%e0%b6%b1%e0%b7%90%e0%b7%80%e0%b6%9a%e0%b7%8a-%e0%b6%8b%e0%b6%af%e0%b7%91%e0%b7%83%e0%b6%b1-%e0%b6%af%e0%b7%92%e0%b7%80%e0%b6%ba%e0%b7%92%e0%b6%b1%e0%b6%a7/",
+        "source": "Neth News",
+        "published": 1798097222
+      },
+      "status": "queued",
+      "queued_at": 1798102212.8285193
+    },
+    "4b8933675913f8f994fa221e": {
+      "article": {
+        "id": "4b8933675913f8f994fa221e",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798098859.6460078
+      },
+      "status": "queued",
+      "queued_at": 1798102212.8285193
+    },
+    "35f16a94258b770610072a66": {
+      "article": {
+        "id": "35f16a94258b770610072a66",
+        "title_si": "බෙත්ලෙහෙමේ උප්පත්ති දේවස්ථානයේ ගුහාව වසර 600කට පසු ප්‍රථම වරට ප්‍රතිසංස්කරණය කෙරේ – වැදගත් පුරාවිද්‍යාත්මක තොරතුරුත් එළියට",
+        "summary_si": "බෙත්ලෙහෙමේ පිහිටි 6 වැනි සියවසට අයත් උප්පත්ති දේවස්ථානයට යටින් ඇති පැරණි ගුහාව ප්‍රතිසංස්කරණය කිරීමේ කටයුතු මේ වසරේ සිදු කෙරෙමින් පවතින අතර, එය 2027 මැද භාගය වන විට අවසන් කිරීමට අපේක්ෂා කෙරෙනවා. වසර 600කට පමණ පසු මෙම ඓතිහාසික ස්ථානයේ සිදු කෙරෙන ප්‍රථම හදිසි ප්‍රතිසංස්කරණය මෙය බවයි සඳහන් වන්නේ. ඉරාන යුද්ධය හේතුවෙන් කම්කරුවන්ට තාවකාලිකව ඉවත් වීමට සිදු ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b6%e0%b7%99%e0%b6%ad%e0%b7%8a%e0%b6%bd%e0%b7%99%e0%b7%84%e0%b7%99%e0%b6%b8%e0%b7%9a-%e0%b6%8b%e0%b6%b4%e0%b7%8a%e0%b6%b4%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b7%92-%e0%b6%af%e0%b7%9a%e0%b7%80%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1798100532
+      },
+      "status": "queued",
+      "queued_at": 1798102212.8285193
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -65202,17 +65496,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722685605141941505"
     },
     "7cf48437830cd8e2aa2a917a": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - ගිගුරුම් සහිත වැසි (අද)\n\nගොඩබිම් ප්‍රදේශ සඳහා: පහත සඳහන් ප්‍රදේශවල සවස් කාලයේ දී හෝ රාත්‍රී කාලයේ දී තැනින් තැන ගිගුරුම් සහිත වැසි සමඟ ප්‍රබල අකුණු ඇතිවීමේ වැඩි හැකියාවක් පවතී. ඇතැම් ස්ථානවලට මි. මී. 75 ක පමණ තරමක තද වැසි ඇති විය හැක. මුහුදු ප්‍රදේශ සඳහා: ගිගුරුම් සහිත වැසි ඇති වන විට මුහුදු ප්‍රදේශ වල තාවකාලිකව පැයට කිලෝමීටර් 60-70 ක පමණ තද සුළං සහ ඉතා රළු මුහුදු තත්ත්වයක් ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු වන්නේ (දක්වා): 24 දෙසැම්බර් 2026, 11:59 PM.\n\n🕒 2026-12-24 12:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798099246.13219,
+      "checked_at": 1798102468.2614384,
       "post_id": "6b2cd121cf4001168b62325b",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722777421807619349"
     },
     "643696ee495772246dd2e632": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 දිස්ත්‍රික්ක කිහිපයකට ගිඟුරුම් සහිත වැසි සහ ප්‍රබල අකුණු අනතුරු ඇඟවීම්\n\nකළුතර, කෑගල්ල සහ කුරුණෑගල යන දිස්ත්‍රික්කවලට අද (24) සවස් කාලයේ හෝ රාත්‍රී කාලයේ ගිඟුරුම් සහිත වැසි සමඟ ප්‍රබල අකුණු ඇතිවීමේ වැඩි හැකියාවක් පවතින බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව නිවේදනය කරනවා. ඇතැම් ස්ථානවලට මිලිමීටර් 75ක පමණ තද වැසි ඇති විය හැකි බවද එම නිවේදනයේ සඳහන්. අද පස්වරු 1. 00 සිට රාත්‍රී 11.\n\n🕒 2026-12-24 13:12\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798099260.8209426,
+      "checked_at": 1798102468.4502718,
       "post_id": "6b2cd131cf4001168b6241b5",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722777469262023957"
+    },
+    "35f16a94258b770610072a66": {
+      "status": "submitted",
+      "caption": "🇱🇰 බෙත්ලෙහෙමේ උප්පත්ති දේවස්ථානයේ ගුහාව වසර 600කට පසු ප්‍රථම වරට ප්‍රතිසංස්කරණය කෙරේ – වැදගත් පුරාවිද්‍යාත්මක තොරතුරුත් එළියට\n\nබෙත්ලෙහෙමේ පිහිටි 6 වැනි සියවසට අයත් උප්පත්ති දේවස්ථානයට යටින් ඇති පැරණි ගුහාව ප්‍රතිසංස්කරණය කිරීමේ කටයුතු මේ වසරේ සිදු කෙරෙමින් පවතින අතර, එය 2027 මැද භාගය වන විට අවසන් කිරීමට අපේක්ෂා කෙරෙනවා. වසර 600කට පමණ පසු මෙම ඓතිහාසික ස්ථානයේ සිදු කෙරෙන ප්‍රථම හදිසි ප්‍රතිසංස්කරණය මෙය බවයි සඳහන් වන්නේ.\n\n🕒 2026-12-24 13:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798102481.5160146,
+      "post_id": "6b2cddc7cf4001168b66ae12",
+      "provider_status": "sending"
+    },
+    "240bf02a0fa7dee27ca2b038": {
+      "status": "submitted",
+      "caption": "🇱🇰 අමෙරිකාව සහ චීනය අතර වෙළෙඳ සටන් විරාමය තවත් මාස 6කින් දීර්ඝ කිරීමට එකඟතාව\n\nඅමෙරිකාව සහ චීනය අතර පවතින වෙළෙඳ සටන් විරාමය තවත් මාස හයකින් දීර්ඝ කිරීමට දෙරට එකඟ වී ඇති බව අමෙරිකානු භාණ්ඩාගාර ලේකම් ස්කොට් බෙසන්ට් සහ වෙළෙඳ නියෝජිත ජේමිසන් ග්‍රියර් පවසනවා. මෙම දීර්ඝ කිරීම තුළින් ආර්ථිකයට ඇති විය හැකි අනවශ්‍ය බාධා වළක්වා ගනිමින්, තීරණාත්මක කර්මාන්ත යළි ගොඩනැංවීමේ උත්සාහයන් තීව්‍ර කළ හැකි බව ඔවුන් නිකුත් කළ නිවේදනයක සඳහන්.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-24 13:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798102497.4484925,
+      "post_id": "6b2cddd6f3f624c49fcd6cb3",
       "provider_status": "sending"
     }
   },
@@ -65363,7 +65673,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798077884.5916865,
+      "checked_at": 1798102497.7147243,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -66363,7 +66673,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798077896.6955667,
+      "checked_at": 1798102533.756888,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -68230,34 +68540,73 @@
       "thumbnail": "set"
     },
     "4b8933675913f8f994fa221e": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798099297.8694932,
+      "checked_at": 1798102573.4126942,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "b9HOcxq8Urs",
       "submitted_at": 1798099297.759565,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/b9HOcxq8Urs",
+      "thumbnail": "set"
     },
     "240bf02a0fa7dee27ca2b038": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798099308.3329916,
+      "checked_at": 1798102581.176035,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "4I_9HISD79E",
       "submitted_at": 1798099308.1907375,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/4I_9HISD79E",
+      "thumbnail": "set"
+    },
+    "643696ee495772246dd2e632": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798102584.420842,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "2Y0qs54vfOs",
+      "submitted_at": 1798099318.5553916,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/2Y0qs54vfOs",
+      "thumbnail": "set"
+    },
+    "35f16a94258b770610072a66": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798102601.0845912,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Pe3lhuTfwXk",
+      "submitted_at": 1798102600.9569962,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "643696ee495772246dd2e632": {
+    "d290d1cc65e91eb2d30bd5a3": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798099318.7168052,
+      "checked_at": 1798102609.825379,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "2Y0qs54vfOs",
-      "submitted_at": 1798099318.5553916,
+      "post_id": "gk_lVGSztQc",
+      "submitted_at": 1798102609.7132275,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "1097a5ca7f48177eb072a91e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798102619.9139676,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "obpZiAm5_u4",
+      "submitted_at": 1798102619.7999554,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
