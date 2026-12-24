@@ -36299,7 +36299,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798144788.7465582,
+  "last_scan_at": 1798148118.082445,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57907,8 +57907,18 @@
         "source": "Siyatha News",
         "published": 1798108409
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798148118.082445,
+      "facebook_receipt": {
+        "id": "4592642417654763",
+        "story_accepted": true,
+        "at": 1798148118.082445
+      }
     },
     "c533a8d620625e3690a4b2b9": {
       "at": 1798109481.2160547,
@@ -58110,8 +58120,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798111560
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798148118.082445,
+      "facebook_receipt": {
+        "id": "1490197039192625",
+        "story_accepted": true,
+        "at": 1798148118.082445
+      }
     },
     "eeef444305164b421cfd32b7": {
       "at": 1798125052.7768133,
@@ -58123,8 +58143,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798106820
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798148118.082445,
+      "facebook_receipt": {
+        "id": "2250103672246683",
+        "story_accepted": true,
+        "at": 1798148118.082445
+      }
     },
     "85675b6ee13c136b50510029": {
       "at": 1798126751.3223803,
@@ -65322,6 +65352,42 @@
       },
       "status": "queued",
       "queued_at": 1798144788.7465582
+    },
+    "16a65dfe4dc6e13fe17f866f": {
+      "article": {
+        "id": "16a65dfe4dc6e13fe17f866f",
+        "title_si": "පෘථිවියට නැවත පැමිණි චීන හා පාකිස්ථාන ගගනගාමීන් තිදෙනා පළමුවරට මාධ්‍ය හමුවට",
+        "summary_si": "චීන රාජ්‍ය මණ්ඩල තොරතුරු කාර්යාලය ඊයේ (23) සවස චීන සහ විදේශීය මාධ්‍යවේදීන්ගේ සහභාගිත්වයෙන් මාධ්‍ය හමුවක් පැවැත්වීය. චීන හා පාකිස්ථාන ගගනගාමීන් වන Zhang Zhiyuan, Lai Ka-ying සහ Muhammad Zeeshan Ali පෘථිවියට නැවත පැමිණීමෙන් පසු, එහිදී මුල් වරට මාධ්‍ය හමුවේ පෙනී සිටියහ.",
+        "link": "https://siyathanews.lk/archives/175634",
+        "source": "Siyatha News",
+        "published": 1798108409
+      },
+      "status": "queued",
+      "queued_at": 1798148118.082445
+    },
+    "356c2f461906d5a947359252": {
+      "article": {
+        "id": "356c2f461906d5a947359252",
+        "title_si": "උත්සව සමයේ ගෑස් ටික දෙන්න බැරිවෙලා",
+        "summary_si": "රජයට හරියට ගෑස් දෙන්න නොහැකි වී ඇති නිසා උත්සව සමයේ ජනතාවට ගෑස් පෝලිම් වල ඉන්න සිදු වී තිබෙන බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/උත්සව-සමයේ-ගෑස්-ටික-දෙන්න-බැරිවෙලා/1-702546",
+        "source": "Lankadeepa Latest",
+        "published": 1798111560
+      },
+      "status": "queued",
+      "queued_at": 1798148118.082445
+    },
+    "eeef444305164b421cfd32b7": {
+      "article": {
+        "id": "eeef444305164b421cfd32b7",
+        "title_si": "නීතිය නොතකා දළුකාන වැව් රක්ෂිතය වනසයි",
+        "summary_si": "වැව් රක්ෂිතවල අනවසර ඉදිකිරීම් රජය විසින් තහනම් කර ඇති වකවානුවක දිඹුලාගල දළුකාන වැව් රක්ෂිතයේ සංචාරක ව්‍යාපෘතියක් බව පවසමින් ස්ථිර ඉදිකිරීම් කිහිපයක් සිදුකරන බව දළුකාන ප්‍රදේශයේ ආදිවාසීන් සහ ගොවි සංවිධාන නියෝජිතයින් සහ ගොවීන් සඳහන් කරති.",
+        "link": "https://www.lankadeepa.lk/latest_news/නීතිය-නොතකා-දළුකාන-වැව්-රක්ෂිතය-වනසයි/1-702545",
+        "source": "Lankadeepa Latest",
+        "published": 1798106820
+      },
+      "status": "queued",
+      "queued_at": 1798148118.082445
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -66793,6 +66859,20 @@
       "checked_at": 1798144960.642132,
       "post_id": "6b2d83bf799bc4be8f3ae9cb",
       "provider_status": "error"
+    },
+    "59145a5c98d92481dc13343e": {
+      "status": "submitted",
+      "caption": "🇱🇰 ‘පෝස්’ මෘදුකාංගය එළිදැක්වේ\n\nකෘත්‍රිම බුද්ධියෙන් බලගැන්වුණු මනස පිහිටුවා පිළිතුරු සපයන ලංකාවේ ප්‍රථම මෘදුකාංගය ‘පෝස්’ අග්‍රාමාත්‍ය ලේකම් ප්‍රදීප් සපුතන්ත්‍රි මහතාගේ ප්‍රදානත්වයෙන් අපේ ගම පරිශ්‍රයේදී එළිදැක්විණ.\n\n🕒 2026-12-24 22:50\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798148296.1009488,
+      "post_id": "6b2d90bd61e424a9f8bd3c1a",
+      "provider_status": "sending"
+    },
+    "899bd45d75f79a2e1f642eb0": {
+      "status": "submitted",
+      "caption": "🇱🇰 ශ්‍රී ලංකාව මුලින්ම පන්දු රකියි, පැතුම් වෙනුවට සිනෙත්\n\nඉන්දීය කණ්ඩායම සමගින් පැවැත්වෙන දෙවැනි විස්සයි20 තරගයේ කාසියේ වාසිය දිනාගත් ශ්‍රී ලංකා කණ්ඩායම මුලින්ම පන්දු රැකීමට තීරණය කළේය. ශ්‍රී ලංකා කණ්ඩායම මෙම තරගයට වෙනස්කම් තුනක් සමගින් ක්‍රීඩා කරයි.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-24 18:49\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798148310.1755643,
+      "post_id": "6b2d90cb61e424a9f8bd3fce",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -66942,7 +67022,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798130010.4368806,
+      "checked_at": 1798148310.5258877,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -67942,7 +68022,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798130016.943603,
+      "checked_at": 1798148316.3165143,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -70043,34 +70123,73 @@
       "thumbnail": "set"
     },
     "fd218fc5307306feca5b3473": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798145008.6334295,
+      "checked_at": 1798148321.9495416,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "06EWrp9bnwQ",
       "submitted_at": 1798145008.4796355,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/06EWrp9bnwQ",
+      "thumbnail": "set"
     },
     "031dade4591d37beb1ff6fa7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798145017.5317385,
+      "checked_at": 1798148324.9080162,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Kog9IvGSWY0",
       "submitted_at": 1798145017.3778732,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Kog9IvGSWY0",
+      "thumbnail": "set"
+    },
+    "59145a5c98d92481dc13343e": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798148327.847817,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "nXgD79nz1Wc",
+      "submitted_at": 1798145027.216174,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/nXgD79nz1Wc",
+      "thumbnail": "set"
+    },
+    "356c2f461906d5a947359252": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798148338.4325597,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "MLnpCbIP2oU",
+      "submitted_at": 1798148338.3274102,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "59145a5c98d92481dc13343e": {
+    "16a65dfe4dc6e13fe17f866f": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798145027.3683882,
+      "checked_at": 1798148347.503785,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "nXgD79nz1Wc",
-      "submitted_at": 1798145027.216174,
+      "post_id": "ratsSbVPVEo",
+      "submitted_at": 1798148347.3678389,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "eeef444305164b421cfd32b7": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798148356.276216,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "VGVVrppov3M",
+      "submitted_at": 1798148356.117824,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
