@@ -35667,7 +35667,18 @@
         "source": "Divaina",
         "published": 1798089549
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3160",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737389318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fb40189b4a5c3baa020e5fd0": {
@@ -35679,7 +35690,18 @@
         "source": "Divaina",
         "published": 1798088946
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3161",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737491318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f5e3b0f7266c5765a63eba92": {
@@ -35752,6 +35774,144 @@
         }
       },
       "uncertain": {}
+    },
+    "c23db6db0f8d1ff43c7a7977": {
+      "article": {
+        "id": "c23db6db0f8d1ff43c7a7977",
+        "title_si": "යුක්රේනයේ Starlink අන්තර්ජාල සේවාවට වේග සීමා පැනවූ බව SpaceX තහවුරු කරයි",
+        "summary_si": "Elon Muskට අයත් SpaceX සමාගම, යුක්රේනයේ සිය Starlink චන්ද්‍රිකා අන්තර්ජාල සේවාව සඳහා පසුගිය ඔක්තෝබර් මාසයේදී වේග සීමා පැනවූ බව තහවුරු කර තිබෙනවා. එම පියවරට හේතුව ලෙස සමාගම පෙන්වා දෙන්නේ යුක්රේනය ඇමරිකානු රජය සමඟ ඇති කරගත් ගිවිසුමේ කොන්දේසි උල්ලංඝනය කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175643",
+        "source": "Siyatha News",
+        "published": 1798108705
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3154",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132736825318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "320ed67fe2985a83072048de": {
+      "article": {
+        "id": "320ed67fe2985a83072048de",
+        "title_si": "නත්තල් උත්සවය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක්",
+        "summary_si": "නත්තල් උත්සව සමය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක් ආරම්භ වී තිබෙනවා. පසුගිය පැය 24 තුළ රුසියාව එල්ල කළ ප්‍රහාර මාලාවකින් පුද්ගලයන් අවම වශයෙන් 16 දෙනෙකු ජීවිතක්ෂයට පත්ව තවත් විශාල පිරිසක් තුවාල ලැබීමෙන් අනතුරුව මෙම එකඟතාව ක්‍රියාත්මක වී ඇති බවයි වාර්තා වන්නේ.",
+        "link": "https://siyathanews.lk/archives/175640",
+        "source": "Siyatha News",
+        "published": 1798108609
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3155",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132736915318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "d4a83d30dcefb939f1633219": {
+      "article": {
+        "id": "d4a83d30dcefb939f1633219",
+        "title_si": "ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීමේ තත්ත්වය පිළිබඳ චීනයෙන් වාර්තාවක්",
+        "summary_si": "චීන වාණිජ අමාත්‍යාංශය අද (24) “2026 වසරේ ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීම පිළිබඳ වාර්තාව” නිකුත් කළේය. චීන වාණිජ අමාත්‍යාංශයේ නිලධාරියෙකු මේ පිළිබඳ අදහස් දක්වමින් කියාසිටියේ 2023 වසරේ සිට සෑම වසරකම, ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම්වලට අනුකූල වීමේ පොදු තත්ත්වය මත පදනම්ව, චීනය අදාළ වාර්තා අඛණ්ඩව නිකුත් කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175637",
+        "source": "Siyatha News",
+        "published": 1798108491
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3156",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737011318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "16a65dfe4dc6e13fe17f866f": {
+      "article": {
+        "id": "16a65dfe4dc6e13fe17f866f",
+        "title_si": "පෘථිවියට නැවත පැමිණි චීන හා පාකිස්ථාන ගගනගාමීන් තිදෙනා පළමුවරට මාධ්‍ය හමුවට",
+        "summary_si": "චීන රාජ්‍ය මණ්ඩල තොරතුරු කාර්යාලය ඊයේ (23) සවස චීන සහ විදේශීය මාධ්‍යවේදීන්ගේ සහභාගිත්වයෙන් මාධ්‍ය හමුවක් පැවැත්වීය. චීන හා පාකිස්ථාන ගගනගාමීන් වන Zhang Zhiyuan, Lai Ka-ying සහ Muhammad Zeeshan Ali පෘථිවියට නැවත පැමිණීමෙන් පසු, එහිදී මුල් වරට මාධ්‍ය හමුවේ පෙනී සිටියහ.",
+        "link": "https://siyathanews.lk/archives/175634",
+        "source": "Siyatha News",
+        "published": 1798108409
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3157",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737089318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "c533a8d620625e3690a4b2b9": {
+      "article": {
+        "id": "c533a8d620625e3690a4b2b9",
+        "title_si": "ගෑස් සැපයුම අඛණ්ඩව සිදු කිරීමට හැකි බව ගෑස් සමාගම් කියයි",
+        "summary_si": "ගෑස් සැපයුම අඛණ්ඩව සිදු කිරීමට හැකියාව පවතින බව ලිට්‍රෝ සහ ලාෆ්ස් ගෑස් සමාගම් පවසයි. අදාළ සමාගම් මේ බව නිවේදනය කළේ, ගෑස් සැපයුම් තත්ත්වය පිළිබදව අද පස්වරුවේ, නිවේදන නිකුත් කරමින් ය. ලිට්‍රෝ සමාගම නිකුත් කළ නිවේදනයේ දැක්වෙන්නේ, දෛනිකව ගෘහස්ථ ගෑස් සිලින්ඩර 90,000 වෙළෙඳපොළට නිකුත් කිරීමට සමාගම සැලසුම් කර ඇති බවයි.",
+        "link": "https://www.divaina.lk/breaking-news/122887",
+        "source": "Divaina",
+        "published": 1798105496
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3158",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737185318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "78edaa4db218af2740e73b6f": {
+      "article": {
+        "id": "78edaa4db218af2740e73b6f",
+        "title_si": "18 තරුණයා අගමැති කාර්යාලයට උඩින් ඩ්‍රෝන යවලා",
+        "summary_si": "අවසරයකින් තොරව අගමැති කාර්යාලය අසල ඩ්‍රෝන යානයක් ගුවන් ගත කළ බව කියන තරුණයකු අත්අඩංගුවට ගත් බව කොල්ලුපිටිය පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/18-තරුණයා-අගමැති-කාර්යාලයට-උඩින්-ඩ්‍රෝන-යවලා/1-702538",
+        "source": "Lankadeepa Latest",
+        "published": 1798102140
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3159",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132737269318605",
+          "at": 1798109481.2160547,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -35773,7 +35933,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798102212.8285193,
+  "last_scan_at": 1798109481.2160547,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -57301,6 +57461,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "c23db6db0f8d1ff43c7a7977": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "c23db6db0f8d1ff43c7a7977",
+        "title_si": "යුක්රේනයේ Starlink අන්තර්ජාල සේවාවට වේග සීමා පැනවූ බව SpaceX තහවුරු කරයි",
+        "summary_si": "Elon Muskට අයත් SpaceX සමාගම, යුක්රේනයේ සිය Starlink චන්ද්‍රිකා අන්තර්ජාල සේවාව සඳහා පසුගිය ඔක්තෝබර් මාසයේදී වේග සීමා පැනවූ බව තහවුරු කර තිබෙනවා. එම පියවරට හේතුව ලෙස සමාගම පෙන්වා දෙන්නේ යුක්රේනය ඇමරිකානු රජය සමඟ ඇති කරගත් ගිවිසුමේ කොන්දේසි උල්ලංඝනය කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175643",
+        "source": "Siyatha News",
+        "published": 1798108705
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798109481.2160547,
+      "facebook_receipt": {
+        "id": "1720151279769470",
+        "story_accepted": true,
+        "at": 1798109481.2160547
+      }
+    },
+    "320ed67fe2985a83072048de": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "320ed67fe2985a83072048de",
+        "title_si": "නත්තල් උත්සවය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක්",
+        "summary_si": "නත්තල් උත්සව සමය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක් ආරම්භ වී තිබෙනවා. පසුගිය පැය 24 තුළ රුසියාව එල්ල කළ ප්‍රහාර මාලාවකින් පුද්ගලයන් අවම වශයෙන් 16 දෙනෙකු ජීවිතක්ෂයට පත්ව තවත් විශාල පිරිසක් තුවාල ලැබීමෙන් අනතුරුව මෙම එකඟතාව ක්‍රියාත්මක වී ඇති බවයි වාර්තා වන්නේ.",
+        "link": "https://siyathanews.lk/archives/175640",
+        "source": "Siyatha News",
+        "published": 1798108609
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798109481.2160547,
+      "facebook_receipt": {
+        "id": "1511207914515583",
+        "story_accepted": true,
+        "at": 1798109481.2160547
+      }
+    },
+    "d4a83d30dcefb939f1633219": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "d4a83d30dcefb939f1633219",
+        "title_si": "ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීමේ තත්ත්වය පිළිබඳ චීනයෙන් වාර්තාවක්",
+        "summary_si": "චීන වාණිජ අමාත්‍යාංශය අද (24) “2026 වසරේ ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීම පිළිබඳ වාර්තාව” නිකුත් කළේය. චීන වාණිජ අමාත්‍යාංශයේ නිලධාරියෙකු මේ පිළිබඳ අදහස් දක්වමින් කියාසිටියේ 2023 වසරේ සිට සෑම වසරකම, ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම්වලට අනුකූල වීමේ පොදු තත්ත්වය මත පදනම්ව, චීනය අදාළ වාර්තා අඛණ්ඩව නිකුත් කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175637",
+        "source": "Siyatha News",
+        "published": 1798108491
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798109481.2160547,
+      "facebook_receipt": {
+        "id": "1379914934174030",
+        "story_accepted": true,
+        "at": 1798109481.2160547
+      }
+    },
+    "16a65dfe4dc6e13fe17f866f": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "16a65dfe4dc6e13fe17f866f",
+        "title_si": "පෘථිවියට නැවත පැමිණි චීන හා පාකිස්ථාන ගගනගාමීන් තිදෙනා පළමුවරට මාධ්‍ය හමුවට",
+        "summary_si": "චීන රාජ්‍ය මණ්ඩල තොරතුරු කාර්යාලය ඊයේ (23) සවස චීන සහ විදේශීය මාධ්‍යවේදීන්ගේ සහභාගිත්වයෙන් මාධ්‍ය හමුවක් පැවැත්වීය. චීන හා පාකිස්ථාන ගගනගාමීන් වන Zhang Zhiyuan, Lai Ka-ying සහ Muhammad Zeeshan Ali පෘථිවියට නැවත පැමිණීමෙන් පසු, එහිදී මුල් වරට මාධ්‍ය හමුවේ පෙනී සිටියහ.",
+        "link": "https://siyathanews.lk/archives/175634",
+        "source": "Siyatha News",
+        "published": 1798108409
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c533a8d620625e3690a4b2b9": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "c533a8d620625e3690a4b2b9",
+        "title_si": "ගෑස් සැපයුම අඛණ්ඩව සිදු කිරීමට හැකි බව ගෑස් සමාගම් කියයි",
+        "summary_si": "ගෑස් සැපයුම අඛණ්ඩව සිදු කිරීමට හැකියාව පවතින බව ලිට්‍රෝ සහ ලාෆ්ස් ගෑස් සමාගම් පවසයි. අදාළ සමාගම් මේ බව නිවේදනය කළේ, ගෑස් සැපයුම් තත්ත්වය පිළිබදව අද පස්වරුවේ, නිවේදන නිකුත් කරමින් ය. ලිට්‍රෝ සමාගම නිකුත් කළ නිවේදනයේ දැක්වෙන්නේ, දෛනිකව ගෘහස්ථ ගෑස් සිලින්ඩර 90,000 වෙළෙඳපොළට නිකුත් කිරීමට සමාගම සැලසුම් කර ඇති බවයි.",
+        "link": "https://www.divaina.lk/breaking-news/122887",
+        "source": "Divaina",
+        "published": 1798105496
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "78edaa4db218af2740e73b6f": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "78edaa4db218af2740e73b6f",
+        "title_si": "18 තරුණයා අගමැති කාර්යාලයට උඩින් ඩ්‍රෝන යවලා",
+        "summary_si": "අවසරයකින් තොරව අගමැති කාර්යාලය අසල ඩ්‍රෝන යානයක් ගුවන් ගත කළ බව කියන තරුණයකු අත්අඩංගුවට ගත් බව කොල්ලුපිටිය පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/18-තරුණයා-අගමැති-කාර්යාලයට-උඩින්-ඩ්‍රෝන-යවලා/1-702538",
+        "source": "Lankadeepa Latest",
+        "published": 1798102140
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7dd4b9b961881bc77239cc26": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "7dd4b9b961881bc77239cc26",
+        "title_si": "කළුබෝවිල වෙඩිතැබීමෙන් තුවාල ලැබූ ත්‍රීරෝද රථ රියදුරු මරුට",
+        "summary_si": "කළුබෝවිල, සරණංකර පාර ප්‍රදේශයේදී ඊයේ(23) රාත්‍රියේ සිදුවූ වෙඩිතැබීමකින් තුවාල ලබා රෝහල්ගත කළ පුද්ගලයා ජීවිතක්ෂයට පත්ව තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/122875",
+        "source": "Divaina",
+        "published": 1798089549
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "fb40189b4a5c3baa020e5fd0": {
+      "at": 1798109481.2160547,
+      "article": {
+        "id": "fb40189b4a5c3baa020e5fd0",
+        "title_si": "අමාත්‍යංශ කිහිපයක විෂය සංශෝධනය කෙරේ",
+        "summary_si": "අමාත්‍යංශ කිහිපයක විෂය පථයන් සංශෝධනය කිරීමට රජය පියවර ගෙන තිබේ. ජනාධිපති අනුර කුමාර දිසානායක මහතා විසින් දෙසැම්බර් මස 22 වන දින සිට ක්‍රියාත්මක වන පරිදි අදාළ සංශෝධනයන් සිදුකර ඇති බව වාර්තා වේ.",
+        "link": "https://www.divaina.lk/breaking-news/122869",
+        "source": "Divaina",
+        "published": 1798088946
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -64128,6 +64422,42 @@
       },
       "status": "queued",
       "queued_at": 1798102212.8285193
+    },
+    "c23db6db0f8d1ff43c7a7977": {
+      "article": {
+        "id": "c23db6db0f8d1ff43c7a7977",
+        "title_si": "යුක්රේනයේ Starlink අන්තර්ජාල සේවාවට වේග සීමා පැනවූ බව SpaceX තහවුරු කරයි",
+        "summary_si": "Elon Muskට අයත් SpaceX සමාගම, යුක්රේනයේ සිය Starlink චන්ද්‍රිකා අන්තර්ජාල සේවාව සඳහා පසුගිය ඔක්තෝබර් මාසයේදී වේග සීමා පැනවූ බව තහවුරු කර තිබෙනවා. එම පියවරට හේතුව ලෙස සමාගම පෙන්වා දෙන්නේ යුක්රේනය ඇමරිකානු රජය සමඟ ඇති කරගත් ගිවිසුමේ කොන්දේසි උල්ලංඝනය කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175643",
+        "source": "Siyatha News",
+        "published": 1798108705
+      },
+      "status": "queued",
+      "queued_at": 1798109481.2160547
+    },
+    "320ed67fe2985a83072048de": {
+      "article": {
+        "id": "320ed67fe2985a83072048de",
+        "title_si": "නත්තල් උත්සවය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක්",
+        "summary_si": "නත්තල් උත්සව සමය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක් ආරම්භ වී තිබෙනවා. පසුගිය පැය 24 තුළ රුසියාව එල්ල කළ ප්‍රහාර මාලාවකින් පුද්ගලයන් අවම වශයෙන් 16 දෙනෙකු ජීවිතක්ෂයට පත්ව තවත් විශාල පිරිසක් තුවාල ලැබීමෙන් අනතුරුව මෙම එකඟතාව ක්‍රියාත්මක වී ඇති බවයි වාර්තා වන්නේ.",
+        "link": "https://siyathanews.lk/archives/175640",
+        "source": "Siyatha News",
+        "published": 1798108609
+      },
+      "status": "queued",
+      "queued_at": 1798109481.2160547
+    },
+    "d4a83d30dcefb939f1633219": {
+      "article": {
+        "id": "d4a83d30dcefb939f1633219",
+        "title_si": "ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීමේ තත්ත්වය පිළිබඳ චීනයෙන් වාර්තාවක්",
+        "summary_si": "චීන වාණිජ අමාත්‍යාංශය අද (24) “2026 වසරේ ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම් ක්‍රියාත්මක කිරීම පිළිබඳ වාර්තාව” නිකුත් කළේය. චීන වාණිජ අමාත්‍යාංශයේ නිලධාරියෙකු මේ පිළිබඳ අදහස් දක්වමින් කියාසිටියේ 2023 වසරේ සිට සෑම වසරකම, ඇමරිකාව ලෝක වෙළඳ සංවිධානයේ නීතිරීති සහ බැඳීම්වලට අනුකූල වීමේ පොදු තත්ත්වය මත පදනම්ව, චීනය අදාළ වාර්තා අඛණ්ඩව නිකුත් කර ඇති බවයි.",
+        "link": "https://siyathanews.lk/archives/175637",
+        "source": "Siyatha News",
+        "published": 1798108491
+      },
+      "status": "queued",
+      "queued_at": 1798109481.2160547
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -65512,18 +65842,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722777469262023957"
     },
     "35f16a94258b770610072a66": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 බෙත්ලෙහෙමේ උප්පත්ති දේවස්ථානයේ ගුහාව වසර 600කට පසු ප්‍රථම වරට ප්‍රතිසංස්කරණය කෙරේ – වැදගත් පුරාවිද්‍යාත්මක තොරතුරුත් එළියට\n\nබෙත්ලෙහෙමේ පිහිටි 6 වැනි සියවසට අයත් උප්පත්ති දේවස්ථානයට යටින් ඇති පැරණි ගුහාව ප්‍රතිසංස්කරණය කිරීමේ කටයුතු මේ වසරේ සිදු කෙරෙමින් පවතින අතර, එය 2027 මැද භාගය වන විට අවසන් කිරීමට අපේක්ෂා කෙරෙනවා. වසර 600කට පමණ පසු මෙම ඓතිහාසික ස්ථානයේ සිදු කෙරෙන ප්‍රථම හදිසි ප්‍රතිසංස්කරණය මෙය බවයි සඳහන් වන්නේ.\n\n🕒 2026-12-24 13:52\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798102481.5160146,
+      "checked_at": 1798109810.4118485,
       "post_id": "6b2cddc7cf4001168b66ae12",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722791320753818898"
     },
     "240bf02a0fa7dee27ca2b038": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අමෙරිකාව සහ චීනය අතර වෙළෙඳ සටන් විරාමය තවත් මාස 6කින් දීර්ඝ කිරීමට එකඟතාව\n\nඅමෙරිකාව සහ චීනය අතර පවතින වෙළෙඳ සටන් විරාමය තවත් මාස හයකින් දීර්ඝ කිරීමට දෙරට එකඟ වී ඇති බව අමෙරිකානු භාණ්ඩාගාර ලේකම් ස්කොට් බෙසන්ට් සහ වෙළෙඳ නියෝජිත ජේමිසන් ග්‍රියර් පවසනවා. මෙම දීර්ඝ කිරීම තුළින් ආර්ථිකයට ඇති විය හැකි අනවශ්‍ය බාධා වළක්වා ගනිමින්, තීරණාත්මක කර්මාන්ත යළි ගොඩනැංවීමේ උත්සාහයන් තීව්‍ර කළ හැකි බව ඔවුන් නිකුත් කළ නිවේදනයක සඳහන්.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-24 13:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798102497.4484925,
+      "checked_at": 1798109810.5335743,
       "post_id": "6b2cddd6f3f624c49fcd6cb3",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722791349392542984"
+    },
+    "c23db6db0f8d1ff43c7a7977": {
+      "status": "submitted",
+      "caption": "🇱🇰 යුක්රේනයේ Starlink අන්තර්ජාල සේවාවට වේග සීමා පැනවූ බව SpaceX තහවුරු කරයි\n\nElon Muskට අයත් SpaceX සමාගම, යුක්රේනයේ සිය Starlink චන්ද්‍රිකා අන්තර්ජාල සේවාව සඳහා පසුගිය ඔක්තෝබර් මාසයේදී වේග සීමා පැනවූ බව තහවුරු කර තිබෙනවා. එම පියවරට හේතුව ලෙස සමාගම පෙන්වා දෙන්නේ යුක්රේනය ඇමරිකානු රජය සමඟ ඇති කරගත් ගිවිසුමේ කොන්දේසි උල්ලංඝනය කර ඇති බවයි.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-24 16:08\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798109823.4344485,
+      "post_id": "6b2cfa74fbf01ead73093d27",
       "provider_status": "sending"
+    },
+    "320ed67fe2985a83072048de": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 නත්තල් උත්සවය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක්\n\nනත්තල් උත්සව සමය වෙනුවෙන් යුක්රේනය සහ රුසියාව අතර දින දෙකක සටන් විරාමයක් ආරම්භ වී තිබෙනවා. පසුගිය පැය 24 තුළ රුසියාව එල්ල කළ ප්‍රහාර මාලාවකින් පුද්ගලයන් අවම වශයෙන් 16 දෙනෙකු ජීවිතක්ෂයට පත්ව තවත් විශාල පිරිසක් තුවාල ලැබීමෙන් අනතුරුව මෙම එකඟතාව ක්‍රියාත්මක වී ඇති බවයි වාර්තා වන්නේ.\n\n🕒 2026-12-24 16:06\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798109826.8554258,
+      "post_id": "6b2cfa81f4651c6202f0ee52",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -66685,7 +67031,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798099261.1390584,
+      "checked_at": 1798109827.1314552,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -66697,7 +67043,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798099267.7071,
+      "checked_at": 1798109833.6052864,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -68579,34 +68925,73 @@
       "thumbnail": "set"
     },
     "35f16a94258b770610072a66": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798102601.0845912,
+      "checked_at": 1798109839.3974693,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Pe3lhuTfwXk",
       "submitted_at": 1798102600.9569962,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Pe3lhuTfwXk",
+      "thumbnail": "set"
     },
     "d290d1cc65e91eb2d30bd5a3": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798102609.825379,
+      "checked_at": 1798109842.5713785,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "gk_lVGSztQc",
       "submitted_at": 1798102609.7132275,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/gk_lVGSztQc",
+      "thumbnail": "set"
+    },
+    "1097a5ca7f48177eb072a91e": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798109846.2163377,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "obpZiAm5_u4",
+      "submitted_at": 1798102619.7999554,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/obpZiAm5_u4",
+      "thumbnail": "set"
+    },
+    "c23db6db0f8d1ff43c7a7977": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798109861.3419075,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dw6vCSdxyxw",
+      "submitted_at": 1798109861.209315,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "1097a5ca7f48177eb072a91e": {
+    "320ed67fe2985a83072048de": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798102619.9139676,
+      "checked_at": 1798109872.3119287,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "obpZiAm5_u4",
-      "submitted_at": 1798102619.7999554,
+      "post_id": "I2S3fPfBNJI",
+      "submitted_at": 1798109872.1617057,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "d4a83d30dcefb939f1633219": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798109885.077288,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xvCdxCpA-lE",
+      "submitted_at": 1798109884.9546342,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
