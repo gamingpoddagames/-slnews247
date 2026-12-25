@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798196423.6216714,
+  "checked_at": 1798209402.6013558,
   "configured_feeds": 26,
   "sources": [
     {
@@ -148,7 +148,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 4
+      "fresh_sinhala": 3
     },
     {
       "source": "Neth Politics",

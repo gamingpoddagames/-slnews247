@@ -36932,7 +36932,18 @@
         "source": "Neth News",
         "published": 1798167013
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3255",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902347318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e3068ba630de9e725e792049": {
@@ -36944,7 +36955,18 @@
         "source": "Neth News",
         "published": 1798166462
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3256",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902449318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "ce01f529b0216f4ec1212625": {
@@ -36956,7 +36978,18 @@
         "source": "Neth International",
         "published": 1798165891
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3257",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902575318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1c3b5abfae945c7eaa3428fe": {
@@ -37096,6 +37129,98 @@
         }
       },
       "uncertain": {}
+    },
+    "85c530f9c141192597dae384": {
+      "article": {
+        "id": "85c530f9c141192597dae384",
+        "title_si": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකට මරාගෙන මැරෙන ප්‍රහාරයක්:19 ක් මරුට",
+        "summary_si": "පාකිස්තානයේ වයඹ දිග ප්‍රදේශයේ පැවති අවමංගල්‍ය උත්සවයකට එල්ල වූ මරාගෙන මැරෙන බෝම්බ ප්‍රහාරයකින් අවම වශයෙන් පුද්ගලයින් 19 දෙනෙකු මියගොස් තවත් 50 දෙනෙකුට අධික පිරිසක් තුවාල ලබා ඇති බව බලධාරීහු පවසති.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාකිස්තානයේ-අවමංගල්‍ය-උත්සවයකට-මරාගෙන-මැරෙන-ප්‍රහාරයක්:19-ක්-මරුට/1-702592",
+        "source": "Lankadeepa Latest",
+        "published": 1798207200
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3251",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132901963318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7ccb993cd480cfbecf296e3b": {
+      "article": {
+        "id": "7ccb993cd480cfbecf296e3b",
+        "title_si": "අයිස් පැකට් කළ එකම පවුලේ තිදෙනෙක් අල්ලයි",
+        "summary_si": "ජාවාරම් කිරිම සඳහා අයිස් මත්ද්‍රව්‍ය ඇසුරුම් කරමින් සිටි එකම පවුලේ තිදෙනෙකු අයිස් ග්‍රෑම් 05 මිලි ග්‍රැම් 320ක් සමග අත් අඩංගුවට ගත් බව ගාල්ල පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අයිස්-පැකට්-කළ-එකම-පවුලේ-තිදෙනෙක්-අල්ලයි/1-702591",
+        "source": "Lankadeepa Latest",
+        "published": 1798206900
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3252",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902053318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "94094a0956fade3806a8429e": {
+      "article": {
+        "id": "94094a0956fade3806a8429e",
+        "title_si": "පසුගිය අවුරුදු 30කදී රජයේ වාහන 5,000ක් අතුරුදන්",
+        "summary_si": "පසුගිය වසර 30ක පමණ කාලයේ රාජ්‍ය ආයතනවල තිබූ වාහන 5,000කට වැඩි සංඛ්‍යාවක් සම්බන්ධයෙන් කිසිදු තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://lankatruth.com/si/?p=208043",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798204346
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3253",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902137318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "2ca3dc331a21512be110f607": {
+      "article": {
+        "id": "2ca3dc331a21512be110f607",
+        "title_si": "ශ්‍රී පාද වන්දනා වාරය ආරම්භක දිනයේ හැටන් ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක්",
+        "summary_si": "ශ්‍රී පාද වන්දනාවාරය ආරම්භ කල උදුවප් පොහෝ දිනයේ හැටන් ලංගම ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක් උපයා ගැනීමට හැකි වූ බව හැටන් ලංගම ඩිපෝවේ කළමණාකාර පාලිත වීරසූරිය මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-පාද-වන්දනා-වාරය-ආරම්භක-දිනයේ-හැටන්-ඩිපෝවට-රු--ලක්ෂ-38ක-ආදායමක්/1-702590",
+        "source": "Lankadeepa Latest",
+        "published": 1798201560
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3254",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132902227318605",
+          "at": 1798209402.6013558,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -37117,7 +37242,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798196423.6216714,
+  "last_scan_at": 1798209402.6013558,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -59787,6 +59912,127 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "85c530f9c141192597dae384": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "85c530f9c141192597dae384",
+        "title_si": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකට මරාගෙන මැරෙන ප්‍රහාරයක්:19 ක් මරුට",
+        "summary_si": "පාකිස්තානයේ වයඹ දිග ප්‍රදේශයේ පැවති අවමංගල්‍ය උත්සවයකට එල්ල වූ මරාගෙන මැරෙන බෝම්බ ප්‍රහාරයකින් අවම වශයෙන් පුද්ගලයින් 19 දෙනෙකු මියගොස් තවත් 50 දෙනෙකුට අධික පිරිසක් තුවාල ලබා ඇති බව බලධාරීහු පවසති.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාකිස්තානයේ-අවමංගල්‍ය-උත්සවයකට-මරාගෙන-මැරෙන-ප්‍රහාරයක්:19-ක්-මරුට/1-702592",
+        "source": "Lankadeepa Latest",
+        "published": 1798207200
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798209402.6013558,
+      "facebook_receipt": {
+        "id": "2261116481152773",
+        "story_accepted": true,
+        "at": 1798209402.6013558
+      }
+    },
+    "7ccb993cd480cfbecf296e3b": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "7ccb993cd480cfbecf296e3b",
+        "title_si": "අයිස් පැකට් කළ එකම පවුලේ තිදෙනෙක් අල්ලයි",
+        "summary_si": "ජාවාරම් කිරිම සඳහා අයිස් මත්ද්‍රව්‍ය ඇසුරුම් කරමින් සිටි එකම පවුලේ තිදෙනෙකු අයිස් ග්‍රෑම් 05 මිලි ග්‍රැම් 320ක් සමග අත් අඩංගුවට ගත් බව ගාල්ල පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අයිස්-පැකට්-කළ-එකම-පවුලේ-තිදෙනෙක්-අල්ලයි/1-702591",
+        "source": "Lankadeepa Latest",
+        "published": 1798206900
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798209402.6013558,
+      "facebook_receipt": {
+        "id": "2430736031072339",
+        "story_accepted": true,
+        "at": 1798209402.6013558
+      }
+    },
+    "94094a0956fade3806a8429e": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "94094a0956fade3806a8429e",
+        "title_si": "පසුගිය අවුරුදු 30කදී රජයේ වාහන 5,000ක් අතුරුදන්",
+        "summary_si": "පසුගිය වසර 30ක පමණ කාලයේ රාජ්‍ය ආයතනවල තිබූ වාහන 5,000කට වැඩි සංඛ්‍යාවක් සම්බන්ධයෙන් කිසිදු තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://lankatruth.com/si/?p=208043",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798204346
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798209402.6013558,
+      "facebook_receipt": {
+        "id": "2407249450050409",
+        "story_accepted": true,
+        "at": 1798209402.6013558
+      }
+    },
+    "2ca3dc331a21512be110f607": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "2ca3dc331a21512be110f607",
+        "title_si": "ශ්‍රී පාද වන්දනා වාරය ආරම්භක දිනයේ හැටන් ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක්",
+        "summary_si": "ශ්‍රී පාද වන්දනාවාරය ආරම්භ කල උදුවප් පොහෝ දිනයේ හැටන් ලංගම ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක් උපයා ගැනීමට හැකි වූ බව හැටන් ලංගම ඩිපෝවේ කළමණාකාර පාලිත වීරසූරිය මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-පාද-වන්දනා-වාරය-ආරම්භක-දිනයේ-හැටන්-ඩිපෝවට-රු--ලක්ෂ-38ක-ආදායමක්/1-702590",
+        "source": "Lankadeepa Latest",
+        "published": 1798201560
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e3068ba630de9e725e792049": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "e3068ba630de9e725e792049",
+        "title_si": "ඉන්දු – ශ්‍රී ලංකා පන්දුවාර විස්සයි විස්ස අවසන් තරගය ඉරිදා",
+        "summary_si": "තවත් තරගයක් ඉතිරිව තිබියදී සංචාරක ශ්‍රී ලංකා කණ්ඩායම සමග පැවැත්වෙන පන්දුවාර විස්සයි විස්ස ක්‍රිකට් තරගාවලියේ ජය හිමිකර ගැනීමට ඉන්දීය කණ්ඩායම ඊයේ රාත්‍රියේ සමත් වුණා. ඒ, දෙරට අතර පැවති දෙවන පන්දුවාර විස්සයි විස්ස තරගය ඉන්දියාව ලකුණු 30 කින් ජය ගනිමින්. තරගයේ කාසියේ වාසිය දිනූ ශ්‍රී ලංකා ක්‍රිකට් කණ්ඩායම තීරණය කළේ පළමුව පන්දු රැකීමටයි. ඒ අනුව පළමුව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%bd%e0%b6%82%e0%b6%9a%e0%b7%8f-%e0%b6%b4%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94%e0%b7%80%e0%b7%8f/",
+        "source": "Neth Sports",
+        "published": 1798166462
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "260a9145f2fbc59aca1c3b6e": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "260a9145f2fbc59aca1c3b6e",
+        "title_si": "දීර්ඝ නිවාඩුවේ චාරිකා යන අයට ආපදා කළමනාකරණ මධ්‍යස්ථානයෙන් දැනුම්දිමක්",
+        "summary_si": "දීර්ඝ නිවාඩුවත් සමග මේ දිනවල විනෝද චාරිකා යන පිරිස ඉතා අවධානයෙන් කටයුතු කළ යුතු බව ආපදා කළමනාකරණ මධ්‍යස්ථානය පවසනවා. එහි නියෝජ්‍ය අධ්‍යක්ෂක ප්‍රදීප් කොඩිප්පිලි මහතා පැවසුවේ අනාරක්ෂිත ස්ථානවලින් දිය නෑමෙන් වැලකී සිටින ලෙසයි. ”මේ වන විට බොහෝ පිරිස් විනෝද චාරිකා යෑම ආරම්භ කර තිබෙනවා. විශේෂයෙන්ම දකුණු පළාත, මධ්‍යම පළාත ඇතුළු පළාත් රැසකට මෙම විනෝද චාරිකා ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%93%e0%b6%bb%e0%b7%8a%e0%b6%9d-%e0%b6%b1%e0%b7%92%e0%b7%80%e0%b7%8f%e0%b6%a9%e0%b7%94%e0%b7%80%e0%b7%9a-%e0%b6%a0%e0%b7%8f%e0%b6%bb%e0%b7%92%e0%b6%9a%e0%b7%8f-%e0%b6%ba%e0%b6%b1/",
+        "source": "Neth News",
+        "published": 1798167013
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ce01f529b0216f4ec1212625": {
+      "at": 1798209402.6013558,
+      "article": {
+        "id": "ce01f529b0216f4ec1212625",
+        "title_si": "නත්තල් ගසේ හැඩය ගත් අලුත් තරු රටාවක්",
+        "summary_si": "ලොව පුරා කිතුනුවන් නත්තල සමරද්දී නත්තල් ගසක හැඩය ගත් තරු පොකුරක සුවිශේෂ ඡායාරූපයක් ඇමරිකාවේ නාසා ආයතනය විසින් ප්‍රසිද්ධියට පත් කර තිබෙනවා. පෘථිවියේ සිට ආලෝක වර්ෂ දෙදහස් පන්සියයක් පමණ ඈතින් පෘථිවිය අයත් මන්දාකිණිය වන ක්ෂීරපථයේ ‘මොනොසෙරොස්’ හෙවත් ඒකශෘංග නමැති තාරකා මණ්ඩලයේ පිහිටා තිබෙන බවයි නාසා ආයතනය පවසන්නේ. විද්‍යාඥයන් මෙම කලාපය හඳුන්වන්නේ ‘එන්. ජී. සී. 2264’ (NGC 2264) නමින්. ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd%e0%b7%8a-%e0%b6%9c%e0%b7%83%e0%b7%9a-%e0%b7%84%e0%b7%90%e0%b6%a9%e0%b6%ba-%e0%b6%9c%e0%b6%ad%e0%b7%8a-%e0%b6%85%e0%b6%bd%e0%b7%94%e0%b6%ad%e0%b7%8a/",
+        "source": "Neth International",
+        "published": 1798165891
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -67032,6 +67278,42 @@
       },
       "status": "queued",
       "queued_at": 1798196423.6216714
+    },
+    "85c530f9c141192597dae384": {
+      "article": {
+        "id": "85c530f9c141192597dae384",
+        "title_si": "පාකිස්තානයේ අවමංගල්‍ය උත්සවයකට මරාගෙන මැරෙන ප්‍රහාරයක්:19 ක් මරුට",
+        "summary_si": "පාකිස්තානයේ වයඹ දිග ප්‍රදේශයේ පැවති අවමංගල්‍ය උත්සවයකට එල්ල වූ මරාගෙන මැරෙන බෝම්බ ප්‍රහාරයකින් අවම වශයෙන් පුද්ගලයින් 19 දෙනෙකු මියගොස් තවත් 50 දෙනෙකුට අධික පිරිසක් තුවාල ලබා ඇති බව බලධාරීහු පවසති.",
+        "link": "https://www.lankadeepa.lk/latest_news/පාකිස්තානයේ-අවමංගල්‍ය-උත්සවයකට-මරාගෙන-මැරෙන-ප්‍රහාරයක්:19-ක්-මරුට/1-702592",
+        "source": "Lankadeepa Latest",
+        "published": 1798207200
+      },
+      "status": "queued",
+      "queued_at": 1798209402.6013558
+    },
+    "7ccb993cd480cfbecf296e3b": {
+      "article": {
+        "id": "7ccb993cd480cfbecf296e3b",
+        "title_si": "අයිස් පැකට් කළ එකම පවුලේ තිදෙනෙක් අල්ලයි",
+        "summary_si": "ජාවාරම් කිරිම සඳහා අයිස් මත්ද්‍රව්‍ය ඇසුරුම් කරමින් සිටි එකම පවුලේ තිදෙනෙකු අයිස් ග්‍රෑම් 05 මිලි ග්‍රැම් 320ක් සමග අත් අඩංගුවට ගත් බව ගාල්ල පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අයිස්-පැකට්-කළ-එකම-පවුලේ-තිදෙනෙක්-අල්ලයි/1-702591",
+        "source": "Lankadeepa Latest",
+        "published": 1798206900
+      },
+      "status": "queued",
+      "queued_at": 1798209402.6013558
+    },
+    "94094a0956fade3806a8429e": {
+      "article": {
+        "id": "94094a0956fade3806a8429e",
+        "title_si": "පසුගිය අවුරුදු 30කදී රජයේ වාහන 5,000ක් අතුරුදන්",
+        "summary_si": "පසුගිය වසර 30ක පමණ කාලයේ රාජ්‍ය ආයතනවල තිබූ වාහන 5,000කට වැඩි සංඛ්‍යාවක් සම්බන්ධයෙන් කිසිදු තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://lankatruth.com/si/?p=208043",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798204346
+      },
+      "status": "queued",
+      "queued_at": 1798209402.6013558
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -68585,18 +68867,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723165728068603142"
     },
     "6bc56971f7d4f5213312785e": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ඊශ්‍රායල රැකියා දෙනවා කියා 150 ක් ඇන්දූ කතුන් දෙන්නා දැලේ\n\nඊශ්‍රායලයේ රැකියා ලබාදෙන බව පවසා පුද්ගලයන්ගෙන් මුදල් වංචාකළ කාන්තාවන් දෙදෙනෙකු ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශයේ පොලිස් ඒකකයේ නිලධාරීන් විසින් අත්අඩංගුවට ගෙන තිබේ.\n\n🕒 2026-12-25 16:23\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798196720.6700733,
+      "checked_at": 1798209610.9940073,
       "post_id": "6b2e4de69150bd720a35a9e3",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723196123808075009"
     },
     "7eeee75e5cd223e00e28fd5d": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ගංජා රැගෙන ශ්‍රී පාද වන්දනාවේ පැමිණි තරුණයන් තිදෙනෙකුට වැඩ වරදී\n\nගංජා රැගෙන ශ්‍රී පාද වන්දනාවේ පැමිණි තරුණයන් තිදෙනෙකු නල්ලතන්නි නගරයේදී අත්අඩංගුවට ගෙන තිබෙනවා. ශ්‍රී පාද වන්දනාවේ පැමිණෙන විට මත්ද්‍රව්‍ය රැගෙන නොයන ලෙස දැනුවත් කර තිබියදීත් මෙම පිරිස ගංජා රැගෙන පැමිණ සිටි බවයි නල්ලතන්නි පොලිසිය පැවසුවේ. අත්අඩංගුවට ගත් සැකකරුවන් බලංගොඩ සහ පානදුර ප්‍රදේශවල පදිංචිකරුවන් වනවා. ඔවුන් හැටන් මහේස්ත්‍රාත් අධිකරණය වෙත ඉදිරිපත් කිරීමට නියමිතයි.\n\n🕒 2026-12-25 13:06\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798196734.8609803,
+      "checked_at": 1798209611.1351237,
       "post_id": "6b2e4df4b153ef714d20c45c",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723196204619697460"
+    },
+    "85c530f9c141192597dae384": {
+      "status": "submitted",
+      "caption": "🇱🇰 පාකිස්තානයේ අවමංගල්‍ය උත්සවයකට මරාගෙන මැරෙන ප්‍රහාරයක්:19 ක් මරුට\n\nපාකිස්තානයේ වයඹ දිග ප්‍රදේශයේ පැවති අවමංගල්‍ය උත්සවයකට එල්ල වූ මරාගෙන මැරෙන බෝම්බ ප්‍රහාරයකින් අවම වශයෙන් පුද්ගලයින් 19 දෙනෙකු මියගොස් තවත් 50 දෙනෙකුට අධික පිරිසක් තුවාල ලබා ඇති බව බලධාරීහු පවසති.\n\n🕒 2026-12-25 19:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798209623.6894476,
+      "post_id": "6b2e804d6a8dfd2bf7cee04b",
       "provider_status": "sending"
+    },
+    "7ccb993cd480cfbecf296e3b": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 අයිස් පැකට් කළ එකම පවුලේ තිදෙනෙක් අල්ලයි\n\nජාවාරම් කිරිම සඳහා අයිස් මත්ද්‍රව්‍ය ඇසුරුම් කරමින් සිටි එකම පවුලේ තිදෙනෙකු අයිස් ග්‍රෑම් 05 මිලි ග්‍රැම් 320ක් සමග අත් අඩංගුවට ගත් බව ගාල්ල පොලිසිය පවසයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-25 19:25\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798209627.1564672,
+      "post_id": "6b2e80591190b2fe849eb821",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -68746,7 +69044,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798189660.737049,
+      "checked_at": 1798209627.5260537,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -69746,7 +70044,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798189680.8589854,
+      "checked_at": 1798209633.2589056,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -72081,34 +72379,73 @@
       "thumbnail": "set"
     },
     "6bc56971f7d4f5213312785e": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798196779.5329523,
+      "checked_at": 1798209638.6193526,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "VxkeVtOGpds",
       "submitted_at": 1798196779.4077237,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/VxkeVtOGpds",
+      "thumbnail": "set"
     },
     "9b902db47c2e588a413f8b10": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798196790.7426603,
+      "checked_at": 1798209642.1425774,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "CuRtUF966Ds",
       "submitted_at": 1798196790.6141167,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/CuRtUF966Ds",
+      "thumbnail": "set"
+    },
+    "25d2babab1cf10d89711af53": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798209647.5749736,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "OPxPrrZeGRU",
+      "submitted_at": 1798196801.885363,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/OPxPrrZeGRU",
+      "thumbnail": "set"
+    },
+    "85c530f9c141192597dae384": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798209661.360019,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "vAKZYAOciis",
+      "submitted_at": 1798209661.2101176,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "25d2babab1cf10d89711af53": {
+    "7ccb993cd480cfbecf296e3b": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798196802.0596797,
+      "checked_at": 1798209671.5170562,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "OPxPrrZeGRU",
-      "submitted_at": 1798196801.885363,
+      "post_id": "bR3SxgrFDYQ",
+      "submitted_at": 1798209671.3520694,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "94094a0956fade3806a8429e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798209680.9714968,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "0afk2DEu-TQ",
+      "submitted_at": 1798209680.8099916,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
