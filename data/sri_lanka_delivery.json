@@ -37221,6 +37221,29 @@
         }
       },
       "uncertain": {}
+    },
+    "bddab0f71f201de335868320": {
+      "article": {
+        "id": "bddab0f71f201de335868320",
+        "title_si": "මහවැලි ගං ද්‍රෝණියට ගංවතුර අනතුරු ඇඟවුමක්",
+        "summary_si": "මහවැලි ගඟ ද්‍රෝණියේ කින්නියා, මුතූර්, සේරුවිල, වැලිකන්ද, ලංකාපුර, තමන්කඩුව හා දිඹුලාගල ප්‍රාදේශීය ලේකම් කොට්ඨාශවලට අයත් මහවැලි ගඟ ආසන්නයේ පහත් බිම් ප්‍රදේශවලට මෙතැන් සිට ඉදිරි පැය 48 ක කාලය තුළ සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහවැලි-ගං-ද්‍රෝණියට-ගංවතුර-අනතුරු-ඇඟවුමක්/1-702593",
+        "source": "Lankadeepa Latest",
+        "published": 1798218960
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3265",
+          "at": 1798229163.9429586,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132927511318605",
+          "at": 1798229163.9429586,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -37242,7 +37265,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798216543.7666678,
+  "last_scan_at": 1798229163.9429586,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -59620,8 +59643,18 @@
         "source": "Neth News",
         "published": 1798181181
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798229163.9429586,
+      "facebook_receipt": {
+        "id": "1322032630479384",
+        "story_accepted": true,
+        "at": 1798229163.9429586
+      }
     },
     "ead44980e9b32c49ec0ab983": {
       "at": 1798182070.8489063,
@@ -59633,8 +59666,18 @@
         "source": "Neth News",
         "published": 1798180913
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798229163.9429586,
+      "facebook_receipt": {
+        "id": "1176041961473114",
+        "story_accepted": true,
+        "at": 1798229163.9429586
+      }
     },
     "eb137ee7e6485511939fe55f": {
       "at": 1798182070.8489063,
@@ -60063,6 +60106,29 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "bddab0f71f201de335868320": {
+      "at": 1798229163.9429586,
+      "article": {
+        "id": "bddab0f71f201de335868320",
+        "title_si": "මහවැලි ගං ද්‍රෝණියට ගංවතුර අනතුරු ඇඟවුමක්",
+        "summary_si": "මහවැලි ගඟ ද්‍රෝණියේ කින්නියා, මුතූර්, සේරුවිල, වැලිකන්ද, ලංකාපුර, තමන්කඩුව හා දිඹුලාගල ප්‍රාදේශීය ලේකම් කොට්ඨාශවලට අයත් මහවැලි ගඟ ආසන්නයේ පහත් බිම් ප්‍රදේශවලට මෙතැන් සිට ඉදිරි පැය 48 ක කාලය තුළ සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහවැලි-ගං-ද්‍රෝණියට-ගංවතුර-අනතුරු-ඇඟවුමක්/1-702593",
+        "source": "Lankadeepa Latest",
+        "published": 1798218960
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798229163.9429586,
+      "facebook_receipt": {
+        "id": "1630011458893259",
+        "story_accepted": true,
+        "at": 1798229163.9429586
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -67380,6 +67446,42 @@
       },
       "status": "queued",
       "queued_at": 1798216543.7666678
+    },
+    "3d8c3210ac65a8134ec211a8": {
+      "article": {
+        "id": "3d8c3210ac65a8134ec211a8",
+        "title_si": "සාම්ප්‍රදායික නත්තල් සැමරුම වෙනුවෙන් බ්‍රිතාන්‍ය රාජකීය පවුලත් සූදානමින්",
+        "summary_si": "සාම්ප්‍රදායික නත්තල් සැමරුම වෙනුවෙන් බ්‍රිතාන්‍ය රාජකීය පවුල අද සැන්ඩ්‍රින්හැම් වෙත රැස්වීමට නියමිතව තිබෙනවා. නෝෆොක්හි පිහිටි ශාන්ත මේරි මැග්ඩලීන් දේවස්ථානයේ පැවැත්වෙන නත්තල් දේව මෙහෙයට තුන්වැනි චාල්ස් රජු සහ කැමිලා රැජින සහභාගි වන අතර, එය වසර තුළ දැකගත හැකි විශාලතම රාජකීය රැස්වීම්වලින් එකක් බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. වේල්ස් කුමරු සහ කුමරිය ඇතුළු ඔවුන්ගේ දරුවන් තිදෙනා වන ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b7%83%e0%b7%8f%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af%e0%b7%8f%e0%b6%ba%e0%b7%92%e0%b6%9a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd%e0%b7%8a-%e0%b7%83%e0%b7%90%e0%b6%b8/",
+        "source": "Neth News",
+        "published": 1798181181
+      },
+      "status": "queued",
+      "queued_at": 1798229163.9429586
+    },
+    "ead44980e9b32c49ec0ab983": {
+      "article": {
+        "id": "ead44980e9b32c49ec0ab983",
+        "title_si": "ලොව පුරා “නත්තල් සාමය” පැතිරේවායි පාප් වහන්සේ යාඥා කරති",
+        "summary_si": "ලොව පුරා ”නත්තල් සාමය” වර්ධනය වී පැතිරේවායි ප්‍රාර්ථනා කරමින් 14 වන ලියෝ පාප් වහන්සේ වතිකානයේදී නත්තල් මධ්‍යම රාත්‍රී දේව මෙහෙය පවත්වා තිබෙනවා. එහිදී වත්මන් යුද ගැටුම් සම්බන්ධයෙන් උන්වහන්සේ කිසිවක් සෘජුව සඳහන් නොකළ බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. කෙසේවෙතත් මානව වර්ගයා තමන්ගේම වැරදි, අසාධාරණකම් සහ රැවටීම් හේතුවෙන් ඇතිවූ තුවාල සුව කිරීමට නොහැකිව බල රහිත වූ අවස්ථා ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%bd%e0%b7%9c%e0%b7%80-%e0%b6%b4%e0%b7%94%e0%b6%bb%e0%b7%8f-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd%e0%b7%8a-%e0%b7%83%e0%b7%8f%e0%b6%b8%e0%b6%ba-%e0%b6%b4%e0%b7%90%e0%b6%ad%e0%b7%92/",
+        "source": "Neth News",
+        "published": 1798180913
+      },
+      "status": "queued",
+      "queued_at": 1798229163.9429586
+    },
+    "bddab0f71f201de335868320": {
+      "article": {
+        "id": "bddab0f71f201de335868320",
+        "title_si": "මහවැලි ගං ද්‍රෝණියට ගංවතුර අනතුරු ඇඟවුමක්",
+        "summary_si": "මහවැලි ගඟ ද්‍රෝණියේ කින්නියා, මුතූර්, සේරුවිල, වැලිකන්ද, ලංකාපුර, තමන්කඩුව හා දිඹුලාගල ප්‍රාදේශීය ලේකම් කොට්ඨාශවලට අයත් මහවැලි ගඟ ආසන්නයේ පහත් බිම් ප්‍රදේශවලට මෙතැන් සිට ඉදිරි පැය 48 ක කාලය තුළ සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/මහවැලි-ගං-ද්‍රෝණියට-ගංවතුර-අනතුරු-ඇඟවුමක්/1-702593",
+        "source": "Lankadeepa Latest",
+        "published": 1798218960
+      },
+      "status": "queued",
+      "queued_at": 1798229163.9429586
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -68964,18 +69066,27 @@
       "provider_status": "error"
     },
     "94094a0956fade3806a8429e": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 පසුගිය අවුරුදු 30කදී රජයේ වාහන 5,000ක් අතුරුදන්\n\nපසුගිය වසර 30ක පමණ කාලයේ රාජ්‍ය ආයතනවල තිබූ වාහන 5,000කට වැඩි සංඛ්‍යාවක් සම්බන්ධයෙන් කිසිදු තොරතුරක් නැතැයි වාර්තාවේ.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-25 18:42\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798216856.543017,
+      "checked_at": 1798229397.0426521,
       "post_id": "6b2e9c8eb153ef714d3c7cd4",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723282535219744021"
     },
     "2ca3dc331a21512be110f607": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ශ්‍රී පාද වන්දනා වාරය ආරම්භක දිනයේ හැටන් ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක්\n\nශ්‍රී පාද වන්දනාවාරය ආරම්භ කල උදුවප් පොහෝ දිනයේ හැටන් ලංගම ඩිපෝවට රු. ලක්ෂ 38ක ආදායමක් උපයා ගැනීමට හැකි වූ බව හැටන් ලංගම ඩිපෝවේ කළමණාකාර පාලිත වීරසූරිය මහතා පැවසීය.\n\n🕒 2026-12-25 17:56\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798216870.132848,
+      "checked_at": 1798229397.2404559,
       "post_id": "6b2e9c9b3b7750b7ea9f8f96",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723282598927011124"
+    },
+    "bddab0f71f201de335868320": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 මහවැලි ගං ද්‍රෝණියට ගංවතුර අනතුරු ඇඟවුමක්\n\nමහවැලි ගඟ ද්‍රෝණියේ කින්නියා, මුතූර්, සේරුවිල, වැලිකන්ද, ලංකාපුර, තමන්කඩුව හා දිඹුලාගල ප්‍රාදේශීය ලේකම් කොට්ඨාශවලට අයත් මහවැලි ගඟ ආසන්නයේ පහත් බිම් ප්‍රදේශවලට මෙතැන් සිට ඉදිරි පැය 48 ක කාලය තුළ සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව කියයි.\n\n🕒 2026-12-25 22:46\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798229400.9501474,
+      "post_id": "6b2ecd973b7750b7eab0cfcd",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -69125,7 +69236,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798209627.5260537,
+      "checked_at": 1798229401.4096465,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -70125,7 +70236,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798209633.2589056,
+      "checked_at": 1798229412.0162582,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -72538,34 +72649,51 @@
       "thumbnail": "set"
     },
     "2ca3dc331a21512be110f607": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798216938.5724306,
+      "checked_at": 1798229422.5556278,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "dFF3DfkowJY",
       "submitted_at": 1798216938.4427905,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dFF3DfkowJY",
+      "thumbnail": "set"
     },
     "e5a709c5de74cf12570429c7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798216951.6535602,
+      "checked_at": 1798229426.2972918,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "7IDDgZFQgSw",
       "submitted_at": 1798216951.515132,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/7IDDgZFQgSw",
+      "thumbnail": "set"
     },
     "5d0ef58aae41d02502c8e287": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798216964.3265526,
+      "checked_at": 1798229430.5203743,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "BJ8eBbxGWPU",
       "submitted_at": 1798216964.1382058,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/BJ8eBbxGWPU",
+      "thumbnail": "set"
+    },
+    "bddab0f71f201de335868320": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798229446.3396807,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "SXgY90Wyg30",
+      "submitted_at": 1798229446.1492388,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"

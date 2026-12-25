@@ -1,13 +1,14 @@
 {
-  "checked_at": 1798216543.7666678,
+  "checked_at": 1798229163.9429586,
   "configured_feeds": 26,
   "sources": [
     {
       "source": "Sri Lanka Meteorology Warnings (Sinhala)",
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "attempts": 1,
-      "http": 429,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 1,
+      "fresh_sinhala": 0
     },
     {
       "source": "Ada Derana Sinhala",
@@ -29,7 +30,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 10,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 0
     },
     {
       "source": "Lankadeepa Latest",
@@ -37,12 +38,12 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 12
+      "fresh_sinhala": 8
     },
     {
       "source": "Lankadeepa Business",
       "feed_url": "https://www.lankadeepa.lk/rss/business/9",
-      "attempts": 2,
+      "attempts": 1,
       "http": 200,
       "entries": 12,
       "fresh_sinhala": 0
@@ -53,7 +54,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 0
     },
     {
       "source": "ITN News",
@@ -115,7 +116,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 9
+      "fresh_sinhala": 2
     },
     {
       "source": "Lanka Truth Sinhala",
@@ -123,7 +124,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 4
     },
     {
       "source": "Lankadeepa Politics",
@@ -147,7 +148,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 0
     },
     {
       "source": "Neth Politics",
@@ -179,7 +180,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 2
+      "fresh_sinhala": 0
     },
     {
       "source": "Lanka Truth World",
@@ -187,7 +188,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Lanka Truth Economy",
