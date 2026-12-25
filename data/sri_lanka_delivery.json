@@ -36771,7 +36771,18 @@
         "source": "Siyatha News",
         "published": 1798177481
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3241",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883033318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3debd56700442eea4c13c4d5": {
@@ -36783,7 +36794,18 @@
         "source": "Siyatha News",
         "published": 1798177312
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3242",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883135318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f12ab5709a10f9c9e946c903": {
@@ -36795,7 +36817,18 @@
         "source": "Divaina",
         "published": 1798176931
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3243",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883207318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "dd51f6effe3fedc177db99a2": {
@@ -36807,7 +36840,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798174680
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3244",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883333318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b874e6811ce0d0275f742cbc": {
@@ -36819,7 +36863,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798169880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3245",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883471318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fb6ffec5fcb8aea4c87d387c": {
@@ -36831,7 +36886,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798168500
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3246",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883717318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "307a6d7938370f77a6c27a93": {
@@ -36843,7 +36909,18 @@
         "source": "Neth News",
         "published": 1798167574
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3247",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132883813318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "260a9145f2fbc59aca1c3b6e": {
@@ -36996,6 +37073,29 @@
         }
       },
       "uncertain": {}
+    },
+    "6bc56971f7d4f5213312785e": {
+      "article": {
+        "id": "6bc56971f7d4f5213312785e",
+        "title_si": "ඊශ්‍රායල රැකියා දෙනවා කියා 150 ක් ඇන්දූ කතුන් දෙන්නා දැලේ",
+        "summary_si": "ඊශ්‍රායලයේ රැකියා ලබාදෙන බව පවසා පුද්ගලයන්ගෙන් මුදල් වංචාකළ කාන්තාවන් දෙදෙනෙකු ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශයේ පොලිස් ඒකකයේ නිලධාරීන් විසින් අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊශ්‍රායල-රැකියා-දෙනවා-කියා-150-ක්-ඇන්දූ-කතුන්-දෙන්නා-දැලේ/1-702585",
+        "source": "Lankadeepa Latest",
+        "published": 1798195980
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3240",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132882943318605",
+          "at": 1798196423.6216714,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -37017,7 +37117,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798189255.0073323,
+  "last_scan_at": 1798196423.6216714,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -59499,8 +59599,18 @@
         "source": "Neth News",
         "published": 1798183919
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798196423.6216714,
+      "facebook_receipt": {
+        "id": "1904057154023444",
+        "story_accepted": true,
+        "at": 1798196423.6216714
+      }
     },
     "25d2babab1cf10d89711af53": {
       "at": 1798189255.0073323,
@@ -59512,8 +59622,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798182780
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798196423.6216714,
+      "facebook_receipt": {
+        "id": "1867876274336210",
+        "story_accepted": true,
+        "at": 1798196423.6216714
+      }
     },
     "1559692b919e8dabc8727174": {
       "at": 1798189255.0073323,
@@ -59550,6 +59670,120 @@
         "link": "https://www.divaina.lk/breaking-news/123170",
         "source": "Divaina",
         "published": 1798178715
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6bc56971f7d4f5213312785e": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "6bc56971f7d4f5213312785e",
+        "title_si": "ඊශ්‍රායල රැකියා දෙනවා කියා 150 ක් ඇන්දූ කතුන් දෙන්නා දැලේ",
+        "summary_si": "ඊශ්‍රායලයේ රැකියා ලබාදෙන බව පවසා පුද්ගලයන්ගෙන් මුදල් වංචාකළ කාන්තාවන් දෙදෙනෙකු ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශයේ පොලිස් ඒකකයේ නිලධාරීන් විසින් අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊශ්‍රායල-රැකියා-දෙනවා-කියා-150-ක්-ඇන්දූ-කතුන්-දෙන්නා-දැලේ/1-702585",
+        "source": "Lankadeepa Latest",
+        "published": 1798195980
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798196423.6216714,
+      "facebook_receipt": {
+        "id": "2628793354260933",
+        "story_accepted": true,
+        "at": 1798196423.6216714
+      }
+    },
+    "d2103d3194f10b88caba1805": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "d2103d3194f10b88caba1805",
+        "title_si": "චීනයේ 2027 අභ්‍යවකාශ මෙහෙයුම් සැලැස්ම එළිදකී",
+        "summary_si": "2027 වසරේදී චීනයේ මිනිසුන් සහිත අභ්‍යවකාශ ව්‍යාපෘතියේ සැලැස්මට අනුව Chang’e-7 චන්ද්‍ර ගවේෂණ යානය, Mengzhou-1 අභ්‍යවකාශ යානය හා Lanyue-1 ගොඩබෑමේ යානය ඇතුළු මෙහෙයුම් 8ක් ක්‍රියාත්මක කෙරෙනු ඇත. චීනයේ මිනිසුන් සහිත අභ්‍යවකාශ කාර්යාලය ඊයේ(24) නිකුත් කළ නිවේදනයේ මේ බව සඳහන් විය.",
+        "link": "https://siyathanews.lk/archives/175649",
+        "source": "Siyatha News",
+        "published": 1798177481
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3debd56700442eea4c13c4d5": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "3debd56700442eea4c13c4d5",
+        "title_si": "පශ්චාත් යුද ජාත්‍යන්තර පිළිවෙල ආරක්ෂා කිරීමට චීන – රුසියා ඒකාබද්ධ කැපවීමක්",
+        "summary_si": "රුසියාව සහ චීනය මිලිටරිවාදයට එරෙහිව ඒකාබද්ධව කටයුතු කරන අතර ජාත්‍යන්තර සාධාරණත්වය හා යුක්තිය මෙන්ම පශ්චාත් යුද ජාත්‍යන්තර පිළිවෙල දැඩි ලෙස ආරක්ෂා කරන බව රුසියානු විදේශ අමාත්‍යාංශයේ ප්‍රකාශිකා Maria Zakharova මහත්මිය ඊයේ(24) පැවසුවාය. ජාත්‍යන්තර ප්‍රජාව දෙවන ලෝක යුද්ධයේ ඛේදනීය ඉතිහාසය, එම යුද්ධයට හේතු වූ කරුණු සහ ඉන් ලද පාඩම් කිසිවිටෙකත් අමතක නොකළ යුතු බව ඇය අවධාරණය කළාය.",
+        "link": "https://siyathanews.lk/archives/175646",
+        "source": "Siyatha News",
+        "published": 1798177312
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f12ab5709a10f9c9e946c903": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "f12ab5709a10f9c9e946c903",
+        "title_si": "අරිසිමලේ අනවසර වැට පොලිසිය ගලවා ඉවත් කරයි",
+        "summary_si": "ආන්දෝලනයට තුඩු දුන් ත්‍රිකුණාමලය, පුල්මුඩේ අරිසිමලේ ප්‍රදේශයේ ඉදිකර තිබූ අනවසර වැට අද (25) පෙරවරුවේ ඉවත්කර තිබේ. ඒ ත්‍රිකුණාමලය මහේස්ත්‍රාත් අධිකරණය නිකුත් කළ නියෝගයකට අනුවය. මෙම අනවසර වැට සම්බන්ධයෙන් මීට පෙර අවස්ථා කිහිපයකදී පොලිසිය විසින් අධිකරණය දැනුවත් කර තිබූ අතර, ඒ අනුව මෙම නියෝගය නිකුත් කර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/123166",
+        "source": "Divaina",
+        "published": 1798176931
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "dd51f6effe3fedc177db99a2": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "dd51f6effe3fedc177db99a2",
+        "title_si": "කාර්යාංශ සේවකයන්ට හිත පිරෙන ප්‍රසාද දීමනාවක්",
+        "summary_si": "ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශ සේවකයින් වෙත ඉතිහාසයේ ලබාදුන් වැඩිම වාර්ෂික ප්‍රසාද දීමනාව 2026 වර්ෂ අවසානයේ ලබා දුන් බව ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ සභාපති කෝශල වික්‍රමසිංහ මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කාර්යාංශ-සේවකයන්ට-හිත-පිරෙන-ප්‍රසාද-දීමනාවක්/1-702566",
+        "source": "Lankadeepa Latest",
+        "published": 1798174680
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b874e6811ce0d0275f742cbc": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "b874e6811ce0d0275f742cbc",
+        "title_si": "කඳුකරයේ ප්‍රධාන නත්තල් දේව මෙහෙයෙන්",
+        "summary_si": "කදුකරයේ ප්‍රධාන නත්තල් දේව මෙහෙය හැටන් ශ්‍රි කුරුස දේවස්ථානයේදි (24) දින මධ්‍යම රාත්‍රියේ පැවැත්විණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කඳුකරයේ-ප්‍රධාන-නත්තල්-දේව-මෙහෙයෙන්/1-702563",
+        "source": "Lankadeepa Latest",
+        "published": 1798169880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "307a6d7938370f77a6c27a93": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "307a6d7938370f77a6c27a93",
+        "title_si": "ජනරජ දිනයට යන ජනපති අනුරට සුපිරි පිළිගැනීමක් දෙන්න ඉන්දියාව සූදානම් – ඉන්දියාව හා ශ්‍රී ලංකාව අතර ගිවිසුම් 74ක් ගැන තොරතුරු හෙළි වෙයි",
+        "summary_si": "ඉන්දීය ජනරජ දිනය වෙනුවෙන් ජනාධිපති අනුර කුමාර දිසානායක මහතාගේ සහභාගිත්වයෙන් සිදු කෙරෙන සංචාරය සඳහා ඉන්දියාව විශේෂ සූදානමකින් පසුවන බවත්, දෙරට අතර පාලමක් ඉදිකිරීම ඇතුළු සම්පත් සම්බන්ධ කතාබහ මේ දිනවල වැඩි අවධානයට ලක්ව ඇති බවත් වාර්තා වෙනවා. ඒ පිළිබද මෙතෙක් හෙළි නොවු තොරතුරු ඇතුළත් නෙත් නිවුස් කණින් කොණින් විශේෂාංගය පහතින් ”මහින්ද රාජපක්ෂ හිටපු ජනාධිපතිවරයා පහුගියදා රාත්‍රී ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%a2%e0%b6%b1%e0%b6%bb%e0%b6%a2-%e0%b6%af%e0%b7%92%e0%b6%b1%e0%b6%ba%e0%b6%a7-%e0%b6%ba%e0%b6%b1-%e0%b6%a2%e0%b6%b1%e0%b6%b4%e0%b6%ad%e0%b7%92-%e0%b6%85%e0%b6%b1%e0%b7%94%e0%b6%bb%e0%b6%a7/",
+        "source": "Neth Politics",
+        "published": 1798167574
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "fb6ffec5fcb8aea4c87d387c": {
+      "at": 1798196423.6216714,
+      "article": {
+        "id": "fb6ffec5fcb8aea4c87d387c",
+        "title_si": "දීඝවාපිය ගොඩනගන්න අවශ්‍යනම් විදේශිය දැනුමත් ගන්නවා",
+        "summary_si": "දීඝාවාපිය චෛත්‍ය රාජයාණන් වහන්සේ ලක්ව ඇති අවභාග්‍යසම්පන්න සිද්දියට බලපෑ හේතු පිළීබඳව පුළුල් විමර්ශණයක් කර දේශීය තාක්ෂණය ප්‍රමාණවත් නොවේ නම් විදේශීය විශේෂඥ දැනුම හෝ ලබා ගෙන ඉදිරි සංවර්ධන කටයුතු ඉතාමත් කඩිනමින් සිදුකර දීඝවාපිය චෛත්‍ය රාජයාණන් වහන්සේ ගොඩනැගීමට අපේක්ෂා කරන බව බුද්ධශාසන, ආගමික සහ සංස්කෘතික කටයුතු නියෝජ්‍ය අමාත්‍ය ගමගෙදර දිසානායක මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දීඝවාපිය-ගොඩනගන්න-අවශ්‍යනම්-විදේශිය-දැනුමත්-ගන්නවා/1-702559",
+        "source": "Lankadeepa Latest",
+        "published": 1798168500
       },
       "status": "queued",
       "destinations": {}
@@ -66762,6 +66996,42 @@
       },
       "status": "queued",
       "queued_at": 1798189255.0073323
+    },
+    "9b902db47c2e588a413f8b10": {
+      "article": {
+        "id": "9b902db47c2e588a413f8b10",
+        "title_si": "නත්තලට සිරකරුවන් 85කට ජනපති සමාව",
+        "summary_si": "අදට දිනට යෙදෙන නත්තල් දිනය වෙනුවෙන් බන්ධනාගාරගත සිරකරුවන් 85 දෙනෙකු සඳහා ජනාධිපති සමාව පිරිනමා තිබෙනවා. ආණ්ඩුක්‍රම ව්‍යවස්ථාවේ 34 වන වගන්තිය ප්‍රකාරව ජනාධිපතිවරයාට පැවරී ඇති බලතල අනුව මෙම සමාව ප්‍රදානය කර ඇති බවයි බන්ධනාගාර කොමසාරිස්, මාධ්‍ය ප්‍රකාශක එස්. කේ. පල්ලේතැන්න මහතා පැවසුවේ. ඒ අනුව, එම පිරිස අතුරින් රැඳවියන් 32 දෙනෙකු අද දිනයේදී බන්ධනාගාරවලින් නිදහස් වීමට නියමිතයි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd%e0%b6%a7-%e0%b7%83%e0%b7%92%e0%b6%bb%e0%b6%9a%e0%b6%bb%e0%b7%94%e0%b7%80%e0%b6%b1%e0%b7%8a-85%e0%b6%9a%e0%b6%a7-%e0%b6%a2%e0%b6%b1%e0%b6%b4%e0%b6%ad/",
+        "source": "Neth News",
+        "published": 1798183919
+      },
+      "status": "queued",
+      "queued_at": 1798196423.6216714
+    },
+    "25d2babab1cf10d89711af53": {
+      "article": {
+        "id": "25d2babab1cf10d89711af53",
+        "title_si": "වයස 100 පැනපු කොළඹ 56කටත් විශ්‍රාම වැටුප්",
+        "summary_si": "වයස අවුරුදු 100 ඉක්මවූ විශ්‍රාම වැටුප් ලබා ගන්නා අයගෙන් වැඩිම පිරිසක් කොළඹ දිස්ත්‍රික්කයේ පදිංචිකරුවන් බව විශ්‍රාම වැටුප් දෙපාර්තමේන්තුව පවසයි එම සංඛ්‍යාව 56කි. වයස අවුරුදු 100 ඉක්මවූ 193 දෙනෙකු විශ්‍රාම වැටුප් ලබන බව දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වයස-100-පැනපු-කොළඹ-56කටත්-විශ්‍රාම-වැටුප්/1-702570",
+        "source": "Lankadeepa Latest",
+        "published": 1798182780
+      },
+      "status": "queued",
+      "queued_at": 1798196423.6216714
+    },
+    "6bc56971f7d4f5213312785e": {
+      "article": {
+        "id": "6bc56971f7d4f5213312785e",
+        "title_si": "ඊශ්‍රායල රැකියා දෙනවා කියා 150 ක් ඇන්දූ කතුන් දෙන්නා දැලේ",
+        "summary_si": "ඊශ්‍රායලයේ රැකියා ලබාදෙන බව පවසා පුද්ගලයන්ගෙන් මුදල් වංචාකළ කාන්තාවන් දෙදෙනෙකු ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශයේ පොලිස් ඒකකයේ නිලධාරීන් විසින් අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඊශ්‍රායල-රැකියා-දෙනවා-කියා-150-ක්-ඇන්දූ-කතුන්-දෙන්නා-දැලේ/1-702585",
+        "source": "Lankadeepa Latest",
+        "published": 1798195980
+      },
+      "status": "queued",
+      "queued_at": 1798196423.6216714
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -68299,17 +68569,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723134826127133970"
     },
     "1c3b5abfae945c7eaa3428fe": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 කොටහේන මහල් නිවාසයකින් රුපියල් කෝටි තුනකට අධික කොකේන් සමඟ සැකකරුවෙක් STF දැලේ\n\nරුපියල් කෝටි තුනකට අධික වටිනාකමකින් යුත් කොකේන් මත්ද්‍රව්‍ය තොගයක් සමඟ සැකකරුවෙකු කොටහේනේදී අත්අඩංගුවට ගෙන තිබෙනවා. පොලිස් විශේෂ කාර්ය බලකායට ලද තොරතුරකට අනුව කොටහේන මහල් නිවාසයක සිදුකළ වැටලීමකදීයි මෙම අත්අඩංගුවට ගැනීම සිදුකර ඇත්තේ. සැකකරු සන්තකයේ තිබී කොකේන් ග්‍රෑම් 752ක් සොයාගෙන තිබෙනවා. අත්අඩංගුවට ගත් සැකකරු 39 හැවිරිදි වියේ පසුවන අතර, මෙම මත්ද්‍රව්‍ය ජාවාරම සම්බන්ධයෙන් තවදුරටත් විමර්ශන ක්‍රියාත්මකයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-25 14:25\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798189647.425146,
+      "checked_at": 1798196707.2570546,
       "post_id": "6b2e32441190b2fe848541aa",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723165655310011700"
     },
     "8a481c2983e9b7e224a7a23c": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 උත්සව සමයේ PHI වැටලීම් 3,000 පනී – වෙළෙඳසැල් 5,000කට වැඩි ප්‍රමාණයකට නීතිමය ක්‍රියාමාර්ග\n\nමෙවර උත්සව සමය වෙනුවෙන් පසුගිය දෙසැම්බර් පළමුවැනිදා සිට දිවයින පුරා සිදු කළ වැටලීම්වලින් පුද්ගලයන් සහ වෙළෙඳසැල් 5,012කට එරෙහිව නීතිමය ක්‍රියාමාර්ග ගෙන ඇති බව ශ්‍රී ලංකා මහජන සෞඛ්‍ය පරීක්ෂකවරුන්ගේ සංගමය පවසනවා. එම කාලසීමාව තුළ දිවයින පුරා වැටලීම් 3,047ක් සිදු කර ඇති අතර, එහිදී පරීක්ෂාවට ලක් කර ඇති සමස්ත වෙළෙඳසැල් සංඛ්‍යාව 20,795ක්.\n\n🕒 2026-12-25 14:13\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798189660.284669,
+      "checked_at": 1798196707.6166003,
       "post_id": "6b2e32519150bd720a2d99e0",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723165728068603142"
+    },
+    "6bc56971f7d4f5213312785e": {
+      "status": "submitted",
+      "caption": "🇱🇰 ඊශ්‍රායල රැකියා දෙනවා කියා 150 ක් ඇන්දූ කතුන් දෙන්නා දැලේ\n\nඊශ්‍රායලයේ රැකියා ලබාදෙන බව පවසා පුද්ගලයන්ගෙන් මුදල් වංචාකළ කාන්තාවන් දෙදෙනෙකු ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශයේ විශේෂ විමර්ශන අංශයේ පොලිස් ඒකකයේ නිලධාරීන් විසින් අත්අඩංගුවට ගෙන තිබේ.\n\n🕒 2026-12-25 16:23\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798196720.6700733,
+      "post_id": "6b2e4de69150bd720a35a9e3",
+      "provider_status": "sending"
+    },
+    "7eeee75e5cd223e00e28fd5d": {
+      "status": "submitted",
+      "caption": "🇱🇰 ගංජා රැගෙන ශ්‍රී පාද වන්දනාවේ පැමිණි තරුණයන් තිදෙනෙකුට වැඩ වරදී\n\nගංජා රැගෙන ශ්‍රී පාද වන්දනාවේ පැමිණි තරුණයන් තිදෙනෙකු නල්ලතන්නි නගරයේදී අත්අඩංගුවට ගෙන තිබෙනවා. ශ්‍රී පාද වන්දනාවේ පැමිණෙන විට මත්ද්‍රව්‍ය රැගෙන නොයන ලෙස දැනුවත් කර තිබියදීත් මෙම පිරිස ගංජා රැගෙන පැමිණ සිටි බවයි නල්ලතන්නි පොලිසිය පැවසුවේ. අත්අඩංගුවට ගත් සැකකරුවන් බලංගොඩ සහ පානදුර ප්‍රදේශවල පදිංචිකරුවන් වනවා. ඔවුන් හැටන් මහේස්ත්‍රාත් අධිකරණය වෙත ඉදිරිපත් කිරීමට නියමිතයි.\n\n🕒 2026-12-25 13:06\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798196734.8609803,
+      "post_id": "6b2e4df4b153ef714d20c45c",
       "provider_status": "sending"
     }
   },
@@ -69472,7 +69758,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798182477.5641212,
+      "checked_at": 1798196735.1855154,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -69484,7 +69770,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798182493.4212801,
+      "checked_at": 1798196746.3291183,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -71756,34 +72042,73 @@
       "thumbnail": "set"
     },
     "1c3b5abfae945c7eaa3428fe": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798189737.9025958,
+      "checked_at": 1798196756.156699,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yVLQ4zDvxwY",
       "submitted_at": 1798189737.729973,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yVLQ4zDvxwY",
+      "thumbnail": "set"
     },
     "8a481c2983e9b7e224a7a23c": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798189751.2238982,
+      "checked_at": 1798196760.8981872,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "P_YLy_6MbYo",
       "submitted_at": 1798189751.059395,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/P_YLy_6MbYo",
+      "thumbnail": "set"
+    },
+    "7eeee75e5cd223e00e28fd5d": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798196765.3842409,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "hORN6AegVnA",
+      "submitted_at": 1798189763.230034,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/hORN6AegVnA",
+      "thumbnail": "set"
+    },
+    "6bc56971f7d4f5213312785e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798196779.5329523,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "VxkeVtOGpds",
+      "submitted_at": 1798196779.4077237,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "7eeee75e5cd223e00e28fd5d": {
+    "9b902db47c2e588a413f8b10": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798189763.4001238,
+      "checked_at": 1798196790.7426603,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "hORN6AegVnA",
-      "submitted_at": 1798189763.230034,
+      "post_id": "CuRtUF966Ds",
+      "submitted_at": 1798196790.6141167,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "25d2babab1cf10d89711af53": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798196802.0596797,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "OPxPrrZeGRU",
+      "submitted_at": 1798196801.885363,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
