@@ -36472,7 +36472,42 @@
         "source": "Divaina",
         "published": 1798151580
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3212",
+          "at": 1798163504.201844,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132805099318605",
+          "at": 1798163504.201844,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "64cd8488025b6d7df1e90991": {
+      "article": {
+        "id": "64cd8488025b6d7df1e90991",
+        "title_si": "අසිමත් නත්තල උදාවෙයි – නත්තල බාහිර ආටෝපයකට සීමා නොවී අධ්‍යාත්මික අත්දැකීමක් කර ගන්නැයි කාදිනල් හිමි කියයි",
+        "summary_si": "ලොවට සාමයේ පණිවිඩය රැගෙන ආ යේසුස් ක්‍රිස්තුස් වහන්සේගේ උපත සැමරෙන අසිරිමත් නත්තල ඊයේ මධ්‍යම රාත්‍රියේ උදා වුණා. ලොව පුරා කිතුනුවන් මෙන්ම ශ්‍රී ලාංකිකයින්ද උදා වූ නත්තල මහත් බැතියෙන් යුතුව සමරනු ලැබුවේ කිතුනු දේවස්ථානවල පැවති දිව්‍ය පූජාවන්ට එක්වෙමින්. දහස් සංඛ්‍යාත කිතුනු බැතිමතුන්ගේ සහභාගීත්වයෙන් පැවති එම දිව්‍ය පූජාවන් පැවැත්වුණේ රටට සහ ජනතාවට ආශිර්වාද ප්‍රාර්ථනා කරමින්. මෙරට ප්‍රධාන ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%83%e0%b7%92%e0%b6%b8%e0%b6%ad%e0%b7%8a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd-%e0%b6%8b%e0%b6%af%e0%b7%8f%e0%b7%80%e0%b7%99%e0%b6%ba%e0%b7%92-%e0%b6%b1%e0%b6%ad%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798162825
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3211",
+          "at": 1798163504.201844,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132805021318605",
+          "at": 1798163504.201844,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -36494,7 +36529,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798159436.7109644,
+  "last_scan_at": 1798163504.201844,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -58620,8 +58655,18 @@
         "source": "Divaina",
         "published": 1798151760
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798163504.201844,
+      "facebook_receipt": {
+        "id": "2056633608244365",
+        "story_accepted": true,
+        "at": 1798163504.201844
+      }
     },
     "7f6802e268b5fa4942f9742d": {
       "at": 1798159436.7109644,
@@ -58633,8 +58678,18 @@
         "source": "Divaina",
         "published": 1798151700
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798163504.201844,
+      "facebook_receipt": {
+        "id": "1852087409338199",
+        "story_accepted": true,
+        "at": 1798163504.201844
+      }
     },
     "c861f35ae3148c90df079cb5": {
       "at": 1798159436.7109644,
@@ -58690,6 +58745,42 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "64cd8488025b6d7df1e90991": {
+      "at": 1798163504.201844,
+      "article": {
+        "id": "64cd8488025b6d7df1e90991",
+        "title_si": "අසිමත් නත්තල උදාවෙයි – නත්තල බාහිර ආටෝපයකට සීමා නොවී අධ්‍යාත්මික අත්දැකීමක් කර ගන්නැයි කාදිනල් හිමි කියයි",
+        "summary_si": "ලොවට සාමයේ පණිවිඩය රැගෙන ආ යේසුස් ක්‍රිස්තුස් වහන්සේගේ උපත සැමරෙන අසිරිමත් නත්තල ඊයේ මධ්‍යම රාත්‍රියේ උදා වුණා. ලොව පුරා කිතුනුවන් මෙන්ම ශ්‍රී ලාංකිකයින්ද උදා වූ නත්තල මහත් බැතියෙන් යුතුව සමරනු ලැබුවේ කිතුනු දේවස්ථානවල පැවති දිව්‍ය පූජාවන්ට එක්වෙමින්. දහස් සංඛ්‍යාත කිතුනු බැතිමතුන්ගේ සහභාගීත්වයෙන් පැවති එම දිව්‍ය පූජාවන් පැවැත්වුණේ රටට සහ ජනතාවට ආශිර්වාද ප්‍රාර්ථනා කරමින්. මෙරට ප්‍රධාන ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%83%e0%b7%92%e0%b6%b8%e0%b6%ad%e0%b7%8a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd-%e0%b6%8b%e0%b6%af%e0%b7%8f%e0%b7%80%e0%b7%99%e0%b6%ba%e0%b7%92-%e0%b6%b1%e0%b6%ad%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798162825
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798163504.201844,
+      "facebook_receipt": {
+        "id": "1035080119673914",
+        "story_accepted": true,
+        "at": 1798163504.201844
+      }
+    },
+    "a023a40c8cb83fb674d1ff8b": {
+      "at": 1798163504.201844,
+      "article": {
+        "id": "a023a40c8cb83fb674d1ff8b",
+        "title_si": "ගෑස් නැවක් එයි…ලිට්‍රෝ ගෑස් සැපැයීම 31 වනවිට යථාවත් වෙයි – ලිට්‍රෝ සභාපති කියයි",
+        "summary_si": "ලිට්‍රෝ ගෑස් නැවක් ඊයේ (24දා) දිවයිනට පැමිණි බවත් දෛනික අවශ්‍යතාව අනුව ගෑස් සැපැයීම දෙසැම්බර් 31 වැනිදා පමණ වනවිට සිදු කළ හැකි බවත් ලිට්‍රෝ ගෑස් සමාගමේ සභාපති චන්න ගුණවර්ධන මහතා ඊයේ (24දා) පැවැසීය.",
+        "link": "https://www.divaina.lk/main-news/123006",
+        "source": "Divaina",
+        "published": 1798151580
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -65769,6 +65860,53 @@
       },
       "status": "queued",
       "queued_at": 1798159436.7109644
+    },
+    "4306dfb02f7273cfec39ef67": {
+      "article": {
+        "id": "4306dfb02f7273cfec39ef67",
+        "title_si": "ඉන්දියාව සමග එක්වීමේ පාලමක් හදන්න රජය කිසිම සාකච්ඡාවක් කර නෑ",
+        "summary_si": "ඇමැති නලින්ද කියයි ඉන්දියාව සහ ශ්‍රී ලංකාව අතර ගොඩබිම් සම්බන්ධතාවක් ඇති කිරීම හෝ පාලමක් ඉදිකිරීම සම්බන්ධයෙන් වත්මන් රජය කිසිම සාකච්ඡාවක් කර නැතැයි සෞඛ්‍ය හා ජනමාධ්‍ය ඇමැති වෛද්‍ය නලින්ද ජයතිස්ස මහතා පවසයි.",
+        "link": "https://www.divaina.lk/main-news/122919",
+        "source": "Divaina",
+        "published": 1798151760
+      },
+      "status": "queued",
+      "queued_at": 1798163504.201844
+    },
+    "7f6802e268b5fa4942f9742d": {
+      "article": {
+        "id": "7f6802e268b5fa4942f9742d",
+        "title_si": "යතුරුපැදියකින් ඇවිත් දෙහිවලදී රතිඤ්ඤා වෙළෙන්දා වෙඩිතබා මරාදමලා",
+        "summary_si": "දෙහිවල සැන්ඩෝගේ කල්ලියේ වැඩක්? මත් ජාවාරම් කල්ලි නිසා දෙහිවල ආශ්‍රිතව ඝාතන රැසක් සිදුවෙලා දෙහිවල සරණංකර පාරේ රතිඤ්ඤා අලෙවි කරමින් සිටි පුද්ගලයකුට පෙරේදා (23දා) රාත්‍රී යතුරුපැදියකින් පැමිණි දෙදෙනකුගෙන් එක් අයකු සිදුකළ වෙඩි තැබීමකින් එම පුද්ගලයා මියගොස් ඇත. මියගිය පුද්ගලයා දෙහිවල සරණංකර, බෝධියවත්ත ප්‍රදේශයේ පදිංචි සම්පත් නිශාන්ත නමැති 42 හැවිරිදි අයෙකි.",
+        "link": "https://www.divaina.lk/main-news/122924",
+        "source": "Divaina",
+        "published": 1798151700
+      },
+      "status": "queued",
+      "queued_at": 1798163504.201844
+    },
+    "81fee81080d8065d5a05bd9d": {
+      "article": {
+        "id": "81fee81080d8065d5a05bd9d",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798159436.7109644
+      },
+      "status": "queued",
+      "queued_at": 1798163504.201844
+    },
+    "64cd8488025b6d7df1e90991": {
+      "article": {
+        "id": "64cd8488025b6d7df1e90991",
+        "title_si": "අසිමත් නත්තල උදාවෙයි – නත්තල බාහිර ආටෝපයකට සීමා නොවී අධ්‍යාත්මික අත්දැකීමක් කර ගන්නැයි කාදිනල් හිමි කියයි",
+        "summary_si": "ලොවට සාමයේ පණිවිඩය රැගෙන ආ යේසුස් ක්‍රිස්තුස් වහන්සේගේ උපත සැමරෙන අසිරිමත් නත්තල ඊයේ මධ්‍යම රාත්‍රියේ උදා වුණා. ලොව පුරා කිතුනුවන් මෙන්ම ශ්‍රී ලාංකිකයින්ද උදා වූ නත්තල මහත් බැතියෙන් යුතුව සමරනු ලැබුවේ කිතුනු දේවස්ථානවල පැවති දිව්‍ය පූජාවන්ට එක්වෙමින්. දහස් සංඛ්‍යාත කිතුනු බැතිමතුන්ගේ සහභාගීත්වයෙන් පැවති එම දිව්‍ය පූජාවන් පැවැත්වුණේ රටට සහ ජනතාවට ආශිර්වාද ප්‍රාර්ථනා කරමින්. මෙරට ප්‍රධාන ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%83%e0%b7%92%e0%b6%b8%e0%b6%ad%e0%b7%8a-%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd-%e0%b6%8b%e0%b6%af%e0%b7%8f%e0%b7%80%e0%b7%99%e0%b6%ba%e0%b7%92-%e0%b6%b1%e0%b6%ad%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798162825
+      },
+      "status": "queued",
+      "queued_at": 1798163504.201844
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -67258,17 +67396,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7722988104075791636"
     },
     "a69c32bcf7872e0e3175cbf7": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 කථානායකට එරෙහි විපක්‍ෂයේ විශ්වාසභංගය ඉවත දැමීම ගැන ජාත්‍යන්තරයට පැමිණිලි කරති\n\nකථානායක ජගත් වික්‍රමරත්න මහතාට එරෙහිව විපක්ෂය විසින් ගෙන එන ලද විශ්වාසභංග යෝජනාව විවාදයට ගැනීම ප්‍රතික්ෂේප කිරීම සම්බන්ධයෙන් පොදුරාජ්‍ය මණ්ඩලයීය පාර්ලිමේන්තු සංගමයට හා අන්තර් පාර්ලිමේන්තු සංගමයට පැමිණිලි කිරීමට විපක්ෂ මන්ත්‍රීවරුන් පියවර ගෙන තිබේ.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-25 04:07\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798159776.8152869,
+      "checked_at": 1798163704.2200134,
       "post_id": "6b2dbd9620526577bb2465db",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723037360421735686"
     },
     "1373594cabbf16881364208b": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 සාමය – සතුට රැගෙන සීනුහඬ හා දේව ගීතිකා මැදින් අසිරිමත් නත්තල උදාවෙයි\n\nසුබ නත්තලක් වේවා! උත්තම ජේසු බිලිඳාණන් උපත ලදසිත්තම ගව ලෙනෙන් එයි තරු එළිය ඇඳබෙත්ලෙහෙමෙන් ගෙනා සුබ පණිවිඩය විඳනත්තල පිළිගනිමු සාමය සතුට මැද අනුරාධ හිරිපිටියගෙ කිතු සමිඳාණන්ගේ උපත සිහිපත් කරමින් ලොව පුරා කිතුනු බැතිමතුන් මහත් බැතියෙන් සමරන නත්තල ඊයේ (24දා) මැදියම් රැයේ උදාවිය. නත්තල උදාවත් සමග සියලුම දෙව්මැඳුරුවල සීනු හඬ මෙන්ම ගීතිකා හඬත් අසන්නට ලැබුණි.\n\n🕒 2026-12-25 04:09\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798159789.657623,
+      "checked_at": 1798163704.336472,
       "post_id": "6b2dbda39150bd720a0bd6d6",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723037375747624200"
+    },
+    "64cd8488025b6d7df1e90991": {
+      "status": "submitted",
+      "caption": "🇱🇰 අසිමත් නත්තල උදාවෙයි – නත්තල බාහිර ආටෝපයකට සීමා නොවී අධ්‍යාත්මික අත්දැකීමක් කර ගන්නැයි කාදිනල් හිමි කියයි\n\nලොවට සාමයේ පණිවිඩය රැගෙන ආ යේසුස් ක්‍රිස්තුස් වහන්සේගේ උපත සැමරෙන අසිරිමත් නත්තල ඊයේ මධ්‍යම රාත්‍රියේ උදා වුණා. ලොව පුරා කිතුනුවන් මෙන්ම ශ්‍රී ලාංකිකයින්ද උදා වූ නත්තල මහත් බැතියෙන් යුතුව සමරනු ලැබුවේ කිතුනු දේවස්ථානවල පැවති දිව්‍ය පූජාවන්ට එක්වෙමින්. දහස් සංඛ්‍යාත කිතුනු බැතිමතුන්ගේ සහභාගීත්වයෙන් පැවති එම දිව්‍ය පූජාවන් පැවැත්වුණේ රටට සහ ජනතාවට ආශිර්වාද ප්‍රාර්ථනා කරමින්.\n\n🕒 2026-12-25 07:10\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798163716.790151,
+      "post_id": "6b2dccfa3b7750b7ea5ebf2f",
+      "provider_status": "sending"
+    },
+    "7557ac688d3d8f59dfa57893": {
+      "status": "submitted",
+      "caption": "🇱🇰 අමාත්‍යාංශ 13ක විෂය පථ සංශෝධනයක් ජනපතිගෙන් අතිවිශේෂ ගැසට් පත්‍රයක්\n\nඅමාත්‍යාංශ 13 කට අයත් විෂය පථයන් සංශෝධනය කරමින් ජනාධිපති අනුර කුමාර දිසානායක මහතා විසින් අතිවිශේෂ ගැසට් පත්‍රයක් නිකුත් කර ඇත. අංක 2520/06 දරන මෙම අතිවිශේෂ ගැසට් නිවේදනය දෙසැම්බර් 22 වැනිදා සිට බලපැවැත් වේ.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-25 04:07\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798163730.7404227,
+      "post_id": "6b2dcd089150bd720a109e48",
       "provider_status": "sending"
     }
   },
@@ -67419,7 +67573,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798148310.5258877,
+      "checked_at": 1798163731.0695343,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -68419,7 +68573,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798148316.3165143,
+      "checked_at": 1798163736.3817837,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -70598,34 +70752,73 @@
       "thumbnail": "set"
     },
     "81fee81080d8065d5a05bd9d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798159856.1390266,
+      "checked_at": 1798163741.7395828,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "5TbrlZcjqME",
       "submitted_at": 1798159856.0195394,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/5TbrlZcjqME",
+      "thumbnail": "set"
     },
     "1373594cabbf16881364208b": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798159867.3062966,
+      "checked_at": 1798163744.7508287,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "l2is2nk7TGA",
       "submitted_at": 1798159867.180987,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/l2is2nk7TGA",
+      "thumbnail": "set"
+    },
+    "a69c32bcf7872e0e3175cbf7": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798163748.3350115,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "f__Sj8QD3qU",
+      "submitted_at": 1798159877.013575,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/f__Sj8QD3qU",
+      "thumbnail": "set"
+    },
+    "64cd8488025b6d7df1e90991": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798163762.5864615,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "JZgSrqgF0Is",
+      "submitted_at": 1798163762.454274,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "a69c32bcf7872e0e3175cbf7": {
+    "7557ac688d3d8f59dfa57893": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798159877.1534572,
+      "checked_at": 1798163771.6670012,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "f__Sj8QD3qU",
-      "submitted_at": 1798159877.013575,
+      "post_id": "t0MR2OoCgos",
+      "submitted_at": 1798163771.516536,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "4306dfb02f7273cfec39ef67": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798163780.5488489,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "eZA1gpPNoc4",
+      "submitted_at": 1798163780.388947,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
