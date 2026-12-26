@@ -38714,7 +38714,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798328483.035132,
+  "last_scan_at": 1798329099.6514742,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -62205,8 +62205,18 @@
         "source": "Neth News",
         "published": 1798267792
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798329099.6514742,
+      "facebook_receipt": {
+        "id": "3439674716239240",
+        "story_accepted": true,
+        "at": 1798329099.6514742
+      }
     },
     "a42afb1cbcabc811be9a892c": {
       "at": 1798274411.3456295,
@@ -62218,8 +62228,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798265160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798329099.6514742,
+      "facebook_receipt": {
+        "id": "4556296164700716",
+        "story_accepted": true,
+        "at": 1798329099.6514742
+      }
     },
     "c84675feacd71525db9727f9": {
       "at": 1798280998.4767382,
@@ -62392,8 +62412,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798275720
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798329099.6514742,
+      "facebook_receipt": {
+        "id": "4680669575586381",
+        "story_accepted": true,
+        "at": 1798329099.6514742
+      }
     },
     "10d37d7e9082dc67ab342f34": {
       "at": 1798291563.509678,
@@ -70926,6 +70956,42 @@
       },
       "status": "queued",
       "queued_at": 1798328483.035132
+    },
+    "d903fec7ab4506b081ca7d27": {
+      "article": {
+        "id": "d903fec7ab4506b081ca7d27",
+        "title_si": "ජාතික සුරක්‍ෂිතතා දිනයේදී රටම විනාඩි දෙකක් නිහඬ වෙයි",
+        "summary_si": "2004 වසරේ අදවන් දිනක සුනාමි ව්‍යවසනයෙන් මියගිය සහ අතුරුදන් වූ පුද්ගලයන් සිහි කර ජාතික සුරක්‍ෂිත දිනයේ ප්‍රධාන සැමරුම් උත්සවය අද පැරෑලිය සුනාමි ස්මාරකය අභියසදී පැවැත් වුණා. සුනාමියෙන් සහ අනෙකුත් ආපදාවලින් මියගිය පිරිස් සිහිපත් කරමින් පෙරවරු 9. 25 සිට 9. 27 දක්වා විනාඩි දෙකක නිශ්ශබ්දතාවක් රැකිම එහිදී මෙන්ම දිවයිනේ සියළු ප්‍රදේශවල පාහේ සිදු කෙරුණා. පැරෑලියේ පැවති ප්‍රධාන සැමරුම් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%a2%e0%b7%8f%e0%b6%ad%e0%b7%92%e0%b6%9a-%e0%b7%83%e0%b7%94%e0%b6%bb%e0%b6%9a%e0%b7%8a%e0%b7%82%e0%b7%92%e0%b6%ad%e0%b6%ad%e0%b7%8f-%e0%b6%af%e0%b7%92%e0%b6%b1%e0%b6%ba%e0%b7%9a%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798267792
+      },
+      "status": "queued",
+      "queued_at": 1798329099.6514742
+    },
+    "a42afb1cbcabc811be9a892c": {
+      "article": {
+        "id": "a42afb1cbcabc811be9a892c",
+        "title_si": "මන්ත්‍රී රට ගමන් පල්ලම් බැහැලා : නුවරඑළි බංගලාවත් හිස්",
+        "summary_si": "වසර අවසානයේ උත්සව සමයේදී මන්ත්‍රී විදේශ සංචාර සියයට අනූවකින්ම පහත බැස ඇතැයි පාර්ලිමේන්තු ආරංචි මාර්ග සඳහන් කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/මන්ත්‍රී-රට-ගමන්-පල්ලම්-බැහැලා-:-නුවරඑළි-බංගලාවත්-හිස්/1-702605",
+        "source": "Lankadeepa Latest",
+        "published": 1798265160
+      },
+      "status": "queued",
+      "queued_at": 1798329099.6514742
+    },
+    "faa51eb4bfeac7a13bd7bb86": {
+      "article": {
+        "id": "faa51eb4bfeac7a13bd7bb86",
+        "title_si": "ආණ්ඩුවේ තව මන්ත්‍රී ධූර 10කට නඩු",
+        "summary_si": "ආණ්ඩුවේ තවත් මන්ත්‍රී ධූර දහයකට එරෙහිව නීතිමය ක්‍රියාමාර්ග ගැනීමට විපක්ෂය කටයුතු කරගෙන යයි. එම මන්ත්‍රීවරැන් රාජ්‍ය සේවයේ පෙර දැරූ තනතුරුවලින් ඉල්ලා අස්වී ඇතත් නාම යෝජනා පත්‍ර භාර දීමට හෝ දිවුරුම් දීමට පෙර එම ඉල්ලා අස්වීම් අනුමත වී නොතිබුණු බව විපක්ෂ මන්ත්‍රීවරු පවසති.",
+        "link": "https://www.lankadeepa.lk/latest_news/ආණ්ඩුවේ-තව-මන්ත්‍රී-ධූර-10කට-නඩු/1-702609",
+        "source": "Lankadeepa Latest",
+        "published": 1798275720
+      },
+      "status": "queued",
+      "queued_at": 1798329099.6514742
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -72785,6 +72851,13 @@
       "caption": "🇱🇰 නුවරඑළිය අරලිය ග්‍රීන් හිල්ස් හෝටලයේ 13 වැනි සංවත්සරය ඩඩ්ලි සිරිසේනගේ ප්‍රධානත්වයෙන් සමරයි\n\nනුවරඑළිය සංචාරක ක්ෂේත්‍රයේ නව පරිච්ඡේදයක් ආරම්භ කරමින් අරලිය සමූහ ව්‍යාපාරය නුවරඑළියට පැමිණ වසර 13ක් සපිරීම නිමිත්තෙන් අරලිය ග්‍රීන් හිල්ස් හෝටලයේ 13 වැනි සංවත්සර සැමරුම අරලිය සමූහ ව්‍යාපාරයේ සභාපති හා ප්‍රධානී ප්‍රකට ව්‍යාපාරික ඩඩ්ලි සිරිසේන මහතාගේ ප්‍රධානත්වයෙන් පසුගියදා පැවැත්විණි.\n\n🕒 2026-12-26 18:53\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1798328733.9473405,
       "post_id": "6b30519ceecc05c0d3b972e7",
+      "provider_status": "error"
+    },
+    "c80ef6eaa5f0c51492f8a8f8": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2026-12-26 18:56\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798329375.1862226,
+      "post_id": "6b30541d37f76de5f0aee08a",
       "provider_status": "error"
     }
   },
