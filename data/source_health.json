@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798265469.8158739,
+  "checked_at": 1798274411.3456295,
   "configured_feeds": 26,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 1,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Ada Derana Sinhala",
@@ -38,7 +38,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 9
+      "fresh_sinhala": 12
     },
     {
       "source": "Lankadeepa Business",
