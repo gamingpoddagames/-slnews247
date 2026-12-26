@@ -38714,7 +38714,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798322469.0375564,
+  "last_scan_at": 1798326528.67606,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -62300,8 +62300,18 @@
         "source": "Divaina",
         "published": 1798278480
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798326528.67606,
+      "facebook_receipt": {
+        "id": "1738703714451666",
+        "story_accepted": true,
+        "at": 1798326528.67606
+      }
     },
     "5a5c6cbadcca42f50e452ac5": {
       "at": 1798280998.4767382,
@@ -62503,8 +62513,18 @@
         "source": "Neth News",
         "published": 1798283245
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798326528.67606,
+      "facebook_receipt": {
+        "id": "2060403331302115",
+        "story_accepted": true,
+        "at": 1798326528.67606
+      }
     },
     "0ceb03b1913ab8201f8ed47e": {
       "at": 1798291563.509678,
@@ -62516,8 +62536,18 @@
         "source": "Neth News",
         "published": 1798282335
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798326528.67606,
+      "facebook_receipt": {
+        "id": "2162591154624874",
+        "story_accepted": true,
+        "at": 1798326528.67606
+      }
     },
     "c80ef6eaa5f0c51492f8a8f8": {
       "article": {
@@ -70794,6 +70824,42 @@
       },
       "status": "queued",
       "queued_at": 1798322469.0375564
+    },
+    "96a878013830681b87e7ba69": {
+      "article": {
+        "id": "96a878013830681b87e7ba69",
+        "title_si": "සිනමාත්මක සමුගැන්මක් සහ ආරම්භයක්…",
+        "summary_si": "වර්ෂ 2026 කියන්නේ ශ්‍රී ලාංකීය සිනමාවට තරමක් සුවිශේෂී වසරක් කිව්වොත් එහි වරදක් නැහැ. විශේෂයෙන්ම කිවයුතු දෙය නම් 2026 වර්ෂාවසානයට ඉතා හොඳ සිනමාත්මක සමුගැනීමක් ලබාදෙන්න, අද අප අතර නොමැති ජාතියේ පිනකට පහළ වූ දුර්ලභ ගණයේ හැකියාවන්ගෙන් පිරි කලාකරුවකු වන ‘ජැක්සන් ඇන්තනීගේ එකගේ සොකරි’ චිත්‍රපටයට හැකිවීමයි. ඒ විතරක් නෙවෙයි.",
+        "link": "https://www.divaina.lk/meevitha/122983",
+        "source": "Divaina",
+        "published": 1798278480
+      },
+      "status": "queued",
+      "queued_at": 1798326528.67606
+    },
+    "c110cb955444998c47a46d99": {
+      "article": {
+        "id": "c110cb955444998c47a46d99",
+        "title_si": "හිටපු ජනපති මහින්දත් සුනාමියෙන් මියගිය පිරිස් සිහිපත් කරයි",
+        "summary_si": "සුනාමි ව්‍යසනයෙන් මියගිය ශ්‍රී ලාංකිකයන් ඇතුළු පිරිස සිහිපත් කිරීම සදහා හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා ද අද එක් වුණා. ඒ, ඔහු පදිංචිව සිටින කොළඹ පිහිටි නිවසේදීයී. පෙරවරු 9. 25 සිට 9. 27 දක්වා පැවති මිනිත්තු දෙකක නිහඬතාවට එක් වීමෙන් අනතුරුව හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා පහන් දල්වා මියගිය පිරිස සිහිපත් කර තිබෙනවා .",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%84%e0%b7%92%e0%b6%a7%e0%b6%b4%e0%b7%94-%e0%b6%a2%e0%b6%b1%e0%b6%b4%e0%b6%ad%e0%b7%92-%e0%b6%b8%e0%b7%84%e0%b7%92%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b6%ad%e0%b7%8a-%e0%b7%83%e0%b7%94%e0%b6%b1/",
+        "source": "Neth News",
+        "published": 1798283245
+      },
+      "status": "queued",
+      "queued_at": 1798326528.67606
+    },
+    "0ceb03b1913ab8201f8ed47e": {
+      "article": {
+        "id": "0ceb03b1913ab8201f8ed47e",
+        "title_si": "නත්තල් සටන් විරාමය නිමාවෙන් පසු රුසියාව යුක්‍රේනය පුරා යළිත් ප්‍රහාර අරඹයි",
+        "summary_si": "දෙදින නත්තල් සටන් විරාමය ඊයේ රාත්‍රීයේ අවසන් වීමත් සමඟ රුසියාව විසින් යුක්‍රේනය පුරා යළිත් ප්‍රහාර ආරම්භ කර තිබෙනවා. සටන් විරාමය අවසන් වී මිනිත්තු කිහිපයක් ඇතුළත කියෙව් අගනුවරට එල්ල වූ බැලස්ටික් මිසයිල ප්‍රහාරවලින් පුද්ගලයෙකු මියගොස් තවත් 14 දෙනෙකු තුවාල ලබා ඇති බවයි කියෙව් නගරාධිපති විටාලි ක්ලිට්ෂ්කෝ ප්‍රකාශ කළේ. යටිතල පහසුකම් මධ්‍යස්ථානයකට එල්ල වූ ප්‍රහාරයක් හේතුවෙන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%b1%e0%b6%ad%e0%b7%8a%e0%b6%ad%e0%b6%bd%e0%b7%8a-%e0%b7%83%e0%b6%a7%e0%b6%b1%e0%b7%8a-%e0%b7%80%e0%b7%92%e0%b6%bb%e0%b7%8f%e0%b6%b8%e0%b6%ba-%e0%b6%b1%e0%b7%92%e0%b6%b8%e0%b7%8f%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1798282335
+      },
+      "status": "queued",
+      "queued_at": 1798326528.67606
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -72612,18 +72678,34 @@
       "provider_status": "error"
     },
     "00df83d23eb3a205cf8402db": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අධිබලැති යතුරු පැදි හා අමතර කොටස් සමග් දෙන්නෙක් අල්ලයි\n\nආගමන විගමන නීති උල්ලංඝනය කරමින් නීතී විරෝධීව මෙරටට රැගෙන විත් ජා ඇල ප්‍රදේශයේ සගවා තිබු අධිබලැති ධාරිතාවෙන් යූතු යතුරුපැදි 8 ක් සහ එකලස් කිරීමට සුදානමි කර තිබු යතුරුපැදි අමතර කොටස් අඩංගු පෙට්ටි 9 ක් සමග අත්අඩංගුවට ගත් සැකකාර තරුණයින් දෙදෙනා මේ මස 28 දින දක්වා රක්ෂිත බන්ධනාගාරගත කරන ලෙස වැලිසර මහේස්ත්‍රාත් අධිකරණය නියෝග කළේය.\n\n🕒 2026-12-26 19:49\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798322699.3310783,
+      "checked_at": 1798326794.9625132,
       "post_id": "6b303a00e70c382fd89e1401",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723737089723993365"
     },
     "309b5169fc71a32a3ad72f31": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 නත්තල අරුත් ගන්වන වේයන්ගොඩ දුම්රිය ස්ථානයේ ඉදිවූ අසිරිමත් ගව ලෙන\n\nප්‍රධාන දුම්රිය මාර්ගයේ ප්‍රධාන දුම්රිය ස්ථානයක් වන වේයන්ගොඩ දුම්රිය ස්ථානයේ මෙවර ඉදිකර, ජනතාවට ප්‍රදර්ශනය කරන නත්තල් ගව ලෙන දුම්රිය මගීන් ඇතුළු වේයන්ගොඩ, නිට්ටඹුව ප්‍රදේශවල කතෝලික සහ අනෙකුත් ජනතාවගේ ආකර්ෂණය දිනා ගෙන ඇත.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-26 19:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798322715.4225993,
+      "checked_at": 1798326795.1498935,
       "post_id": "6b303a10e70c382fd89e1e7a",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723737162683862278"
+    },
+    "ed51b7278c7c3be73426654e": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 මහාචාර්ය සෙනරත් පඬිවරයාණන්ගේ 130 වැනි ජන්ම දිනය\n\nමහාචාර්ය අබය ආර්යසිංහ මහතා ‘දිවයින’ පුවත්පතට අපේ පුරාණ උරුමය හා බද්ධ වූ පුරාවිද්‍යාත්මක ලිපි ලිවීම ඉතා දීර්ඝ කාලයක් තිස්සේම කළ බව ඉතා ප්‍රකට කරුණකි. මහාචාර්ය අබය ආර්යසිංහ විද්වතාණන් මහාචාර්ය සෙනරත් පරණවිතාන පඬිවරයා පේරාදෙණිය විශ්වවිද්‍යාලයට සම්බන්ධ වී සේවය කරන කාලයේදී ඉතා සමීප උපාධි අපේක්ෂකයකු වූයේ අබය ආර්යසිංහ උපාධි අපේකෂකයාය.\n\n🕒 2026-12-26 19:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798326800.158343,
+      "post_id": "6b304a0e3c62c36970d625db",
+      "provider_status": "error"
+    },
+    "278d10fe9cc2ae05c11c6042": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 මහ හූරනි රතුගල දෙස බලන්න\n\nගල්ඔය ජාතික උද්‍යානයට බටහිරින් බිබිල – අම්පාර පාරේදී හමුවන රතුගල ගම්මානය දානිගල මහා බණ්ඩාරලාගේ පරම්පරාවේ ආදිවාසීන් අදටත් ජීවත් වන ප්‍රදේශයයි. අතීතයේ දානිගල කන්දේ ගල්ගුහාවල ජීවත් වූ මේ පරම්පරාවේ මුතුන්මිත්තෝ සේනානායක සමුද්‍රය නිර්මාණය කිරීමත් සමග තම ගෙබීම් යටවීම නිසා මේ ප්‍රදේශයට පැමිණ පදිංචි වී ඇත.\n\n🕒 2026-12-26 19:25\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798326804.589768,
+      "post_id": "6b304a13e8ca6160c7015d73",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -72773,7 +72855,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798316853.8777108,
+      "checked_at": 1798326804.94988,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -73773,7 +73855,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798316862.3257685,
+      "checked_at": 1798326810.6601527,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -76784,34 +76866,51 @@
       "thumbnail": "set"
     },
     "009066943d7cf3cc845f6270": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798322790.1066425,
+      "checked_at": 1798326815.718826,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "n3_eK-xbHeI",
       "submitted_at": 1798322789.9713163,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/n3_eK-xbHeI",
+      "thumbnail": "set"
     },
     "f7ec9eb7046f3f5c910903bd": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798322799.5368655,
+      "checked_at": 1798326819.3452606,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yaJB9dvickg",
       "submitted_at": 1798322799.4187286,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yaJB9dvickg",
+      "thumbnail": "set"
     },
     "5e60b9fb43ba6e81f5956011": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798322810.017961,
+      "checked_at": 1798326822.3800828,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "q1TvPnuiJZE",
       "submitted_at": 1798322809.876869,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/q1TvPnuiJZE",
+      "thumbnail": "set"
+    },
+    "a6359aee9b4e08287ac8e0de": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798326909.3679774,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "OAsExe8YNdA",
+      "submitted_at": 1798326909.2090287,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
