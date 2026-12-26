@@ -37543,6 +37543,29 @@
         }
       },
       "uncertain": {}
+    },
+    "e8f8af12f4b714f68bf6668b": {
+      "article": {
+        "id": "e8f8af12f4b714f68bf6668b",
+        "title_si": "මහවැලි ගගේ පහළ ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක්",
+        "summary_si": "මනම්පිටිය සහ ත්‍රිකුණාමලය දක්වා වූ පහල ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසනවා. එහි ජල විද්‍යා හා ආපදා කළමණාකරණ අංශයේ අධ්‍යක්‍ෂ ඉංජිනේරු එල් එස් සූරියබණ්ඩාර මහතා පැවසුවේ මහවැලි ගගේ පහළ ප්‍රදේශවලට ලැබුණු වර්ෂාපතනයත් සමග එම අවදානම පවතින බවයි. ”මහවැලි ගඟේ ඉහළ ප්‍රදේශවලට ලැබෙන වර්ෂාපතනයත් සමඟම මහවැලි පද්ධතියේ වාන් දොරටු විවෘත කිරීම් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b8%e0%b7%84%e0%b7%80%e0%b7%90%e0%b6%bd%e0%b7%92-%e0%b6%9c%e0%b6%9c%e0%b7%9a-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%80%e0%b6%bd/",
+        "source": "Neth News",
+        "published": 1798249718
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3291",
+          "at": 1798249720.8494892,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122132985897318605",
+          "at": 1798249720.8494892,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -37564,7 +37587,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798244012.3537135,
+  "last_scan_at": 1798249720.8494892,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -60554,8 +60577,18 @@
         "source": "Divaina",
         "published": 1798234440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798249720.8494892,
+      "facebook_receipt": {
+        "id": "1092438637191221",
+        "story_accepted": true,
+        "at": 1798249720.8494892
+      }
     },
     "c2dbaaf7cb750f1f90d41f1f": {
       "at": 1798234737.9491055,
@@ -60567,8 +60600,18 @@
         "source": "Divaina",
         "published": 1798234440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798249720.8494892,
+      "facebook_receipt": {
+        "id": "1171437248992265",
+        "story_accepted": true,
+        "at": 1798249720.8494892
+      }
     },
     "831884ee806f15bbb18e4364": {
       "at": 1798234737.9491055,
@@ -60687,6 +60730,45 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "e8f8af12f4b714f68bf6668b": {
+      "at": 1798249720.8494892,
+      "article": {
+        "id": "e8f8af12f4b714f68bf6668b",
+        "title_si": "මහවැලි ගගේ පහළ ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක්",
+        "summary_si": "මනම්පිටිය සහ ත්‍රිකුණාමලය දක්වා වූ පහල ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසනවා. එහි ජල විද්‍යා හා ආපදා කළමණාකරණ අංශයේ අධ්‍යක්‍ෂ ඉංජිනේරු එල් එස් සූරියබණ්ඩාර මහතා පැවසුවේ මහවැලි ගගේ පහළ ප්‍රදේශවලට ලැබුණු වර්ෂාපතනයත් සමග එම අවදානම පවතින බවයි. ”මහවැලි ගඟේ ඉහළ ප්‍රදේශවලට ලැබෙන වර්ෂාපතනයත් සමඟම මහවැලි පද්ධතියේ වාන් දොරටු විවෘත කිරීම් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b8%e0%b7%84%e0%b7%80%e0%b7%90%e0%b6%bd%e0%b7%92-%e0%b6%9c%e0%b6%9c%e0%b7%9a-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%80%e0%b6%bd/",
+        "source": "Neth News",
+        "published": 1798249718
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798249720.8494892,
+      "facebook_receipt": {
+        "id": "1496781695911730",
+        "story_accepted": true,
+        "at": 1798249720.8494892
+      }
+    },
+    "547ee30bad33974e8c2dfb38": {
+      "article": {
+        "id": "547ee30bad33974e8c2dfb38",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798249720.8494892
+      },
+      "at": 1798249720.8494892,
+      "format": "original_news_reel",
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -68148,6 +68230,42 @@
       },
       "status": "queued",
       "queued_at": 1798244012.3537135
+    },
+    "8c503d1b3a48b059a9c03802": {
+      "article": {
+        "id": "8c503d1b3a48b059a9c03802",
+        "title_si": "නත්තල වෙනුවෙන් රැඳවියන් 85කට ජනාධිපති සමාව",
+        "summary_si": "බන්ධනාගාරගත සිරකරුවන් 85 දෙනකුට නත්තල් දිනය වෙනුවෙන් ජනාධිපති සමාවක් පිරිනමා ඇතැයි බන්ධනාගාර මාධ්‍ය ප්‍රකාශක කොමසාරිස් එස්. කේ. පල්ලේතැන්න මහතා පැවැසීය. එයින් රැඳවියන් 32 දෙනකු ඊයේ (25 දා) නිදහස් කිරීමට නියමිතව තිබූ බව ද බන්ධනාගාර මාධ්‍ය ප්‍රකාශකවරයා කීය.",
+        "link": "https://www.divaina.lk/main-news/123244",
+        "source": "Divaina",
+        "published": 1798234440
+      },
+      "status": "queued",
+      "queued_at": 1798249720.8494892
+    },
+    "c2dbaaf7cb750f1f90d41f1f": {
+      "article": {
+        "id": "c2dbaaf7cb750f1f90d41f1f",
+        "title_si": "මේ මාසයේ දවස් 25ට ඩෙංගු රෝගීහු 9544 දෙනෙක්",
+        "summary_si": "මෙම වසරේ (2026) මේ දක්වා කාලයේදී දිවයිනෙන්ම ඩෙංගු රෝගීන් එක්ලක්ෂ විසිහතර දහස් හාරසිය පහළොස් දෙනකු (1,24,415) හඳුනාගෙන ඇතැයි ජාතික ඩෙංගු මර්දන ඒකකයේ ප්‍රජා වෛද්‍ය විශේෂඥ ප්‍රශිලා සමරවීර මහත්මිය ඊයේ (25දා) “දිවයින”ට පැවසුවාය. මෙම කාලයේදී දිවයිනෙන්ම ඩෙංගු මරණ 87ක් වාර්තා වී තිබේ. දෙසැම්බර් මාසයේ ගතවූ දින 25 තුළ පමණක් ඩෙංගු රෝගීන් 9544 දෙනකු හඳුනාගෙන ඇත.",
+        "link": "https://www.divaina.lk/main-news/123245",
+        "source": "Divaina",
+        "published": 1798234440
+      },
+      "status": "queued",
+      "queued_at": 1798249720.8494892
+    },
+    "e8f8af12f4b714f68bf6668b": {
+      "article": {
+        "id": "e8f8af12f4b714f68bf6668b",
+        "title_si": "මහවැලි ගගේ පහළ ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක්",
+        "summary_si": "මනම්පිටිය සහ ත්‍රිකුණාමලය දක්වා වූ පහල ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසනවා. එහි ජල විද්‍යා හා ආපදා කළමණාකරණ අංශයේ අධ්‍යක්‍ෂ ඉංජිනේරු එල් එස් සූරියබණ්ඩාර මහතා පැවසුවේ මහවැලි ගගේ පහළ ප්‍රදේශවලට ලැබුණු වර්ෂාපතනයත් සමග එම අවදානම පවතින බවයි. ”මහවැලි ගඟේ ඉහළ ප්‍රදේශවලට ලැබෙන වර්ෂාපතනයත් සමඟම මහවැලි පද්ධතියේ වාන් දොරටු විවෘත කිරීම් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b8%e0%b7%84%e0%b7%80%e0%b7%90%e0%b6%bd%e0%b7%92-%e0%b6%9c%e0%b6%9c%e0%b7%9a-%e0%b6%b4%e0%b7%84%e0%b7%85-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%80%e0%b6%bd/",
+        "source": "Neth News",
+        "published": 1798249718
+      },
+      "status": "queued",
+      "queued_at": 1798249720.8494892
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -69797,6 +69915,20 @@
       "checked_at": 1798244260.5776823,
       "post_id": "6b2f07a39150bd720a75d4a8",
       "provider_status": "error"
+    },
+    "e8f8af12f4b714f68bf6668b": {
+      "status": "submitted",
+      "caption": "🇱🇰 මහවැලි ගගේ පහළ ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක්\n\nමනම්පිටිය සහ ත්‍රිකුණාමලය දක්වා වූ පහල ප්‍රදේශවල සුළු ගංවතුර තත්ත්වයක් ඇතිවීමේ අවදානමක් පවතින බව වාරිමාර්ග දෙපාර්තමේන්තුව පවසනවා. එහි ජල විද්‍යා හා ආපදා කළමණාකරණ අංශයේ අධ්‍යක්‍ෂ ඉංජිනේරු එල් එස් සූරියබණ්ඩාර මහතා පැවසුවේ මහවැලි ගගේ පහළ ප්‍රදේශවලට ලැබුණු වර්ෂාපතනයත් සමග එම අවදානම පවතින බවයි.\n\n🕒 2026-12-26 07:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798250211.4181516,
+      "post_id": "6b2f1ed820526577bb9685a4",
+      "provider_status": "sending"
+    },
+    "547ee30bad33974e8c2dfb38": {
+      "status": "submitted",
+      "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2026-12-26 07:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798250224.2714095,
+      "post_id": "6b2f1ee52b0a8710740faed9",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -69946,7 +70078,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798243200.302249,
+      "checked_at": 1798250224.6144676,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -70946,7 +71078,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798243222.5747,
+      "checked_at": 1798250264.7059398,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -73489,34 +73621,73 @@
       "thumbnail": "set"
     },
     "28ed7a0396fef2f8ae3ecbb9": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798244360.8694968,
+      "checked_at": 1798250317.1890342,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "XbhfBH7i9YI",
       "submitted_at": 1798244360.7434793,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/XbhfBH7i9YI",
+      "thumbnail": "set"
     },
     "a812f575bb306b8a3553558a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798244370.2418401,
+      "checked_at": 1798250336.5611138,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "X9tLBat36g4",
       "submitted_at": 1798244370.0988734,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/X9tLBat36g4",
+      "thumbnail": "set"
+    },
+    "e342b8c6c69ce0407e62530c": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798250342.0241203,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "1m8I6Jn53Kk",
+      "submitted_at": 1798244381.356316,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/1m8I6Jn53Kk",
+      "thumbnail": "set"
+    },
+    "547ee30bad33974e8c2dfb38": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798250361.450462,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "DGwCpqQ6usM",
+      "submitted_at": 1798250361.3202567,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "e342b8c6c69ce0407e62530c": {
+    "e8f8af12f4b714f68bf6668b": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798244381.4724903,
+      "checked_at": 1798250371.4173753,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "1m8I6Jn53Kk",
-      "submitted_at": 1798244381.356316,
+      "post_id": "-xrXFJtPYsc",
+      "submitted_at": 1798250371.2928972,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "8c503d1b3a48b059a9c03802": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798250380.957828,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "QYVKTYWplx0",
+      "submitted_at": 1798250380.8423777,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
