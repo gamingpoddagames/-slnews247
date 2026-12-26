@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798280998.4767382,
+  "checked_at": 1798291563.509678,
   "configured_feeds": 26,
   "sources": [
     {
@@ -14,9 +14,8 @@
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 200,
-      "entries": 25,
-      "fresh_sinhala": 8
+      "http": 403,
+      "error": "HTTPError"
     },
     {
       "source": "Dinamina",
@@ -125,7 +124,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 4
+      "fresh_sinhala": 5
     },
     {
       "source": "Lankadeepa Politics",
@@ -157,7 +156,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Siyatha Sports",
