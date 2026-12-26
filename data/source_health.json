@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798303049.5671844,
+  "checked_at": 1798308928.1122963,
   "configured_feeds": 26,
   "sources": [
     {
@@ -7,8 +7,9 @@
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "attempts": 1,
       "http": 200,
-      "entries": 1,
-      "fresh_sinhala": 1
+      "entries": 0,
+      "fresh_sinhala": 0,
+      "error": "empty_or_invalid_feed"
     },
     {
       "source": "Ada Derana Sinhala",
@@ -38,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 12
+      "fresh_sinhala": 10
     },
     {
       "source": "Lankadeepa Business",
