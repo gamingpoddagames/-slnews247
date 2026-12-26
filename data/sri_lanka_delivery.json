@@ -38714,7 +38714,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798314319.4586475,
+  "last_scan_at": 1798316675.7523668,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -62607,8 +62607,18 @@
         "source": "Divaina",
         "published": 1798293600
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798316675.7523668,
+      "facebook_receipt": {
+        "id": "1007925825427993",
+        "story_accepted": true,
+        "at": 1798316675.7523668
+      }
     },
     "278d10fe9cc2ae05c11c6042": {
       "at": 1798298359.0059505,
@@ -62620,8 +62630,18 @@
         "source": "Divaina",
         "published": 1798293300
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798316675.7523668,
+      "facebook_receipt": {
+        "id": "4740923002894024",
+        "story_accepted": true,
+        "at": 1798316675.7523668
+      }
     },
     "7746827d823460a83641925f": {
       "at": 1798298359.0059505,
@@ -62633,8 +62653,18 @@
         "source": "Divaina",
         "published": 1798291800
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798316675.7523668,
+      "facebook_receipt": {
+        "id": "1735939198194828",
+        "story_accepted": true,
+        "at": 1798316675.7523668
+      }
     },
     "246adc4b8902afdf7e22ed6d": {
       "at": 1798303049.5671844,
@@ -70662,6 +70692,42 @@
       },
       "status": "queued",
       "queued_at": 1798314319.4586475
+    },
+    "ed51b7278c7c3be73426654e": {
+      "article": {
+        "id": "ed51b7278c7c3be73426654e",
+        "title_si": "මහාචාර්ය සෙනරත් පඬිවරයාණන්ගේ 130 වැනි ජන්ම දිනය",
+        "summary_si": "මහාචාර්ය අබය ආර්යසිංහ මහතා ‘දිවයින’ පුවත්පතට අපේ පුරාණ උරුමය හා බද්ධ වූ පුරාවිද්‍යාත්මක ලිපි ලිවීම ඉතා දීර්ඝ කාලයක් තිස්සේම කළ බව ඉතා ප්‍රකට කරුණකි. මහාචාර්ය අබය ආර්යසිංහ විද්වතාණන් මහාචාර්ය සෙනරත් පරණවිතාන පඬිවරයා පේරාදෙණිය විශ්වවිද්‍යාලයට සම්බන්ධ වී සේවය කරන කාලයේදී ඉතා සමීප උපාධි අපේක්ෂකයකු වූයේ අබය ආර්යසිංහ උපාධි අපේකෂකයාය.",
+        "link": "https://www.divaina.lk/features/123374",
+        "source": "Divaina",
+        "published": 1798293600
+      },
+      "status": "queued",
+      "queued_at": 1798316675.7523668
+    },
+    "278d10fe9cc2ae05c11c6042": {
+      "article": {
+        "id": "278d10fe9cc2ae05c11c6042",
+        "title_si": "මහ හූරනි රතුගල දෙස බලන්න",
+        "summary_si": "ගල්ඔය ජාතික උද්‍යානයට බටහිරින් බිබිල – අම්පාර පාරේදී හමුවන රතුගල ගම්මානය දානිගල මහා බණ්ඩාරලාගේ පරම්පරාවේ ආදිවාසීන් අදටත් ජීවත් වන ප්‍රදේශයයි. අතීතයේ දානිගල කන්දේ ගල්ගුහාවල ජීවත් වූ මේ පරම්පරාවේ මුතුන්මිත්තෝ සේනානායක සමුද්‍රය නිර්මාණය කිරීමත් සමග තම ගෙබීම් යටවීම නිසා මේ ප්‍රදේශයට පැමිණ පදිංචි වී ඇත.",
+        "link": "https://www.divaina.lk/provincial-news/123445",
+        "source": "Divaina",
+        "published": 1798293300
+      },
+      "status": "queued",
+      "queued_at": 1798316675.7523668
+    },
+    "7746827d823460a83641925f": {
+      "article": {
+        "id": "7746827d823460a83641925f",
+        "title_si": "දිවයිනේ ජංගම පුස්තකාල සේවාවේ නිර්මාතෘවර ගණේගම ශ්‍රී සරණංකර නාහිමියෝ",
+        "summary_si": "හැඩිදෙමළකන්දේ දුටුගැමුණු විහාරස්ථානයේ විහාරාධිපතිව වැඩ විසූ පූජ්‍ය ගණේගම ශ්‍රී සරණංකර නාහිමියෝ අපවත් වී මෙම දෙසැම්බර් 29 වැනි දිනට වසර 37ක් සපිරේ. මේ ලිපිය ඒ නිමිත්තෙනි. ‘කියවීම මිනිසා සම්පූර්ණ කරයි’ යන ප්‍රකාශය ගණේගම සරණංකර නාහිමියෝ තම ක්‍රියාවෙන්ම ක්‍රියාවට නැංවූ මහ තෙර නමකි. තමන් වහන්සේ පොතපත කියවීම මෙන්ම සෙසු අයද පොතපත කියවීමට උන්වහන්සේ උනන්දු කළහ.",
+        "link": "https://www.divaina.lk/features/123379",
+        "source": "Divaina",
+        "published": 1798291800
+      },
+      "status": "queued",
+      "queued_at": 1798316675.7523668
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -72464,6 +72530,20 @@
       "checked_at": 1798314515.3815508,
       "post_id": "6b301a11b240e18b87166dc3",
       "provider_status": "error"
+    },
+    "b8596da84a25db04a3c543a7": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 නැඟෙනහිර පළාතේ බොදුබිම් අනතුරේ…මහ සඟරුවනටත් තර්ජන\n\nනැඟෙනහිර පූජා භූමි කොල්ලයට පක්‍ෂ – විපක්‍ෂ දේශපාලනඥයන් කිහිපදෙනෙක්ම හවුල්… අරිසිමලේ නාවික හමුදා මුරපොළත් ඉවත් කරලා… අරිසිමලේ පූජා භූමියෙන් අක්කර 1.\n\n🕒 2026-12-26 21:00\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798316848.7213268,
+      "post_id": "6b30232f2b0a8710746cce27",
+      "provider_status": "error"
+    },
+    "05d884362bf7be8e6981b2a8": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 වන මැද සැඟවුණු උරුමය කොටියාගල මයිල්ල පර්වත විහාරය\n\nමොනරාගල සිට සියඹලාණ්ඩුව මාර්ගයේ කිලෝමීටර් 43ක් පමණ ගිය විට හමුවන කොටියාගල ගම්මානය, පුරාණ රුහුණේ සැඟවුණු ඓතිහාසික මංසලකි. එතැනින් තවත් කිලෝමීටර් දහයක් පමණ දුෂ්කර මාවතක ගමන් කර, යාල වනෝද්‍යානයට යාබද වන ගහනය මැදට පිවිසෙන විට තරමක් උස් කඳු මුදුනක පිහිටි මයිල්ල ලෙන් විහාරස්ථානය හෙවත් මයිල්ල පර්වත විහාරය හමුවේ.\n\n🕒 2026-12-26 20:55\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798316853.5072567,
+      "post_id": "6b3023349150bd720ad882ac",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -72613,7 +72693,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798309130.632629,
+      "checked_at": 1798316853.8777108,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -73613,7 +73693,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798309144.0328863,
+      "checked_at": 1798316862.3257685,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -76546,34 +76626,73 @@
       "thumbnail": "set"
     },
     "27fed7aa47956217767a47a8": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798314577.31175,
+      "checked_at": 1798316870.1326818,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "OVdcO52y1fU",
       "submitted_at": 1798314577.1696627,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/OVdcO52y1fU",
+      "thumbnail": "set"
     },
     "05d884362bf7be8e6981b2a8": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798314587.6102872,
+      "checked_at": 1798316873.479676,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "cRv9jeqlIvI",
       "submitted_at": 1798314587.4257312,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/cRv9jeqlIvI",
+      "thumbnail": "set"
+    },
+    "309b5169fc71a32a3ad72f31": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798316877.1353316,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "mItjX-AnoJo",
+      "submitted_at": 1798314596.6234782,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/mItjX-AnoJo",
+      "thumbnail": "set"
+    },
+    "ed51b7278c7c3be73426654e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798316889.725277,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "qiE2STrSgek",
+      "submitted_at": 1798316889.5927918,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "309b5169fc71a32a3ad72f31": {
+    "278d10fe9cc2ae05c11c6042": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798314596.7469513,
+      "checked_at": 1798316898.3664715,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "mItjX-AnoJo",
-      "submitted_at": 1798314596.6234782,
+      "post_id": "DJid8TLAats",
+      "submitted_at": 1798316898.2109058,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "7746827d823460a83641925f": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798316907.4036841,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "9Xyd3jHYprs",
+      "submitted_at": 1798316907.2585847,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
