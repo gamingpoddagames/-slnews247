@@ -39220,7 +39220,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798405203.2736979,
+  "last_scan_at": 1798406964.0314653,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74521,18 +74521,32 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724065500778581269"
     },
     "1240234127882fb52098fcd2": {
-      "status": "submitted",
+      "status": "failed_review_required",
       "caption": "🇱🇰 ‘‘ලස්සන පවුලක්‘‘ වෙනුවෙන් ගඟසිරිපුර හිමිගේ පා ගමන අද මාදම්පේට\n\nමතින් තොර ලස්සන පවුලක් යන තේමාව මුල්කර ගනිමින් හන්තාන සඳගිරි සෑය අධිපති ගඟසිරිපුර ධම්මාලෝක ස්වාමීන් වහන්සේ හන්තාන සඳගිරි සෑයෙන් ආරම්භ කළ කිලෝ මීටර් 1200 ක සාම පා ගමන අද (27) පෙරවරුවේදී මාදම්පේ ප්‍රදේශය පසු කරනු ලැබූහ.\n\n🕒 2026-12-27 20:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798405374.1200633,
+      "checked_at": 1798406972.9896636,
       "post_id": "6b317cf34276e63d63b3b401",
-      "provider_status": "sending"
+      "provider_status": "error"
     },
     "287ebd8a412a0a224d534c90": {
-      "status": "submitted",
+      "status": "failed_review_required",
       "caption": "🇱🇰 ඩෙංගු ගැන බය හිතෙන අනාවරණයක්\n\nකල්මුණේ සෞඛ්‍ය කලාපය තුළ පවතින ඩෙංගු වසංගත තත්ත්වය නිසි පරිදි පාලනය නොකළහොත්, එය අම්පාර, මොණරාගල සහ මඩකලපුව යන දිස්ත්‍රික්ක වෙත පැතිර යාමේ දැඩි අවදානමක් පවතින බව සෞඛ්‍ය සේවා අධ්‍යක්ෂ ජනරාල් වෛද්‍ය අසේල ගුණවර්ධන මහතා අනතුරු අඟවනවා. කල්මුණේ ප්‍රාදේශීය සෞඛ්‍ය සේවා අධ්‍යක්ෂ කාර්යාලයේ පැවති විශේෂ ප්‍රගති සමාලෝචන රැස්වීමේදී අදහස් දක්වමින් ඒ මහතා මේ බව සඳහන් කළා.\n\n🕒 2026-12-27 21:15\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798405389.2156994,
+      "checked_at": 1798406973.124324,
       "post_id": "6b317d024276e63d63b3b7cc",
-      "provider_status": "sending"
+      "provider_status": "error"
+    },
+    "5f71e50ff573651a544d9d36": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 විරෝධතා තවත් දරුණු වෙයි – ෂාරුක් ඛාන්ට ගිනි තබයි\n\nබොලිවුඩ් සුපිරි නළු ෂාරුක් ඛාන් රංගනයෙන් දායක වන ‘කිංග්’ නවතම චිත්‍රපටයට එරෙහි විරෝධතා තවදුරටත් තීව්‍ර වී තිබෙනවා. මෙම චිත්‍රපටයේ ඇතලත් හින්දු ආගමික උත්සවයක් වන ‘දුර්ගා පූජා’ පසුබිම් කරගනිමින්, දුර්ගා දෙවඟන මෙන් සැරසුණු කාන්තාවන් පිරිසක් ත්‍රිශූල අතැතිව සටන් කරන දර්ශනයකින් හින්දු ආගමික හැඟීම්වලට අපහාසයක් වූ බවටයි විරෝධතාකරුවන් සහ ඇතැම් ඉන්දීය දේශපාලනඥයින් ද චෝදනා කරන්නේ.\n\n🕒 2026-12-27 21:04\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798406977.744266,
+      "post_id": "6b3183407b4f623d929e7e90",
+      "provider_status": "error"
+    },
+    "3391f3dbc2fa1445df21fa98": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 පූනේ පිටියේදී ඉන්දීය පිතිකරුවන්ගෙන් දැවැන්ත ප්‍රහාරයක් – ශ්‍රී ලංකාවට ලකුණු 260ක ඉලක්කයක්\n\nඉන්දියාව සහ ශ්‍රී ලංකාව අතර පැවැත්වෙන තුන්වන සහ අවසන් පන්දුවාර විස්සයි විස්ස ක්‍රිකට් තරගය මේ වන විට ඉන්දියාවේ පූනේහි මහාරාෂ්ට්‍ර ක්‍රිකට් සංගම් ක්‍රීඩාංගණයේදී පැවැත්වෙනවා. තරගයේ කාසියේ වාසිය දිනා පළමුවෙන් පන්දුවට පහර දුන් ඉන්දීය කණ්ඩායම නියමිත පන්දුවාර විස්ස අවසානයේ කඩුලු 6ක් දැවී ලකුණු 259ක දැවැන්ත ලකුණු පුවරුවක් නිර්මාණය කළා.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-27 20:53\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798406982.3983183,
+      "post_id": "6b318345ff2c8162da8f65ba",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -74682,7 +74696,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798399164.0053477,
+      "checked_at": 1798406982.8365667,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -75682,7 +75696,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798399178.7704287,
+      "checked_at": 1798406989.1997294,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -79018,37 +79032,43 @@
       "thumbnail": "set"
     },
     "1240234127882fb52098fcd2": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798405445.1464393,
+      "checked_at": 1798406995.345434,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "bBgxi3capa8",
       "submitted_at": 1798405445.0240593,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/bBgxi3capa8",
+      "thumbnail": "set"
     },
     "19fd136366681fd81837675a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798405453.9066317,
+      "checked_at": 1798406999.2026594,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "mNe1T0q-cgs",
       "submitted_at": 1798405453.8004987,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/mNe1T0q-cgs",
+      "thumbnail": "set"
     },
     "33a96c5cd603713150446d89": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798405463.6544764,
+      "checked_at": 1798407002.6091135,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "O9gFcKd2MLI",
       "submitted_at": 1798405463.470774,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/O9gFcKd2MLI",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
