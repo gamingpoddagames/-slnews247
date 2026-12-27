@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798356386.5208604,
+  "checked_at": 1798363949.354487,
   "configured_feeds": 26,
   "sources": [
     {
@@ -38,7 +38,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 9
+      "fresh_sinhala": 11
     },
     {
       "source": "Lankadeepa Business",

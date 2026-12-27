@@ -38831,6 +38831,29 @@
         }
       },
       "uncertain": {}
+    },
+    "f698846158d246a48b069981": {
+      "article": {
+        "id": "f698846158d246a48b069981",
+        "title_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරයට ආ අයියා මලෝ අල්ලයි",
+        "summary_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරය ගතව සිටින පියා බැලීම සඳහා පැමිණ සිටි 23 හැවිරිදි තරුණයකු හා ඔහුගේ 19 හැවිරිදි සහෝදරයා අත්අඩංගුවට ගත් බව බොරැල්ල පොලිසිය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-වෙස්ගෙන-බන්ධනාගාරයට-ආ-අයියා-මලෝ-අල්ලයි/1-702628",
+        "source": "Lankadeepa Latest",
+        "published": 1798360980
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3409",
+          "at": 1798363949.354487,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133187443318605",
+          "at": 1798363949.354487,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -38852,7 +38875,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798356386.5208604,
+  "last_scan_at": 1798363949.354487,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -63293,8 +63316,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798347420
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798363949.354487,
+      "facebook_receipt": {
+        "id": "3102519776806889",
+        "story_accepted": true,
+        "at": 1798363949.354487
+      }
     },
     "ea0f2a8d602b2c58c74cafdf": {
       "at": 1798356386.5208604,
@@ -63306,8 +63339,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798345260
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798363949.354487,
+      "facebook_receipt": {
+        "id": "2661794147620143",
+        "story_accepted": true,
+        "at": 1798363949.354487
+      }
     },
     "47e0aedd30e8307cfadab6e4": {
       "at": 1798356386.5208604,
@@ -63336,6 +63379,29 @@
       "destinations": {
         "telegram": "accepted",
         "facebook": "accepted"
+      }
+    },
+    "f698846158d246a48b069981": {
+      "at": 1798363949.354487,
+      "article": {
+        "id": "f698846158d246a48b069981",
+        "title_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරයට ආ අයියා මලෝ අල්ලයි",
+        "summary_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරය ගතව සිටින පියා බැලීම සඳහා පැමිණ සිටි 23 හැවිරිදි තරුණයකු හා ඔහුගේ 19 හැවිරිදි සහෝදරයා අත්අඩංගුවට ගත් බව බොරැල්ල පොලිසිය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-වෙස්ගෙන-බන්ධනාගාරයට-ආ-අයියා-මලෝ-අල්ලයි/1-702628",
+        "source": "Lankadeepa Latest",
+        "published": 1798360980
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798363949.354487,
+      "facebook_receipt": {
+        "id": "1931605851604374",
+        "story_accepted": true,
+        "at": 1798363949.354487
       }
     }
   },
@@ -71515,6 +71581,53 @@
       },
       "status": "queued",
       "queued_at": 1798356386.5208604
+    },
+    "ed97c2e27597b63f1ee79a61": {
+      "article": {
+        "id": "ed97c2e27597b63f1ee79a61",
+        "title_si": "දරුවා පාසලට ගන්න මවගෙන් ලිංගික අල්ලස් ඉල්ලූවැයි විදුහල්පති මාට්ටු",
+        "summary_si": "පළමු වසරේ සිසුවකු පාසලට ඇතුළත් කිරීමට කාන්තාවකගෙන් ලිංගික අල්ලස් ඉල්ලූ බව කියන වලස්මුල්ල අධ්‍යාපන කලාපයට අයත් ප්‍රාථමික විදුහලක විදුහල්පති වරයෙක් වලස්මුල්ල පොලිසියේ නිළධාරින් විසින් අත් අඩංගුවට ගනු ලැබීය .",
+        "link": "https://www.lankadeepa.lk/latest_news/දරුවා-පාසලට-ගන්න-මවගෙන්-ලිංගික-අල්ලස්-ඉල්ලූවැයි-විදුහල්පති-මාට්ටු/1-702622",
+        "source": "Lankadeepa Latest",
+        "published": 1798347420
+      },
+      "status": "queued",
+      "queued_at": 1798363949.354487
+    },
+    "ea0f2a8d602b2c58c74cafdf": {
+      "article": {
+        "id": "ea0f2a8d602b2c58c74cafdf",
+        "title_si": "කල්මුණේ ඩෙංගු පාලනය නොකලොත් දිස්ත්‍රික්ක තුනක් අවදානමේ",
+        "summary_si": "කල්මුණේ ඩෙංගු පාලනය නොකළහොත් අසල්වැසි දිස්ත්‍රික්ක තුනකට දැඩි අවදානමක් මතු විය හැකි බව සෞඛ්‍ය සේවා අධ්‍යක්ෂ ජනරාල් වෛද්‍ය අසේල ගුණවර්ධන මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කල්මුණේ-ඩෙංගු-පාලනය-නොකලොත්-දිස්ත්‍රික්ක-තුනක්-අවදානමේ/1-702621",
+        "source": "Lankadeepa Latest",
+        "published": 1798345260
+      },
+      "status": "queued",
+      "queued_at": 1798363949.354487
+    },
+    "29fed57a5486cde2a3b1ca66": {
+      "article": {
+        "id": "29fed57a5486cde2a3b1ca66",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798356386.5208604
+      },
+      "status": "queued",
+      "queued_at": 1798363949.354487
+    },
+    "f698846158d246a48b069981": {
+      "article": {
+        "id": "f698846158d246a48b069981",
+        "title_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරයට ආ අයියා මලෝ අල්ලයි",
+        "summary_si": "පොලිස් වෙස්ගෙන බන්ධනාගාරය ගතව සිටින පියා බැලීම සඳහා පැමිණ සිටි 23 හැවිරිදි තරුණයකු හා ඔහුගේ 19 හැවිරිදි සහෝදරයා අත්අඩංගුවට ගත් බව බොරැල්ල පොලිසිය සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-වෙස්ගෙන-බන්ධනාගාරයට-ආ-අයියා-මලෝ-අල්ලයි/1-702628",
+        "source": "Lankadeepa Latest",
+        "published": 1798360980
+      },
+      "status": "queued",
+      "queued_at": 1798363949.354487
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -73391,17 +73504,33 @@
       "provider_status": "error"
     },
     "6236853fabf42c7adde47cde": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - ගිගුරුම් සහිත වැසි (අද)\n\nගොඩබිම් ප්‍රදේශ සඳහා: පහත සඳහන් ප්‍රදේශවල සවස් කාලයේ දී හෝ රාත්‍රී කාලයේ දී තැනින් තැන ගිගුරුම් සහිත වැසි සමඟ ප්‍රබල අකුණු ඇතිවීමේ වැඩි හැකියාවක් පවතී. ඇතැම් ස්ථානවලට මි. මී. 50 ට වැඩි තරමක තද වැසි ඇති විය හැක. මුහුදු ප්‍රදේශ සඳහා: ගිගුරුම් සහිත වැසි ඇති වන විට මුහුදු ප්‍රදේශ වල තාවකාලිකව පැයට කිලෝමීටර් 60-70 ක පමණ තද සුළං සහ ඉතා රළු මුහුදු තත්ත්වයක් ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු වන්නේ (දක්වා): 27 දෙසැම්බර් 2026, 11:30 PM.\n\n🕒 2026-12-27 12:43\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798356704.551413,
+      "checked_at": 1798364148.6271389,
       "post_id": "6b30bed63b7750b7ea5b4652",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723883178804448564"
     },
     "69cbdc3c7380919dccc77d98": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අ‘පුර රෝහලට නවක වෛද්‍යවරු 47ක් පත්වෙති\n\nඅනුරාධපුර ශික්ෂණ රෝහලට පත්වීම් ලැබූ නවක වෛද්‍ය නිලධාරීහු 47 දෙනෙක් සේවයට එක්වෙති.\n\n🕒 2026-12-27 12:19\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798356717.1243622,
+      "checked_at": 1798364149.0813866,
       "post_id": "6b30bee208ffecf39ed2669f",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723883201386663220"
+    },
+    "f698846158d246a48b069981": {
+      "status": "submitted",
+      "caption": "🇱🇰 පොලිස් වෙස්ගෙන බන්ධනාගාරයට ආ අයියා මලෝ අල්ලයි\n\nපොලිස් වෙස්ගෙන බන්ධනාගාරය ගතව සිටින පියා බැලීම සඳහා පැමිණ සිටි 23 හැවිරිදි තරුණයකු හා ඔහුගේ 19 හැවිරිදි සහෝදරයා අත්අඩංගුවට ගත් බව බොරැල්ල පොලිසිය සඳහන් කරයි.\n\n🕒 2026-12-27 14:13\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798364161.759554,
+      "post_id": "6b30dbf7099bea9d03f22946",
+      "provider_status": "sending"
+    },
+    "f001b2bcbb9be611273ab1e7": {
+      "status": "submitted",
+      "caption": "🇱🇰 සැපරියෙන් ගොස් අයිස් බෙදලා\n\nලොකේෂන් ක්‍රමේට අයිස් සහ හෙරොයින් මත්ද්‍රව්‍ය බෙදා හරින අයකු අත්අඩංගුවට ගත් බව පොලිසිය කියයි.\n\n🕒 2026-12-27 12:10\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798364176.4840794,
+      "post_id": "6b30dc067ef1858d8506894f",
       "provider_status": "sending"
     }
   },
@@ -73552,7 +73681,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798340478.4737759,
+      "checked_at": 1798364176.9595335,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -74552,7 +74681,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798340486.393685,
+      "checked_at": 1798364197.177666,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -77628,34 +77757,73 @@
       "thumbnail": "set"
     },
     "29fed57a5486cde2a3b1ca66": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798356753.2538357,
+      "checked_at": 1798364216.7751815,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "EIml2z2zOGw",
       "submitted_at": 1798356753.0862541,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/EIml2z2zOGw",
+      "thumbnail": "set"
     },
     "6236853fabf42c7adde47cde": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798356763.510058,
+      "checked_at": 1798364222.0885675,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "A9Y2DP_fx2M",
       "submitted_at": 1798356763.345313,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/A9Y2DP_fx2M",
+      "thumbnail": "set"
+    },
+    "69cbdc3c7380919dccc77d98": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798364227.3552313,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xQR32qxz-tI",
+      "submitted_at": 1798356772.5470247,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xQR32qxz-tI",
+      "thumbnail": "set"
+    },
+    "f698846158d246a48b069981": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798364243.1589327,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "vlthlPJWibs",
+      "submitted_at": 1798364242.9934337,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "69cbdc3c7380919dccc77d98": {
+    "f001b2bcbb9be611273ab1e7": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798356772.7196145,
+      "checked_at": 1798364252.4037576,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "xQR32qxz-tI",
-      "submitted_at": 1798356772.5470247,
+      "post_id": "QRmOm7J1ecE",
+      "submitted_at": 1798364252.2362823,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ed97c2e27597b63f1ee79a61": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798364262.514432,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "iKq4pyQ8K5M",
+      "submitted_at": 1798364262.3487465,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
