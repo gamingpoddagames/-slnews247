@@ -39220,7 +39220,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798391359.6033697,
+  "last_scan_at": 1798398861.0842574,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -64002,8 +64002,18 @@
         "source": "Neth News",
         "published": 1798385679
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798398861.0842574,
+      "facebook_receipt": {
+        "id": "1752887713219674",
+        "story_accepted": true,
+        "at": 1798398861.0842574
+      }
     },
     "3391f3dbc2fa1445df21fa98": {
       "at": 1798389512.0976727,
@@ -64015,8 +64025,18 @@
         "source": "Neth News",
         "published": 1798385000
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798398861.0842574,
+      "facebook_receipt": {
+        "id": "1210982371427476",
+        "story_accepted": true,
+        "at": 1798398861.0842574
+      }
     },
     "e01c36f8854a3a6bcc0c1643": {
       "at": 1798391359.6033697,
@@ -64028,8 +64048,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798384860
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798398861.0842574,
+      "facebook_receipt": {
+        "id": "1039676415882006",
+        "story_accepted": true,
+        "at": 1798398861.0842574
+      }
     },
     "1240234127882fb52098fcd2": {
       "at": 1798391359.6033697,
@@ -72388,6 +72418,42 @@
       },
       "status": "queued",
       "queued_at": 1798391359.6033697
+    },
+    "5f71e50ff573651a544d9d36": {
+      "article": {
+        "id": "5f71e50ff573651a544d9d36",
+        "title_si": "විරෝධතා තවත් දරුණු වෙයි – ෂාරුක් ඛාන්ට ගිනි තබයි",
+        "summary_si": "බොලිවුඩ් සුපිරි නළු ෂාරුක් ඛාන් රංගනයෙන් දායක වන ‘කිංග්’ නවතම චිත්‍රපටයට එරෙහි විරෝධතා තවදුරටත් තීව්‍ර වී තිබෙනවා. මෙම චිත්‍රපටයේ ඇතලත් හින්දු ආගමික උත්සවයක් වන ‘දුර්ගා පූජා’ පසුබිම් කරගනිමින්, දුර්ගා දෙවඟන මෙන් සැරසුණු කාන්තාවන් පිරිසක් ත්‍රිශූල අතැතිව සටන් කරන දර්ශනයකින් හින්දු ආගමික හැඟීම්වලට අපහාසයක් වූ බවටයි විරෝධතාකරුවන් සහ ඇතැම් ඉන්දීය දේශපාලනඥයින් ද චෝදනා කරන්නේ. මේ හේතුවෙන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b7%80%e0%b7%92%e0%b6%bb%e0%b7%9d%e0%b6%b0%e0%b6%ad%e0%b7%8f-%e0%b6%ad%e0%b7%80%e0%b6%ad%e0%b7%8a-%e0%b6%af%e0%b6%bb%e0%b7%94%e0%b6%ab%e0%b7%94-%e0%b7%80%e0%b7%99%e0%b6%ba%e0%b7%92-%e0%b7%82/",
+        "source": "Neth News",
+        "published": 1798385679
+      },
+      "status": "queued",
+      "queued_at": 1798398861.0842574
+    },
+    "3391f3dbc2fa1445df21fa98": {
+      "article": {
+        "id": "3391f3dbc2fa1445df21fa98",
+        "title_si": "පූනේ පිටියේදී ඉන්දීය පිතිකරුවන්ගෙන් දැවැන්ත ප්‍රහාරයක් – ශ්‍රී ලංකාවට ලකුණු 260ක ඉලක්කයක්",
+        "summary_si": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර පැවැත්වෙන තුන්වන සහ අවසන් පන්දුවාර විස්සයි විස්ස ක්‍රිකට් තරගය මේ වන විට ඉන්දියාවේ පූනේහි මහාරාෂ්ට්‍ර ක්‍රිකට් සංගම් ක්‍රීඩාංගණයේදී පැවැත්වෙනවා. තරගයේ කාසියේ වාසිය දිනා පළමුවෙන් පන්දුවට පහර දුන් ඉන්දීය කණ්ඩායම නියමිත පන්දුවාර විස්ස අවසානයේ කඩුලු 6ක් දැවී ලකුණු 259ක දැවැන්ත ලකුණු පුවරුවක් නිර්මාණය කළා. ඉන්දීය ඉනිමට අතිශය ප්‍රවේගකාරී ආරම්භයක් ලබා දුන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b4%e0%b7%96%e0%b6%b1%e0%b7%9a-%e0%b6%b4%e0%b7%92%e0%b6%a7%e0%b7%92%e0%b6%ba%e0%b7%9a%e0%b6%af%e0%b7%93-%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%93%e0%b6%ba-%e0%b6%b4%e0%b7%92%e0%b6%ad/",
+        "source": "Neth News",
+        "published": 1798385000
+      },
+      "status": "queued",
+      "queued_at": 1798398861.0842574
+    },
+    "e01c36f8854a3a6bcc0c1643": {
+      "article": {
+        "id": "e01c36f8854a3a6bcc0c1643",
+        "title_si": "ලංකාවට ලකුණු 260ක ඉලකකයක්",
+        "summary_si": "ශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර පැවැත්වෙන තෙවැනි හා අවසන් විස්සයි20 තරගයේ මුලින්ම පන්දුවට පහරදුන් ඉන්දීය කණඩායම කඩුලු 6ට ලකුණු 259ක් රැස් කිරීමට සමත්විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංකාවට-ලකුණු-260ක-ඉලකකයක්/1-702634",
+        "source": "Lankadeepa Latest",
+        "published": 1798384860
+      },
+      "status": "queued",
+      "queued_at": 1798398861.0842574
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -74358,11 +74424,12 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724025421951470868"
     },
     "9652197a43431f59c1de8c81": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 නාමල්ට සෙත් පතන්න ආගමික වැඩසටහන් සීයක්\n\nරිමාන්ඩ් බන්ධනාගාරගතව සිටින සිටින ශ්‍රී ලංකා පොදුජන පෙරමුණේ ජාතික සංවිධායක පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ මහතාටත් රටටත් සෙත් පතා සර්ව ආගමික වැඩසටහන් සියයක් රටපුරා පැවැත්වීමට නියමිත බව පාර්ලිමේන්තු මන්ත්‍රී ඩී. වී චානක මහතා පැවසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-27 21:45\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798391625.1655118,
+      "checked_at": 1798399134.199279,
       "post_id": "6b31473e3e18cd5004c6e08e",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724033163697098036"
     },
     "f8d365f0e78e8f57edcc1482": {
       "status": "failed_review_required",
@@ -74370,6 +74437,20 @@
       "checked_at": 1798391628.6691246,
       "post_id": "6b31474bcd21efd262a7228b",
       "provider_status": "error"
+    },
+    "e01c36f8854a3a6bcc0c1643": {
+      "status": "submitted",
+      "caption": "🇱🇰 ලංකාවට ලකුණු 260ක ඉලකකයක්\n\nශ්‍රී ලංකා කණ්ඩායම හා ඉන්දීය කණ්ඩායම අතර පැවැත්වෙන තෙවැනි හා අවසන් විස්සයි20 තරගයේ මුලින්ම පන්දුවට පහරදුන් ඉන්දීය කණඩායම කඩුලු 6ට ලකුණු 259ක් රැස් කිරීමට සමත්විය.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-27 20:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798399147.106508,
+      "post_id": "6b3164a065381f754b54da15",
+      "provider_status": "sending"
+    },
+    "55287c3e1f59ca173a9c93d4": {
+      "status": "submitted",
+      "caption": "🇱🇰 කුරුණෑගල ටියුෂන් පන්ති ගුරුවරයාගේ ගෙට හොරු පනිති\n\nතොරතුරු තාක්ෂණය පිළිබඳව පෞද්ගලික පන්ති පවත්වන වදාකඩ සැවැන්දන ප්‍රදේශයේ පිහිටි ගුරුවරයකුගේ නිවසට කඩා වැදුණු උල් ආයුද වලින් සන්නද්ධ පස් දෙනකුගෙන් සමන්විත කල්ලියක් ලක්ෂ ගණනක් වටිනා රන් භාණ්ඩ ඇතුළු දේපොළ කොල්ල කාගෙන පළා ගොස් ඇතැයි කුරුණෑගල , වීරඹුගෙදර පොලිසිය සඳහන් කරයි.\n\n🕒 2026-12-27 21:27\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798399163.5974545,
+      "post_id": "6b3164b065381f754b54defb",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -74519,7 +74600,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798389823.6701946,
+      "checked_at": 1798399164.0053477,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -75519,7 +75600,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798389874.66818,
+      "checked_at": 1798399178.7704287,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -78777,34 +78858,73 @@
       "thumbnail": "set"
     },
     "f8d365f0e78e8f57edcc1482": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798391677.1958375,
+      "checked_at": 1798399192.7184584,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "kSRY9nphrxg",
       "submitted_at": 1798391677.0416303,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/kSRY9nphrxg",
+      "thumbnail": "set"
     },
     "55287c3e1f59ca173a9c93d4": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798391687.225739,
+      "checked_at": 1798399198.1687348,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "cqHn9Grn038",
       "submitted_at": 1798391687.0077662,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/cqHn9Grn038",
+      "thumbnail": "set"
+    },
+    "287ebd8a412a0a224d534c90": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798399201.7677245,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zGa1hFT1rr4",
+      "submitted_at": 1798391698.8129613,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/zGa1hFT1rr4",
+      "thumbnail": "set"
+    },
+    "5f71e50ff573651a544d9d36": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798399221.2771707,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "HdawJ_rKF0c",
+      "submitted_at": 1798399221.1255474,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "287ebd8a412a0a224d534c90": {
+    "3391f3dbc2fa1445df21fa98": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798391698.9954102,
+      "checked_at": 1798399234.2344775,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "zGa1hFT1rr4",
-      "submitted_at": 1798391698.8129613,
+      "post_id": "9qFV2WZw3OI",
+      "submitted_at": 1798399234.0774498,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "e01c36f8854a3a6bcc0c1643": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798399245.0743089,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "tMHABbCGK3Q",
+      "submitted_at": 1798399244.9183316,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
