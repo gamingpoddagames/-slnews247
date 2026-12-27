@@ -38875,7 +38875,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798366528.0841076,
+  "last_scan_at": 1798368057.6166127,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -73566,11 +73566,12 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723916669386607924"
     },
     "ea0f2a8d602b2c58c74cafdf": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 කල්මුණේ ඩෙංගු පාලනය නොකලොත් දිස්ත්‍රික්ක තුනක් අවදානමේ\n\nකල්මුණේ ඩෙංගු පාලනය නොකළහොත් අසල්වැසි දිස්ත්‍රික්ක තුනකට දැඩි අවදානමක් මතු විය හැකි බව සෞඛ්‍ය සේවා අධ්‍යක්ෂ ජනරාල් වෛද්‍ය අසේල ගුණවර්ධන මහතා පැවසීය.\n\n🕒 2026-12-27 09:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798364518.3975666,
+      "checked_at": 1798368069.131503,
       "post_id": "6b30dd5bcd21efd2627d3fa3",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7723916747513842945"
     },
     "47e0aedd30e8307cfadab6e4": {
       "status": "failed_review_required",
@@ -73734,7 +73735,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798364176.9595335,
+      "checked_at": 1798368069.6225433,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -74734,7 +74735,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798364197.177666,
+      "checked_at": 1798368087.0517168,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
