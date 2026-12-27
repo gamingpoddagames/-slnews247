@@ -38714,7 +38714,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798329099.6514742,
+  "last_scan_at": 1798334623.5994534,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -62071,8 +62071,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798258980
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798334623.5994534,
+      "facebook_receipt": {
+        "id": "2376362757093875",
+        "story_accepted": true,
+        "at": 1798334623.5994534
+      }
     },
     "cb21bbd7a831ac2d52bc3bb6": {
       "at": 1798265469.8158739,
@@ -62084,8 +62094,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798258740
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798334623.5994534,
+      "facebook_receipt": {
+        "id": "1447563227585181",
+        "story_accepted": true,
+        "at": 1798334623.5994534
+      }
     },
     "0c89336018bb230f5bfbe6ca": {
       "at": 1798265469.8158739,
@@ -62097,8 +62117,18 @@
         "source": "Neth News",
         "published": 1798258566
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798334623.5994534,
+      "facebook_receipt": {
+        "id": "1841568653732359",
+        "story_accepted": true,
+        "at": 1798334623.5994534
+      }
     },
     "8c10728499a9e32f164f9e6a": {
       "at": 1798265469.8158739,
@@ -62968,6 +62998,22 @@
         "id": "1494188982914406",
         "story_accepted": true,
         "at": 1798314319.4586475
+      }
+    },
+    "3aa4b5bdf3e66f49d819c268": {
+      "article": {
+        "id": "3aa4b5bdf3e66f49d819c268",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798334623.5994534
+      },
+      "at": 1798334623.5994534,
+      "format": "original_news_reel",
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
       }
     }
   },
@@ -70992,6 +71038,42 @@
       },
       "status": "queued",
       "queued_at": 1798329099.6514742
+    },
+    "0687d99cb01499ade147e4d1": {
+      "article": {
+        "id": "0687d99cb01499ade147e4d1",
+        "title_si": "රටපුරා තැන තැන සුනාමි සමරුම්",
+        "summary_si": "සුනාමි ඛේදවාචකය සිදුව වසර 22 ක් සපිරිම නිමිත්තෙන් රට පුරා විවිධ ප්‍රදේශවල සැමරුම් උත්සව ගණනාවක් සංවිධනය කර තිබුණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/රටපුරා-තැන-තැන-සුනාමි-සමරුම්/1-702599",
+        "source": "Lankadeepa Latest",
+        "published": 1798258980
+      },
+      "status": "queued",
+      "queued_at": 1798334623.5994534
+    },
+    "cb21bbd7a831ac2d52bc3bb6": {
+      "article": {
+        "id": "cb21bbd7a831ac2d52bc3bb6",
+        "title_si": "නීති විරෝධිව ගෙනා යතුරු පැදි සමග දෙකක් සැකපිට",
+        "summary_si": "ජා ඇල ප්‍රදේශයේ සිදු කළ වැටලීමකදී නීති විරෝධී ලෙස මෙරටට ගෙන්වා එකලස් කළ බවට සැක කෙරෙන අධි ධාරිතාවයෙන් යුතු යතුරු පැදි 08 ක් සහ එකලස් කිරීමට සූදානම් කර තිබූ යතුරු පැදි කොටස් ඇතුළත් පෙට්ටි 09 ක් සමඟ සැකකරුවන් දෙදෙනෙකු අත්අඩංගුවට ගත් බව පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නීති-විරෝධිව-ගෙනා-යතුරු-පැදි-සමග-දෙකක්-සැකපිට/1-702598",
+        "source": "Lankadeepa Latest",
+        "published": 1798258740
+      },
+      "status": "queued",
+      "queued_at": 1798334623.5994534
+    },
+    "0c89336018bb230f5bfbe6ca": {
+      "article": {
+        "id": "0c89336018bb230f5bfbe6ca",
+        "title_si": "ඉන්දුනීසියාවේ භූ කම්පනයක් – ශ්‍රී ලංකාවට කිසිදු අවදානමක් නැහැ",
+        "summary_si": "ඉන්දුනීසියාවේ සුලවේසි දූපතට ආසන්න මුහුදු ප්‍රදේශයේ රික්ටර් මාපක 5. 5ක භූ කම්පනයක් සිදුව තිබෙනවා. අද අලුයම සිදුවූ එම භු කම්පනයේ කේන්ද්‍රය ටිනොම්බෝ ප්‍රදේශයට ආසන්න වෙරළ තීරයේ සටහන් වී ඇති බවත් අවට කලාපයට කම්පන බලපෑම් එල්ල වී ඇති බවත් විදෙස් මාධ්‍ය පවසනවා. කෙසේවෙතත් එම භූ කම්පනයෙන් ශ්‍රී ලංකාවට කිසිදු සුනාමි අවදානමක් නොමැති බවයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පැවසුවේ.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af%e0%b7%94%e0%b6%b1%e0%b7%93%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b7%80%e0%b7%9a-%e0%b6%b7%e0%b7%96-%e0%b6%9a%e0%b6%b8%e0%b7%8a%e0%b6%b4%e0%b6%b1%e0%b6%ba-3/",
+        "source": "Neth News",
+        "published": 1798258566
+      },
+      "status": "queued",
+      "queued_at": 1798334623.5994534
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -72859,6 +72941,13 @@
       "checked_at": 1798329375.1862226,
       "post_id": "6b30541d37f76de5f0aee08a",
       "provider_status": "error"
+    },
+    "3aa4b5bdf3e66f49d819c268": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2026-12-27 06:53\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798334884.9624584,
+      "post_id": "6b3069a3c0bef71c6900bb7c",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -73008,7 +73097,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798326804.94988,
+      "checked_at": 1798334885.3260264,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -74008,7 +74097,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798326810.6601527,
+      "checked_at": 1798334905.3118086,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -77069,6 +77158,17 @@
       "processing_status": "succeeded",
       "post_url": "https://www.youtube.com/shorts/OAsExe8YNdA",
       "thumbnail": "set"
+    },
+    "3aa4b5bdf3e66f49d819c268": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798334936.282656,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "mMdJMfMCN1U",
+      "submitted_at": 1798334936.1549919,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
     }
   },
   "event_photo_owners": {
