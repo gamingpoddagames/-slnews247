@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798426045.6743824,
+  "checked_at": 1798442782.8131597,
   "configured_feeds": 26,
   "sources": [
     {
@@ -7,9 +7,8 @@
       "feed_url": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "attempts": 1,
       "http": 200,
-      "entries": 0,
-      "fresh_sinhala": 0,
-      "error": "empty_or_invalid_feed"
+      "entries": 1,
+      "fresh_sinhala": 1
     },
     {
       "source": "Ada Derana Sinhala",
@@ -39,7 +38,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 12
+      "fresh_sinhala": 11
     },
     {
       "source": "Lankadeepa Business",
@@ -125,7 +124,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 4
     },
     {
       "source": "Lankadeepa Politics",
@@ -149,7 +148,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 5
     },
     {
       "source": "Neth Politics",
@@ -157,7 +156,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 9,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 2
     },
     {
       "source": "Siyatha Sports",
