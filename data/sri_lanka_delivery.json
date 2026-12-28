@@ -39393,7 +39393,19 @@
         "source": "Divaina",
         "published": 1798415040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3461",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395643318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "a3916042c42ad996571956ce": {
       "article": {
@@ -39404,7 +39416,19 @@
         "source": "Divaina",
         "published": 1798415040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3462",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395727318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "16c755eaf5aaa65162cd2fb6": {
       "article": {
@@ -39415,7 +39439,88 @@
         "source": "Neth News",
         "published": 1798414153
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3463",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395835318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "0039858679c54fa73e447f50": {
+      "article": {
+        "id": "0039858679c54fa73e447f50",
+        "title_si": "අවසන් සටන පැරදුණත් ශ්‍රී ලංකාවෙන් ඉන්දියාවට මතක හිටින සටනක්",
+        "summary_si": "ඉන්දියාව සමග පැවති අවසන් පන්දුවාර විස්ස තරඟයේදී අවසන් මොහොතේ පරාජය වුවද තරඟයේදී ඉන්දියාවට ප්‍රබල සටනක් ලබාදීමට ශ්‍රී ලංකා පිතිකරුවන් සමත් වුණා. තරඟය පැවැත්වුණේ පූනේහිදීයි. මෙහිදී තරඟය ජයගැනීමට ශ්‍රී ලංකාවට ලකුණු 260ක දැවැන්ත ඉලක්කයක් හඹා යාමට සිදුවුණා. එසේ තිබියදීත් බලාපොරොත්තු සහගත පිතිහරඹයක යෙදුණු ශ්‍රී ලංකා පිතිකරුවන් ලකුණු 242ක් ලබාගත්තා. ඒ අනුව ඔවුන් තරඟය පරාජය වූයේ ලකුණු ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%80%e0%b7%83%e0%b6%b1%e0%b7%8a-%e0%b7%83%e0%b6%a7%e0%b6%b1-%e0%b6%b4%e0%b7%90%e0%b6%bb%e0%b6%af%e0%b7%94%e0%b6%ab%e0%b6%ad%e0%b7%8a-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798420681
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3458",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395385318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "16327040efcddd0be1759320": {
+      "article": {
+        "id": "16327040efcddd0be1759320",
+        "title_si": "දෙහිවල වෙඩි තැබීමෙන් මියගිය කාන්තාව ගැන අනාවරණයක්",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමකින් බරපතල තුවාල ලැබූ කාන්තාවක් ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එම කාන්තාව ආපන ශාලාවකින් ඊයේ රාත්‍රි ආප්ප මිලදී ගෙන යලි නිවස බලා යමින් සිටි අවස්ථාවේ වෙඩි ප්‍රහාරයට ලක්ව ඇති බවයි පොලීසිය පැවසුවේ. එහිදී බරපතල තුවාල ලැබූ එම කාන්තාව කළුබෝවිල රෝහලට ඇතුළත් කිරීමෙන් පසු ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එලෙස ජීවිතක්‍ෂයට පත්ව ඇත්තේ මල්වත්ත ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80%e0%b6%bd-%e0%b7%80%e0%b7%99%e0%b6%a9%e0%b7%92-%e0%b6%ad%e0%b7%90%e0%b6%b6%e0%b7%93%e0%b6%b8%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798420377
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3459",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395463318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "article": {
+        "id": "9176ec5d8219b7d659ca0d71",
+        "title_si": "දෙහිවල වෙඩි තැබීමකින් කතක් මරුට",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේදී ඊයේ (27) රාත්‍රියේ කළ වෙඩිතැබීමකින් තුවාල ලැබූ කාන්තාවක් ජීවිතක්ෂයට පත්වූ බව දෙහිවල පොලිසිය පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙහිවල-වෙඩි-තැබීමකින්-කතක්-මරුට/1-702657",
+        "source": "Lankadeepa Latest",
+        "published": 1798419600
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3460",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133395553318605",
+          "at": 1798420774.3978422,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -39437,7 +39542,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798418538.333931,
+  "last_scan_at": 1798420774.3978422,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -64470,6 +64575,114 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "0039858679c54fa73e447f50": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "0039858679c54fa73e447f50",
+        "title_si": "අවසන් සටන පැරදුණත් ශ්‍රී ලංකාවෙන් ඉන්දියාවට මතක හිටින සටනක්",
+        "summary_si": "ඉන්දියාව සමග පැවති අවසන් පන්දුවාර විස්ස තරඟයේදී අවසන් මොහොතේ පරාජය වුවද තරඟයේදී ඉන්දියාවට ප්‍රබල සටනක් ලබාදීමට ශ්‍රී ලංකා පිතිකරුවන් සමත් වුණා. තරඟය පැවැත්වුණේ පූනේහිදීයි. මෙහිදී තරඟය ජයගැනීමට ශ්‍රී ලංකාවට ලකුණු 260ක දැවැන්ත ඉලක්කයක් හඹා යාමට සිදුවුණා. එසේ තිබියදීත් බලාපොරොත්තු සහගත පිතිහරඹයක යෙදුණු ශ්‍රී ලංකා පිතිකරුවන් ලකුණු 242ක් ලබාගත්තා. ඒ අනුව ඔවුන් තරඟය පරාජය වූයේ ලකුණු ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%80%e0%b7%83%e0%b6%b1%e0%b7%8a-%e0%b7%83%e0%b6%a7%e0%b6%b1-%e0%b6%b4%e0%b7%90%e0%b6%bb%e0%b6%af%e0%b7%94%e0%b6%ab%e0%b6%ad%e0%b7%8a-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798420681
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798420774.3978422,
+      "facebook_receipt": {
+        "id": "1863500164694055",
+        "story_accepted": true,
+        "at": 1798420774.3978422
+      }
+    },
+    "16327040efcddd0be1759320": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "16327040efcddd0be1759320",
+        "title_si": "දෙහිවල වෙඩි තැබීමෙන් මියගිය කාන්තාව ගැන අනාවරණයක්",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමකින් බරපතල තුවාල ලැබූ කාන්තාවක් ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එම කාන්තාව ආපන ශාලාවකින් ඊයේ රාත්‍රි ආප්ප මිලදී ගෙන යලි නිවස බලා යමින් සිටි අවස්ථාවේ වෙඩි ප්‍රහාරයට ලක්ව ඇති බවයි පොලීසිය පැවසුවේ. එහිදී බරපතල තුවාල ලැබූ එම කාන්තාව කළුබෝවිල රෝහලට ඇතුළත් කිරීමෙන් පසු ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එලෙස ජීවිතක්‍ෂයට පත්ව ඇත්තේ මල්වත්ත ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80%e0%b6%bd-%e0%b7%80%e0%b7%99%e0%b6%a9%e0%b7%92-%e0%b6%ad%e0%b7%90%e0%b6%b6%e0%b7%93%e0%b6%b8%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798420377
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798420774.3978422,
+      "facebook_receipt": {
+        "id": "1677766121058124",
+        "story_accepted": true,
+        "at": 1798420774.3978422
+      }
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "9176ec5d8219b7d659ca0d71",
+        "title_si": "දෙහිවල වෙඩි තැබීමකින් කතක් මරුට",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේදී ඊයේ (27) රාත්‍රියේ කළ වෙඩිතැබීමකින් තුවාල ලැබූ කාන්තාවක් ජීවිතක්ෂයට පත්වූ බව දෙහිවල පොලිසිය පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙහිවල-වෙඩි-තැබීමකින්-කතක්-මරුට/1-702657",
+        "source": "Lankadeepa Latest",
+        "published": 1798419600
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798420774.3978422,
+      "facebook_receipt": {
+        "id": "1229203296718649",
+        "story_accepted": true,
+        "at": 1798420774.3978422
+      }
+    },
+    "0f4480e262dd89c890dc833c": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "0f4480e262dd89c890dc833c",
+        "title_si": "කුඩු සිද්දික් යළි මෙරටට ගෙන්වා ගැනීමට පාකිස්තානයේ සහාය ඉල්ලයි",
+        "summary_si": "ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාවාරම්කරුවකු බවට චෝදනා එල්ල වී ඇති මොහොමඩ් වසීම් මොහොමඩ් සිද්දීක් හෙවත් “කුඩු සිද්දීක්” යළි ශ්‍රී ලංකාවට ගෙන්වා ගැනීම සඳහා පාකිස්තාන බලධාරීන්ගේ සහාය ලබා ගැනීමට ශ්‍රී ලංකා බලධාරීන් කටයුතු කරමින් සිටින බව පොලිස් ආරංචි මාර්ග පැවසීය.",
+        "link": "https://www.divaina.lk/main-news/123558",
+        "source": "Divaina",
+        "published": 1798415040
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a3916042c42ad996571956ce": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "a3916042c42ad996571956ce",
+        "title_si": "අගනුවර හා ගාලු මුවදොර ආරක්ෂාවට පොලිසියෙන් දෙදහසක්",
+        "summary_si": "කොළඹ නගරයට හා ගාලු මුවදොර ප්‍රදේශයට උත්සව සමයේ විනෝදවීමට හා භාණ්ඩ මිලදී ගැනීමට පැමිණෙන ජනතාවගේ ආරක්ෂාව වෙනුවෙන් පොලිස් නිල ඇඳුමෙන් හා සිවිල් ඇඳුමෙන් සැරසුණු නිලධාරීන් දෙදහසක් පමණ යොදවා ඇතැයි කොළඹ මධ්‍යම කොට්ඨාසය භාර ජ්‍යෙෂ්ඨ පොලිස් අධිකාරි මහේෂ් කුමාරසිංහ මහතා “දිවයින” ට ඊයේ (27 වැනිදා) පැවැසීය.",
+        "link": "https://www.divaina.lk/provincial-news/123560",
+        "source": "Divaina",
+        "published": 1798415040
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "16c755eaf5aaa65162cd2fb6": {
+      "at": 1798420774.3978422,
+      "article": {
+        "id": "16c755eaf5aaa65162cd2fb6",
+        "title_si": "ශ්‍රී ලංකාවට එරෙහිව ඉන්දියාවට පන්දුවාර විස්ස පූර්ණ තරගාවලි ජයක්",
+        "summary_si": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර පැවති තුන්වන විස්සයි විස්ස ක්‍රිකට් තරගයෙන් ලකුණු 17ක ජයක් වාර්තා කිරීමට ඉන්දියානු කණ්ඩායම සමත් වුණා. ඒ අනුව තරග තුනකින් සමන්විත විස්සයි විස්ස තරගාවලිය තරග 3ට 0ක් ලෙස ජය ගැනීමටයි ඉන්දියාව සමත් වුණේ. පූනේහිදී පැවති තරගයේ කාසියේ වාසිය දිනූ ඉන්දියාව පළමුවෙන් පන්දුවට පහර දී නියමිත පන්දුවාර 20 අවසානයේ කඩුලු 6ක් දැවී ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%bd%e0%b6%82%e0%b6%9a%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%91%e0%b6%bb%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80-%e0%b6%89%e0%b6%b1%e0%b7%8a%e0%b6%af/",
+        "source": "Neth News",
+        "published": 1798414153
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -72923,6 +73136,53 @@
       },
       "status": "queued",
       "queued_at": 1798418538.333931
+    },
+    "30dcc16ed6e1158ad0c6f804": {
+      "article": {
+        "id": "30dcc16ed6e1158ad0c6f804",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798418538.333931
+      },
+      "status": "queued",
+      "queued_at": 1798420774.3978422
+    },
+    "0039858679c54fa73e447f50": {
+      "article": {
+        "id": "0039858679c54fa73e447f50",
+        "title_si": "අවසන් සටන පැරදුණත් ශ්‍රී ලංකාවෙන් ඉන්දියාවට මතක හිටින සටනක්",
+        "summary_si": "ඉන්දියාව සමග පැවති අවසන් පන්දුවාර විස්ස තරඟයේදී අවසන් මොහොතේ පරාජය වුවද තරඟයේදී ඉන්දියාවට ප්‍රබල සටනක් ලබාදීමට ශ්‍රී ලංකා පිතිකරුවන් සමත් වුණා. තරඟය පැවැත්වුණේ පූනේහිදීයි. මෙහිදී තරඟය ජයගැනීමට ශ්‍රී ලංකාවට ලකුණු 260ක දැවැන්ත ඉලක්කයක් හඹා යාමට සිදුවුණා. එසේ තිබියදීත් බලාපොරොත්තු සහගත පිතිහරඹයක යෙදුණු ශ්‍රී ලංකා පිතිකරුවන් ලකුණු 242ක් ලබාගත්තා. ඒ අනුව ඔවුන් තරඟය පරාජය වූයේ ලකුණු ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b7%80%e0%b7%83%e0%b6%b1%e0%b7%8a-%e0%b7%83%e0%b6%a7%e0%b6%b1-%e0%b6%b4%e0%b7%90%e0%b6%bb%e0%b6%af%e0%b7%94%e0%b6%ab%e0%b6%ad%e0%b7%8a-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798420681
+      },
+      "status": "queued",
+      "queued_at": 1798420774.3978422
+    },
+    "16327040efcddd0be1759320": {
+      "article": {
+        "id": "16327040efcddd0be1759320",
+        "title_si": "දෙහිවල වෙඩි තැබීමෙන් මියගිය කාන්තාව ගැන අනාවරණයක්",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමකින් බරපතල තුවාල ලැබූ කාන්තාවක් ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එම කාන්තාව ආපන ශාලාවකින් ඊයේ රාත්‍රි ආප්ප මිලදී ගෙන යලි නිවස බලා යමින් සිටි අවස්ථාවේ වෙඩි ප්‍රහාරයට ලක්ව ඇති බවයි පොලීසිය පැවසුවේ. එහිදී බරපතල තුවාල ලැබූ එම කාන්තාව කළුබෝවිල රෝහලට ඇතුළත් කිරීමෙන් පසු ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එලෙස ජීවිතක්‍ෂයට පත්ව ඇත්තේ මල්වත්ත ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%af%e0%b7%99%e0%b7%84%e0%b7%92%e0%b7%80%e0%b6%bd-%e0%b7%80%e0%b7%99%e0%b6%a9%e0%b7%92-%e0%b6%ad%e0%b7%90%e0%b6%b6%e0%b7%93%e0%b6%b8%e0%b7%99%e0%b6%b1%e0%b7%8a-%e0%b6%b8%e0%b7%92%e0%b6%ba/",
+        "source": "Neth News",
+        "published": 1798420377
+      },
+      "status": "queued",
+      "queued_at": 1798420774.3978422
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "article": {
+        "id": "9176ec5d8219b7d659ca0d71",
+        "title_si": "දෙහිවල වෙඩි තැබීමකින් කතක් මරුට",
+        "summary_si": "දෙහිවල, මල්වත්ත පාර ප්‍රදේශයේදී ඊයේ (27) රාත්‍රියේ කළ වෙඩිතැබීමකින් තුවාල ලැබූ කාන්තාවක් ජීවිතක්ෂයට පත්වූ බව දෙහිවල පොලිසිය පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙහිවල-වෙඩි-තැබීමකින්-කතක්-මරුට/1-702657",
+        "source": "Lankadeepa Latest",
+        "published": 1798419600
+      },
+      "status": "queued",
+      "queued_at": 1798420774.3978422
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -74980,6 +75240,20 @@
       "checked_at": 1798419116.4083688,
       "post_id": "6b31b2ab65381f754b738d8f",
       "provider_status": "error"
+    },
+    "0039858679c54fa73e447f50": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 අවසන් සටන පැරදුණත් ශ්‍රී ලංකාවෙන් ඉන්දියාවට මතක හිටින සටනක්\n\nඉන්දියාව සමග පැවති අවසන් පන්දුවාර විස්ස තරඟයේදී අවසන් මොහොතේ පරාජය වුවද තරඟයේදී ඉන්දියාවට ප්‍රබල සටනක් ලබාදීමට ශ්‍රී ලංකා පිතිකරුවන් සමත් වුණා. තරඟය පැවැත්වුණේ පූනේහිදීයි. මෙහිදී තරඟය ජයගැනීමට ශ්‍රී ලංකාවට ලකුණු 260ක දැවැන්ත ඉලක්කයක් හඹා යාමට සිදුවුණා. එසේ තිබියදීත් බලාපොරොත්තු සහගත පිතිහරඹයක යෙදුණු ශ්‍රී ලංකා පිතිකරුවන් ලකුණු 242ක් ලබාගත්තා.\n\n🕒 2026-12-28 06:48\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798421064.3443894,
+      "post_id": "6b31ba46cd21efd262d49317",
+      "provider_status": "error"
+    },
+    "16327040efcddd0be1759320": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දෙහිවල වෙඩි තැබීමෙන් මියගිය කාන්තාව ගැන අනාවරණයක්\n\nදෙහිවල, මල්වත්ත පාර ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමකින් බරපතල තුවාල ලැබූ කාන්තාවක් ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එම කාන්තාව ආපන ශාලාවකින් ඊයේ රාත්‍රි ආප්ප මිලදී ගෙන යලි නිවස බලා යමින් සිටි අවස්ථාවේ වෙඩි ප්‍රහාරයට ලක්ව ඇති බවයි පොලීසිය පැවසුවේ. එහිදී බරපතල තුවාල ලැබූ එම කාන්තාව කළුබෝවිල රෝහලට ඇතුළත් කිරීමෙන් පසු ජීවිතක්‍ෂයට පත්ව තිබෙනවා.\n\n🕒 2026-12-28 06:42\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798421067.9641724,
+      "post_id": "6b31ba4a65381f754b768272",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -76141,7 +76415,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798412367.336568,
+      "checked_at": 1798421068.359923,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -76153,7 +76427,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798412399.5409586,
+      "checked_at": 1798421073.569148,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -79504,34 +79778,73 @@
       "thumbnail": "set"
     },
     "30dcc16ed6e1158ad0c6f804": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798419197.4600015,
+      "checked_at": 1798421078.6305234,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "vIlk2OoN_9M",
       "submitted_at": 1798419197.3341217,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/vIlk2OoN_9M",
+      "thumbnail": "set"
     },
     "f25337f04a87fdd3bd6a1106": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798419206.6025662,
+      "checked_at": 1798421082.0725288,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Hyg35L2D7Nw",
       "submitted_at": 1798419206.4795115,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Hyg35L2D7Nw",
+      "thumbnail": "set"
+    },
+    "67f9965380c4f5c3e12827f2": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798421085.4059641,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "gXNnrf4myE8",
+      "submitted_at": 1798419217.2218208,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/gXNnrf4myE8",
+      "thumbnail": "set"
+    },
+    "0039858679c54fa73e447f50": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798421103.9234686,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "bvZ2zGvKyS8",
+      "submitted_at": 1798421103.7605143,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "67f9965380c4f5c3e12827f2": {
+    "16327040efcddd0be1759320": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798419217.3447046,
+      "checked_at": 1798421116.6433685,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "gXNnrf4myE8",
-      "submitted_at": 1798419217.2218208,
+      "post_id": "rn-EAznjaNA",
+      "submitted_at": 1798421116.47619,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798421126.2642558,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "mZPoo3QV8V4",
+      "submitted_at": 1798421126.1076639,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
