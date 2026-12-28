@@ -39542,7 +39542,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798420774.3978422,
+  "last_scan_at": 1798422279.3025715,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -64505,8 +64505,18 @@
         "source": "Divaina",
         "published": 1798415220
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798422279.3025715,
+      "facebook_receipt": {
+        "id": "1166390399344661",
+        "story_accepted": true,
+        "at": 1798422279.3025715
+      }
     },
     "1ba4aa7fecb235ead01440c2": {
       "at": 1798418538.333931,
@@ -64518,8 +64528,18 @@
         "source": "Divaina",
         "published": 1798415160
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798422279.3025715,
+      "facebook_receipt": {
+        "id": "1408619561218255",
+        "story_accepted": true,
+        "at": 1798422279.3025715
+      }
     },
     "08e1fa33edf13eae4f9f46be": {
       "at": 1798418538.333931,
@@ -64531,8 +64551,18 @@
         "source": "Divaina",
         "published": 1798415100
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798422279.3025715,
+      "facebook_receipt": {
+        "id": "1199644746331337",
+        "story_accepted": true,
+        "at": 1798422279.3025715
+      }
     },
     "72d652451ab4c4489efe4fe8": {
       "at": 1798418538.333931,
@@ -73183,6 +73213,42 @@
       },
       "status": "queued",
       "queued_at": 1798420774.3978422
+    },
+    "04678185c43cd93c3280212a": {
+      "article": {
+        "id": "04678185c43cd93c3280212a",
+        "title_si": "ජනමාධ්‍ය අමාත්‍යාංශයේ ගින්න ගැන ඒකාබද්ධ පරීක්ෂණයක්",
+        "summary_si": "අතිරේක ලේකම්වරියගේ කාර්යාලයට දැඩි හානි නිදර්ශන ඡායාරූපයකි ජනමාධ්‍ය අමාත්‍යාංශයේ ඊයේ (27 දා) අලුයම ඇතිවූ ගින්න සම්බන්ධයෙන් පොලිසිය, රස පරීක්ෂක දෙපාර්තමේන්තුව සහ ඊට අදාළ සියලු කණ්ඩායම් එක්ව පරීක්ෂණයක් ආරම්භ කර ඇතැයි සෞඛ්‍ය හා ජනමාධ්‍ය නියෝජ්‍ය ඇමති හංසක විජේමුණි මහතා පැවසීය. ගින්නෙන් ජනමාධ්‍ය අමාත්‍යාංශයේ අතිරේක ලේකම්වරියගේ (පාලන) කාර්යාලයට දැඩි හානි සිදුව ඇති බවත් අලුයම 1. 45ත් 2.",
+        "link": "https://www.divaina.lk/main-news/123513",
+        "source": "Divaina",
+        "published": 1798415220
+      },
+      "status": "queued",
+      "queued_at": 1798422279.3025715
+    },
+    "1ba4aa7fecb235ead01440c2": {
+      "article": {
+        "id": "1ba4aa7fecb235ead01440c2",
+        "title_si": "පීසීට වෙඩි තැබූ කලවානේ සැරයන්ට මිනීමැරීමට තැත් කිරීමේ චෝදනා",
+        "summary_si": "කලවාන පොලිස් ස්ථානය තුළදී පෙරේදා (26දා) මධ්‍යම රාත්‍රියේදී පොලිස් කොස්තාපල්වරයකුට තම රාජකාරි ගිනිඅවියෙන් වෙඩි තබා බරපතළ තුවාල සිදුකිරීමේ සිද්ධිය සම්බන්ධයෙන් අත්අඩංගුවට ගත් එම පොලිසියේම සැරයන්වරයාට එරෙහිව මිනීමැරීමට තැත් කිරීමේ චෝදනාව යටතේ නඩු පවරා ඇත. වෙඩි ප්‍රහාරයට ලක්ව තුවාල ලැබූ කොස්තාපල්වරයා ශල්‍යකර්මයකට භාජනය කළ බව රෝහල් ආරංචි මාර්ග පවසයි. පෙරේදා මධ්‍යම රාත්‍රි 12.",
+        "link": "https://www.divaina.lk/main-news/123515",
+        "source": "Divaina",
+        "published": 1798415160
+      },
+      "status": "queued",
+      "queued_at": 1798422279.3025715
+    },
+    "08e1fa33edf13eae4f9f46be": {
+      "article": {
+        "id": "08e1fa33edf13eae4f9f46be",
+        "title_si": "කවුසලියා ජනවාරි 5 වරප්‍රසාද කමිටුව හමුවට",
+        "summary_si": "පාර්ලිමේන්තු මන්ත්‍රිනී කවුසලියා නරේන්ද්‍රන් මෙනෙවියට 2027 ජනවාරි 05 වැනිදා රැස්වන ආචාර ධර්ම හා වරප්‍රසාද කමිටුව හමුවට පැමිණෙන ලෙස දැනුම් දී ඇත. ඇය ඉකුත් දෙසැම්බර් 09 වැනිදා පාර්ලිමේන්තුවේ දිවුරුම් දුන්නේ එතෙක් රාමනාදන් අර්චුනා මහතා දෙසැම්බර් 05 වැනිදා මන්න්‍රී ධුරයෙන් ඉල්ලා අස්වීමෙන් ඇතිවූ පුරප්පාඩුවටය.",
+        "link": "https://www.divaina.lk/main-news/123533",
+        "source": "Divaina",
+        "published": 1798415100
+      },
+      "status": "queued",
+      "queued_at": 1798422279.3025715
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -75253,6 +75319,20 @@
       "caption": "🇱🇰 දෙහිවල වෙඩි තැබීමෙන් මියගිය කාන්තාව ගැන අනාවරණයක්\n\nදෙහිවල, මල්වත්ත පාර ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමකින් බරපතල තුවාල ලැබූ කාන්තාවක් ජීවිතක්‍ෂයට පත්ව තිබෙනවා. එම කාන්තාව ආපන ශාලාවකින් ඊයේ රාත්‍රි ආප්ප මිලදී ගෙන යලි නිවස බලා යමින් සිටි අවස්ථාවේ වෙඩි ප්‍රහාරයට ලක්ව ඇති බවයි පොලීසිය පැවසුවේ. එහිදී බරපතල තුවාල ලැබූ එම කාන්තාව කළුබෝවිල රෝහලට ඇතුළත් කිරීමෙන් පසු ජීවිතක්‍ෂයට පත්ව තිබෙනවා.\n\n🕒 2026-12-28 06:42\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1798421067.9641724,
       "post_id": "6b31ba4a65381f754b768272",
+      "provider_status": "error"
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දෙහිවල වෙඩි තැබීමකින් කතක් මරුට\n\nදෙහිවල, මල්වත්ත පාර ප්‍රදේශයේදී ඊයේ (27) රාත්‍රියේ කළ වෙඩිතැබීමකින් තුවාල ලැබූ කාන්තාවක් ජීවිතක්ෂයට පත්වූ බව දෙහිවල පොලිසිය පැවසීය.\n\n🕒 2026-12-28 06:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798422466.1182353,
+      "post_id": "6b31bfc031208f43e1cb613b",
+      "provider_status": "error"
+    },
+    "375bf468314eacc8b472e1d9": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 විසි දෙවසරකට පසුවත් පැරෑලිය හැඟුම්බර වෙයි – දෙනෝදාහක් මිහිදන්වුණ පැරෑලියේ සොහොන කොම්පැණිකාරයන්ට විකුණලා\n\nසුද්දො ඇවිල්ලා කාල බීලා අපේ ඥාතීන්ගෙ මළමිනී උඩ ජෝගි නටාවිඅවුරුදු 22ක් මේ වැඩසටහන තනියම කළ මට නිලධාරීන්ගෙන් ආවෙ ගල්මුල්පදුම ගබ්බාරාම විහාරාධිපති පැරෑලියේ විමල නාහිමිමෙවැනි විපත් ඉදිරියේ නොවෙන්න රජය ජනතාව දැනුවත් කරනවාධීවර නියෝජ්‍ය ඇමැති රත්න ගමගේපැරෑලිය සුනාමි අනුස්මරණ උත්සවය සුනාමියෙන් මියගිය දහස් ගණනක් මිහිදන් කළ සොහොන් බිම විදේශීය කොම්පැණිකාරයන්ට විකුණන්නට දැන් සියල්ල කරලා අවසානයි.\n\n🕒 2026-12-28 05:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798422470.870321,
+      "post_id": "6b31bfc5ff2c8162daa5d8e6",
       "provider_status": "error"
     }
   },
@@ -79817,34 +79897,73 @@
       "thumbnail": "set"
     },
     "0039858679c54fa73e447f50": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798421103.9234686,
+      "checked_at": 1798422471.260093,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "bvZ2zGvKyS8",
       "submitted_at": 1798421103.7605143,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/bvZ2zGvKyS8",
+      "thumbnail": "set"
     },
     "16327040efcddd0be1759320": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798421116.6433685,
+      "checked_at": 1798422477.0842435,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "rn-EAznjaNA",
       "submitted_at": 1798421116.47619,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/rn-EAznjaNA",
+      "thumbnail": "set"
+    },
+    "9176ec5d8219b7d659ca0d71": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798422480.7108018,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "mZPoo3QV8V4",
+      "submitted_at": 1798421126.1076639,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/mZPoo3QV8V4",
+      "thumbnail": "set"
+    },
+    "375bf468314eacc8b472e1d9": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798422492.8785233,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "wYIOxVp7kg0",
+      "submitted_at": 1798422492.7265818,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "9176ec5d8219b7d659ca0d71": {
+    "04678185c43cd93c3280212a": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798421126.2642558,
+      "checked_at": 1798422503.5326736,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "mZPoo3QV8V4",
-      "submitted_at": 1798421126.1076639,
+      "post_id": "hE941D0Znas",
+      "submitted_at": 1798422503.3527038,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "1ba4aa7fecb235ead01440c2": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798422513.8537734,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "pbMf9zUdlUw",
+      "submitted_at": 1798422513.6929297,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
