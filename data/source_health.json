@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798446179.352398,
+  "checked_at": 1798451286.4959912,
   "configured_feeds": 26,
   "sources": [
     {
@@ -14,8 +14,9 @@
       "source": "Ada Derana Sinhala",
       "feed_url": "https://sinhala.adaderana.lk/rss.php",
       "attempts": 1,
-      "http": 403,
-      "error": "HTTPError"
+      "http": 200,
+      "entries": 25,
+      "fresh_sinhala": 9
     },
     {
       "source": "Dinamina",
@@ -46,7 +47,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 12
     },
     {
       "source": "Siyatha News",
