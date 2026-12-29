@@ -42215,7 +42215,18 @@
         "source": "Neth News",
         "published": 1798526879
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3650",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691467318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a3ca63f72e45132f4248e79b": {
@@ -42227,7 +42238,18 @@
         "source": "Divaina",
         "published": 1798524201
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3651",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691551318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "692107dcb1e190ae5a8fbba9": {
@@ -42239,7 +42261,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798523880
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3652",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691641318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1655257e1000383d210c3fdd": {
@@ -42251,7 +42284,18 @@
         "source": "Divaina",
         "published": 1798523376
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3653",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691755318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e04114afc1aa6687e3288a80": {
@@ -42263,7 +42307,18 @@
         "source": "Lankadeepa Business",
         "published": 1798523100
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3654",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691857318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bec0d30569cb1faaf565fba9": {
@@ -42275,7 +42330,18 @@
         "source": "Lankadeepa Business",
         "published": 1798522740
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3655",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691959318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "0bf3163912caffe322da6f23": {
@@ -42287,7 +42353,18 @@
         "source": "Lankadeepa Business",
         "published": 1798522620
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3656",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133692055318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "af2e58fb35ae4aa40dadb8f4": {
@@ -42686,6 +42763,29 @@
         }
       },
       "uncertain": {}
+    },
+    "d26b6786fac370e596fa0956": {
+      "article": {
+        "id": "d26b6786fac370e596fa0956",
+        "title_si": "ලංගමට සුපර් ලක්ෂරි බස් 800ක් ගන්නා ටෙන්ඩර් යළිත් කැඳවයි",
+        "summary_si": "ලංගම වෙනුවෙන් සුපර් ලක්ෂරි බස් 200ක් ගෙන්වා ගැනීමට අදාළ ටෙන්ඩරය යළිත් කැ ඳ වීමට සිදුව ඇති බව ප්‍රවාහන නියෝජ්‍ය අමාත්‍ය ප්‍රසන්න ගුණසේන මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංගමට-සුපර්-ලක්ෂරි-බස්-800ක්-ගන්නා-ටෙන්ඩර්-යළිත්-කැඳවයි/1-702822",
+        "source": "Lankadeepa Latest",
+        "published": 1798546860
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3649",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133691389318605",
+          "at": 1798547440.0721178,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -42707,7 +42807,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798543892.4261138,
+  "last_scan_at": 1798547440.0721178,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -69961,8 +70061,18 @@
         "source": "Divaina",
         "published": 1798539647
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798547440.0721178,
+      "facebook_receipt": {
+        "id": "1688364042791989",
+        "story_accepted": true,
+        "at": 1798547440.0721178
+      }
     },
     "3f59f438d2b2dfd81cf52430": {
       "at": 1798543892.4261138,
@@ -69974,8 +70084,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798539180
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798547440.0721178,
+      "facebook_receipt": {
+        "id": "1778658303851831",
+        "story_accepted": true,
+        "at": 1798547440.0721178
+      }
     },
     "4aac5eaea5de5cbd182a4933": {
       "at": 1798543892.4261138,
@@ -70015,6 +70135,136 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "d26b6786fac370e596fa0956": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "d26b6786fac370e596fa0956",
+        "title_si": "ලංගමට සුපර් ලක්ෂරි බස් 800ක් ගන්නා ටෙන්ඩර් යළිත් කැඳවයි",
+        "summary_si": "ලංගම වෙනුවෙන් සුපර් ලක්ෂරි බස් 200ක් ගෙන්වා ගැනීමට අදාළ ටෙන්ඩරය යළිත් කැ ඳ වීමට සිදුව ඇති බව ප්‍රවාහන නියෝජ්‍ය අමාත්‍ය ප්‍රසන්න ගුණසේන මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංගමට-සුපර්-ලක්ෂරි-බස්-800ක්-ගන්නා-ටෙන්ඩර්-යළිත්-කැඳවයි/1-702822",
+        "source": "Lankadeepa Latest",
+        "published": 1798546860
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798547440.0721178,
+      "facebook_receipt": {
+        "id": "1681259680150885",
+        "story_accepted": true,
+        "at": 1798547440.0721178
+      }
+    },
+    "61e339c524e349787949f0c2": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "61e339c524e349787949f0c2",
+        "title_si": "නාමල්, ගොඩහේවා සහ ජානකී යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ සහ එම සමාගමේ හිටපු අධ්‍යක්ෂවරියක වන ජානකී සිරිවර්ධන සහ හිටපු අමාත්‍ය නාලක ගොඩහේවා යන සැකකරුවන් ජනවාරි මස 05 වනදා දක්වා තවදුරටත් රිමාන්ඩ් භාරයේ තබන ලෙස කෙළඹ මහේස්ත්‍රාත් අධිකරණය අද නියම කළා. කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග එස් බෝදරගම මහතා විසින් මෙම නියෝගය නිකුත් කළා. ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%8f%e0%b6%b8%e0%b6%bd%e0%b7%8a-%e0%b6%9c%e0%b7%9c%e0%b6%a9%e0%b7%84%e0%b7%9a%e0%b7%80%e0%b7%8f-%e0%b7%83%e0%b7%84-%e0%b6%a2%e0%b7%8f%e0%b6%b1%e0%b6%9a%e0%b7%93-%e0%b6%ba%e0%b7%85/",
+        "source": "Neth News",
+        "published": 1798526879
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a3ca63f72e45132f4248e79b": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "a3ca63f72e45132f4248e79b",
+        "title_si": "ඉදිකෙරෙන මහල් නිවාස අමාත්‍යවරුන්ගේ නිරීක්ෂණයට",
+        "summary_si": "මෙරට මධ්‍යම පාන්තික ජනතාවගේ නිවාස ගැටලුව විසඳීම සඳහා රජය විසින් ක්‍රියාත්මක කර ඇති කොළඹ දිස්ත්‍රික්කයේ මහල් නිවාස සංකීර්ණවල ඉදිකිරීම් කටයුතු සොයා බැලීමේ විශේෂ ක්ෂේත්‍ර පරීක්ෂාවක් සිදු කෙරිණි.",
+        "link": "https://www.divaina.lk/breaking-news/123859",
+        "source": "Divaina",
+        "published": 1798524201
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "1655257e1000383d210c3fdd": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "1655257e1000383d210c3fdd",
+        "title_si": "කියුබාවට එල්ල වූ ප්‍රහාරය ගැන එජාපයෙන් නිවේදනයක්",
+        "summary_si": "ඇමරිකාව විසින් කියුබාවට එල්ල කළ ප්‍රහාරය ගැන එක්සත් ජාතික පක්ෂය නිවේදනයක් නිකුත් කර ඇත. එහි මෙසේ සඳහන් කර තිබේ. ඇමරිකා එක්සත් ජනපදය විසින් කියුබාවට ප්‍රහාරය එල්ල කිරීම රුසියාව, චීනය, ප්‍රංශය, ජර්මනිය, ඉරානය, බ්‍රසීලය, දකුණු අප්‍රිකාව ඇතුළු රටවල් ගණනාවක්ම හෙළා දැක තිබේ. එක්සත් ජාතික පක්ෂයේ ස්ථාවරය වන්නේද එයයි. කියුබාවට ප්‍රහාරය එල්ල කිරීමට පැහැදිලි හේතුවක් පෙන්නුම් නොකරයි.",
+        "link": "https://www.divaina.lk/breaking-news/123856",
+        "source": "Divaina",
+        "published": 1798523376
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e04114afc1aa6687e3288a80": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "e04114afc1aa6687e3288a80",
+        "title_si": "මාස 11ට ඩො. බි. 17 ක අපනයන ආදායමක්",
+        "summary_si": "2026 ජනවාරි සිට නොවැම්බර් දක්වා මුල් මාස 11ක කාලය තුළ මෙරට සමස්ත අපනයන ආදායම එක්සත් ජනපද ඩොලර් බිලියන 17ක් බව අපනයන සංවර්ධන මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/මාස-11ට-ඩො--බි--17-ක-අපනයන-ආදායමක්/9-702777",
+        "source": "Lankadeepa Business",
+        "published": 1798523100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "bec0d30569cb1faaf565fba9": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "bec0d30569cb1faaf565fba9",
+        "title_si": "යතුරුපැදි ලියාපදිංචිය සියයට 9 කින් පහළට",
+        "summary_si": "නොවැම්බර් මාසයේදී යතුරුපැදි ලියාපදිංචිය ඒකක 30,686ක් ලෙස සටහන්ව තිබේ. ඒ අනුව මෙය ඔක්තෝබර් මාසයේදී වාර්තා කළ ඒකක 33,722ට සාපේක්ෂව සියයට 9.",
+        "link": "https://www.lankadeepa.lk/business/යතුරුපැදි-ලියාපදිංචිය-සියයට-9-කින්-පහළට/9-702775",
+        "source": "Lankadeepa Business",
+        "published": 1798522740
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0bf3163912caffe322da6f23": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "0bf3163912caffe322da6f23",
+        "title_si": "දශකයකදී මුළු බදු ආදායම තෙගුණයකින් ඉහළ ගිහින්",
+        "summary_si": "2016 වසරේ සිට 2026 වසර දක්වා ගත වූ දශකයක කාලසීමාවේදී රජය රැස් කරගත් මුළු බදු ආදායම තෙගුණයකින් පමණ වර්ධනය වී තිබෙන බව වාර්තා වෙයි.",
+        "link": "https://www.lankadeepa.lk/business/දශකයකදී-මුළු-බදු-ආදායම-තෙගුණයකින්-ඉහළ-ගිහින්/9-702773",
+        "source": "Lankadeepa Business",
+        "published": 1798522620
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "692107dcb1e190ae5a8fbba9": {
+      "at": 1798547440.0721178,
+      "article": {
+        "id": "692107dcb1e190ae5a8fbba9",
+        "title_si": "තොරතුරු කොමිසම ව්‍යවස්ථා සභාව මත ගැටුමක",
+        "summary_si": "විගණකාධිපති ධූරය සඳහා කර්නල් ඕ. ආර් රාජසිංහ මහතාගේ නම නිර්දේශ කිරීමට පක්ෂව විපක්ෂව සහ ඡන්දය දීමෙන් වැලකී සිටි සියලුම සාමාජිකයන්ගේ නම් හෙළි කරන ලෙස තොරතුරු දැනගැනීමේ අයිතිවාසිකම් පිළිබඳ කොමිෂන් සභාව ආණ්ඩුක්‍රම ව්‍යවස්ථා සභාවට පසුගියදා කළ නියෝගයක් සමඟ එම ආයතන දෙක අතර කිසියම් මතභේදාත්මක තත්වයක් නිර්මාණයවී පවතින බව වාර්තාවේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/තොරතුරු-කොමිසම-ව්‍යවස්ථා-සභාව-මත-ගැටුමක/1-702779",
+        "source": "Lankadeepa Latest",
+        "published": 1798523880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "be64af257c3108e8bc36b579": {
+      "article": {
+        "id": "be64af257c3108e8bc36b579",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798547440.0721178
+      },
+      "at": 1798547440.0721178,
+      "format": "original_news_reel",
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -79149,6 +79399,42 @@
       },
       "status": "queued",
       "queued_at": 1798543892.4261138
+    },
+    "bba6846548c7a056255b5202": {
+      "article": {
+        "id": "bba6846548c7a056255b5202",
+        "title_si": "NICE Marketing Corp. තහනම් පිරමීඩයක් – මහ බැංකුව",
+        "summary_si": "ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව “NICE Marketing Corp. විසින් තහනම් පිරමීඩ යෝජනා ක්‍රමයක නියැලීම, පවත්වා ගැනීම සහ ප්‍රවර්ධනය කිරීම සිදුකර ඇති බවට හඳුනාගෙන නිර්ණය කර ඇතැයි මහ බැංකුව පවසයි. 1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83 ඇ වගන්තිය ප්‍රකාරව මේ විමර්ශනය සිදුකර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/123910",
+        "source": "Divaina",
+        "published": 1798539647
+      },
+      "status": "queued",
+      "queued_at": 1798547440.0721178
+    },
+    "3f59f438d2b2dfd81cf52430": {
+      "article": {
+        "id": "3f59f438d2b2dfd81cf52430",
+        "title_si": "තහනම් පිරමීඩ යෝජනා ක්‍රම 28ක් මහ බැංකුව නිවේදනය කරයි",
+        "summary_si": "1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83ඇ වගන්තිය ප්‍රකාරව ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව ’’NICE Marketing Corp.",
+        "link": "https://www.lankadeepa.lk/latest_news/තහනම්-පිරමීඩ-යෝජනා-ක්‍රම-28ක්-මහ-බැංකුව-නිවේදනය-කරයි/1-702802",
+        "source": "Lankadeepa Latest",
+        "published": 1798539180
+      },
+      "status": "queued",
+      "queued_at": 1798547440.0721178
+    },
+    "d26b6786fac370e596fa0956": {
+      "article": {
+        "id": "d26b6786fac370e596fa0956",
+        "title_si": "ලංගමට සුපර් ලක්ෂරි බස් 800ක් ගන්නා ටෙන්ඩර් යළිත් කැඳවයි",
+        "summary_si": "ලංගම වෙනුවෙන් සුපර් ලක්ෂරි බස් 200ක් ගෙන්වා ගැනීමට අදාළ ටෙන්ඩරය යළිත් කැ ඳ වීමට සිදුව ඇති බව ප්‍රවාහන නියෝජ්‍ය අමාත්‍ය ප්‍රසන්න ගුණසේන මහතා පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලංගමට-සුපර්-ලක්ෂරි-බස්-800ක්-ගන්නා-ටෙන්ඩර්-යළිත්-කැඳවයි/1-702822",
+        "source": "Lankadeepa Latest",
+        "published": 1798546860
+      },
+      "status": "queued",
+      "queued_at": 1798547440.0721178
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -81465,18 +81751,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724666394712853812"
     },
     "543e585d5dcc82bd0249562a": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 76 වසරක් විසඳුම් නොදුන් ගෑස් ගැටලුවට අපි විසදුම් දෙනවා\n\nරටේ ගෑස් ගැටළුවට වසර 76ක් රට පාලනය කල අය විසදුම් ලබා නොදුන් බවත්, වත්මන් රජයෙන් ඒ සදහා විසදුම් ලබා දෙන බව වැවිලි සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පැවසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-29 16:20\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798544123.6196477,
+      "checked_at": 1798547729.7283313,
       "post_id": "6b339af07e0aa6b99b236de5",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724688103490718984"
     },
     "eb540f4ae8b896c592960571": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ජගත් ප්‍රජාව සමග එක්ව කියුබාවට සහයෝගය දැක්වීමට අපේක්ෂා කරන බව චීනය කියයි.\n\nඇමරිකානු හමුදාව කියුබාවට ‍එරෙහි ඉලක්කගත ප්‍රහාර එල්ල කර ඇති බවත් හවානා වරායේ හමුදා උපකරණ හා නාවික හමුදා නෞකා තටාක ඉන් විනාශ වී ඇති බවත් ඇමරිකානු ජනපතිවරයා පවසා ඇත. කියුබාවේ ප්‍රහාරක ඩ්‍රෝන යානා හා මිසයිල ව්‍යාපෘති නතර කිරීම එහි අරමුණ බව ද ඔහු පැවසීය.\n\n🕒 2026-12-29 16:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798544136.4273744,
+      "checked_at": 1798547729.9429731,
       "post_id": "6b339afd20d34eac64800ecb",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724688195237022984"
+    },
+    "d26b6786fac370e596fa0956": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ලංගමට සුපර් ලක්ෂරි බස් 800ක් ගන්නා ටෙන්ඩර් යළිත් කැඳවයි\n\nලංගම වෙනුවෙන් සුපර් ලක්ෂරි බස් 200ක් ගෙන්වා ගැනීමට අදාළ ටෙන්ඩරය යළිත් කැ ඳ වීමට සිදුව ඇති බව ප්‍රවාහන නියෝජ්‍ය අමාත්‍ය ප්‍රසන්න ගුණසේන මහතා පැවැසීය.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-29 17:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798547734.1039298,
+      "post_id": "6b33a914915474806ac28b24",
+      "provider_status": "error"
+    },
+    "be64af257c3108e8bc36b579": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2026-12-29 18:00\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798547738.3796616,
+      "post_id": "6b33a9187e0aa6b99b294a17",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -81626,7 +81928,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798539063.6790166,
+      "checked_at": 1798547738.8091204,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -82626,7 +82928,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798539069.858223,
+      "checked_at": 1798547751.02425,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -86703,34 +87005,73 @@
       "thumbnail": "set"
     },
     "543e585d5dcc82bd0249562a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798544180.076204,
+      "checked_at": 1798547762.283919,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "p4ErRxWlINY",
       "submitted_at": 1798544179.8560882,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/p4ErRxWlINY",
+      "thumbnail": "set"
     },
     "eb540f4ae8b896c592960571": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798544190.274687,
+      "checked_at": 1798547767.2636278,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Cv3h1czYKbU",
       "submitted_at": 1798544190.0968485,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Cv3h1czYKbU",
+      "thumbnail": "set"
+    },
+    "973b184436a7f84a161d4f39": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798547771.951946,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "KbUbAAPyvzk",
+      "submitted_at": 1798544200.4538033,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/KbUbAAPyvzk",
+      "thumbnail": "set"
+    },
+    "be64af257c3108e8bc36b579": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798547787.8442585,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "uz9fVeUnMho",
+      "submitted_at": 1798547787.6502416,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "973b184436a7f84a161d4f39": {
+    "d26b6786fac370e596fa0956": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798544200.6311991,
+      "checked_at": 1798547796.55158,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "KbUbAAPyvzk",
-      "submitted_at": 1798544200.4538033,
+      "post_id": "PDsd3yCmemY",
+      "submitted_at": 1798547796.3415115,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "bba6846548c7a056255b5202": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798547807.0533955,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "UfpDa9_xnsE",
+      "submitted_at": 1798547806.8757377,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
