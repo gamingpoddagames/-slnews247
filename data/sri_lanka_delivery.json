@@ -42980,7 +42980,19 @@
         "source": "Neth News",
         "published": 1798553620
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3674",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721251318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "312bbbdb72a02bed87c5d6c9": {
       "article": {
@@ -42991,7 +43003,19 @@
         "source": "Siyatha News",
         "published": 1798553371
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3675",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721335318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "dd708f2199793977f9e44f9c": {
       "article": {
@@ -43002,7 +43026,19 @@
         "source": "Siyatha News",
         "published": 1798553093
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3676",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721425318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "e4fbfc43aebd9cd62aca6258": {
       "article": {
@@ -43013,7 +43049,19 @@
         "source": "Siyatha News",
         "published": 1798552874
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3677",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721515318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "7e7e5e90cdfde99ffded9d29": {
       "article": {
@@ -43024,7 +43072,19 @@
         "source": "Siyatha News",
         "published": 1798552346
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3678",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721635318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "61cd0525fc912c5cfa627b38": {
       "article": {
@@ -43035,7 +43095,19 @@
         "source": "Siyatha News",
         "published": 1798551919
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3679",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721731318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "9784cf46ec2be659d9ce9981": {
       "article": {
@@ -43046,7 +43118,8 @@
         "source": "Neth News",
         "published": 1798551888
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "3a2904e13a9206d0e8530caf": {
       "article": {
@@ -43057,7 +43130,8 @@
         "source": "Siyatha News",
         "published": 1798551725
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "fa484e1a8295555c3895c8c1": {
       "article": {
@@ -43068,7 +43142,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798551660
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "930de2adb8a596d5b2e602ab": {
       "article": {
@@ -43079,7 +43154,8 @@
         "source": "Siyatha News",
         "published": 1798551327
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7b5795c9e7ae190c88f1fb9f": {
       "article": {
@@ -43090,7 +43166,8 @@
         "source": "Neth News",
         "published": 1798551195
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "6f5f7fab6f43c66101614231": {
       "article": {
@@ -43101,7 +43178,8 @@
         "source": "Siyatha News",
         "published": 1798551128
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "21739c34bd496236b727268e": {
       "article": {
@@ -43112,7 +43190,8 @@
         "source": "Siyatha News",
         "published": 1798550539
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "ffcc953d91573071e9277af2": {
       "article": {
@@ -43123,7 +43202,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798550160
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9837d09de590590b6f17908d": {
       "article": {
@@ -43134,7 +43214,8 @@
         "source": "Siyatha News",
         "published": 1798549908
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "038994004fefe969b9b9003b": {
       "article": {
@@ -43145,7 +43226,8 @@
         "source": "Siyatha News",
         "published": 1798549575
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c5fab16363aa93cb57873652": {
       "article": {
@@ -43156,7 +43238,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798549320
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "47187322908ec8a4730fca82": {
       "article": {
@@ -43167,7 +43250,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798547700
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "00ffd21b1ce51962a33da938": {
       "article": {
@@ -43178,7 +43262,54 @@
         "source": "Divaina",
         "published": 1798544640
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "7d707509044c0abeccc06858": {
+      "article": {
+        "id": "7d707509044c0abeccc06858",
+        "title_si": "බඩෝවිට අසංක ඩුබායිවලින් අල්ලයි",
+        "summary_si": "පාතාල කල්ලි නායකයකු සහ ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාලයට සම්බන්ධය යැයි සැලකෙන අසංක ෆොන්සේකා හෙවත් බඩෝවිට අසංක නමැත්තා ඩුබායිහිදී ඊයේ (28) අත්අඩංගුවට ගත් බවට තොරතුරු වාර්තා වී ඇතැයි පාතාල මර්දන කටයුතුවල නිරතව සිටින උසස් පොලිස් නිලධාරියෙක් පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/බඩෝවිට-අසංක--ඩුබායිවලින්-අල්ලයි/1-702832",
+        "source": "Lankadeepa Latest",
+        "published": 1798565520
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3672",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721083318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "eb53a7b5ae89b349c931af2a": {
+      "article": {
+        "id": "eb53a7b5ae89b349c931af2a",
+        "title_si": "මැලේසියා ගිය ශ්‍රී ලංකන් යානයක දුමක්:යානය ඉන්දුනීසියාවට බස්සයි",
+        "summary_si": "කටුනායක ගුවන් තොටුපොළෙන් අද උදෑසන මැලේසියාවේ ක්වාලාලම්පූර් නුවර බලා පිටත්ව ගිය ශ්‍රී ලන්කන් ගුවන් යානයෙහි , භාණ්ඩ ගබඩා පරිශ්‍රය තුළ දුමක් පිට වීම නිසා එම ගුවන් යානය ඉන්දුනීසියාවේ ගුවන් තොටුපොළක් වෙත හදිසි ගොඩබැස්සවීමකට ලක් කර එහි සිටි ගුවන් මගීන් වෙනත් ගුවන් යානා වලින් මැලේසියාව වෙත යොමු කිරීමට පියවර ගත් බව ශ්‍රී ලන්කන් ගුවන් සේවයේ ආයතනික සන්නිවේදන අංශයේ ප්‍රධානී දීපාල් පෙරේරා මහතා පැවසීය ශ්‍රී ලන්කන් ගුවන් සේවයේ යූ. එල්.",
+        "link": "https://www.lankadeepa.lk/latest_news/මැලේසියා-ගිය-ශ්‍රී-ලංකන්-යානයක-දුමක්:යානය-ඉන්දුනීසියාවට-බස්සයි/1-702833",
+        "source": "Lankadeepa Latest",
+        "published": 1798564800
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3673",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133721161318605",
+          "at": 1798567802.7921014,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -43200,7 +43331,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798563055.500059,
+  "last_scan_at": 1798567802.7921014,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -70738,8 +70869,18 @@
         "source": "Siyatha News",
         "published": 1798554845
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798567802.7921014,
+      "facebook_receipt": {
+        "id": "1162684903209355",
+        "story_accepted": true,
+        "at": 1798567802.7921014
+      }
     },
     "2262b03a1dba3579434450b1": {
       "at": 1798563055.500059,
@@ -70789,6 +70930,130 @@
         "link": "https://siyathanews.lk/archives/175775",
         "source": "Siyatha News",
         "published": 1798553709
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7d707509044c0abeccc06858": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "7d707509044c0abeccc06858",
+        "title_si": "බඩෝවිට අසංක ඩුබායිවලින් අල්ලයි",
+        "summary_si": "පාතාල කල්ලි නායකයකු සහ ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාලයට සම්බන්ධය යැයි සැලකෙන අසංක ෆොන්සේකා හෙවත් බඩෝවිට අසංක නමැත්තා ඩුබායිහිදී ඊයේ (28) අත්අඩංගුවට ගත් බවට තොරතුරු වාර්තා වී ඇතැයි පාතාල මර්දන කටයුතුවල නිරතව සිටින උසස් පොලිස් නිලධාරියෙක් පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/බඩෝවිට-අසංක--ඩුබායිවලින්-අල්ලයි/1-702832",
+        "source": "Lankadeepa Latest",
+        "published": 1798565520
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798567802.7921014,
+      "facebook_receipt": {
+        "id": "2084330835573564",
+        "story_accepted": true,
+        "at": 1798567802.7921014
+      }
+    },
+    "eb53a7b5ae89b349c931af2a": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "eb53a7b5ae89b349c931af2a",
+        "title_si": "මැලේසියා ගිය ශ්‍රී ලංකන් යානයක දුමක්:යානය ඉන්දුනීසියාවට බස්සයි",
+        "summary_si": "කටුනායක ගුවන් තොටුපොළෙන් අද උදෑසන මැලේසියාවේ ක්වාලාලම්පූර් නුවර බලා පිටත්ව ගිය ශ්‍රී ලන්කන් ගුවන් යානයෙහි , භාණ්ඩ ගබඩා පරිශ්‍රය තුළ දුමක් පිට වීම නිසා එම ගුවන් යානය ඉන්දුනීසියාවේ ගුවන් තොටුපොළක් වෙත හදිසි ගොඩබැස්සවීමකට ලක් කර එහි සිටි ගුවන් මගීන් වෙනත් ගුවන් යානා වලින් මැලේසියාව වෙත යොමු කිරීමට පියවර ගත් බව ශ්‍රී ලන්කන් ගුවන් සේවයේ ආයතනික සන්නිවේදන අංශයේ ප්‍රධානී දීපාල් පෙරේරා මහතා පැවසීය ශ්‍රී ලන්කන් ගුවන් සේවයේ යූ. එල්.",
+        "link": "https://www.lankadeepa.lk/latest_news/මැලේසියා-ගිය-ශ්‍රී-ලංකන්-යානයක-දුමක්:යානය-ඉන්දුනීසියාවට-බස්සයි/1-702833",
+        "source": "Lankadeepa Latest",
+        "published": 1798564800
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798567802.7921014,
+      "facebook_receipt": {
+        "id": "1036800295595014",
+        "story_accepted": true,
+        "at": 1798567802.7921014
+      }
+    },
+    "2b4bdbce98a0ad142bd80661": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "2b4bdbce98a0ad142bd80661",
+        "title_si": "වාරියපොළ දී පාසල් සිසුවෙකු ඝාතනය කෙරේ",
+        "summary_si": "වාරියපොළ ප්‍රදේශයේදී 14 හැවිරිදි පාසල් සිසුවෙකු ඝාතනය කිරීමේ සිද්ධියක් සම්බන්ධයෙන් පොලිසිය විමර්ශනයක් ආරම්භ කර තිබෙනවා. පොලිස් මාධ්‍ය කොට්ඨාසය පැවසුවේ වාරියපොළ, මහකැලිය ප්‍රදේශයේ පදිංචි නදිල සත්සර නමැති 14 හැවිරිදි පාසල් සිසුවෙක් මෙලෙස ඝාතනයට ලක්ව ඇති බවයි. යුද හමුදාවේ සේවය කරන සෙබළියක සමඟ සමීප සබඳතාවක් පවත්වාගෙන ගිය බව කියන යුද හමුදා සෙබළෙකු විසින් එම සෙබළියගේ පුත්‍රයා මෙලෙස ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%80%e0%b7%8f%e0%b6%bb%e0%b7%92%e0%b6%ba%e0%b6%b4%e0%b7%9c%e0%b7%85-%e0%b6%af%e0%b7%93-%e0%b6%b4%e0%b7%8f%e0%b7%83%e0%b6%bd%e0%b7%8a-%e0%b7%83%e0%b7%92%e0%b7%83%e0%b7%94%e0%b7%80%e0%b7%99/",
+        "source": "Neth News",
+        "published": 1798553620
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "312bbbdb72a02bed87c5d6c9": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "312bbbdb72a02bed87c5d6c9",
+        "title_si": "ශ්‍රී ලංකා කුරුඳු කර්මාන්තයට නව ඩිජිටල් සහතිකකරණ පද්ධතියක්",
+        "summary_si": "ශ්‍රී ලංකා කුරුඳු නිෂ්පාදකයින්ට යහපත් කෘෂිකාර්මික පිළිවෙත් (GAP) සහතිකය ලබාගැනීමේ ක්‍රියාවලිය පහසු කිරීමේ අරමුණින් හඳුන්වා දුන් නව ඩිජිටල් ද්වාරය (GAP Certification Portal) අද (29) විවෘත කර තිබෙනවා. කෘෂිකර්ම, පශු සම්පත්, ඉඩම් සහ වාරිමාර්ග අමාත්‍ය කේ. ඩී. ලාල් කාන්ත මහතාගේ ප්‍රධානත්වයෙන් මෙම හඳුන්වාදීමේ උත්සවය ගොවිජන මන්දිරයේදී පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175772",
+        "source": "Siyatha News",
+        "published": 1798553371
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "dd708f2199793977f9e44f9c": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "dd708f2199793977f9e44f9c",
+        "title_si": "අයිස් මත්ද්‍රව්‍ය සමඟ දෙදෙනෙකු STF අත්අඩංගුවට",
+        "summary_si": "අයිස් මත්ද්‍රව්‍ය ග්‍රෑම් 112යි මිලිග්‍රෑම් 380ක්, මත්ද්‍රව්‍ය ජාවාරමෙන් උපයාගත් බවට සැක කෙරෙන රුපියල් 22,700ක මුදලක් සහ මත්ද්‍රව්‍ය ප්‍රවාහනයට යොදාගත් ත්‍රීරෝද රථයක් සමඟ පුද්ගලයින් දෙදෙනෙකු පොලිස් විශේෂ කාර්ය බළකාය විසින් අත්අඩංගුවට ගෙන තිබෙනවා. පසුගිය 27 වනදා රාත්‍රියේ ලද තොරතුරකට අනුව මෙම වැටලීම සිදුකර ඇත්තේ මහරගම පොලිස් වසමට අයත් පිළියන්දල බයිපාස් මාර්ගයේ වෙළෙඳසැලක් ඉදිරිපිටදීයි. රාත්‍රී 9. 55ත් 10.",
+        "link": "https://siyathanews.lk/archives/175769",
+        "source": "Siyatha News",
+        "published": 1798553093
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e4fbfc43aebd9cd62aca6258": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "e4fbfc43aebd9cd62aca6258",
+        "title_si": "තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගිය සමාගම් 28ක් ගැන මහ බැංකුවෙන් නිවේදනයක්",
+        "summary_si": "තහනම් පිරමීඩ යෝජනා ක්‍රමවලට සම්බන්ධ වෙමින් ව්‍යාපාරික කටයුතු සිදුකළ සමාගම් 28ක් පිළිබඳව ශ්‍රී ලංකා මහ බැංකුව විශේෂ නිවේදනයක් නිකුත් කර තිබේ. අදාළ සමාගම් විසින් තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගොස් ඇති බවට සිදුකළ විමර්ශනවලදී තහවුරු වී ඇති බව මහ බැංකුව සඳහන් කරයි.",
+        "link": "https://siyathanews.lk/archives/175765",
+        "source": "Siyatha News",
+        "published": 1798552874
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7e7e5e90cdfde99ffded9d29": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "7e7e5e90cdfde99ffded9d29",
+        "title_si": "වේ ගඟේ දිය නෑමට ගිය තරුණයින් තිදෙනෙකු දියේ ගිලී මරුට",
+        "summary_si": "නිවිතිගල පොලිස් බල ප්‍රදේශයට අයත් හෙට්ටිගෙදර ප්‍රදේශයේ වේ ගඟේ දිය නෑමට ගිය තරුණයින් තිදෙනෙකු දියේ ගිලීමෙන් ජීවිතක්ෂයට පත්ව ඇති බව පොලිසිය පවසයි. අද (29) සිදුවූ මෙම අනතුරින් මියගොස් ඇත්තේ වයස අවුරුදු 18, 19 සහ 21 යන වයස්වල පසුවූ තරුණයින් තිදෙනෙකි. ඔවුන් අතර එකම පවුලේ සහෝදරයින් දෙදෙනෙකු ද සිටින බව වාර්තා වේ.",
+        "link": "https://siyathanews.lk/archives/175762",
+        "source": "Siyatha News",
+        "published": 1798552346
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "61cd0525fc912c5cfa627b38": {
+      "at": 1798567802.7921014,
+      "article": {
+        "id": "61cd0525fc912c5cfa627b38",
+        "title_si": "පිරිසිදුකාරක දියර අස්සේ සඟවා ගෙනා දුම්වැටි මිලියන 8.5ක් රේගු භාරයට",
+        "summary_si": "එක්සත් අරාබි එමීර් රාජ්‍යයේ සිට මෙරටට ගෙන්වන ලද බහාලුමක සූක්ෂම ලෙස සඟවා තිබූ විදේශීය දුම්වැටි මිලියන 8. 5ක තොගයක් සොයා ගැනීමට ශ්‍රී ලංකා රේගුව සමත් වී තිබේ. කටුනායක නිදහස් වෙළෙඳ කලාපය වෙත ප්‍රවාහනය කර තිබූ අඩි 40ක බහාලුමක් පරීක්ෂාවට ලක් කිරීමේදී මෙම නීතිවිරෝධී දුම්වැටි තොගය අනාවරණය වී ඇති බව රේගුව පවසයි.",
+        "link": "https://siyathanews.lk/archives/175759",
+        "source": "Siyatha News",
+        "published": 1798551919
       },
       "status": "queued",
       "destinations": {}
@@ -80009,6 +80274,42 @@
       },
       "status": "queued",
       "queued_at": 1798563055.500059
+    },
+    "456542180a0bfcbb890cb1ab": {
+      "article": {
+        "id": "456542180a0bfcbb890cb1ab",
+        "title_si": "කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලයේ සේවකයින් 27කට ස්ථිර පත්වීම්",
+        "summary_si": "වසර 5ත් 6ත් අතර කාලයක් අනියම් සහ කොන්ත්‍රාත් පදනම මත සේවයේ නිරතව සිටි කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලයේ සේවකයින් 27 දෙනෙකු ස්ථිර සේවයට අනුයුක්ත කිරීමට පියවර ගෙන තිබෙනවා. දීර්ඝ කාලයක් තිස්සේ තාවකාලික සේවා පදනම මත රාජකාරියේ නිරතව සිටි මෙම සේවකයින්ට මෙලෙස ස්ථිර පත්වීම් ලබාදීම සිදුකර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175784",
+        "source": "Siyatha News",
+        "published": 1798554845
+      },
+      "status": "queued",
+      "queued_at": 1798567802.7921014
+    },
+    "7d707509044c0abeccc06858": {
+      "article": {
+        "id": "7d707509044c0abeccc06858",
+        "title_si": "බඩෝවිට අසංක ඩුබායිවලින් අල්ලයි",
+        "summary_si": "පාතාල කල්ලි නායකයකු සහ ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාලයට සම්බන්ධය යැයි සැලකෙන අසංක ෆොන්සේකා හෙවත් බඩෝවිට අසංක නමැත්තා ඩුබායිහිදී ඊයේ (28) අත්අඩංගුවට ගත් බවට තොරතුරු වාර්තා වී ඇතැයි පාතාල මර්දන කටයුතුවල නිරතව සිටින උසස් පොලිස් නිලධාරියෙක් පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/බඩෝවිට-අසංක--ඩුබායිවලින්-අල්ලයි/1-702832",
+        "source": "Lankadeepa Latest",
+        "published": 1798565520
+      },
+      "status": "queued",
+      "queued_at": 1798567802.7921014
+    },
+    "eb53a7b5ae89b349c931af2a": {
+      "article": {
+        "id": "eb53a7b5ae89b349c931af2a",
+        "title_si": "මැලේසියා ගිය ශ්‍රී ලංකන් යානයක දුමක්:යානය ඉන්දුනීසියාවට බස්සයි",
+        "summary_si": "කටුනායක ගුවන් තොටුපොළෙන් අද උදෑසන මැලේසියාවේ ක්වාලාලම්පූර් නුවර බලා පිටත්ව ගිය ශ්‍රී ලන්කන් ගුවන් යානයෙහි , භාණ්ඩ ගබඩා පරිශ්‍රය තුළ දුමක් පිට වීම නිසා එම ගුවන් යානය ඉන්දුනීසියාවේ ගුවන් තොටුපොළක් වෙත හදිසි ගොඩබැස්සවීමකට ලක් කර එහි සිටි ගුවන් මගීන් වෙනත් ගුවන් යානා වලින් මැලේසියාව වෙත යොමු කිරීමට පියවර ගත් බව ශ්‍රී ලන්කන් ගුවන් සේවයේ ආයතනික සන්නිවේදන අංශයේ ප්‍රධානී දීපාල් පෙරේරා මහතා පැවසීය ශ්‍රී ලන්කන් ගුවන් සේවයේ යූ. එල්.",
+        "link": "https://www.lankadeepa.lk/latest_news/මැලේසියා-ගිය-ශ්‍රී-ලංකන්-යානයක-දුමක්:යානය-ඉන්දුනීසියාවට-බස්සයි/1-702833",
+        "source": "Lankadeepa Latest",
+        "published": 1798564800
+      },
+      "status": "queued",
+      "queued_at": 1798567802.7921014
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -82367,6 +82668,20 @@
       "checked_at": 1798563316.2162201,
       "post_id": "6b33e5f22a68e87cc66b561b",
       "provider_status": "error"
+    },
+    "7d707509044c0abeccc06858": {
+      "status": "submitted",
+      "caption": "🇱🇰 බඩෝවිට අසංක ඩුබායිවලින් අල්ලයි\n\nපාතාල කල්ලි නායකයකු සහ ජාත්‍යන්තර මත්ද්‍රව්‍ය ජාලයට සම්බන්ධය යැයි සැලකෙන අසංක ෆොන්සේකා හෙවත් බඩෝවිට අසංක නමැත්තා ඩුබායිහිදී ඊයේ (28) අත්අඩංගුවට ගත් බවට තොරතුරු වාර්තා වී ඇතැයි පාතාල මර්දන කටයුතුවල නිරතව සිටින උසස් පොලිස් නිලධාරියෙක් පැවැසීය.\n\n🕒 2026-12-29 23:02\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798568082.062704,
+      "post_id": "6b33f887ee76f8b08e135e12",
+      "provider_status": "sending"
+    },
+    "eb53a7b5ae89b349c931af2a": {
+      "status": "submitted",
+      "caption": "🇱🇰 මැලේසියා ගිය ශ්‍රී ලංකන් යානයක දුමක්:යානය ඉන්දුනීසියාවට බස්සයි\n\nකටුනායක ගුවන් තොටුපොළෙන් අද උදෑසන මැලේසියාවේ ක්වාලාලම්පූර් නුවර බලා පිටත්ව ගිය ශ්‍රී ලන්කන් ගුවන් යානයෙහි , භාණ්ඩ ගබඩා පරිශ්‍රය තුළ දුමක් පිට වීම නිසා එම ගුවන් යානය ඉන්දුනීසියාවේ ගුවන් තොටුපොළක් වෙත හදිසි ගොඩබැස්සවීමකට ලක් කර එහි සිටි ගුවන් මගීන් වෙනත් ගුවන් යානා වලින් මැලේසියාව වෙත යොමු කිරීමට පියවර ගත් බව ශ්‍රී ලන්කන් ගුවන් සේවයේ ආයතනික සන්නිවේදන අංශයේ ප්‍රධානී දීපාල් පෙරේරා මහතා පැවසීය ශ්‍රී ලන්කන් ගුවන් සේවයේ යූ. එල්.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-29 22:50\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798568095.3426688,
+      "post_id": "6b33f894131484acae1975a4",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -82516,7 +82831,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798547738.8091204,
+      "checked_at": 1798568095.658083,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -83516,7 +83831,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798547751.02425,
+      "checked_at": 1798568115.5232892,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -87671,34 +87986,73 @@
       "thumbnail": "set"
     },
     "7a61dc3fabe61d6b82748a19": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798563416.3154953,
+      "checked_at": 1798568135.7875788,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "gsGFISj814U",
       "submitted_at": 1798563416.179591,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/gsGFISj814U",
+      "thumbnail": "set"
     },
     "2681b98e085d6c1b5ac73555": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798563424.2531674,
+      "checked_at": 1798568140.9104674,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "PS6IT_mXXyI",
       "submitted_at": 1798563424.1190403,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/PS6IT_mXXyI",
+      "thumbnail": "set"
+    },
+    "4138b81a4c2f5a4abc76bde7": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798568146.683391,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Ei4ncTzAZpc",
+      "submitted_at": 1798563432.181156,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Ei4ncTzAZpc",
+      "thumbnail": "set"
+    },
+    "7d707509044c0abeccc06858": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798568162.3404424,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "kbvlwTnYEIg",
+      "submitted_at": 1798568162.174418,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "4138b81a4c2f5a4abc76bde7": {
+    "eb53a7b5ae89b349c931af2a": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798563432.314362,
+      "checked_at": 1798568174.964855,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "Ei4ncTzAZpc",
-      "submitted_at": 1798563432.181156,
+      "post_id": "JrCTlhNAzKY",
+      "submitted_at": 1798568174.796257,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "456542180a0bfcbb890cb1ab": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798568185.4957469,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zMGSZCmP_tM",
+      "submitted_at": 1798568185.2768989,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
