@@ -42192,7 +42192,18 @@
         "source": "Neth News",
         "published": 1798527024
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3645",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133657111318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "61e339c524e349787949f0c2": {
@@ -42514,6 +42525,167 @@
         }
       },
       "uncertain": {}
+    },
+    "543e585d5dcc82bd0249562a": {
+      "article": {
+        "id": "543e585d5dcc82bd0249562a",
+        "title_si": "76 වසරක් විසඳුම් නොදුන් ගෑස් ගැටලුවට අපි විසදුම් දෙනවා",
+        "summary_si": "රටේ ගෑස් ගැටළුවට වසර 76ක් රට පාලනය කල අය විසදුම් ලබා නොදුන් බවත්, වත්මන් රජයෙන් ඒ සදහා විසදුම් ලබා දෙන බව වැවිලි සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/76-වසරක්-විසඳුම්-නොදුන්-ගෑස්-ගැටලුවට-අපි-විසදුම්-දෙනවා/1-702809",
+        "source": "Lankadeepa Latest",
+        "published": 1798541400
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3638",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656355318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "eb540f4ae8b896c592960571": {
+      "article": {
+        "id": "eb540f4ae8b896c592960571",
+        "title_si": "ජගත් ප්‍රජාව සමග එක්ව කියුබාවට සහයෝගය දැක්වීමට අපේක්ෂා කරන බව චීනය කියයි.",
+        "summary_si": "ඇමරිකානු හමුදාව කියුබාවට ‍එරෙහි ඉලක්කගත ප්‍රහාර එල්ල කර ඇති බවත් හවානා වරායේ හමුදා උපකරණ හා නාවික හමුදා නෞකා තටාක ඉන් විනාශ වී ඇති බවත් ඇමරිකානු ජනපතිවරයා පවසා ඇත. කියුබාවේ ප්‍රහාරක ඩ්‍රෝන යානා හා මිසයිල ව්‍යාපෘති නතර කිරීම එහි අරමුණ බව ද ඔහු පැවසීය.",
+        "link": "https://siyathanews.lk/archives/175722",
+        "source": "Siyatha News",
+        "published": 1798540309
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3639",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656433318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "973b184436a7f84a161d4f39": {
+      "article": {
+        "id": "973b184436a7f84a161d4f39",
+        "title_si": "ශ්‍රී ලංකන් අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නෑ-නි.අමාත්‍ය",
+        "summary_si": "අසාධාරණ ඉල්ලීම් ඉටු . කිරීමට හැකියාවක් නෑ. – වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතාශ්‍රී ලංකන් ගුවන් සේවා ආයතනයේ වත්මන් මූල්‍ය හැකියාවෙන් ඔබ්බට ගිය අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නොමැති බව වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතා පවසයි.",
+        "link": "https://www.divaina.lk/breaking-news/123911",
+        "source": "Divaina",
+        "published": 1798540164
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3640",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656523318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "bba6846548c7a056255b5202": {
+      "article": {
+        "id": "bba6846548c7a056255b5202",
+        "title_si": "NICE Marketing Corp. තහනම් පිරමීඩයක් – මහ බැංකුව",
+        "summary_si": "ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව “NICE Marketing Corp. විසින් තහනම් පිරමීඩ යෝජනා ක්‍රමයක නියැලීම, පවත්වා ගැනීම සහ ප්‍රවර්ධනය කිරීම සිදුකර ඇති බවට හඳුනාගෙන නිර්ණය කර ඇතැයි මහ බැංකුව පවසයි. 1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83 ඇ වගන්තිය ප්‍රකාරව මේ විමර්ශනය සිදුකර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/123910",
+        "source": "Divaina",
+        "published": 1798539647
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3641",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656589318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "3f59f438d2b2dfd81cf52430": {
+      "article": {
+        "id": "3f59f438d2b2dfd81cf52430",
+        "title_si": "තහනම් පිරමීඩ යෝජනා ක්‍රම 28ක් මහ බැංකුව නිවේදනය කරයි",
+        "summary_si": "1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83ඇ වගන්තිය ප්‍රකාරව ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව ’’NICE Marketing Corp.",
+        "link": "https://www.lankadeepa.lk/latest_news/තහනම්-පිරමීඩ-යෝජනා-ක්‍රම-28ක්-මහ-බැංකුව-නිවේදනය-කරයි/1-702802",
+        "source": "Lankadeepa Latest",
+        "published": 1798539180
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3642",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656703318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4aac5eaea5de5cbd182a4933": {
+      "article": {
+        "id": "4aac5eaea5de5cbd182a4933",
+        "title_si": "කලීඩා ශියා සමරන්න ඇමති නලින්ද බංගලාදේශයට",
+        "summary_si": "බංග්ලාදේශයේ හිටපු අග්‍රාමාත්‍යවරියක වන අභාවප්‍රාප්ත බෙගම් කලීඩා ශියා මහත්මියගේ ප්‍රථම ගුණානුස්මරණය නිමිත්තෙන් සංවිධානය කළ පුරවැසි ගුණානුස්මරණ උත්සවයට ශ්‍රී ලංකා රජය සහ ජනතාව නියෝජනය කරමින් සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස මහතා සහභාගී විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කලීඩා-ශියා-සමරන්න-ඇමති-නලින්ද-බංගලාදේශයට/1-702800",
+        "source": "Lankadeepa Latest",
+        "published": 1798538640
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3643",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133656907318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7e807a6544cc60f94143b3a1": {
+      "article": {
+        "id": "7e807a6544cc60f94143b3a1",
+        "title_si": "නාමල්, ජානකී හා ගොඩහේවා යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් සිදුකරන විමර්ශනයට අදාළව රක්ෂිත බන්ධනාගාරගත කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ, ජානකී සිරිවර්ධන සහ හිටපු පාර්ලිමේන්තු මන්ත්‍රී නාලක ගොඩහේවා යන තිදෙනා ලබන ජනවාරි 5 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාරගත කිරීමට කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අධිකරණය අද (29) නියෝග කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නාමල්--ජානකී-හා-ගොඩහේවා-යළි-රිමාන්ඩ්/1-702799",
+        "source": "Lankadeepa Latest",
+        "published": 1798538580
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3644",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133657003318605",
+          "at": 1798543892.4261138,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -42535,7 +42707,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798538860.5741065,
+  "last_scan_at": 1798543892.4261138,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -69709,6 +69881,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "543e585d5dcc82bd0249562a": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "543e585d5dcc82bd0249562a",
+        "title_si": "76 වසරක් විසඳුම් නොදුන් ගෑස් ගැටලුවට අපි විසදුම් දෙනවා",
+        "summary_si": "රටේ ගෑස් ගැටළුවට වසර 76ක් රට පාලනය කල අය විසදුම් ලබා නොදුන් බවත්, වත්මන් රජයෙන් ඒ සදහා විසදුම් ලබා දෙන බව වැවිලි සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/76-වසරක්-විසඳුම්-නොදුන්-ගෑස්-ගැටලුවට-අපි-විසදුම්-දෙනවා/1-702809",
+        "source": "Lankadeepa Latest",
+        "published": 1798541400
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798543892.4261138,
+      "facebook_receipt": {
+        "id": "1493569622206417",
+        "story_accepted": true,
+        "at": 1798543892.4261138
+      }
+    },
+    "eb540f4ae8b896c592960571": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "eb540f4ae8b896c592960571",
+        "title_si": "ජගත් ප්‍රජාව සමග එක්ව කියුබාවට සහයෝගය දැක්වීමට අපේක්ෂා කරන බව චීනය කියයි.",
+        "summary_si": "ඇමරිකානු හමුදාව කියුබාවට ‍එරෙහි ඉලක්කගත ප්‍රහාර එල්ල කර ඇති බවත් හවානා වරායේ හමුදා උපකරණ හා නාවික හමුදා නෞකා තටාක ඉන් විනාශ වී ඇති බවත් ඇමරිකානු ජනපතිවරයා පවසා ඇත. කියුබාවේ ප්‍රහාරක ඩ්‍රෝන යානා හා මිසයිල ව්‍යාපෘති නතර කිරීම එහි අරමුණ බව ද ඔහු පැවසීය.",
+        "link": "https://siyathanews.lk/archives/175722",
+        "source": "Siyatha News",
+        "published": 1798540309
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798543892.4261138,
+      "facebook_receipt": {
+        "id": "1182671064744815",
+        "story_accepted": true,
+        "at": 1798543892.4261138
+      }
+    },
+    "973b184436a7f84a161d4f39": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "973b184436a7f84a161d4f39",
+        "title_si": "ශ්‍රී ලංකන් අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නෑ-නි.අමාත්‍ය",
+        "summary_si": "අසාධාරණ ඉල්ලීම් ඉටු . කිරීමට හැකියාවක් නෑ. – වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතාශ්‍රී ලංකන් ගුවන් සේවා ආයතනයේ වත්මන් මූල්‍ය හැකියාවෙන් ඔබ්බට ගිය අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නොමැති බව වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතා පවසයි.",
+        "link": "https://www.divaina.lk/breaking-news/123911",
+        "source": "Divaina",
+        "published": 1798540164
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798543892.4261138,
+      "facebook_receipt": {
+        "id": "30188314474094946",
+        "story_accepted": true,
+        "at": 1798543892.4261138
+      }
+    },
+    "bba6846548c7a056255b5202": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "bba6846548c7a056255b5202",
+        "title_si": "NICE Marketing Corp. තහනම් පිරමීඩයක් – මහ බැංකුව",
+        "summary_si": "ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව “NICE Marketing Corp. විසින් තහනම් පිරමීඩ යෝජනා ක්‍රමයක නියැලීම, පවත්වා ගැනීම සහ ප්‍රවර්ධනය කිරීම සිදුකර ඇති බවට හඳුනාගෙන නිර්ණය කර ඇතැයි මහ බැංකුව පවසයි. 1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83 ඇ වගන්තිය ප්‍රකාරව මේ විමර්ශනය සිදුකර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/123910",
+        "source": "Divaina",
+        "published": 1798539647
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3f59f438d2b2dfd81cf52430": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "3f59f438d2b2dfd81cf52430",
+        "title_si": "තහනම් පිරමීඩ යෝජනා ක්‍රම 28ක් මහ බැංකුව නිවේදනය කරයි",
+        "summary_si": "1988 අංක 30 දරන (සංශෝධිත) බැංකු පනතේ 83ඇ වගන්තිය ප්‍රකාරව ශ්‍රී ලංකා මහ බැංකුව විසින් විමර්ශනයක් පැවැත්වීමෙන් අනතුරුව ’’NICE Marketing Corp.",
+        "link": "https://www.lankadeepa.lk/latest_news/තහනම්-පිරමීඩ-යෝජනා-ක්‍රම-28ක්-මහ-බැංකුව-නිවේදනය-කරයි/1-702802",
+        "source": "Lankadeepa Latest",
+        "published": 1798539180
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4aac5eaea5de5cbd182a4933": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "4aac5eaea5de5cbd182a4933",
+        "title_si": "කලීඩා ශියා සමරන්න ඇමති නලින්ද බංගලාදේශයට",
+        "summary_si": "බංග්ලාදේශයේ හිටපු අග්‍රාමාත්‍යවරියක වන අභාවප්‍රාප්ත බෙගම් කලීඩා ශියා මහත්මියගේ ප්‍රථම ගුණානුස්මරණය නිමිත්තෙන් සංවිධානය කළ පුරවැසි ගුණානුස්මරණ උත්සවයට ශ්‍රී ලංකා රජය සහ ජනතාව නියෝජනය කරමින් සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස මහතා සහභාගී විය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කලීඩා-ශියා-සමරන්න-ඇමති-නලින්ද-බංගලාදේශයට/1-702800",
+        "source": "Lankadeepa Latest",
+        "published": 1798538640
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7e807a6544cc60f94143b3a1": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "7e807a6544cc60f94143b3a1",
+        "title_si": "නාමල්, ජානකී හා ගොඩහේවා යළි රිමාන්ඩ්",
+        "summary_si": "ක්‍රිෂ් ගනුදෙනුව සම්බන්ධයෙන් සිදුකරන විමර්ශනයට අදාළව රක්ෂිත බන්ධනාගාරගත කර සිටින පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂ, ජානකී සිරිවර්ධන සහ හිටපු පාර්ලිමේන්තු මන්ත්‍රී නාලක ගොඩහේවා යන තිදෙනා ලබන ජනවාරි 5 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාරගත කිරීමට කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අධිකරණය අද (29) නියෝග කළේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/නාමල්--ජානකී-හා-ගොඩහේවා-යළි-රිමාන්ඩ්/1-702799",
+        "source": "Lankadeepa Latest",
+        "published": 1798538580
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "00928ad15d65a1c4e5cdda7c": {
+      "at": 1798543892.4261138,
+      "article": {
+        "id": "00928ad15d65a1c4e5cdda7c",
+        "title_si": "අර්ජූන් ඇලෝසියස් ඇතුළු සැකකරුවන් තවදුරටත් රිමාන්ඩ්",
+        "summary_si": "සුරාබදු නිලධාරීයෙකුට අල්ලස් ලබාදීමේ සිද්ධියක් සම්බන්ධයෙන් රිමාන්ඩ් භාරයට පත් කර සිටින ඩබ්ලිව්. එම්. මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් වන අර්ජූන් ඇලෝසියස්, ජෙෆ්රි ඇලෝසියස් ඇතුළු සැකකරුවන් හතර දෙනෙකු ජනවාරි මස 08 වනදා දක්වා තවදුරටත් රිමාන්ඞ් භාරයේ තබන ලෙස කොළඹ මහේස්ත්‍රාත් අධිකරණය නියම කළා අල්ලස් කොමිසමේ නිලධාරීන් හා සැකකරුවන්ගේ නීතිඥවරු විසින් ඉදිරිපත් කළ කරුණු සලකා බැලීමෙන් අනතුරුව කොළඹ ප්‍රධාන මහේස්ත්‍රාත් අසංග ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%bb%e0%b7%8a%e0%b6%a2%e0%b7%96%e0%b6%b1%e0%b7%8a-%e0%b6%87%e0%b6%bd%e0%b7%9d%e0%b7%83%e0%b7%92%e0%b6%ba%e0%b7%83%e0%b7%8a-%e0%b6%87%e0%b6%ad%e0%b7%94%e0%b7%85%e0%b7%94-%e0%b7%83/",
+        "source": "Neth News",
+        "published": 1798527024
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -78807,6 +79113,42 @@
       },
       "status": "queued",
       "queued_at": 1798538860.5741065
+    },
+    "543e585d5dcc82bd0249562a": {
+      "article": {
+        "id": "543e585d5dcc82bd0249562a",
+        "title_si": "76 වසරක් විසඳුම් නොදුන් ගෑස් ගැටලුවට අපි විසදුම් දෙනවා",
+        "summary_si": "රටේ ගෑස් ගැටළුවට වසර 76ක් රට පාලනය කල අය විසදුම් ලබා නොදුන් බවත්, වත්මන් රජයෙන් ඒ සදහා විසදුම් ලබා දෙන බව වැවිලි සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/76-වසරක්-විසඳුම්-නොදුන්-ගෑස්-ගැටලුවට-අපි-විසදුම්-දෙනවා/1-702809",
+        "source": "Lankadeepa Latest",
+        "published": 1798541400
+      },
+      "status": "queued",
+      "queued_at": 1798543892.4261138
+    },
+    "eb540f4ae8b896c592960571": {
+      "article": {
+        "id": "eb540f4ae8b896c592960571",
+        "title_si": "ජගත් ප්‍රජාව සමග එක්ව කියුබාවට සහයෝගය දැක්වීමට අපේක්ෂා කරන බව චීනය කියයි.",
+        "summary_si": "ඇමරිකානු හමුදාව කියුබාවට ‍එරෙහි ඉලක්කගත ප්‍රහාර එල්ල කර ඇති බවත් හවානා වරායේ හමුදා උපකරණ හා නාවික හමුදා නෞකා තටාක ඉන් විනාශ වී ඇති බවත් ඇමරිකානු ජනපතිවරයා පවසා ඇත. කියුබාවේ ප්‍රහාරක ඩ්‍රෝන යානා හා මිසයිල ව්‍යාපෘති නතර කිරීම එහි අරමුණ බව ද ඔහු පැවසීය.",
+        "link": "https://siyathanews.lk/archives/175722",
+        "source": "Siyatha News",
+        "published": 1798540309
+      },
+      "status": "queued",
+      "queued_at": 1798543892.4261138
+    },
+    "973b184436a7f84a161d4f39": {
+      "article": {
+        "id": "973b184436a7f84a161d4f39",
+        "title_si": "ශ්‍රී ලංකන් අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නෑ-නි.අමාත්‍ය",
+        "summary_si": "අසාධාරණ ඉල්ලීම් ඉටු . කිරීමට හැකියාවක් නෑ. – වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතාශ්‍රී ලංකන් ගුවන් සේවා ආයතනයේ වත්මන් මූල්‍ය හැකියාවෙන් ඔබ්බට ගිය අසාධාරණ ඉල්ලීම් ඉටු කිරීමට හැකියාවක් නොමැති බව වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත රුවන් කොඩිතුවක්කු මහතා පවසයි.",
+        "link": "https://www.divaina.lk/breaking-news/123911",
+        "source": "Divaina",
+        "published": 1798540164
+      },
+      "status": "queued",
+      "queued_at": 1798543892.4261138
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -81107,17 +81449,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724646685602811157"
     },
     "fde0fe12a95836e3970b7b3f": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 මනුෂට නඩු පවරන බව අල්ලස් කොමිසම කියයි\n\nහිටපු විදේශ රැකියා අමාත්‍ය මනුෂ නානායක්කාර මහතාට එරෙහිව දූෂණ චෝදනා යටතේ නඩු පැවරීමට අපේක්ෂා කරන බව අල්ලස් හෝ දූෂණ චෝදනා විමර්ශන කොමිසම අද (29) කොළඹ මහේස්ත්‍රාත් අධිකරණයට දැනුම් දී තිබේ.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-29 15:36\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798539050.866989,
+      "checked_at": 1798544110.2521741,
       "post_id": "6b33872028d8733306ff9c8c",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724666323334352148"
     },
     "4eef398f2f06ccc5206aaeac": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අර්ජුන් ඇලෝසියස් ඇතුළු හතරක් රිමාන්ඩ්\n\nසුරාබදු නිලධාරියෙකුට අල්ලස් ලබා දීමේ සිද්ධියක් සම්බන්ධයෙන් අත්අඩංගුවට ගෙන රක්ෂිත බන්ධනාගාර ගත කර සිටින ඩබ්ලිව්. එම්. මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් වන අර්ජුන් ඇලෝසියස්, ජෙෆ්රි ඇලෝසියස් ඇතුළු සැකකරුවන් හතර දෙනෙකු ජනවාරි මස 08 වනදා දක්වා තවදුරටත් රිමාන්ඩ් භාරයේ තබන ලෙස කොළඹ මහේස්ත්‍රාත් අධිකරණය අද (29) නියම කළේය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-29 15:27\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798539063.31182,
+      "checked_at": 1798544110.4525397,
       "post_id": "6b33872cf01cea63a0f0d2fc",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724666394712853812"
+    },
+    "543e585d5dcc82bd0249562a": {
+      "status": "submitted",
+      "caption": "🇱🇰 76 වසරක් විසඳුම් නොදුන් ගෑස් ගැටලුවට අපි විසදුම් දෙනවා\n\nරටේ ගෑස් ගැටළුවට වසර 76ක් රට පාලනය කල අය විසදුම් ලබා නොදුන් බවත්, වත්මන් රජයෙන් ඒ සදහා විසදුම් ලබා දෙන බව වැවිලි සහ ප්‍රජා යටිතල පහසුකම් අමාත්‍ය සමන්ත විද්‍යාරත්න මහතා පැවසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-29 16:20\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798544123.6196477,
+      "post_id": "6b339af07e0aa6b99b236de5",
+      "provider_status": "sending"
+    },
+    "eb540f4ae8b896c592960571": {
+      "status": "submitted",
+      "caption": "🇱🇰 ජගත් ප්‍රජාව සමග එක්ව කියුබාවට සහයෝගය දැක්වීමට අපේක්ෂා කරන බව චීනය කියයි.\n\nඇමරිකානු හමුදාව කියුබාවට ‍එරෙහි ඉලක්කගත ප්‍රහාර එල්ල කර ඇති බවත් හවානා වරායේ හමුදා උපකරණ හා නාවික හමුදා නෞකා තටාක ඉන් විනාශ වී ඇති බවත් ඇමරිකානු ජනපතිවරයා පවසා ඇත. කියුබාවේ ප්‍රහාරක ඩ්‍රෝන යානා හා මිසයිල ව්‍යාපෘති නතර කිරීම එහි අරමුණ බව ද ඔහු පැවසීය.\n\n🕒 2026-12-29 16:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798544136.4273744,
+      "post_id": "6b339afd20d34eac64800ecb",
       "provider_status": "sending"
     }
   },
@@ -82280,7 +82638,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798534474.0770924,
+      "checked_at": 1798544136.8917384,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -82292,7 +82650,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798534491.5030966,
+      "checked_at": 1798544147.7401612,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -86306,34 +86664,73 @@
       "thumbnail": "set"
     },
     "fde0fe12a95836e3970b7b3f": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798539100.5037723,
+      "checked_at": 1798544157.9856346,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "x36scZ4o_Sk",
       "submitted_at": 1798539100.3338645,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/x36scZ4o_Sk",
+      "thumbnail": "set"
     },
     "4eef398f2f06ccc5206aaeac": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798539109.946339,
+      "checked_at": 1798544162.4348114,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Dfc6XWOKa4k",
       "submitted_at": 1798539109.7944934,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Dfc6XWOKa4k",
+      "thumbnail": "set"
+    },
+    "2f49e564fb7a570bd65bab5c": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798544166.8057523,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Dz_tK4Zuwgc",
+      "submitted_at": 1798539116.8559601,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Dz_tK4Zuwgc",
+      "thumbnail": "set"
+    },
+    "543e585d5dcc82bd0249562a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798544180.076204,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "p4ErRxWlINY",
+      "submitted_at": 1798544179.8560882,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "2f49e564fb7a570bd65bab5c": {
+    "eb540f4ae8b896c592960571": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798539117.0193841,
+      "checked_at": 1798544190.274687,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "Dz_tK4Zuwgc",
-      "submitted_at": 1798539116.8559601,
+      "post_id": "Cv3h1czYKbU",
+      "submitted_at": 1798544190.0968485,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "973b184436a7f84a161d4f39": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798544200.6311991,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "KbUbAAPyvzk",
+      "submitted_at": 1798544200.4538033,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
