@@ -39996,6 +39996,11 @@
           "id": "3576",
           "at": 1798491949.0677447,
           "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133598395318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
         }
       },
       "uncertain": {}
@@ -40009,7 +40014,13 @@
         "source": "Lankadeepa Latest",
         "published": 1798434180
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3611",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2f89886a76d13559d747607c": {
@@ -41560,7 +41571,18 @@
         "source": "Divaina",
         "published": 1798501500
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3608",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133598101318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "c7aaaa95f320b6335ade6e6d": {
@@ -41572,7 +41594,18 @@
         "source": "Divaina",
         "published": 1798501500
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3609",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133598167318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "8c4cdb5159dc25d75c210510": {
@@ -41584,7 +41617,18 @@
         "source": "Neth News",
         "published": 1798501234
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3610",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133598305318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "510446b7efa46fb38a6e8151": {
@@ -41770,6 +41814,98 @@
         }
       },
       "uncertain": {}
+    },
+    "3ca8e5db070fd31a9553ec26": {
+      "article": {
+        "id": "3ca8e5db070fd31a9553ec26",
+        "title_si": "කියුබාවට යන ගුවන් ගමන් තාවකාලිකව නතර කිරීමට අමෙරිකාව තීරණය කරයි",
+        "summary_si": "කියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාර හේතුවෙන්, ලබන ජනවාරි 1 වනදා දක්වා කියුබාව බලා ක්‍රියාත්මක ගුවන් ගමන් අත්හිටුවීමට අමෙරිකන් එයාර් ලයින්ස් සමාගම තීරණය කර තිබෙනවා. හවානාහි නාවික වරායකට එල්ල වූ ප්‍රහාරවලින් පසු කියුබානු ගුවන් සීමාව වසා දමා ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. පවතින මිලිටරි ක්‍රියාකාරකම් හේතුවෙන් ගුවන් ගමන් ආරක්ෂාවට ඇති අවදානම මත, අමෙරිකානු ගුවන් නියමුවන්ට ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%9a%e0%b7%92%e0%b6%ba%e0%b7%94%e0%b6%b6%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%ba%e0%b6%b1-%e0%b6%9c%e0%b7%94%e0%b7%80%e0%b6%b1%e0%b7%8a-%e0%b6%9c%e0%b6%b8%e0%b6%b1%e0%b7%8a-%e0%b6%ad%e0%b7%8f/",
+        "source": "Neth News",
+        "published": 1798514385
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3604",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133597735318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "d436e6393f3b8dfab4c7c581": {
+      "article": {
+        "id": "d436e6393f3b8dfab4c7c581",
+        "title_si": "අනියම් බිරිඳගේ දරුවා ඝාතනය කළ සෙබළාත් දිවි නසා ගනියි",
+        "summary_si": "යුද හමුදාවේ සේවය කරන සෙබළියක් සමග අනියම් සබඳතාවක් පැවැත්වූ යුද හමුදාවේම සේවය කරන සෙබෙළෙක් එම අනියම් බිරිය සමග ඇති වූ ආරවුලක් මත ඇගේ දරුවා පැහැරගෙන ගොස් කටට රෙදි කැබිලි ඔබා ඇඳක ගැට ගසා ඝාතනය කර තිබේ. පසුව එම යුද හමුදා සෙබළාද වස පානය කර මියගොස් ඇති බව වාරියපොළ පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනියම්-බිරිඳගේ-දරුවා-ඝාතනය-කළ-සෙබළාත්-දිවි-නසා-ගනියි/1-702745",
+        "source": "Lankadeepa Latest",
+        "published": 1798514220
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133597813318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "50b6b1e365d9eefe78ea0b7a": {
+      "article": {
+        "id": "50b6b1e365d9eefe78ea0b7a",
+        "title_si": "අන්තර් ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බවට පුද්ගලයෙකුගෙන් කෝටියකට අධික මුදලක් වංචා කළ සැකකරුවෙකු අත්අඩංගුවට",
+        "summary_si": "ටෙලිග්‍රෑම් සමූහයක් හරහා අන්තර්ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බව පවසා සිදු කළ රුපියල් එක් කෝටි එකොළොස් ලක්‍ෂයකට අධික මුදල් වංචාවකට අදාළව සැකකරුවෙකු අත්අඩංගුවට ගෙන තිබෙනවා. ඒ, පරිගණක අපරාධ විමර්ශන අංශයේ වයඹ පළාත් ඒකකයට ලද පැමිණිල්ලකට අනුව සිදුකළ විමර්ශනයකදීයි. පැමිණිලිකරුගෙන් වංචා කර ඇති රුපියල් එක්කෝටි එකලොස් ලක්ෂ දහහත්දහස් දෙසිය දොළහක මුදලින්, රුපියල් දොළොස් ලක්ෂ හැත්තෑ දෙදහස් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b6%bb%e0%b7%8a-%e0%b6%a2%e0%b7%8f%e0%b6%bd-%e0%b7%80%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%b4%e0%b7%8f%e0%b6%bb%e0%b6%ba%e0%b6%9a%e0%b7%92%e0%b6%b1%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798513896
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3606",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133597885318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "673f203820783b0a75972ae3": {
+      "article": {
+        "id": "673f203820783b0a75972ae3",
+        "title_si": "ව්‍යාජ අංක තහඩු යතුරුපැදියක් සමග සැරයන් අත්අඩංගුවට",
+        "summary_si": "ව්‍යාජ අංක තහඩු සහිත යතුරු පැදියක් සන්තකයේ තබාගෙන සිටි ගිරිඋල්ල පොලිසියේ සැරයන්වරයකු අත්අඩංගුවට ගත් බව වයඹ පළාත් අපරාධ විමර්ශන කොට්ඨාශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ව්‍යාජ-අංක-තහඩු-යතුරුපැදියක්-සමග-සැරයන්-අත්අඩංගුවට/1-702744",
+        "source": "Lankadeepa Latest",
+        "published": 1798513860
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3607",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133598023318605",
+          "at": 1798515450.6099043,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -41791,7 +41927,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798511964.6215353,
+  "last_scan_at": 1798515450.6099043,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -68563,6 +68699,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "3ca8e5db070fd31a9553ec26": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "3ca8e5db070fd31a9553ec26",
+        "title_si": "කියුබාවට යන ගුවන් ගමන් තාවකාලිකව නතර කිරීමට අමෙරිකාව තීරණය කරයි",
+        "summary_si": "කියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාර හේතුවෙන්, ලබන ජනවාරි 1 වනදා දක්වා කියුබාව බලා ක්‍රියාත්මක ගුවන් ගමන් අත්හිටුවීමට අමෙරිකන් එයාර් ලයින්ස් සමාගම තීරණය කර තිබෙනවා. හවානාහි නාවික වරායකට එල්ල වූ ප්‍රහාරවලින් පසු කියුබානු ගුවන් සීමාව වසා දමා ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. පවතින මිලිටරි ක්‍රියාකාරකම් හේතුවෙන් ගුවන් ගමන් ආරක්ෂාවට ඇති අවදානම මත, අමෙරිකානු ගුවන් නියමුවන්ට ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%9a%e0%b7%92%e0%b6%ba%e0%b7%94%e0%b6%b6%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%ba%e0%b6%b1-%e0%b6%9c%e0%b7%94%e0%b7%80%e0%b6%b1%e0%b7%8a-%e0%b6%9c%e0%b6%b8%e0%b6%b1%e0%b7%8a-%e0%b6%ad%e0%b7%8f/",
+        "source": "Neth News",
+        "published": 1798514385
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798515450.6099043,
+      "facebook_receipt": {
+        "id": "1618172660334053",
+        "story_accepted": true,
+        "at": 1798515450.6099043
+      }
+    },
+    "d436e6393f3b8dfab4c7c581": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "d436e6393f3b8dfab4c7c581",
+        "title_si": "අනියම් බිරිඳගේ දරුවා ඝාතනය කළ සෙබළාත් දිවි නසා ගනියි",
+        "summary_si": "යුද හමුදාවේ සේවය කරන සෙබළියක් සමග අනියම් සබඳතාවක් පැවැත්වූ යුද හමුදාවේම සේවය කරන සෙබෙළෙක් එම අනියම් බිරිය සමග ඇති වූ ආරවුලක් මත ඇගේ දරුවා පැහැරගෙන ගොස් කටට රෙදි කැබිලි ඔබා ඇඳක ගැට ගසා ඝාතනය කර තිබේ. පසුව එම යුද හමුදා සෙබළාද වස පානය කර මියගොස් ඇති බව වාරියපොළ පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනියම්-බිරිඳගේ-දරුවා-ඝාතනය-කළ-සෙබළාත්-දිවි-නසා-ගනියි/1-702745",
+        "source": "Lankadeepa Latest",
+        "published": 1798514220
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798515450.6099043,
+      "facebook_receipt": {
+        "id": "29768293059532342",
+        "story_accepted": true,
+        "at": 1798515450.6099043
+      }
+    },
+    "50b6b1e365d9eefe78ea0b7a": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "50b6b1e365d9eefe78ea0b7a",
+        "title_si": "අන්තර් ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බවට පුද්ගලයෙකුගෙන් කෝටියකට අධික මුදලක් වංචා කළ සැකකරුවෙකු අත්අඩංගුවට",
+        "summary_si": "ටෙලිග්‍රෑම් සමූහයක් හරහා අන්තර්ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බව පවසා සිදු කළ රුපියල් එක් කෝටි එකොළොස් ලක්‍ෂයකට අධික මුදල් වංචාවකට අදාළව සැකකරුවෙකු අත්අඩංගුවට ගෙන තිබෙනවා. ඒ, පරිගණක අපරාධ විමර්ශන අංශයේ වයඹ පළාත් ඒකකයට ලද පැමිණිල්ලකට අනුව සිදුකළ විමර්ශනයකදීයි. පැමිණිලිකරුගෙන් වංචා කර ඇති රුපියල් එක්කෝටි එකලොස් ලක්ෂ දහහත්දහස් දෙසිය දොළහක මුදලින්, රුපියල් දොළොස් ලක්ෂ හැත්තෑ දෙදහස් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b6%bb%e0%b7%8a-%e0%b6%a2%e0%b7%8f%e0%b6%bd-%e0%b7%80%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%b4%e0%b7%8f%e0%b6%bb%e0%b6%ba%e0%b6%9a%e0%b7%92%e0%b6%b1%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798513896
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798515450.6099043,
+      "facebook_receipt": {
+        "id": "1529132932486989",
+        "story_accepted": true,
+        "at": 1798515450.6099043
+      }
+    },
+    "673f203820783b0a75972ae3": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "673f203820783b0a75972ae3",
+        "title_si": "ව්‍යාජ අංක තහඩු යතුරුපැදියක් සමග සැරයන් අත්අඩංගුවට",
+        "summary_si": "ව්‍යාජ අංක තහඩු සහිත යතුරු පැදියක් සන්තකයේ තබාගෙන සිටි ගිරිඋල්ල පොලිසියේ සැරයන්වරයකු අත්අඩංගුවට ගත් බව වයඹ පළාත් අපරාධ විමර්ශන කොට්ඨාශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ව්‍යාජ-අංක-තහඩු-යතුරුපැදියක්-සමග-සැරයන්-අත්අඩංගුවට/1-702744",
+        "source": "Lankadeepa Latest",
+        "published": 1798513860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c53d93eb0d141a902e67c305": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "c53d93eb0d141a902e67c305",
+        "title_si": "14 හැවිරිදි පුත්‍රයාට අධිවේගයේ රිය පදවන්න දුන් පියා උසාවිය හමුවට",
+        "summary_si": "මීරිගම, කුරුණෑගල මධ්‍යම අධිවේගී මාර්ගයේදී සිය 14 හැවිරිදි පුත්‍රයාට මෝටර් රථයක් පැදවීමට ඉඩදුන් පියාට ලබන ජනවාරි 07 වැනිදා අත්තනගල්ල අධිකරණය හමුවේ පෙනී සිටින ලෙස පොලිසිය විසින් දැනුම්දී ඇත.",
+        "link": "https://www.divaina.lk/provincial-news/123788",
+        "source": "Divaina",
+        "published": 1798501500
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c7aaaa95f320b6335ade6e6d": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "c7aaaa95f320b6335ade6e6d",
+        "title_si": "ගම්පහ ඔස්මන්ගෙන් පැය දෙකහමාරක රහස් ප්‍රකාශයක්",
+        "summary_si": "ගනේමුල්ලේ සංජීව ඝාතනය සම්බන්ධයෙන් කොළඹ අපරාධ කොට්ඨාසය මගින් අත්අඩංගුවට ගෙන මේ වන විට රක්ෂිත බන්ධනාගාරගත කර සිටින ගම්පහ ඔස්මන් නමැත්තා ඊයේ (28දා) කොළඹ ප්‍රධාන මහෙස්ත්‍රාත් අසංග එස්. බෝදරගම මහතා හමුවේ පැය දෙකහමාරකට ආසන්න කාලයක රහස් ප්‍රකාශයක් ලබා දුන්නේය. ඒ කොළඹ ප්‍රධාන මහෙස්ත්‍රාත්වරයාගේ නිල මැදිරිය තුළදීය. ඊයේ පෙරවරු 9. 30 සිට දහවල් 12.",
+        "link": "https://www.divaina.lk/main-news/123767",
+        "source": "Divaina",
+        "published": 1798501500
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "8c4cdb5159dc25d75c210510": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "8c4cdb5159dc25d75c210510",
+        "title_si": "ෆින්ලන්ත ගුවන් සීමාවට ඇතුළු වූ රුසියානු මිසයිලය ගැන පුටින් සමාව ඉල්ලයි",
+        "summary_si": "පසුගිය සතියේ ෆින්ලන්ත ගුවන් සීමාවට ඇතුළු වූ රුසියානු කෲස් මිසයිලයක වගකීම රුසියානු ජනාධිපති ව්ලැඩිමීර් පුටින් පිළිගෙන තිබෙනවා. ෆින්ලන්ත ජනාධිපති ඇලෙක්සැන්ඩර් ස්ටබ් සමඟ ඊයේ පැවති දුරකථන සංවාදයකදී රුසියානු ජනාධිපතිවරයා මේ බව ප්‍රකාශ කර ඇති අතර, අදාළ සිද්ධිය සිදුව ඇත්තේ තාක්ෂණික දෝෂයක් හේතුවෙන් බවයි ඔහු පවසා ඇත්තේ. මෙම දුරකථන ඇමතුමෙන් පසුව පැවති මාධ්‍ය හමුවකදී ෆින්ලන්ත ජනාධිපතිවරයා සඳහන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b7%86%e0%b7%92%e0%b6%b1%e0%b7%8a%e0%b6%bd%e0%b6%b1%e0%b7%8a%e0%b6%ad-%e0%b6%9c%e0%b7%94%e0%b7%80%e0%b6%b1%e0%b7%8a-%e0%b7%83%e0%b7%93%e0%b6%b8%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%87%e0%b6%ad/",
+        "source": "Neth International",
+        "published": 1798501234
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "74e6815c99f4b5f8b3204439": {
+      "at": 1798515450.6099043,
+      "article": {
+        "id": "74e6815c99f4b5f8b3204439",
+        "title_si": "තොරතුරු දැනගැනීමේ කොමිසමේ අධ්‍යක්ෂ ජෙනරා පත්කිරීමට මාර්තු 12 ව්‍යාපාරයේ විරෝධය",
+        "summary_si": "ශ්‍රී ලංකාවේ ක්‍රියාත්මක නියෝජන ප්‍රජාතන්ත්‍රවාදයේ ජීවය ආරක්‍ෂා වන්නේ මැතිවරණ හෝ එමඟින් තෝරාපත්කර ගන්නා මහජන නියෝජිතයන්ගේ නියෝජනයෙන් පමණක් නොවේ. අනාදීමත් කලක් තිස්සේ මෙරටේ ක්‍රියාත්මක ප්‍රජාතන්ත්‍රීය ආයතන පද්ධතියේ සක්‍රීය සම්බන්ධීකරණය හා සුහුරු භාවිතාවන්හි කදිම සංයෝජනය ද තුළිනි. කොමිෂන් සභා යනු මෙකී යහපත් පරිචයන් සාක්‍ෂාත් කරගත හැකි තවත් එක් යාන්ත්‍රණයක් බව මාර්තු 12 ව්‍යාපාරයේ නිරීක්ෂණයයි.",
+        "link": "https://www.divaina.lk/breaking-news/123652",
+        "source": "Divaina",
+        "published": 1798434288
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -77553,6 +77823,42 @@
       },
       "status": "queued",
       "queued_at": 1798511964.6215353
+    },
+    "3ca8e5db070fd31a9553ec26": {
+      "article": {
+        "id": "3ca8e5db070fd31a9553ec26",
+        "title_si": "කියුබාවට යන ගුවන් ගමන් තාවකාලිකව නතර කිරීමට අමෙරිකාව තීරණය කරයි",
+        "summary_si": "කියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාර හේතුවෙන්, ලබන ජනවාරි 1 වනදා දක්වා කියුබාව බලා ක්‍රියාත්මක ගුවන් ගමන් අත්හිටුවීමට අමෙරිකන් එයාර් ලයින්ස් සමාගම තීරණය කර තිබෙනවා. හවානාහි නාවික වරායකට එල්ල වූ ප්‍රහාරවලින් පසු කියුබානු ගුවන් සීමාව වසා දමා ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. පවතින මිලිටරි ක්‍රියාකාරකම් හේතුවෙන් ගුවන් ගමන් ආරක්ෂාවට ඇති අවදානම මත, අමෙරිකානු ගුවන් නියමුවන්ට ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%9a%e0%b7%92%e0%b6%ba%e0%b7%94%e0%b6%b6%e0%b7%8f%e0%b7%80%e0%b6%a7-%e0%b6%ba%e0%b6%b1-%e0%b6%9c%e0%b7%94%e0%b7%80%e0%b6%b1%e0%b7%8a-%e0%b6%9c%e0%b6%b8%e0%b6%b1%e0%b7%8a-%e0%b6%ad%e0%b7%8f/",
+        "source": "Neth News",
+        "published": 1798514385
+      },
+      "status": "queued",
+      "queued_at": 1798515450.6099043
+    },
+    "d436e6393f3b8dfab4c7c581": {
+      "article": {
+        "id": "d436e6393f3b8dfab4c7c581",
+        "title_si": "අනියම් බිරිඳගේ දරුවා ඝාතනය කළ සෙබළාත් දිවි නසා ගනියි",
+        "summary_si": "යුද හමුදාවේ සේවය කරන සෙබළියක් සමග අනියම් සබඳතාවක් පැවැත්වූ යුද හමුදාවේම සේවය කරන සෙබෙළෙක් එම අනියම් බිරිය සමග ඇති වූ ආරවුලක් මත ඇගේ දරුවා පැහැරගෙන ගොස් කටට රෙදි කැබිලි ඔබා ඇඳක ගැට ගසා ඝාතනය කර තිබේ. පසුව එම යුද හමුදා සෙබළාද වස පානය කර මියගොස් ඇති බව වාරියපොළ පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනියම්-බිරිඳගේ-දරුවා-ඝාතනය-කළ-සෙබළාත්-දිවි-නසා-ගනියි/1-702745",
+        "source": "Lankadeepa Latest",
+        "published": 1798514220
+      },
+      "status": "queued",
+      "queued_at": 1798515450.6099043
+    },
+    "50b6b1e365d9eefe78ea0b7a": {
+      "article": {
+        "id": "50b6b1e365d9eefe78ea0b7a",
+        "title_si": "අන්තර් ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බවට පුද්ගලයෙකුගෙන් කෝටියකට අධික මුදලක් වංචා කළ සැකකරුවෙකු අත්අඩංගුවට",
+        "summary_si": "ටෙලිග්‍රෑම් සමූහයක් හරහා අන්තර්ජාල ව්‍යාපාරයකින් මුදල් ඉපයිය හැකි බව පවසා සිදු කළ රුපියල් එක් කෝටි එකොළොස් ලක්‍ෂයකට අධික මුදල් වංචාවකට අදාළව සැකකරුවෙකු අත්අඩංගුවට ගෙන තිබෙනවා. ඒ, පරිගණක අපරාධ විමර්ශන අංශයේ වයඹ පළාත් ඒකකයට ලද පැමිණිල්ලකට අනුව සිදුකළ විමර්ශනයකදීයි. පැමිණිලිකරුගෙන් වංචා කර ඇති රුපියල් එක්කෝටි එකලොස් ලක්ෂ දහහත්දහස් දෙසිය දොළහක මුදලින්, රුපියල් දොළොස් ලක්ෂ හැත්තෑ දෙදහස් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b6%bb%e0%b7%8a-%e0%b6%a2%e0%b7%8f%e0%b6%bd-%e0%b7%80%e0%b7%8a%e0%b6%ba%e0%b7%8f%e0%b6%b4%e0%b7%8f%e0%b6%bb%e0%b6%ba%e0%b6%9a%e0%b7%92%e0%b6%b1%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798513896
+      },
+      "status": "queued",
+      "queued_at": 1798515450.6099043
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -79821,6 +80127,20 @@
       "checked_at": 1798512267.538566,
       "post_id": "6b331e8a7cf40506c86d39c6",
       "provider_status": "error"
+    },
+    "3ca8e5db070fd31a9553ec26": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කියුබාවට යන ගුවන් ගමන් තාවකාලිකව නතර කිරීමට අමෙරිකාව තීරණය කරයි\n\nකියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාර හේතුවෙන්, ලබන ජනවාරි 1 වනදා දක්වා කියුබාව බලා ක්‍රියාත්මක ගුවන් ගමන් අත්හිටුවීමට අමෙරිකන් එයාර් ලයින්ස් සමාගම තීරණය කර තිබෙනවා. හවානාහි නාවික වරායකට එල්ල වූ ප්‍රහාරවලින් පසු කියුබානු ගුවන් සීමාව වසා දමා ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-29 08:49\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798515636.046624,
+      "post_id": "6b332bb22e0f5d2fa04f8619",
+      "provider_status": "error"
+    },
+    "d436e6393f3b8dfab4c7c581": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 අනියම් බිරිඳගේ දරුවා ඝාතනය කළ සෙබළාත් දිවි නසා ගනියි\n\nයුද හමුදාවේ සේවය කරන සෙබළියක් සමග අනියම් සබඳතාවක් පැවැත්වූ යුද හමුදාවේම සේවය කරන සෙබෙළෙක් එම අනියම් බිරිය සමග ඇති වූ ආරවුලක් මත ඇගේ දරුවා පැහැරගෙන ගොස් කටට රෙදි කැබිලි ඔබා ඇඳක ගැට ගසා ඝාතනය කර තිබේ. පසුව එම යුද හමුදා සෙබළාද වස පානය කර මියගොස් ඇති බව වාරියපොළ පොලිසිය පවසයි.\n\n🕒 2026-12-29 08:47\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798515639.7819872,
+      "post_id": "6b332bb6f01cea63a0cf2f24",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -79970,7 +80290,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798508510.2874146,
+      "checked_at": 1798515640.2372124,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -80970,7 +81290,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798508516.9459436,
+      "checked_at": 1798515651.4369028,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -84891,34 +85211,73 @@
       "thumbnail": "set"
     },
     "efa3e021563395939a7bd463": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798512300.2937582,
+      "checked_at": 1798515661.3489442,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "9Se0x1WkfkA",
       "submitted_at": 1798512300.134918,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/9Se0x1WkfkA",
+      "thumbnail": "set"
     },
     "48b82fac52e1bc8e7c4ea019": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798512310.6514747,
+      "checked_at": 1798515665.9632268,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yX8Q3TjyW6Q",
       "submitted_at": 1798512310.5196848,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yX8Q3TjyW6Q",
+      "thumbnail": "set"
+    },
+    "510446b7efa46fb38a6e8151": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798515670.6416907,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "omjnjVGHAnw",
+      "submitted_at": 1798512320.3998446,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/omjnjVGHAnw",
+      "thumbnail": "set"
+    },
+    "3ca8e5db070fd31a9553ec26": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798515685.2997544,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "rGARcvIdNzw",
+      "submitted_at": 1798515685.1074853,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "510446b7efa46fb38a6e8151": {
+    "d436e6393f3b8dfab4c7c581": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798512320.5399535,
+      "checked_at": 1798515693.4666395,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "omjnjVGHAnw",
-      "submitted_at": 1798512320.3998446,
+      "post_id": "x8pGG6elU6Q",
+      "submitted_at": 1798515693.297011,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "50b6b1e365d9eefe78ea0b7a": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798515702.0324073,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "c-IQvuwCRhA",
+      "submitted_at": 1798515701.8729374,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
