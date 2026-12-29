@@ -42445,7 +42445,18 @@
         "source": "Lankadeepa Business",
         "published": 1798521780
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3706",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738429318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b8e3b32728fa91ab39f399bf": {
@@ -42457,7 +42468,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798521720
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3707",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738513318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "3a2dca6395df04174e49c092": {
@@ -42469,7 +42491,18 @@
         "source": "Lankadeepa Business",
         "published": 1798521480
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3708",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738621318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "baa59f1e2289deb789032694": {
@@ -42481,7 +42514,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798521420
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3709",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738717318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b5a6d884504c0c71c924b968": {
@@ -42493,7 +42537,18 @@
         "source": "Divaina",
         "published": 1798521235
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3710",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738831318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "95039f8c592ab17bad9c95e4": {
@@ -42505,7 +42560,18 @@
         "source": "Divaina",
         "published": 1798520540
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3711",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133738915318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "74dc2e49c89d278d19bc0fbd": {
@@ -42517,7 +42583,18 @@
         "source": "Lankadeepa Business",
         "published": 1798520220
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3712",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133739017318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f375f4658501c39f74d23791": {
@@ -42529,7 +42606,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798520040
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3713",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133739131318605",
+          "at": 1798583400.4502447,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "0ce57df6a1084b8001454282": {
@@ -43507,7 +43595,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798576258.3619666,
+  "last_scan_at": 1798583400.4502447,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -71252,8 +71340,18 @@
         "source": "Siyatha News",
         "published": 1798553093
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798583400.4502447,
+      "facebook_receipt": {
+        "id": "1177099804930198",
+        "story_accepted": true,
+        "at": 1798583400.4502447
+      }
     },
     "e4fbfc43aebd9cd62aca6258": {
       "at": 1798567802.7921014,
@@ -71265,8 +71363,18 @@
         "source": "Siyatha News",
         "published": 1798552874
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798583400.4502447,
+      "facebook_receipt": {
+        "id": "1784379999710276",
+        "story_accepted": true,
+        "at": 1798583400.4502447
+      }
     },
     "7e7e5e90cdfde99ffded9d29": {
       "at": 1798567802.7921014,
@@ -71278,8 +71386,18 @@
         "source": "Siyatha News",
         "published": 1798552346
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798583400.4502447,
+      "facebook_receipt": {
+        "id": "30253164174368847",
+        "story_accepted": true,
+        "at": 1798583400.4502447
+      }
     },
     "61cd0525fc912c5cfa627b38": {
       "at": 1798567802.7921014,
@@ -71498,6 +71616,110 @@
         "link": "https://www.lankadeepa.lk/business/ලංකෙම්-සමාගම-රුපියල්-මිලියන-825කට-Lanka-Paints-මිලට-ගනී/9-702765",
         "source": "Lankadeepa Business",
         "published": 1798521840
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e7f949bbe573dc59a1591af6": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "e7f949bbe573dc59a1591af6",
+        "title_si": "සොෆ්ට්ලොජික් ලයිෆ් ඉන්ෂුවරන්ස් පරිපාලිත සමාගමක් ඒකාබද්ධ කිරීමට අනුමැතිය",
+        "summary_si": "සොෆ්ට්ලොජික් ලයිෆ් ඉන්ෂුවරන්ස් පීඑල්සී සමාගම සහ එහි පරිපාලිත සමාගම වන සොෆ්ට්ලොජික් ලයිෆ් ඉන්ෂුවරන්ස් ලංකා ලිමිටඩ් අතර යෝජිත ඒකාබද්ධ වීම සඳහා කොළඹ දිසා අධිකරණයේ අනුමැතිය පසුගියදා හිමිවී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/සොෆ්ට්ලොජික්-ලයිෆ්-ඉන්ෂුවරන්ස්-පරිපාලිත-සමාගමක්-ඒකාබද්ධ-කිරීමට-අනුමැතිය/9-702764",
+        "source": "Lankadeepa Business",
+        "published": 1798521780
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b8e3b32728fa91ab39f399bf": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "b8e3b32728fa91ab39f399bf",
+        "title_si": "කුරුණෑගල වැවිලි සමාගමෙන් භාණ්ඩාගාරයට මිලියන 100ක්",
+        "summary_si": "වැවිලි හා ප්‍රජා යටිතල පහසුකම් අමාත්‍යාංශයට අනුබද්ධිත රාජ්‍ය ව්‍යවසායයක් වන කුරුණෑගල වැවිලි සමාගම 2025 මූල්‍ය වර්ෂය තුළ රුපියල් මිලියන 1702. 01ක වාර්තාගත සමස්ත ආදායමක් සහ රුපියල් මිලියන 634. 98ක ඉතිහාසයේ ඉහලම බදු පෙර ලාභය වාර්තා කරමින්, එම වර්ෂය වෙනුවෙන් රුපියල් මිලියන 100ක ලාභාංශ මුදලක් මහා භාණ්ඩාගාරය වෙත පිරිනැමීමට කටයුතු කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුරුණෑගල-වැවිලි-සමාගමෙන්-භාණ්ඩාගාරයට-මිලියන-100ක්/1-702766",
+        "source": "Lankadeepa Latest",
+        "published": 1798521720
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3a2dca6395df04174e49c092": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "3a2dca6395df04174e49c092",
+        "title_si": "විදෙස් රටවලින් පොල් පැළ-බීජ ආනයනය නීති විරෝධීයි - පොල් පර්‌යේෂණ ආයතනය අනතුරු අඟවයි",
+        "summary_si": "මැලේසියාවෙන් හෝ වෙනත් කිසිදු රටකින් ශ්‍රී ලංකාවට පොල් පැළ හෝ බීජ පොල් ආනයනය කිරීමට නොහැකි බව පොල් පර්‌යේෂණ ආයතනය (CRI) අවධාරණය කරයි.",
+        "link": "https://www.lankadeepa.lk/business/විදෙස්-රටවලින්-පොල්-පැළ-බීජ-ආනයනය-නීති-විරෝධීයි---පොල්-පර්‌යේෂණ-ආයතනය-අනතුරු-අඟවයි/9-702763",
+        "source": "Lankadeepa Business",
+        "published": 1798521480
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "baa59f1e2289deb789032694": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "baa59f1e2289deb789032694",
+        "title_si": "ඇඟලුම් ගැන ලංකා සන්නාමය වැඩිපුර ලෝකයට ගෙනයන්න සැලසුමක්",
+        "summary_si": "ශ්‍රී ලංකා සන්නාමය යටතේ නිෂ්පාදිත ඇගලුම් ජාත්‍යන්තර වෙළෙඳපොළ තුළ තවදුරටත් ප්‍රවර්ධනය කිරීමේ අවස්ථා සොයා බලන ලෙස ජනාධිපති අනුර කුමාර දිසානායක මහතා ඇඟලුම් ක්ෂේත්‍රයේ ප්‍රවීණයන්ට උපදෙස් දුන්නේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඇඟලුම්-ගැන-ලංකා-සන්නාමය-වැඩිපුර-ලෝකයට-ගෙනයන්න-සැලසුමක්/1-702762",
+        "source": "Lankadeepa Latest",
+        "published": 1798521420
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b5a6d884504c0c71c924b968": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "b5a6d884504c0c71c924b968",
+        "title_si": "ජනපති සහ ඒකාබද්ධ ඇඟලුම් සංගම් සංසදය අතර සාකච්ඡාවක්",
+        "summary_si": "ගෝලීය ආර්ථික තත්ත්වයන් හමුවේ ශ්‍රී ලංකාවේ ඇඟලුම් කර්මාන්තය මුහුණ දී සිටින අභියෝග සහ ඒවාට මුහුණ දෙමින් ඉදිරියට යාම සඳහා ගත යුතු ක්‍රියාමාර්ග පිළිබඳ සොයා බැලීමේ අරමුණින් ජනාධිපති අනුර කුමාර දිසානායක මහතා සහ ඒකාබද්ධ ඇඟලුම් සංගම් සංසදයේ (JAAF) නියෝජිතයින් අතර සාකච්ඡාවක් ඊයේ (28) පස්වරුවේ ජනාධිපති කාර්යාලයේදී පැවැත්විණි.",
+        "link": "https://www.divaina.lk/breaking-news/123847",
+        "source": "Divaina",
+        "published": 1798521235
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "95039f8c592ab17bad9c95e4": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "95039f8c592ab17bad9c95e4",
+        "title_si": "ප්‍රහාරයෙන් පසු කියුබාවට ගුවන් ගමන් නවතී",
+        "summary_si": "කියුබාවට එල්ල වූ අමෙරිකානු හමුදා ප්‍රහාර හේතුවෙන් එරට ගුවන් කලාපයේ ගුවන් ගමන් සීමා කිරීමත් සමඟ American Airlines ගුවන් සමාගම කියුබාව වෙත සිදුකරන ගුවන් ගමන් ජනවාරි 1 වැනිදා දක්වා අවලංගු කිරීමට පියවර ගෙන තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/123841",
+        "source": "Divaina",
+        "published": 1798520540
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "74dc2e49c89d278d19bc0fbd": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "74dc2e49c89d278d19bc0fbd",
+        "title_si": "පරම්පරා ගණනාවක් පුරා ශ්‍රී ලංකාවේ ආර්ථිකය සැලසුම් කිරීමේදී සහ ජාතික ප්‍රතිපත්ති සකස් කිරීමේදී, කෘෂිකර්මාන්තයට හිමිවිය යුතු මූලික තැන සහ නිසි අවධානය ලබාදීමට රට අසමත් වී තිබේ. බලයට පත් වූ බොහෝ ආණ්ඩු වැඩි උනන්දුවක් දැක්වූයේ අලංකාර",
+        "summary_si": "පරම්පරා ගණනාවක් පුරා ශ්‍රී ලංකාවේ ආර්ථිකය සැලසුම් කිරීමේදී සහ ජාතික ප්‍රතිපත්ති සකස් කිරීමේදී, කෘෂිකර්මාන්තයට හිමිවිය යුතු මූලික තැන සහ නිසි අවධානය ලබාදීමට රට අසමත් වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/පරම්පරා-ගණනාවක්-පුරා-ශ්‍රී-ලංකාවේ-ආර්ථිකය-සැලසුම්-කිරීමේදී-සහ-ජාතික-ප්‍රතිපත්ති-සකස්-කිරීමේදී--කෘෂිකර්මාන්තයට-හිමිවිය-යුතු-මූලික-තැන-සහ-නිසි-අවධානය-ලබාදීමට-රට-අසමත්-වී-තිබේ--බලයට-පත්-වූ-බොහෝ-ආණ්ඩු-වැඩි-උනන්දුවක්-දැක්වූයේ-අලංකාර/9-702761",
+        "source": "Lankadeepa Business",
+        "published": 1798520220
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f375f4658501c39f74d23791": {
+      "at": 1798583400.4502447,
+      "article": {
+        "id": "f375f4658501c39f74d23791",
+        "title_si": "විස්සයි20 කණ්ඩායමට මගෙන් ලැබුණ දායකත්වය මදි",
+        "summary_si": "ඉන්දියාව හා පැවැති විස්සයි20 තරගාවලියේදී කණ්ඩායමට තමන්ගෙන් ලැබුණ දායකත්වය අඩු බව ශ්‍රි ලංකා නායක කුසල් මෙන්ඩිස්පැවැසීය. ඉන්දිය තරගාවලිය නිමවා ශ්‍රි ලංකාවට පැමිණිමෙන් අනතුරුව කටුනායකදි මාධ්‍ය වෙත අදහස් දක්වමින් ඔහු මේ බව පැවැසිය.",
+        "link": "https://www.lankadeepa.lk/latest_news/විස්සයි20-කණ්ඩායමට-මගෙන්-ලැබුණ-දායකත්වය-මදි/1-702760",
+        "source": "Lankadeepa Latest",
+        "published": 1798520040
       },
       "status": "queued",
       "destinations": {}
@@ -80826,6 +81048,42 @@
       },
       "status": "queued",
       "queued_at": 1798576258.3619666
+    },
+    "dd708f2199793977f9e44f9c": {
+      "article": {
+        "id": "dd708f2199793977f9e44f9c",
+        "title_si": "අයිස් මත්ද්‍රව්‍ය සමඟ දෙදෙනෙකු STF අත්අඩංගුවට",
+        "summary_si": "අයිස් මත්ද්‍රව්‍ය ග්‍රෑම් 112යි මිලිග්‍රෑම් 380ක්, මත්ද්‍රව්‍ය ජාවාරමෙන් උපයාගත් බවට සැක කෙරෙන රුපියල් 22,700ක මුදලක් සහ මත්ද්‍රව්‍ය ප්‍රවාහනයට යොදාගත් ත්‍රීරෝද රථයක් සමඟ පුද්ගලයින් දෙදෙනෙකු පොලිස් විශේෂ කාර්ය බළකාය විසින් අත්අඩංගුවට ගෙන තිබෙනවා. පසුගිය 27 වනදා රාත්‍රියේ ලද තොරතුරකට අනුව මෙම වැටලීම සිදුකර ඇත්තේ මහරගම පොලිස් වසමට අයත් පිළියන්දල බයිපාස් මාර්ගයේ වෙළෙඳසැලක් ඉදිරිපිටදීයි. රාත්‍රී 9. 55ත් 10.",
+        "link": "https://siyathanews.lk/archives/175769",
+        "source": "Siyatha News",
+        "published": 1798553093
+      },
+      "status": "queued",
+      "queued_at": 1798583400.4502447
+    },
+    "e4fbfc43aebd9cd62aca6258": {
+      "article": {
+        "id": "e4fbfc43aebd9cd62aca6258",
+        "title_si": "තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගිය සමාගම් 28ක් ගැන මහ බැංකුවෙන් නිවේදනයක්",
+        "summary_si": "තහනම් පිරමීඩ යෝජනා ක්‍රමවලට සම්බන්ධ වෙමින් ව්‍යාපාරික කටයුතු සිදුකළ සමාගම් 28ක් පිළිබඳව ශ්‍රී ලංකා මහ බැංකුව විශේෂ නිවේදනයක් නිකුත් කර තිබේ. අදාළ සමාගම් විසින් තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගොස් ඇති බවට සිදුකළ විමර්ශනවලදී තහවුරු වී ඇති බව මහ බැංකුව සඳහන් කරයි.",
+        "link": "https://siyathanews.lk/archives/175765",
+        "source": "Siyatha News",
+        "published": 1798552874
+      },
+      "status": "queued",
+      "queued_at": 1798583400.4502447
+    },
+    "7e7e5e90cdfde99ffded9d29": {
+      "article": {
+        "id": "7e7e5e90cdfde99ffded9d29",
+        "title_si": "වේ ගඟේ දිය නෑමට ගිය තරුණයින් තිදෙනෙකු දියේ ගිලී මරුට",
+        "summary_si": "නිවිතිගල පොලිස් බල ප්‍රදේශයට අයත් හෙට්ටිගෙදර ප්‍රදේශයේ වේ ගඟේ දිය නෑමට ගිය තරුණයින් තිදෙනෙකු දියේ ගිලීමෙන් ජීවිතක්ෂයට පත්ව ඇති බව පොලිසිය පවසයි. අද (29) සිදුවූ මෙම අනතුරින් මියගොස් ඇත්තේ වයස අවුරුදු 18, 19 සහ 21 යන වයස්වල පසුවූ තරුණයින් තිදෙනෙකි. ඔවුන් අතර එකම පවුලේ සහෝදරයින් දෙදෙනෙකු ද සිටින බව වාර්තා වේ.",
+        "link": "https://siyathanews.lk/archives/175762",
+        "source": "Siyatha News",
+        "published": 1798552346
+      },
+      "status": "queued",
+      "queued_at": 1798583400.4502447
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -83216,17 +83474,33 @@
       "provider_status": "error"
     },
     "2b4bdbce98a0ad142bd80661": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 වාරියපොළ දී පාසල් සිසුවෙකු ඝාතනය කෙරේ\n\nවාරියපොළ ප්‍රදේශයේදී 14 හැවිරිදි පාසල් සිසුවෙකු ඝාතනය කිරීමේ සිද්ධියක් සම්බන්ධයෙන් පොලිසිය විමර්ශනයක් ආරම්භ කර තිබෙනවා. පොලිස් මාධ්‍ය කොට්ඨාසය පැවසුවේ වාරියපොළ, මහකැලිය ප්‍රදේශයේ පදිංචි නදිල සත්සර නමැති 14 හැවිරිදි පාසල් සිසුවෙක් මෙලෙස ඝාතනයට ලක්ව ඇති බවයි.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-29 19:43\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798576621.8007758,
+      "checked_at": 1798583767.5722325,
       "post_id": "6b3419e383506ddaddea2222",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724827699167956245"
     },
     "312bbbdb72a02bed87c5d6c9": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ශ්‍රී ලංකා කුරුඳු කර්මාන්තයට නව ඩිජිටල් සහතිකකරණ පද්ධතියක්\n\nශ්‍රී ලංකා කුරුඳු නිෂ්පාදකයින්ට යහපත් කෘෂිකාර්මික පිළිවෙත් (GAP) සහතිකය ලබාගැනීමේ ක්‍රියාවලිය පහසු කිරීමේ අරමුණින් හඳුන්වා දුන් නව ඩිජිටල් ද්වාරය (GAP Certification Portal) අද (29) විවෘත කර තිබෙනවා. කෘෂිකර්ම, පශු සම්පත්, ඉඩම් සහ වාරිමාර්ග අමාත්‍ය කේ. ඩී. ලාල් කාන්ත මහතාගේ ප්‍රධානත්වයෙන් මෙම හඳුන්වාදීමේ උත්සවය ගොවිජන මන්දිරයේදී පැවැත්වුණා.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-29 19:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798576634.6512792,
+      "checked_at": 1798583767.8671758,
       "post_id": "6b3419f0929979eff76e0985",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7724827772681489682"
+    },
+    "dd708f2199793977f9e44f9c": {
+      "status": "submitted",
+      "caption": "🇱🇰 අයිස් මත්ද්‍රව්‍ය සමඟ දෙදෙනෙකු STF අත්අඩංගුවට\n\nඅයිස් මත්ද්‍රව්‍ය ග්‍රෑම් 112යි මිලිග්‍රෑම් 380ක්, මත්ද්‍රව්‍ය ජාවාරමෙන් උපයාගත් බවට සැක කෙරෙන රුපියල් 22,700ක මුදලක් සහ මත්ද්‍රව්‍ය ප්‍රවාහනයට යොදාගත් ත්‍රීරෝද රථයක් සමඟ පුද්ගලයින් දෙදෙනෙකු පොලිස් විශේෂ කාර්ය බළකාය විසින් අත්අඩංගුවට ගෙන තිබෙනවා. පසුගිය 27 වනදා රාත්‍රියේ ලද තොරතුරකට අනුව මෙම වැටලීම සිදුකර ඇත්තේ මහරගම පොලිස් වසමට අයත් පිළියන්දල බයිපාස් මාර්ගයේ වෙළෙඳසැලක් ඉදිරිපිටදීයි. රාත්‍රී 9. 55ත් 10.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2026-12-29 19:34\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798583780.7487972,
+      "post_id": "6b3435daf825697b2278745b",
+      "provider_status": "sending"
+    },
+    "e4fbfc43aebd9cd62aca6258": {
+      "status": "submitted",
+      "caption": "🇱🇰 තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගිය සමාගම් 28ක් ගැන මහ බැංකුවෙන් නිවේදනයක්\n\nතහනම් පිරමීඩ යෝජනා ක්‍රමවලට සම්බන්ධ වෙමින් ව්‍යාපාරික කටයුතු සිදුකළ සමාගම් 28ක් පිළිබඳව ශ්‍රී ලංකා මහ බැංකුව විශේෂ නිවේදනයක් නිකුත් කර තිබේ. අදාළ සමාගම් විසින් තහනම් පිරමීඩ යෝජනා ක්‍රම පවත්වාගෙන ගොස් ඇති බවට සිදුකළ විමර්ශනවලදී තහවුරු වී ඇති බව මහ බැංකුව සඳහන් කරයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-29 19:31\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798583793.890672,
+      "post_id": "6b3435e72a68e87cc68ed495",
       "provider_status": "sending"
     }
   },
@@ -84389,7 +84663,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798571305.3094428,
+      "checked_at": 1798583794.3843143,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -84401,7 +84675,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798571324.1813173,
+      "checked_at": 1798583814.0906818,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -88649,34 +88923,73 @@
       "thumbnail": "set"
     },
     "2d56c97e4abb4cd191585a96": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798576688.2462568,
+      "checked_at": 1798583833.431998,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "dWizMk237BQ",
       "submitted_at": 1798576688.0565765,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dWizMk237BQ",
+      "thumbnail": "set"
     },
     "2b4bdbce98a0ad142bd80661": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798576700.0838654,
+      "checked_at": 1798583838.8307297,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "rregwsn3ueQ",
       "submitted_at": 1798576699.9075453,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/rregwsn3ueQ",
+      "thumbnail": "set"
+    },
+    "312bbbdb72a02bed87c5d6c9": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798583844.1919327,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "f74-KO9cgkU",
+      "submitted_at": 1798576712.8414652,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/f74-KO9cgkU",
+      "thumbnail": "set"
+    },
+    "dd708f2199793977f9e44f9c": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798583862.9743066,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "bISB4ww1GrI",
+      "submitted_at": 1798583862.7301424,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "312bbbdb72a02bed87c5d6c9": {
+    "e4fbfc43aebd9cd62aca6258": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798576713.0458093,
+      "checked_at": 1798583874.8218365,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "f74-KO9cgkU",
-      "submitted_at": 1798576712.8414652,
+      "post_id": "LXR0aORyyIk",
+      "submitted_at": 1798583874.6453035,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "7e7e5e90cdfde99ffded9d29": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798583887.3113372,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "y_GSmMncF5Q",
+      "submitted_at": 1798583887.1199176,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
