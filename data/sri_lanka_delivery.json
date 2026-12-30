@@ -43865,6 +43865,75 @@
         }
       },
       "uncertain": {}
+    },
+    "66db81d7ad4c36855753ce02": {
+      "article": {
+        "id": "66db81d7ad4c36855753ce02",
+        "title_si": "සමාජවාදී තරුණ සංගමය කියුබා තානාපතිවරිය හමුවෙයි",
+        "summary_si": "කියුබාව මේ වන විට මුහුණ දී සිටින දේශපාලනික තත්ත්වය සහ ඇමරිකා එක්සත් ජනපදය විසින් කියුබාවට එල්ල කරනු ලබන බලපෑම් හා ප්‍රහාරය සම්බන්ධයෙන් සාකච්ඡා කිරීම සඳහා සමාජවාදී තරුණ සංගමයේ නියෝජිතයෝ කියුබානු තානාපතිවරිය හමු වූහ.",
+        "link": "https://www.lankadeepa.lk/latest_news/සමාජවාදී-තරුණ-සංගමය-කියුබා-තානාපතිවරිය-හමුවෙයි/1-702836",
+        "source": "Lankadeepa Latest",
+        "published": 1798592460
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3737",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133772563318605",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "c34024377b83bc81d160620d": {
+      "article": {
+        "id": "c34024377b83bc81d160620d",
+        "title_si": "පොලිස් ස්ථානාධිපතිවරුන්ට ජනපතිගෙන් අවවාදයක්",
+        "summary_si": "තම පොලිස් බල ප්‍රදේශයේ මහජන විශ්වාසය ගොඩනගා ගනිමින් සහ තමන් සතු නෛතික බලතල නිසි පරිදි උපයෝගී කරගනිමින් ‘රටම එකට’ ජාතික මෙහෙයුම සාර්ථක කරගැනීමට සියලු පොලිස් ස්ථානාධිපතිවරු කැපවිය යුතු බව ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-ස්ථානාධිපතිවරුන්ට-ජනපතිගෙන්-අවවාදයක්/1-702837",
+        "source": "Lankadeepa Latest",
+        "published": 1798590780
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3738",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133772659318605",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f091957e6187e7c760eefdce": {
+      "article": {
+        "id": "f091957e6187e7c760eefdce",
+        "title_si": "හැකරැ සිද්ධියට වසරයි: ඩොලර් පැන්නූවන් ගැන තවම තොරතුරක් නෑ",
+        "summary_si": "හැකර්වරුන් පිරිසක් මුදල් අමාත්‍යාංශයෙන් අමෙරිකානු ඩොලර් ලක්ෂ විසිපහක මුදලක් මුදලක් සොරාගෙන වසරකට ආසන්න කාලයක් ගතවී ඇතත් ඒ සම්බන්ධයෙන් තවමත් නිශ්චිත තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/හැකරැ-සිද්ධියට-වසරයි:-ඩොලර්-පැන්නූවන්-ගැන-තවම-තොරතුරක්-නෑ/1-702835",
+        "source": "Lankadeepa Latest",
+        "published": 1798590360
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3739",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133772749318605",
+          "at": 1798594795.1424234,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -43886,7 +43955,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798590260.3801317,
+  "last_scan_at": 1798594795.1424234,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -72269,6 +72338,91 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "66db81d7ad4c36855753ce02": {
+      "at": 1798594795.1424234,
+      "article": {
+        "id": "66db81d7ad4c36855753ce02",
+        "title_si": "සමාජවාදී තරුණ සංගමය කියුබා තානාපතිවරිය හමුවෙයි",
+        "summary_si": "කියුබාව මේ වන විට මුහුණ දී සිටින දේශපාලනික තත්ත්වය සහ ඇමරිකා එක්සත් ජනපදය විසින් කියුබාවට එල්ල කරනු ලබන බලපෑම් හා ප්‍රහාරය සම්බන්ධයෙන් සාකච්ඡා කිරීම සඳහා සමාජවාදී තරුණ සංගමයේ නියෝජිතයෝ කියුබානු තානාපතිවරිය හමු වූහ.",
+        "link": "https://www.lankadeepa.lk/latest_news/සමාජවාදී-තරුණ-සංගමය-කියුබා-තානාපතිවරිය-හමුවෙයි/1-702836",
+        "source": "Lankadeepa Latest",
+        "published": 1798592460
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798594795.1424234,
+      "facebook_receipt": {
+        "id": "1193668450085388",
+        "story_accepted": true,
+        "at": 1798594795.1424234
+      }
+    },
+    "c34024377b83bc81d160620d": {
+      "at": 1798594795.1424234,
+      "article": {
+        "id": "c34024377b83bc81d160620d",
+        "title_si": "පොලිස් ස්ථානාධිපතිවරුන්ට ජනපතිගෙන් අවවාදයක්",
+        "summary_si": "තම පොලිස් බල ප්‍රදේශයේ මහජන විශ්වාසය ගොඩනගා ගනිමින් සහ තමන් සතු නෛතික බලතල නිසි පරිදි උපයෝගී කරගනිමින් ‘රටම එකට’ ජාතික මෙහෙයුම සාර්ථක කරගැනීමට සියලු පොලිස් ස්ථානාධිපතිවරු කැපවිය යුතු බව ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-ස්ථානාධිපතිවරුන්ට-ජනපතිගෙන්-අවවාදයක්/1-702837",
+        "source": "Lankadeepa Latest",
+        "published": 1798590780
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798594795.1424234,
+      "facebook_receipt": {
+        "id": "1854634412487922",
+        "story_accepted": true,
+        "at": 1798594795.1424234
+      }
+    },
+    "f091957e6187e7c760eefdce": {
+      "at": 1798594795.1424234,
+      "article": {
+        "id": "f091957e6187e7c760eefdce",
+        "title_si": "හැකරැ සිද්ධියට වසරයි: ඩොලර් පැන්නූවන් ගැන තවම තොරතුරක් නෑ",
+        "summary_si": "හැකර්වරුන් පිරිසක් මුදල් අමාත්‍යාංශයෙන් අමෙරිකානු ඩොලර් ලක්ෂ විසිපහක මුදලක් මුදලක් සොරාගෙන වසරකට ආසන්න කාලයක් ගතවී ඇතත් ඒ සම්බන්ධයෙන් තවමත් නිශ්චිත තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/හැකරැ-සිද්ධියට-වසරයි:-ඩොලර්-පැන්නූවන්-ගැන-තවම-තොරතුරක්-නෑ/1-702835",
+        "source": "Lankadeepa Latest",
+        "published": 1798590360
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798594795.1424234,
+      "facebook_receipt": {
+        "id": "2205318620860808",
+        "story_accepted": true,
+        "at": 1798594795.1424234
+      }
+    },
+    "d29505f8683115fd717f7380": {
+      "article": {
+        "id": "d29505f8683115fd717f7380",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798594795.1424234
+      },
+      "at": 1798594795.1424234,
+      "format": "original_news_reel",
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -81702,6 +81856,42 @@
       },
       "status": "queued",
       "queued_at": 1798590260.3801317
+    },
+    "66db81d7ad4c36855753ce02": {
+      "article": {
+        "id": "66db81d7ad4c36855753ce02",
+        "title_si": "සමාජවාදී තරුණ සංගමය කියුබා තානාපතිවරිය හමුවෙයි",
+        "summary_si": "කියුබාව මේ වන විට මුහුණ දී සිටින දේශපාලනික තත්ත්වය සහ ඇමරිකා එක්සත් ජනපදය විසින් කියුබාවට එල්ල කරනු ලබන බලපෑම් හා ප්‍රහාරය සම්බන්ධයෙන් සාකච්ඡා කිරීම සඳහා සමාජවාදී තරුණ සංගමයේ නියෝජිතයෝ කියුබානු තානාපතිවරිය හමු වූහ.",
+        "link": "https://www.lankadeepa.lk/latest_news/සමාජවාදී-තරුණ-සංගමය-කියුබා-තානාපතිවරිය-හමුවෙයි/1-702836",
+        "source": "Lankadeepa Latest",
+        "published": 1798592460
+      },
+      "status": "queued",
+      "queued_at": 1798594795.1424234
+    },
+    "c34024377b83bc81d160620d": {
+      "article": {
+        "id": "c34024377b83bc81d160620d",
+        "title_si": "පොලිස් ස්ථානාධිපතිවරුන්ට ජනපතිගෙන් අවවාදයක්",
+        "summary_si": "තම පොලිස් බල ප්‍රදේශයේ මහජන විශ්වාසය ගොඩනගා ගනිමින් සහ තමන් සතු නෛතික බලතල නිසි පරිදි උපයෝගී කරගනිමින් ‘රටම එකට’ ජාතික මෙහෙයුම සාර්ථක කරගැනීමට සියලු පොලිස් ස්ථානාධිපතිවරු කැපවිය යුතු බව ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/පොලිස්-ස්ථානාධිපතිවරුන්ට-ජනපතිගෙන්-අවවාදයක්/1-702837",
+        "source": "Lankadeepa Latest",
+        "published": 1798590780
+      },
+      "status": "queued",
+      "queued_at": 1798594795.1424234
+    },
+    "f091957e6187e7c760eefdce": {
+      "article": {
+        "id": "f091957e6187e7c760eefdce",
+        "title_si": "හැකරැ සිද්ධියට වසරයි: ඩොලර් පැන්නූවන් ගැන තවම තොරතුරක් නෑ",
+        "summary_si": "හැකර්වරුන් පිරිසක් මුදල් අමාත්‍යාංශයෙන් අමෙරිකානු ඩොලර් ලක්ෂ විසිපහක මුදලක් මුදලක් සොරාගෙන වසරකට ආසන්න කාලයක් ගතවී ඇතත් ඒ සම්බන්ධයෙන් තවමත් නිශ්චිත තොරතුරක් නැතැයි වාර්තාවේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/හැකරැ-සිද්ධියට-වසරයි:-ඩොලර්-පැන්නූවන්-ගැන-තවම-තොරතුරක්-නෑ/1-702835",
+        "source": "Lankadeepa Latest",
+        "published": 1798590360
+      },
+      "status": "queued",
+      "queued_at": 1798594795.1424234
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -84151,6 +84341,20 @@
       "checked_at": 1798590551.5019937,
       "post_id": "6b345056929979eff7852861",
       "provider_status": "error"
+    },
+    "66db81d7ad4c36855753ce02": {
+      "status": "submitted",
+      "caption": "🇱🇰 සමාජවාදී තරුණ සංගමය කියුබා තානාපතිවරිය හමුවෙයි\n\nකියුබාව මේ වන විට මුහුණ දී සිටින දේශපාලනික තත්ත්වය සහ ඇමරිකා එක්සත් ජනපදය විසින් කියුබාවට එල්ල කරනු ලබන බලපෑම් හා ප්‍රහාරය සම්බන්ධයෙන් සාකච්ඡා කිරීම සඳහා සමාජවාදී තරුණ සංගමයේ නියෝජිතයෝ කියුබානු තානාපතිවරිය හමු වූහ.\n\n🕒 2026-12-30 06:31\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798595151.5184278,
+      "post_id": "6b3462452a68e87cc6a07abf",
+      "provider_status": "sending"
+    },
+    "c34024377b83bc81d160620d": {
+      "status": "submitted",
+      "caption": "🇱🇰 පොලිස් ස්ථානාධිපතිවරුන්ට ජනපතිගෙන් අවවාදයක්\n\nතම පොලිස් බල ප්‍රදේශයේ මහජන විශ්වාසය ගොඩනගා ගනිමින් සහ තමන් සතු නෛතික බලතල නිසි පරිදි උපයෝගී කරගනිමින් ‘රටම එකට’ ජාතික මෙහෙයුම සාර්ථක කරගැනීමට සියලු පොලිස් ස්ථානාධිපතිවරු කැපවිය යුතු බව ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 06:03\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798595164.0391605,
+      "post_id": "6b346251929979eff78c097b",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -84300,7 +84504,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798588335.8805413,
+      "checked_at": 1798595164.3847952,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -85300,7 +85504,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798588370.1744268,
+      "checked_at": 1798595170.3805044,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -89689,34 +89893,73 @@
       "thumbnail": "set"
     },
     "812d3fa249f2ed6df0a527bf": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798590612.5169652,
+      "checked_at": 1798595175.9248126,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "WCYRn-JBPEA",
       "submitted_at": 1798590612.327925,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/WCYRn-JBPEA",
+      "thumbnail": "set"
     },
     "d1a667f3e9164e1f8914069c": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798590622.7932634,
+      "checked_at": 1798595179.6388457,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "UGhSidsq5Ns",
       "submitted_at": 1798590622.6434486,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/UGhSidsq5Ns",
+      "thumbnail": "set"
+    },
+    "e1a8a02058deea31f7259b41": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798595183.571278,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "MrXjplLWA28",
+      "submitted_at": 1798590634.3661313,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/MrXjplLWA28",
+      "thumbnail": "set"
+    },
+    "d29505f8683115fd717f7380": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798595200.872787,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ryoLaqBVCkA",
+      "submitted_at": 1798595200.7175128,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "e1a8a02058deea31f7259b41": {
+    "66db81d7ad4c36855753ce02": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798590634.5572982,
+      "checked_at": 1798595211.2875755,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "MrXjplLWA28",
-      "submitted_at": 1798590634.3661313,
+      "post_id": "pClZzBFz9YE",
+      "submitted_at": 1798595211.1200547,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "c34024377b83bc81d160620d": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798595222.8323913,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Wg0UVXzWt_I",
+      "submitted_at": 1798595222.643281,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
