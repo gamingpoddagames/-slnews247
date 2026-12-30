@@ -44335,7 +44335,18 @@
         "source": "Siyatha News",
         "published": 1798607649
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3838",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935739318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b05d4a77c9ae56dcd2146ed9": {
@@ -44347,7 +44358,18 @@
         "source": "Siyatha News",
         "published": 1798607205
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3839",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935853318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "55032bd51e0289a19deda7e9": {
@@ -44359,7 +44381,18 @@
         "source": "Siyatha News",
         "published": 1798606937
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3840",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935943318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "873147399258f4715bde1463": {
@@ -44371,7 +44404,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798606860
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3841",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133936039318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "dd4498f2d921dbd5bf63a914": {
@@ -44383,7 +44427,18 @@
         "source": "Divaina",
         "published": 1798606552
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3842",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133936141318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "28f96e8d98ad7f5fc1556988": {
@@ -44765,7 +44820,18 @@
         "source": "Lankadeepa Business",
         "published": 1798621260
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3836",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935577318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "2cd66852bfaf6b30a3683cf1": {
@@ -44777,7 +44843,18 @@
         "source": "Lankadeepa Business",
         "published": 1798618440
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3837",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935661318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "f8af7ab7aaed9619fdc37b6d": {
@@ -45111,7 +45188,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798621440
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3835",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133935481318605",
+          "at": 1798656445.5603082,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "79f0fc337eb8a38384ed7e39": {
@@ -45525,7 +45613,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798652264.8402612,
+  "last_scan_at": 1798656445.5603082,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74832,8 +74920,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798632240
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798656445.5603082,
+      "facebook_receipt": {
+        "id": "1543864360965789",
+        "story_accepted": true,
+        "at": 1798656445.5603082
+      }
     },
     "95a3ad0a46515d696c585de7": {
       "at": 1798642018.4030967,
@@ -74845,8 +74943,18 @@
         "source": "Siyatha News",
         "published": 1798631447
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798656445.5603082,
+      "facebook_receipt": {
+        "id": "1812656873153463",
+        "story_accepted": true,
+        "at": 1798656445.5603082
+      }
     },
     "95e88e0aa895c06cb42008de": {
       "at": 1798648756.3982353,
@@ -74904,8 +75012,18 @@
         "source": "Siyatha News",
         "published": 1798631079
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798656445.5603082,
+      "facebook_receipt": {
+        "id": "1718685223246560",
+        "story_accepted": true,
+        "at": 1798656445.5603082
+      }
     },
     "261132a2e3b2ea40c32f2b57": {
       "at": 1798648756.3982353,
@@ -75082,6 +75200,110 @@
         "link": "https://www.lankadeepa.lk/latest_news/අධිවේගයේ-වැරදි-කරන-රියදුරන්-අල්ලන්න-අලුත්-කැමරා-ඇස්/1-702879",
         "source": "Lankadeepa Latest",
         "published": 1798625460
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "15cb314e6b009d189e3d77e9": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "15cb314e6b009d189e3d77e9",
+        "title_si": "යූනියන් ඇෂුවරන්ස් පාරිභෝගික අත්දැකීම් පිළිබඳ විශිෂ්ටත්වයට ‘Celent Model Insurer Award 2026’ සම්මානය",
+        "summary_si": "වර්තමාන ඩිජිටල් යුගය තුළ පාරිභෝගික අපේක්ෂා වේගයෙන් වෙනස් වෙමින් පවතිනවා. මිනිස් මැදිහත්වීමද සහිතව, මේ වෙනස් වන අවශ්‍යතා සපුරාලීම සඳහා යූනියන් ඇෂුවරන්ස් විසින් තාක්ෂණය, දත්ත, සහ නවෝත්පාදන උපයෝගී කර ගනු ලබන්නේ කුමන ආකාරයටද?",
+        "link": "https://www.lankadeepa.lk/business/යූනියන්-ඇෂුවරන්ස්-පාරිභෝගික-අත්දැකීම්-පිළිබඳ-විශිෂ්ටත්වයට-‘Celent-Model-Insurer-Award-2026’-සම්මානය/9-702872",
+        "source": "Lankadeepa Business",
+        "published": 1798621260
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2cd66852bfaf6b30a3683cf1": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "2cd66852bfaf6b30a3683cf1",
+        "title_si": "ශ්‍රී ලංකා ඉන්ෂුවරන්ස් ජෙනරල් මෝටර් රථ රක්ෂණ පාරිභෝගිකයන්ට ලංකාවේ ප්‍රථම වරට Virtual Motor Claim Office හඳුන්වාදෙයි",
+        "summary_si": "ශ්‍රී ලංකා ඉන්ෂුවරන්ස් ජෙනරල් ලිමිටඩ් (SLIC General) විසින් මෙරට රක්ෂණ ක්ෂේත්‍රයේ නව සන්ධිස්ථානයක් සනිටුහන් කරමින්, ශ්‍රී ලංකාවේ ප්‍රථම වරට මාර්ගගත මෝටර් රථ රක්ෂණ හිමිකම් පහසුකම් (Virtual Motor Claim Office) ) හඳුන්වා දෙනු ලැබීය. පාරිභෝගිකයන්ට සිය ස්මාර්ට් ජංගම දුරකථනය ඔස්සේ පහසුවෙන් ප්‍රවේශ විය හැකි වෙබ් වේදිකාවක් වන මෙය, රිය අනතුරකින් පසු රක්ෂණ හිමිකම් ලබා ගැනීමේ සමස්ත ක්‍රියාවලියම කඩිනමින් සපුරාලීමට අවකාශය සලසා දේ.",
+        "link": "https://www.lankadeepa.lk/business/ශ්‍රී-ලංකා-ඉන්ෂුවරන්ස්-ජෙනරල්-මෝටර්-රථ-රක්ෂණ-පාරිභෝගිකයන්ට-ලංකාවේ-ප්‍රථම-වරට-Virtual-Motor-Claim-Office--හඳුන්වාදෙයි/9-702871",
+        "source": "Lankadeepa Business",
+        "published": 1798618440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ae7db76b1f4d6e384a96addf": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "ae7db76b1f4d6e384a96addf",
+        "title_si": "කලීඩා සියාගේ ගුණානුස්මරණයට ශ්‍රී ලංකාව නියෝජනය කරමින් අමාත්‍ය නලින්ද ජයතිස්ස බංග්ලාදේශයට",
+        "summary_si": "බංග්ලාදේශයේ පළමු කාන්තා අග්‍රාමාත්‍යවරිය වූ අභාවප්‍රාප්ත බෙගම් කලීඩා සියා මහත්මියගේ ප්‍රථම ගුණානුස්මරණ උත්සවයට ශ්‍රී ලංකා රජය සහ ජනතාව නියෝජනය කරමින් සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස මහතා සහභාගී වී තිබෙනවා. පසුගිය 28 වැනිදා ඩකා නුවර ජාතික පාර්ලිමේන්තු ගොඩනැගිල්ලේ සවුත් ප්ලාසා පරිශ්‍රයේදී මෙම උත්සවය පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175799",
+        "source": "Siyatha News",
+        "published": 1798607649
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b05d4a77c9ae56dcd2146ed9": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "b05d4a77c9ae56dcd2146ed9",
+        "title_si": "දශක තුනකට පසු පිංවල අමුණ සංවර්ධනය කර ජනතා අයිතියට",
+        "summary_si": "‘ප්‍රජාශක්ති’ දිළිඳුකම තුරන් කිරීමේ ජාතික වැඩසටහන යටතේ ගම්පහ, මහර ප්‍රාදේශීය ලේකම් කොට්ඨාසයේ පිංවල අමුණ සංවර්ධනය කර ජනතා අයිතියට පත් කිරීම සහ මංගල දියවර මුදාහැරීම ඊයේ (28) සිදු කෙරුණා. රුපියල් මිලියන 14.",
+        "link": "https://siyathanews.lk/archives/175796",
+        "source": "Siyatha News",
+        "published": 1798607205
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "55032bd51e0289a19deda7e9": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "55032bd51e0289a19deda7e9",
+        "title_si": "මුල්ලේරියාව රෝහලේ වකුගඩු රුධිර කාන්දුකරණ මධ්‍යස්ථානයේ දෙවන අදියර අද විවෘත කෙරේ",
+        "summary_si": "මුල්ලේරියාව රෝහලේ ඉදිකරන ලද “සිංහ වකුගඩු රුධිර කාන්දුකරණ මධ්‍යස්ථානයේ” දෙවන අදියර අද (30) විවෘත කිරීමට නියමිතව තිබෙනවා. සෞඛ්‍ය හා ජනමාධ්‍ය අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස මහතාගේ ප්‍රධානත්වයෙන් පෙරවරු 9. 30ට එම උත්සවය පැවැත්වීමට නියමිතයි. ජාත්‍යන්තර සිංහ සමාජ පදනමේ 306 D-6 දිස්ත්‍රික්කයේ මූල්‍ය හා සම්පත් දායකත්වයෙන් මෙම මධ්‍යස්ථානය ඉදිකර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175793",
+        "source": "Siyatha News",
+        "published": 1798606937
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "873147399258f4715bde1463": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "873147399258f4715bde1463",
+        "title_si": "සරසවි ලියාපදිංචිය ජනවාරි දෙවැනි සතියේ",
+        "summary_si": "උසස් පෙළ සමත් වූ ශිෂ්‍ය ශිෂ්‍යාවන් විශ්ව විද්‍යාලවලට ලියාපදිංචි කිරීම සඳහා අයදුම්පත් බාර ගැනීම ජනවාරි දෙවැනි සතියේ ආරම්භ කරන බව විශ්වවිද්‍යාල ප්‍රතිපාදන කොමිෂන් සභාව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සරසවි-ලියාපදිංචිය-ජනවාරි-දෙවැනි-සතියේ/1-702842",
+        "source": "Lankadeepa Latest",
+        "published": 1798606860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "dd4498f2d921dbd5bf63a914": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "dd4498f2d921dbd5bf63a914",
+        "title_si": "ජනාධිපති මහජන සම්බන්ධතා ඒකකය නව වසරේ සිට ඩිජිටල්කරණයට",
+        "summary_si": "ජනාධිපති කාර්යාලය සහ මහජනතාව අතර සෘජු, කාර්යක්ෂම සහ විනිවිදභාවයෙන් යුතු සන්නිවේදන ක්‍රියාවලියක් ස්ථාපිත කිරීමේ අරමුණින් “ජනපති ජනදොර” මහජන සම්බන්ධතා ඩිජිටල්කරණ වැඩසටහන ජනවාරි පළමුවනදා සිට ක්‍රියාත්මක කිරීමට ජනාධිපති මහජන සම්බන්ධතා ඒකකය සැලසුම් කර තිබේ.",
+        "link": "https://www.divaina.lk/breaking-news/124094",
+        "source": "Divaina",
+        "published": 1798606552
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "d9e298f2cb5b21c48de41a67": {
+      "at": 1798656445.5603082,
+      "article": {
+        "id": "d9e298f2cb5b21c48de41a67",
+        "title_si": "ඩ්‍රෝන යානා හරහා මගීන් ප්‍රවාහනයට බලපත්‍රය දෙයි: බේරේවැව ජලතර ගුවන් තොටුපොළක් වෙයි",
+        "summary_si": "ශ්‍රී ලංකා සිවිල් ගුවන් සේවා අධිකාරියේ සිය 24 වැනි සංවත්සර සැමරුම් උත්සවය 12/30 දින පෙරවරුවේ කටුනායක එම ආයතන ශ්‍රවණාගාරයේ දී පැවැත්වුනි .",
+        "link": "https://www.lankadeepa.lk/latest_news/ඩ්‍රෝන-යානා-හරහා-මගීන්-ප්‍රවාහනයට-බලපත්‍රය-දෙයි:-බේරේවැව-ජලතර-ගුවන්-තොටුපොළක්-වෙයි/1-702878",
+        "source": "Lankadeepa Latest",
+        "published": 1798621440
       },
       "status": "queued",
       "destinations": {}
@@ -84900,6 +85122,42 @@
       },
       "status": "queued",
       "queued_at": 1798652264.8402612
+    },
+    "4217124a6cb7c3c7cc3abd3e": {
+      "article": {
+        "id": "4217124a6cb7c3c7cc3abd3e",
+        "title_si": "නව ගුවන් හමුදාපති පත් කරයි",
+        "summary_si": "ජනාධිපති අනුර කුමාර දිසානායක මහතා විසින් එයාර් වයිෂ් මර්ෂල් එල්. එච්. සුමනවීර මහතා (RWP, RSP and Bar, USP, MPhil (Ind), MDS, MSc (Strat Stu), MIM (SL), fawc, ndc (Ind), psc) එයාර් මාර්ෂල් නිලයට උසස් කරමින් ශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වන ගුවන් හමුදාපති ලෙස පත් කරනු ලැබ තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/නව-ගුවන්-හමුදාපති-පත්-කරයි/1-702890",
+        "source": "Lankadeepa Latest",
+        "published": 1798632240
+      },
+      "status": "queued",
+      "queued_at": 1798656445.5603082
+    },
+    "95a3ad0a46515d696c585de7": {
+      "article": {
+        "id": "95a3ad0a46515d696c585de7",
+        "title_si": "දක්ෂිණ අධිවේගයේ ගෑස් සිලින්ඩර් ලොරියක් පෙරළෙයි",
+        "summary_si": "හිස් ගෑස් සිලින්ඩර් ප්‍රවාහනය කරමින් තිබූ ලොරි රථයක් අද (30) පෙරවරුවේ දක්ෂිණ අධිවේගී මාර්ගයේදී පෙරළී අනතුරක් සිදුව තිබෙනවා. පින්නදූව සහ බද්දේගම අන්තර් හුවමාරු අතර 86. 1 වැනි කිලෝමීටර් කණුව ආසන්නයේදී මෙම අනතුර සිදුව ඇති බවයි පොලිසිය සඳහන් කළේ.",
+        "link": "https://siyathanews.lk/archives/175876",
+        "source": "Siyatha News",
+        "published": 1798631447
+      },
+      "status": "queued",
+      "queued_at": 1798656445.5603082
+    },
+    "83fc41ddad2d2986abe98c0e": {
+      "article": {
+        "id": "83fc41ddad2d2986abe98c0e",
+        "title_si": "නව ගුවන් හමුදාපති ලෙස එල්. එච්. සුමනවීර පත් කෙරේ",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වැනි ගුවන් හමුදාපතිවරයා ලෙස එයාර් වයිස් මාර්ෂල් එල්. එච්. සුමනවීර පත් කර තිබෙනවා. ජනාධිපති අනුර කුමාර දිසානායක විසින් මෙම පත් කිරීම සිදුකර ඇති අතර, ඒ අනුව ඔහු එයාර් මාර්ෂල් නිලයට උසස් කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175873",
+        "source": "Siyatha News",
+        "published": 1798631079
+      },
+      "status": "queued",
+      "queued_at": 1798656445.5603082
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -87497,6 +87755,20 @@
       "checked_at": 1798652548.630935,
       "post_id": "6b3542831ce30ac4b7057b2e",
       "provider_status": "error"
+    },
+    "83fc41ddad2d2986abe98c0e": {
+      "status": "submitted",
+      "caption": "🇱🇰 නව ගුවන් හමුදාපති ලෙස එල්. එච්. සුමනවීර පත් කෙරේ\n\nශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වැනි ගුවන් හමුදාපතිවරයා ලෙස එයාර් වයිස් මාර්ෂල් එල්. එච්. සුමනවීර පත් කර තිබෙනවා. ජනාධිපති අනුර කුමාර දිසානායක විසින් මෙම පත් කිරීම සිදුකර ඇති අතර, ඒ අනුව ඔහු එයාර් මාර්ෂල් නිලයට උසස් කර තිබෙනවා.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 17:14\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798656762.0484986,
+      "post_id": "6b3552efbb0f54f22d73fe21",
+      "provider_status": "sending"
+    },
+    "e7cc8c56627fb7fb2dad4fe5": {
+      "status": "submitted",
+      "caption": "🇱🇰 යාපනය මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකුගේ කෝටි 44 දේපොළ තහනම්\n\nයාපනය ප්‍රදේශයේ පදිංචි ප්‍රබල මත්ද්‍රව්‍ය ජාවාරම්කරුවකු වන ඥානප්‍රකාශම් සුලක්‍ෂන් නැමැත්තා මත්ද්‍රව්‍ය ජාවාරමෙන් උපයා ගත් බවකියන රුපියල් කෝටි 44. 3 ක් වටිනා දේපොළ දින 14 කට ක්‍රියා විරහිත කළ බව අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව පවසයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-30 19:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798656779.2368853,
+      "post_id": "6b3552feefeef029ca3453f1",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -87646,7 +87918,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798648992.781156,
+      "checked_at": 1798656779.596788,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -88646,7 +88918,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798649004.023049,
+      "checked_at": 1798656786.707498,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -93425,34 +93697,73 @@
       "thumbnail": "set"
     },
     "3a0d75c573412b7575b268d5": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798652600.4300895,
+      "checked_at": 1798656793.3308527,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "ztIaErYzxFQ",
       "submitted_at": 1798652600.201455,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/ztIaErYzxFQ",
+      "thumbnail": "set"
     },
     "1146b7071676ff5869ff4548": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798652612.0171747,
+      "checked_at": 1798656797.2218795,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "t1Gq5vG5f7I",
       "submitted_at": 1798652611.7921336,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/t1Gq5vG5f7I",
+      "thumbnail": "set"
+    },
+    "ef7c54a328b52c76e961b0a4": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798656800.4906058,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "HNlb08gaDB0",
+      "submitted_at": 1798652623.7062092,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/HNlb08gaDB0",
+      "thumbnail": "set"
+    },
+    "4217124a6cb7c3c7cc3abd3e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798656816.1000776,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "zzpXatPutHs",
+      "submitted_at": 1798656815.9449472,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "ef7c54a328b52c76e961b0a4": {
+    "95a3ad0a46515d696c585de7": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798652624.0192137,
+      "checked_at": 1798656827.5781066,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "HNlb08gaDB0",
-      "submitted_at": 1798652623.7062092,
+      "post_id": "BAAfK3Nm4pU",
+      "submitted_at": 1798656827.3967335,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "83fc41ddad2d2986abe98c0e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798656838.4829953,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ALLxhqQ5ozU",
+      "submitted_at": 1798656838.3136802,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
