@@ -45657,7 +45657,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798669902.8135972,
+  "last_scan_at": 1798671426.1803422,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74784,8 +74784,18 @@
         "source": "Siyatha News",
         "published": 1798627457
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798671426.1803422,
+      "facebook_receipt": {
+        "id": "1215867834193385",
+        "story_accepted": true,
+        "at": 1798671426.1803422
+      }
     },
     "6299cd73b52774b7b2c8899b": {
       "at": 1798628973.2508647,
@@ -74797,8 +74807,18 @@
         "source": "Neth News",
         "published": 1798627205
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798671426.1803422,
+      "facebook_receipt": {
+        "id": "1128018280249662",
+        "story_accepted": true,
+        "at": 1798671426.1803422
+      }
     },
     "21aa2e3d54db321621dc8daa": {
       "at": 1798628973.2508647,
@@ -74810,8 +74830,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798626780
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798671426.1803422,
+      "facebook_receipt": {
+        "id": "1452215110328154",
+        "story_accepted": true,
+        "at": 1798671426.1803422
+      }
     },
     "6d77c730ce015f77c8b89793": {
       "at": 1798628973.2508647,
@@ -85386,6 +85416,42 @@
       },
       "status": "queued",
       "queued_at": 1798669902.8135972
+    },
+    "6698f677eae157f198c83e16": {
+      "article": {
+        "id": "6698f677eae157f198c83e16",
+        "title_si": "අස්වැසුම දෙවන නාමලේඛනය නිකුත් කෙරේ – අභියාචනා ජනවාරි 11 දක්වා",
+        "summary_si": "අස්වැසුම ප්‍රතිලාභීන්ගේ දෙවන නාමලේඛනය මේ වනවිට නිකුත් කර ඇති බව සුබසාධක ප්‍රතිලාභ මණ්ඩලයේ සභාපති හා කොමසාරිස් නිමල් කොටවෙලගෙදර පවසනවා. ඒ අනුව, එම නාමලේඛනය සම්බන්ධයෙන් අභියාචනා සහ විරෝධතා ඉදිරිපත් කිරීම සඳහා ජනවාරි 11 වැනිදා දක්වා අවස්ථාව ලබාදී තිබෙනවා. රජයේ ප්‍රවෘත්ති දෙපාර්තමේන්තුවේ අද (30) පැවති මාධ්‍ය සාකච්ඡාවකට එක්වෙමින් ඔහු මේ බව සඳහන් කළා.",
+        "link": "https://siyathanews.lk/archives/175843",
+        "source": "Siyatha News",
+        "published": 1798627457
+      },
+      "status": "queued",
+      "queued_at": 1798671426.1803422
+    },
+    "6299cd73b52774b7b2c8899b": {
+      "article": {
+        "id": "6299cd73b52774b7b2c8899b",
+        "title_si": "නවසීලන්ත සංචාරයට ශ්‍රී ලංකා එක්දින සංචිතය නම් කරයි -වනිඳු, මහීෂ්, චමීර ඉවතට – සොනාල්, වියස්කාන්ත්, ෂිරාස් සහ තරිඳු ඇතුළට",
+        "summary_si": "ලබන ජනවාරි සහ පෙබරවාරි මාසවල පැවැත්වෙන නවසීලන්ත තරග සංචාරය සඳහා සහභාගි වන ශ්‍රී ලංකා එක්දින ක්‍රිකට් සංචිතය නම් කර තිබෙනවා. කුසල් මෙන්ඩිස්ගේ නායකත්වයෙන් යුත් 15 දෙනෙකුගෙන් සමන්විත සංචිතයට පැතුම් නිස්සංක, අවිශ්ක ප්‍රනාන්දු, කමිඳු මෙන්ඩිස්, පවන් රත්නායක, සොනාල් දිනූෂ, ජනිත් ලියනගේ, දසුන් ශානක, දුනිත් වෙල්ලාලගේ, විජයකාන්ත් වියස්කාන්ත්, තරිඳු රත්නායක, අසිත ප්‍රනාන්දු, දිල්ශාන් මධුශංක, ඊශාන් මාලිංග සහ ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%80%e0%b7%83%e0%b7%93%e0%b6%bd%e0%b6%b1%e0%b7%8a%e0%b6%ad-%e0%b7%83%e0%b6%82%e0%b6%a0%e0%b7%8f%e0%b6%bb%e0%b6%ba%e0%b6%a7-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93-%e0%b6%bd/",
+        "source": "Neth News",
+        "published": 1798627205
+      },
+      "status": "queued",
+      "queued_at": 1798671426.1803422
+    },
+    "21aa2e3d54db321621dc8daa": {
+      "article": {
+        "id": "21aa2e3d54db321621dc8daa",
+        "title_si": "ගන්න කිව්ව ගත්තා, දෙන්න කිව්වා දුන්නා",
+        "summary_si": "’’නගරාධිපතිකම ගන්න කිව්වා ගත්තා. දෙන්න කිව්වා දුන්නා. අපි ජේ. වී. පී. කාරයොනෙ. නගරාධිපති ධූරය අපිට ලොකු දෙයක් නොවේ. පක්ෂේ තිරණේට අපි ගරු කරනවා අපිට ලොකු පක්ෂයයි. තනතුරු නොවේ. පක්ෂෙන් කිව්වා නගරාධිපති කම ගන්න කියලා, ගත්තා. ආපහු දෙන්න කිව්වා, දුන්නා එච්චරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ගන්න-කිව්ව-ගත්තා--දෙන්න-කිව්වා-දුන්නා/1-702884",
+        "source": "Lankadeepa Latest",
+        "published": 1798626780
+      },
+      "status": "queued",
+      "queued_at": 1798671426.1803422
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -88029,6 +88095,20 @@
       "checked_at": 1798670110.2077875,
       "post_id": "6b35871c1ce30ac4b726d058",
       "provider_status": "error"
+    },
+    "e928f6356357961b7310e86d": {
+      "status": "submitted",
+      "caption": "🇱🇰 කොළඹ වාහන නැවතුම් ගාස්තු ඉහළට\n\nකොළඹ මහ නගර සභා බල ප්‍රදේශය තුළ නවතාතබන වාහන සඳහා අයකරන ගාස්තු ඉහළ දැමීමට එම නගර සභාව පියවර ගෙන තිබේ. එම නව ගාස්තු 2027 වසරේ ජනවාරි 1 වැනිදා සිට ක්‍රියාත්මක වේ.\n\n🕒 2026-12-30 16:35\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798671568.0050533,
+      "post_id": "6b358cc56fcef7f14c39601a",
+      "provider_status": "sending"
+    },
+    "1146b7071676ff5869ff4548": {
+      "status": "submitted",
+      "caption": "🇱🇰 මන්ත්‍රී ඩී.වී. චානකගේ අයියා අත්අඩංගුවට\n\nශ්‍රී ලංකා පොදුජන පෙරමුණේ හම්බන්තොට දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී ඩී. වී. චානක මහතාගේ වැඩිමහල් සහෝදරයා බලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වාගෙන යාමේ සිද්ධියක් සම්බන්ධයෙන් අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව (CID) මඟින් අත්අඩංගුවට ගෙන ඇත.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 18:59\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798671584.288886,
+      "post_id": "6b358cd56fcef7f14c396690",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -89190,7 +89270,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798664510.5797534,
+      "checked_at": 1798671584.7531888,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -89202,7 +89282,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798664526.6174643,
+      "checked_at": 1798671596.4359283,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -94074,37 +94154,43 @@
       "thumbnail": "set"
     },
     "0319979e63ca5336c624fdfa": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798670141.3908217,
+      "checked_at": 1798671608.6071808,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "WlNmbk9mxvA",
       "submitted_at": 1798670141.23432,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/WlNmbk9mxvA",
+      "thumbnail": "set"
     },
     "e928f6356357961b7310e86d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798670150.7922206,
+      "checked_at": 1798671613.985714,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "YHYURLYL_JQ",
       "submitted_at": 1798670150.6063955,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/YHYURLYL_JQ",
+      "thumbnail": "set"
     },
     "17b5b698ba1bb6b10c11bfed": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798670163.3948426,
+      "checked_at": 1798671616.828764,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "xAesPveLGkU",
       "submitted_at": 1798670163.2176046,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/xAesPveLGkU",
+      "thumbnail": "set"
     }
   },
   "event_photo_owners": {
