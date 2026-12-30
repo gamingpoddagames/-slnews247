@@ -45230,7 +45230,19 @@
         "source": "Siyatha News",
         "published": 1798631079
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3815",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133922917318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "261132a2e3b2ea40c32f2b57": {
       "article": {
@@ -45241,7 +45253,19 @@
         "source": "Siyatha News",
         "published": 1798630042
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3816",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133923037318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "3d6afb11203e450007c0bcd8": {
       "article": {
@@ -45252,7 +45276,19 @@
         "source": "Lanka Truth Sinhala",
         "published": 1798629701
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3817",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133923121318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "34f7e224987c6365cd22a479": {
       "article": {
@@ -45263,7 +45299,19 @@
         "source": "Siyatha News",
         "published": 1798629571
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3818",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133923205318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "0319979e63ca5336c624fdfa": {
       "article": {
@@ -45274,7 +45322,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798628880
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3819",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133923331318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "e928f6356357961b7310e86d": {
       "article": {
@@ -45285,7 +45345,65 @@
         "source": "Lankadeepa Latest",
         "published": 1798628700
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3820",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133923415318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "95e88e0aa895c06cb42008de": {
+      "article": {
+        "id": "95e88e0aa895c06cb42008de",
+        "title_si": "නව ගුවන් හමුදාපති ලෙස එයාර් වයිෂ් මාර්ෂල් එල්.එච් සුමනවීර පත් කෙරේ…",
+        "summary_si": "ජනාධිපති අනුර දිසානායක විසින් ශ්‍රී ලංකා ගුවන් හමුදාවේ මාණ්ඩලික ප්‍රධානී ලෙස කටයුතු කළ එයාර් වයිෂ් මර්ෂල් එල්.",
+        "link": "https://lankatruth.com/si/?p=208173",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798645288
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3813",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133922773318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "81d56bc4a3e502c314c62c8d": {
+      "article": {
+        "id": "81d56bc4a3e502c314c62c8d",
+        "title_si": "කොළඹ හා බීජිං යා කරමින් තවත් ගුවන් ගමනක්",
+        "summary_si": "චීනයේ බීජිං ඩැක්සිං ජාත්‍යන්තර ගුවන්තොටුපළ සහ කොළඹ අතර සෘජු ගුවන් ගමන් සේවා 2027 ජනවාරි 16 වැනිදා සිට ආරම්භ කිරීමට ’කැපිටල් එයාර්ලයින්ස්’ (Capital Airlines) ගුවන් සමාගම පියවර ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-හා-බීජිං-යා-කරමින්-තවත්-ගුවන්-ගමනක්/1-702894",
+        "source": "Lankadeepa Latest",
+        "published": 1798643340
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3814",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133922851318605",
+          "at": 1798648756.3982353,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -45307,7 +45425,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798642018.4030967,
+  "last_scan_at": 1798648756.3982353,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74545,8 +74663,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798637460
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798648756.3982353,
+      "facebook_receipt": {
+        "id": "3878588338965861",
+        "story_accepted": true,
+        "at": 1798648756.3982353
+      }
     },
     "1146b7071676ff5869ff4548": {
       "at": 1798642018.4030967,
@@ -74596,6 +74724,130 @@
         "link": "https://siyathanews.lk/archives/175876",
         "source": "Siyatha News",
         "published": 1798631447
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "95e88e0aa895c06cb42008de": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "95e88e0aa895c06cb42008de",
+        "title_si": "නව ගුවන් හමුදාපති ලෙස එයාර් වයිෂ් මාර්ෂල් එල්.එච් සුමනවීර පත් කෙරේ…",
+        "summary_si": "ජනාධිපති අනුර දිසානායක විසින් ශ්‍රී ලංකා ගුවන් හමුදාවේ මාණ්ඩලික ප්‍රධානී ලෙස කටයුතු කළ එයාර් වයිෂ් මර්ෂල් එල්.",
+        "link": "https://lankatruth.com/si/?p=208173",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798645288
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798648756.3982353,
+      "facebook_receipt": {
+        "id": "1893560301787606",
+        "story_accepted": true,
+        "at": 1798648756.3982353
+      }
+    },
+    "81d56bc4a3e502c314c62c8d": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "81d56bc4a3e502c314c62c8d",
+        "title_si": "කොළඹ හා බීජිං යා කරමින් තවත් ගුවන් ගමනක්",
+        "summary_si": "චීනයේ බීජිං ඩැක්සිං ජාත්‍යන්තර ගුවන්තොටුපළ සහ කොළඹ අතර සෘජු ගුවන් ගමන් සේවා 2027 ජනවාරි 16 වැනිදා සිට ආරම්භ කිරීමට ’කැපිටල් එයාර්ලයින්ස්’ (Capital Airlines) ගුවන් සමාගම පියවර ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-හා-බීජිං-යා-කරමින්-තවත්-ගුවන්-ගමනක්/1-702894",
+        "source": "Lankadeepa Latest",
+        "published": 1798643340
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798648756.3982353,
+      "facebook_receipt": {
+        "id": "1842399620383610",
+        "story_accepted": true,
+        "at": 1798648756.3982353
+      }
+    },
+    "83fc41ddad2d2986abe98c0e": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "83fc41ddad2d2986abe98c0e",
+        "title_si": "නව ගුවන් හමුදාපති ලෙස එල්. එච්. සුමනවීර පත් කෙරේ",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වැනි ගුවන් හමුදාපතිවරයා ලෙස එයාර් වයිස් මාර්ෂල් එල්. එච්. සුමනවීර පත් කර තිබෙනවා. ජනාධිපති අනුර කුමාර දිසානායක විසින් මෙම පත් කිරීම සිදුකර ඇති අතර, ඒ අනුව ඔහු එයාර් මාර්ෂල් නිලයට උසස් කර තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175873",
+        "source": "Siyatha News",
+        "published": 1798631079
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "261132a2e3b2ea40c32f2b57": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "261132a2e3b2ea40c32f2b57",
+        "title_si": "නවසීලන්ත එක්දින තරගාවලියට ශ්‍රී ලංකා සංචිතය නම් කෙරේ",
+        "summary_si": "2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවල පැවැත්වීමට නියමිත ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත සංචාරය සඳහා ක්‍රීඩකයන් 15 දෙනෙකුගෙන් සමන්විත එක්දින සංචිතය නම් කර තිබෙනවා. එහි නායකත්වය කුසල් මෙන්ඩිස්ට හිමිව ඇති අතර, පැතුම් නිස්සංක, අවිශ්ක ප්‍රනාන්දු, කමිඳු මෙන්ඩිස් සහ දසුන් ශානක ඇතුළු ක්‍රීඩකයන් ඊට ඇතුළත්.",
+        "link": "https://siyathanews.lk/archives/175868",
+        "source": "Siyatha News",
+        "published": 1798630042
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3d6afb11203e450007c0bcd8": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "3d6afb11203e450007c0bcd8",
+        "title_si": "ඌවට රුපියල් මිලියන 389ක යන්ත්‍රෝපකරණ",
+        "summary_si": "ඌව පළාතේ පළාත් පාලන ආයතනවල කාර්යක්ෂමතාව ඉහළ නැංවීමේ අරමුණින් රුපියල් මිලියන 389.",
+        "link": "https://lankatruth.com/si/?p=208170",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798629701
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "34f7e224987c6365cd22a479": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "34f7e224987c6365cd22a479",
+        "title_si": "කොළඹ වාහන නැවැත්වීමේ ගාස්තු ජනවාරි 1 සිට ඉහළට",
+        "summary_si": "කොළඹ නාගරික බල ප්‍රදේශය තුළ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය කරමින් අතිවිශේෂ ගැසට් නිවේදනයක් නිකුත් කර තිබෙනවා. ඒ අනුව, 2027 ජනවාරි පළමුවැනිදා සිට නව ගාස්තු ක්‍රියාත්මක වන අතර යතුරුපැදි හැර සෙසු වාහන කාණ්ඩවල ගාස්තු ඉහළ දමා තිබෙනවා. නව සංශෝධනය යටතේ කොටුව සහ පිටකොටුව ප්‍රදේශ සඳහාත්, ඉන් පිටත ප්‍රදේශ සඳහාත් වෙනස් ගාස්තු ක්‍රම දෙකක් හඳුන්වා දී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175862",
+        "source": "Siyatha News",
+        "published": 1798629571
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "0319979e63ca5336c624fdfa": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "0319979e63ca5336c624fdfa",
+        "title_si": "ලාෆ් ගෑස් හම්බන්තොට පර්යන්තයේ පහසුකම් ලිට්‍රෝට දෙන්න යෝජනාවක්",
+        "summary_si": "දේශීය එල්. පී. ගෑස් සැපයුමට වර්තමානයේ ඇතිවී ඇති බාධා පිළිබඳව අවධානය යොමුකරමින් ජාතික අවශ්‍යතාවක් ලෙස සළකා ලාෆ් ගෑස් සමාගමේ හම්බන්තොට ගෑස් පර්යන්ත පහසුකම් ලිට්‍රෝ ගෑස් සමාගමට ලබාදීමට තීරණය කළ බව ලාෆ් ගෑස් සමාගම නිවේදනයක් නිකුත් කරමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලාෆ්-ගෑස්-හම්බන්තොට-පර්යන්තයේ-පහසුකම්-ලිට්‍රෝට-දෙන්න-යෝජනාවක්/1-702887",
+        "source": "Lankadeepa Latest",
+        "published": 1798628880
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e928f6356357961b7310e86d": {
+      "at": 1798648756.3982353,
+      "article": {
+        "id": "e928f6356357961b7310e86d",
+        "title_si": "කොළඹ වාහන නැවතුම් ගාස්තු ඉහළට",
+        "summary_si": "කොළඹ මහ නගර සභා බල ප්‍රදේශය තුළ නවතාතබන වාහන සඳහා අයකරන ගාස්තු ඉහළ දැමීමට එම නගර සභාව පියවර ගෙන තිබේ. එම නව ගාස්තු 2027 වසරේ ජනවාරි 1 වැනිදා සිට ක්‍රියාත්මක වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-වාහන-නැවතුම්-ගාස්තු-ඉහළට/1-702885",
+        "source": "Lankadeepa Latest",
+        "published": 1798628700
       },
       "status": "queued",
       "destinations": {}
@@ -84342,6 +84594,42 @@
       },
       "status": "queued",
       "queued_at": 1798642018.4030967
+    },
+    "e7cc8c56627fb7fb2dad4fe5": {
+      "article": {
+        "id": "e7cc8c56627fb7fb2dad4fe5",
+        "title_si": "යාපනය මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකුගේ කෝටි 44 දේපොළ තහනම්",
+        "summary_si": "යාපනය ප්‍රදේශයේ පදිංචි ප්‍රබල මත්ද්‍රව්‍ය ජාවාරම්කරුවකු වන ඥානප්‍රකාශම් සුලක්‍ෂන් නැමැත්තා මත්ද්‍රව්‍ය ජාවාරමෙන් උපයා ගත් බවකියන රුපියල් කෝටි 44. 3 ක් වටිනා දේපොළ දින 14 කට ක්‍රියා විරහිත කළ බව අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/යාපනය-මත්ද්‍රව්‍ය-ජාවාරම්කරුවෙකුගේ-කෝටි-44-දේපොළ-තහනම්/1-702889",
+        "source": "Lankadeepa Latest",
+        "published": 1798637460
+      },
+      "status": "queued",
+      "queued_at": 1798648756.3982353
+    },
+    "95e88e0aa895c06cb42008de": {
+      "article": {
+        "id": "95e88e0aa895c06cb42008de",
+        "title_si": "නව ගුවන් හමුදාපති ලෙස එයාර් වයිෂ් මාර්ෂල් එල්.එච් සුමනවීර පත් කෙරේ…",
+        "summary_si": "ජනාධිපති අනුර දිසානායක විසින් ශ්‍රී ලංකා ගුවන් හමුදාවේ මාණ්ඩලික ප්‍රධානී ලෙස කටයුතු කළ එයාර් වයිෂ් මර්ෂල් එල්.",
+        "link": "https://lankatruth.com/si/?p=208173",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798645288
+      },
+      "status": "queued",
+      "queued_at": 1798648756.3982353
+    },
+    "81d56bc4a3e502c314c62c8d": {
+      "article": {
+        "id": "81d56bc4a3e502c314c62c8d",
+        "title_si": "කොළඹ හා බීජිං යා කරමින් තවත් ගුවන් ගමනක්",
+        "summary_si": "චීනයේ බීජිං ඩැක්සිං ජාත්‍යන්තර ගුවන්තොටුපළ සහ කොළඹ අතර සෘජු ගුවන් ගමන් සේවා 2027 ජනවාරි 16 වැනිදා සිට ආරම්භ කිරීමට ’කැපිටල් එයාර්ලයින්ස්’ (Capital Airlines) ගුවන් සමාගම පියවර ගෙන තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-හා-බීජිං-යා-කරමින්-තවත්-ගුවන්-ගමනක්/1-702894",
+        "source": "Lankadeepa Latest",
+        "published": 1798643340
+      },
+      "status": "queued",
+      "queued_at": 1798648756.3982353
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -86897,18 +87185,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725054150685347090"
     },
     "79f0fc337eb8a38384ed7e39": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 කියුබාවට එල්ල කළ ප්‍රහාරයෙන් පසු අමෙරිකානු කොන්දේසි ගැන රහසිගත සාකච්ඡා! ට්‍රම්ප්ගෙන් කියුබාවට දැඩි අනතුරු ඇඟවීමක්\n\nකියුබාවට එල්ල කළ අමෙරිකානු ගුවන් ප්‍රහාරයෙන් දින දෙකකට පසු, අමෙරිකාව සහ කියුබානු බලධාරීන් අතර මේ වන විටත් සාකච්ඡා පැවැත්වෙන බව අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් පවසනවා. අමෙරිකානු රාජ්‍ය ලේකම් මාර්කෝ රුබියෝ මේ වන විට කියුබානු නියෝජිතයින් සමඟ අමෙරිකානු කොන්දේසි පිළිබඳව දෛනිකව සහ පැයෙන් පැය ඉතා සාර්ථක සාකච්ඡා පවත්වමින් සිටින බවයි ජනාධිපති ට්‍රම්ප් සඳහන් කළේ. කෙසේ ... කියුබාවට එල්ල කළ ප්‍රහාරයෙන් පසු අමෙරිකානු කොන්දේසි ගැන රහසිගත සාකච්ඡා!\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 18:41\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798642378.046985,
+      "checked_at": 1798648984.3072317,
       "post_id": "6b351abf0ddb17bb3ee84464",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725110143947541778"
     },
     "d4e5415b7be8eb4833de5e61": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ගාල්ලේ වෙඩි තැබීමෙන් තුවල ලැබූ කාන්තාව ජීවිතක්ෂයට\n\nගාල්ල, අම්බලන්වත්ත ප්‍රදේශයේ සිදුවූ වෙඩි තැබීමෙන් තුවාල ලැබූ කාන්තාව ජීවිතක්ෂයට පත්ව තිබෙනවා. ඇය සැමියා සමග නිවසේ රැදී සිටියදී වෙඩ් ප්‍රහාරයට ලක්ව ඇති බවයි වාර්තා වුණේ. වෙඩික්කරුවන් ඇයගේ සැමියාට වෙඩි තැබීමට පැමිණි ඇති බව ද වාර්තා වුණා. කෙසේවෙතත් අදාල වෙඩි ප්‍රහාරය එම කාන්තාවට වැදී තිබෙනවා.\n\n🕒 2026-12-30 20:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798642392.6385827,
+      "checked_at": 1798648984.5029912,
       "post_id": "6b351aceefeef029ca18ab00",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725110218148826388"
+    },
+    "95e88e0aa895c06cb42008de": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 නව ගුවන් හමුදාපති ලෙස එයාර් වයිෂ් මාර්ෂල් එල්.එච් සුමනවීර පත් කෙරේ…\n\nජනාධිපති අනුර දිසානායක විසින් ශ්‍රී ලංකා ගුවන් හමුදාවේ මාණ්ඩලික ප්‍රධානී ලෙස කටයුතු කළ එයාර් වයිෂ් මර්ෂල් එල්.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 21:11\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798648988.4537845,
+      "post_id": "6b35349b2d966fc1e3b5aac4",
+      "provider_status": "error"
+    },
+    "81d56bc4a3e502c314c62c8d": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කොළඹ හා බීජිං යා කරමින් තවත් ගුවන් ගමනක්\n\nචීනයේ බීජිං ඩැක්සිං ජාත්‍යන්තර ගුවන්තොටුපළ සහ කොළඹ අතර සෘජු ගුවන් ගමන් සේවා 2027 ජනවාරි 16 වැනිදා සිට ආරම්භ කිරීමට ’කැපිටල් එයාර්ලයින්ස්’ (Capital Airlines) ගුවන් සමාගම පියවර ගෙන තිබේ.\n\n🕒 2026-12-30 20:39\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798648992.3815393,
+      "post_id": "6b35349f0ddb17bb3ef4fb95",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -87058,7 +87362,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798629341.4540126,
+      "checked_at": 1798648992.781156,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -88058,7 +88362,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798629361.027147,
+      "checked_at": 1798649004.023049,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -92759,34 +93063,73 @@
       "thumbnail": "set"
     },
     "d4e5415b7be8eb4833de5e61": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798642457.4976416,
+      "checked_at": 1798649014.5389159,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "yOThgBN3BNk",
       "submitted_at": 1798642457.3306217,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/yOThgBN3BNk",
+      "thumbnail": "set"
     },
     "3e500fe610d28765553e148c": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798642470.0734138,
+      "checked_at": 1798649018.6522734,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "_nixlmpGivc",
       "submitted_at": 1798642469.9043417,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/_nixlmpGivc",
+      "thumbnail": "set"
+    },
+    "79f0fc337eb8a38384ed7e39": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798649022.657926,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "hl3wFIur7cg",
+      "submitted_at": 1798642484.2686455,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/hl3wFIur7cg",
+      "thumbnail": "set"
+    },
+    "95e88e0aa895c06cb42008de": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798649035.7870195,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "pvBk5dIgodE",
+      "submitted_at": 1798649035.6031656,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "79f0fc337eb8a38384ed7e39": {
+    "81d56bc4a3e502c314c62c8d": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798642484.43942,
+      "checked_at": 1798649046.1712813,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "hl3wFIur7cg",
-      "submitted_at": 1798642484.2686455,
+      "post_id": "ekllqYXvEoc",
+      "submitted_at": 1798649045.9929953,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "e7cc8c56627fb7fb2dad4fe5": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798649057.2050686,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "A1Mx5ni0AFE",
+      "submitted_at": 1798649057.0455074,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
