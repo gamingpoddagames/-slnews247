@@ -45657,7 +45657,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798664257.7401137,
+  "last_scan_at": 1798669902.8135972,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74761,8 +74761,18 @@
         "source": "Siyatha News",
         "published": 1798627744
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798669902.8135972,
+      "facebook_receipt": {
+        "id": "1874828627179413",
+        "story_accepted": true,
+        "at": 1798669902.8135972
+      }
     },
     "6698f677eae157f198c83e16": {
       "at": 1798628973.2508647,
@@ -75148,8 +75158,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798628880
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798669902.8135972,
+      "facebook_receipt": {
+        "id": "1647915227089497",
+        "story_accepted": true,
+        "at": 1798669902.8135972
+      }
     },
     "e928f6356357961b7310e86d": {
       "at": 1798648756.3982353,
@@ -75161,8 +75181,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798628700
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798669902.8135972,
+      "facebook_receipt": {
+        "id": "1965125571504080",
+        "story_accepted": true,
+        "at": 1798669902.8135972
+      }
     },
     "3a0d75c573412b7575b268d5": {
       "at": 1798652264.8402612,
@@ -85320,6 +85350,42 @@
       },
       "status": "queued",
       "queued_at": 1798664257.7401137
+    },
+    "17b5b698ba1bb6b10c11bfed": {
+      "article": {
+        "id": "17b5b698ba1bb6b10c11bfed",
+        "title_si": "දිස්ත්‍රික්ක 25ට ආදර්ශ පෙරපාසල් මධ්‍යස්ථාන 25ක්",
+        "summary_si": "2027 වසරේදී දිවයිනේ සෑම දිස්ත්‍රික්කයක්ම ආවරණය වන පරිදි ආදර්ශ මුල් ළමාවිය සංවර්ධන මධ්‍යස්ථාන 25ක් ඉදිකිරීමට රජය සැලසුම් කර තිබෙනවා. ඒ සම්බන්ධයෙන් වූ විශේෂ සාකච්ඡාවක් කාන්තා සහ ළමා කටයුතු අමාත්‍ය සරෝජා පෝල්රාජ් මහත්මියගේ ප්‍රධානත්වයෙන් ඊයේ (29) ජනාධිපති කාර්යාලයේදී පැවැත්වුණා. දරුවන්ගේ මුල් ළමාවිය ගුණාත්මකව සංවර්ධනය කරමින් යහපත් පෞරුෂයකින් හෙබි වැඩිහිටියන් බවට පත් කිරීම මෙම වැඩසටහනේ අරමුණයි.",
+        "link": "https://siyathanews.lk/archives/175848",
+        "source": "Siyatha News",
+        "published": 1798627744
+      },
+      "status": "queued",
+      "queued_at": 1798669902.8135972
+    },
+    "0319979e63ca5336c624fdfa": {
+      "article": {
+        "id": "0319979e63ca5336c624fdfa",
+        "title_si": "ලාෆ් ගෑස් හම්බන්තොට පර්යන්තයේ පහසුකම් ලිට්‍රෝට දෙන්න යෝජනාවක්",
+        "summary_si": "දේශීය එල්. පී. ගෑස් සැපයුමට වර්තමානයේ ඇතිවී ඇති බාධා පිළිබඳව අවධානය යොමුකරමින් ජාතික අවශ්‍යතාවක් ලෙස සළකා ලාෆ් ගෑස් සමාගමේ හම්බන්තොට ගෑස් පර්යන්ත පහසුකම් ලිට්‍රෝ ගෑස් සමාගමට ලබාදීමට තීරණය කළ බව ලාෆ් ගෑස් සමාගම නිවේදනයක් නිකුත් කරමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලාෆ්-ගෑස්-හම්බන්තොට-පර්යන්තයේ-පහසුකම්-ලිට්‍රෝට-දෙන්න-යෝජනාවක්/1-702887",
+        "source": "Lankadeepa Latest",
+        "published": 1798628880
+      },
+      "status": "queued",
+      "queued_at": 1798669902.8135972
+    },
+    "e928f6356357961b7310e86d": {
+      "article": {
+        "id": "e928f6356357961b7310e86d",
+        "title_si": "කොළඹ වාහන නැවතුම් ගාස්තු ඉහළට",
+        "summary_si": "කොළඹ මහ නගර සභා බල ප්‍රදේශය තුළ නවතාතබන වාහන සඳහා අයකරන ගාස්තු ඉහළ දැමීමට එම නගර සභාව පියවර ගෙන තිබේ. එම නව ගාස්තු 2027 වසරේ ජනවාරි 1 වැනිදා සිට ක්‍රියාත්මක වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-වාහන-නැවතුම්-ගාස්තු-ඉහළට/1-702885",
+        "source": "Lankadeepa Latest",
+        "published": 1798628700
+      },
+      "status": "queued",
+      "queued_at": 1798669902.8135972
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -87935,18 +88001,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725171980579786036"
     },
     "261132a2e3b2ea40c32f2b57": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 නවසීලන්ත එක්දින තරගාවලියට ශ්‍රී ලංකා සංචිතය නම් කෙරේ\n\n2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවල පැවැත්වීමට නියමිත ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත සංචාරය සඳහා ක්‍රීඩකයන් 15 දෙනෙකුගෙන් සමන්විත එක්දින සංචිතය නම් කර තිබෙනවා. එහි නායකත්වය කුසල් මෙන්ඩිස්ට හිමිව ඇති අතර, පැතුම් නිස්සංක, අවිශ්ක ප්‍රනාන්දු, කමිඳු මෙන්ඩිස් සහ දසුන් ශානක ඇතුළු ක්‍රීඩකයන් ඊට ඇතුළත්.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 16:57\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798664495.1721537,
+      "checked_at": 1798670101.172095,
       "post_id": "6b357124bb0f54f22d8219ec",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725205181624847637"
     },
     "3d6afb11203e450007c0bcd8": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 ඌවට රුපියල් මිලියන 389ක යන්ත්‍රෝපකරණ\n\nඌව පළාතේ පළාත් පාලන ආයතනවල කාර්යක්ෂමතාව ඉහළ නැංවීමේ අරමුණින් රුපියල් මිලියන 389.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-30 16:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798664510.0739806,
+      "checked_at": 1798670101.3873198,
       "post_id": "6b357132066df54c82b61c62",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725205206673247496"
+    },
+    "34f7e224987c6365cd22a479": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කොළඹ වාහන නැවැත්වීමේ ගාස්තු ජනවාරි 1 සිට ඉහළට\n\nකොළඹ නාගරික බල ප්‍රදේශය තුළ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය කරමින් අතිවිශේෂ ගැසට් නිවේදනයක් නිකුත් කර තිබෙනවා. ඒ අනුව, 2027 ජනවාරි පළමුවැනිදා සිට නව ගාස්තු ක්‍රියාත්මක වන අතර යතුරුපැදි හැර සෙසු වාහන කාණ්ඩවල ගාස්තු ඉහළ දමා තිබෙනවා. නව සංශෝධනය යටතේ කොටුව සහ පිටකොටුව ප්‍රදේශ සඳහාත්, ඉන් පිටත ප්‍රදේශ සඳහාත් වෙනස් ගාස්තු ක්‍රම දෙකක් හඳුන්වා දී තිබෙනවා.\n\n🕒 2026-12-30 16:49\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798670106.4086394,
+      "post_id": "6b358718efeef029ca4be9b0",
+      "provider_status": "error"
+    },
+    "0319979e63ca5336c624fdfa": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ලාෆ් ගෑස් හම්බන්තොට පර්යන්තයේ පහසුකම් ලිට්‍රෝට දෙන්න යෝජනාවක්\n\nදේශීය එල්. පී. ගෑස් සැපයුමට වර්තමානයේ ඇතිවී ඇති බාධා පිළිබඳව අවධානය යොමුකරමින් ජාතික අවශ්‍යතාවක් ලෙස සළකා ලාෆ් ගෑස් සමාගමේ හම්බන්තොට ගෑස් පර්යන්ත පහසුකම් ලිට්‍රෝ ගෑස් සමාගමට ලබාදීමට තීරණය කළ බව ලාෆ් ගෑස් සමාගම නිවේදනයක් නිකුත් කරමින් පවසයි.\n\n🕒 2026-12-30 16:38\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798670110.2077875,
+      "post_id": "6b35871c1ce30ac4b726d058",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -88096,7 +88178,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798656779.596788,
+      "checked_at": 1798670110.5651524,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -89096,7 +89178,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798656786.707498,
+      "checked_at": 1798670116.1716063,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -93953,34 +94035,73 @@
       "thumbnail": "set"
     },
     "261132a2e3b2ea40c32f2b57": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798664567.2958903,
+      "checked_at": 1798670121.1907954,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "coSY-TaB4Vo",
       "submitted_at": 1798664567.0789135,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/coSY-TaB4Vo",
+      "thumbnail": "set"
     },
     "3d6afb11203e450007c0bcd8": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798664576.2584035,
+      "checked_at": 1798670125.5657518,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "qOkCHpCjltQ",
       "submitted_at": 1798664576.013143,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/qOkCHpCjltQ",
+      "thumbnail": "set"
+    },
+    "34f7e224987c6365cd22a479": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798670129.0676978,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "TrFgB6zHwyg",
+      "submitted_at": 1798664587.3065417,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/TrFgB6zHwyg",
+      "thumbnail": "set"
+    },
+    "0319979e63ca5336c624fdfa": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798670141.3908217,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "WlNmbk9mxvA",
+      "submitted_at": 1798670141.23432,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "34f7e224987c6365cd22a479": {
+    "e928f6356357961b7310e86d": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798664587.5194914,
+      "checked_at": 1798670150.7922206,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "TrFgB6zHwyg",
-      "submitted_at": 1798664587.3065417,
+      "post_id": "YHYURLYL_JQ",
+      "submitted_at": 1798670150.6063955,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "17b5b698ba1bb6b10c11bfed": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798670163.3948426,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "xAesPveLGkU",
+      "submitted_at": 1798670163.2176046,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
