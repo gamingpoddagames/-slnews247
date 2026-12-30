@@ -44742,7 +44742,18 @@
         "source": "Lankadeepa Business",
         "published": 1798623300
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3831",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133929493318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "15cb314e6b009d189e3d77e9": {
@@ -44962,7 +44973,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798626120
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3825",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133928851318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "99d91a558abe304cd85a6528": {
@@ -44974,7 +44996,18 @@
         "source": "Siyatha News",
         "published": 1798626032
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3826",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133928947318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a489ea56e66c776cc92961e3": {
@@ -44986,7 +45019,18 @@
         "source": "Siyatha News",
         "published": 1798625844
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3827",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133929049318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "9c847fcad18a5fb63c89dbb4": {
@@ -44998,7 +45042,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798625760
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3828",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133929157318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "32f07d18c9d670c9fe6ce2aa": {
@@ -45010,7 +45065,18 @@
         "source": "Siyatha News",
         "published": 1798625699
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3829",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133929223318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "19eb9b1b2c68f02580b3de52": {
@@ -45022,7 +45088,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798625460
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3830",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133929379318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "d9e298f2cb5b21c48de41a67": {
@@ -45404,6 +45481,29 @@
         }
       },
       "uncertain": {}
+    },
+    "3a0d75c573412b7575b268d5": {
+      "article": {
+        "id": "3a0d75c573412b7575b268d5",
+        "title_si": "නිවසේ ගින්නට මැදි වූ වයෝවෘද මවක් මරුට",
+        "summary_si": "යක්කල , බෝගමුව ප්‍රදේශයේ දෙමහල් නිවසක ඉහළ මහලේ හටගත් ගින්නකින් එම නිවසේ සිටි වයස අවුරුදු 78 ක පමණ කාන්තාවක පිළිසි මියගොස් ඇති බව බෙම්මුල්ල පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිවසේ-ගින්නට-මැදි-වූ-වයෝවෘද-මවක්-මරුට/1-702899",
+        "source": "Lankadeepa Latest",
+        "published": 1798650600
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3824",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133928773318605",
+          "at": 1798652264.8402612,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -45425,7 +45525,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798648756.3982353,
+  "last_scan_at": 1798652264.8402612,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -74686,8 +74786,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798637340
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798652264.8402612,
+      "facebook_receipt": {
+        "id": "1054872170290242",
+        "story_accepted": true,
+        "at": 1798652264.8402612
+      }
     },
     "ef7c54a328b52c76e961b0a4": {
       "at": 1798642018.4030967,
@@ -74699,8 +74809,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798634280
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798652264.8402612,
+      "facebook_receipt": {
+        "id": "1234851122438571",
+        "story_accepted": true,
+        "at": 1798652264.8402612
+      }
     },
     "4217124a6cb7c3c7cc3abd3e": {
       "at": 1798642018.4030967,
@@ -74848,6 +74968,120 @@
         "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-වාහන-නැවතුම්-ගාස්තු-ඉහළට/1-702885",
         "source": "Lankadeepa Latest",
         "published": 1798628700
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "3a0d75c573412b7575b268d5": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "3a0d75c573412b7575b268d5",
+        "title_si": "නිවසේ ගින්නට මැදි වූ වයෝවෘද මවක් මරුට",
+        "summary_si": "යක්කල , බෝගමුව ප්‍රදේශයේ දෙමහල් නිවසක ඉහළ මහලේ හටගත් ගින්නකින් එම නිවසේ සිටි වයස අවුරුදු 78 ක පමණ කාන්තාවක පිළිසි මියගොස් ඇති බව බෙම්මුල්ල පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිවසේ-ගින්නට-මැදි-වූ-වයෝවෘද-මවක්-මරුට/1-702899",
+        "source": "Lankadeepa Latest",
+        "published": 1798650600
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798652264.8402612,
+      "facebook_receipt": {
+        "id": "1589018066390728",
+        "story_accepted": true,
+        "at": 1798652264.8402612
+      }
+    },
+    "99d91a558abe304cd85a6528": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "99d91a558abe304cd85a6528",
+        "title_si": "ලබන වසරේදී රෝහල්වල පවතින පොරොත්තු ලේඛන අවම කිරීම රජයේ අපේක්ෂාවයි (VIDEO)",
+        "summary_si": "ලබන වසරේදී රෝහල්වල පවතින පොරොත්තු ලේඛන අවම කිරීම රජයේ අපේක්ෂාව බව අමාත්‍ය වෛද්‍ය නලින්ද ජයතිස්ස පවසනවා. කොළඹ පැවැති උත්සවයකට එක්වෙමිනුයි අමාත්‍යවරයා මේ බව ප්‍රකාශ කළේ.",
+        "link": "https://siyathanews.lk/archives/175829",
+        "source": "Siyatha News",
+        "published": 1798626032
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a489ea56e66c776cc92961e3": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "a489ea56e66c776cc92961e3",
+        "title_si": "බඩෝවිට අසංකත් අල්ලයි – රටින් ඩොලර් පැන්නූ තවත් අයෙක් කොටු (VIDEO)",
+        "summary_si": "සංවිධානාත්මක අපරාධ කල්ලි සාමාජිකයෙකු සහ මහා පරිමාණ මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකු වන බඩෝවිට අසංක ඩුබායිහිදී අත්අඩංගුවට ගෙන ඇති බව වාර්තා වනවා. මේ අතර වංචා සහගත ලෙස මෙරටින් ඩොලර් පිටකළ තවත් පුද්ගලයෙකු අත්අඩංගුවට ගෙන තිබෙනවා. මෙම සැකකරු ඩොලර් මිලියන 79 ක පමණ මුදලක් මෙරටින් පිට කර ඇති බව සඳහන්.",
+        "link": "https://siyathanews.lk/archives/175820",
+        "source": "Siyatha News",
+        "published": 1798625844
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "32f07d18c9d670c9fe6ce2aa": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "32f07d18c9d670c9fe6ce2aa",
+        "title_si": "රංජන් ජයලාල් කඩුවෙල නගරාධිපති ධූරයෙන් ඉල්ලා අස්වෙයි (VIDEO)",
+        "summary_si": "කඩුවෙල නගරාධිපති ලෙස කටයුතු කළ රංජන් ජයලාල් නගරාධිපති ධුරයෙන් ඉල්ලා අස් වීමට තීරණය කර තිබෙනවා. පුද්ගලික හේතුවක් මත ඔහු එම ධුරයෙන් ඉවත් වන බවයි පක්ෂ අභ්‍යන්තර ආරංචි මාර්ග පවසන්නේ. ඒ අනුව හෙට දින සිට ඔහු නගරාධිපති ධුරයෙන් ඉවත් වනු ඇති. කෙසේ වෙතත් රංජන් ජයලාල් තවදුරටත් මන්ත්‍රීවරයෙකු ලෙස නගර සභාවේ කටයුතු කිරීමට නියමිතයි.",
+        "link": "https://siyathanews.lk/archives/175814",
+        "source": "Siyatha News",
+        "published": 1798625699
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "773ea4118237c112e05e8677": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "773ea4118237c112e05e8677",
+        "title_si": "Fitch ආයතනයෙන් ශ්‍රී ලංකා ඉන්ෂුවරන්ස් ‘AA- (lka)’ ජාතික IFS ශ්‍රේණිගත කිරීම ස්ථාවර ඉදිරි දැක්මක් සහිතව",
+        "summary_si": "ශ්‍රී ලංකා ඉන්ෂුවරන්ස් ලයිෆ් (SLIC Life) ආයතනයේ ජාතික රක්ෂණ මූල්‍ය ශක්ති (National Insurer Financial Strength - IFS)ශ්‍රේණිගත කිරීම A- (lka) සිට AA- (lka) දක්වා උසස් කිරීමට Fitch Ratings ආයතනය කටයුතු කර ඇති අතර, ඒ සඳහා ස්ථාවර ඉදිරි දැක්මක් (Stable Outlook)ද ලබා දී ඇත.",
+        "link": "https://www.lankadeepa.lk/business/Fitch-ආයතනයෙන්-ශ්‍රී-ලංකා-ඉන්ෂුවරන්ස්-‘AA--(lka)’-ජාතික-IFS-ශ්‍රේණිගත-කිරීම-ස්ථාවර-ඉදිරි-දැක්මක්-සහිතව/9-702873",
+        "source": "Lankadeepa Business",
+        "published": 1798623300
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "11bf60af0569a7eb0c7e26a7": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "11bf60af0569a7eb0c7e26a7",
+        "title_si": "කෝටි 127 ක සිගරට් රේගුව අල්ලයි",
+        "summary_si": "එක්සත් අරාබි එමිර් රාජ්‍යයේ සිට නීති විරෝධීව මෙරටට ආනයනය කළ රුපියල් මිලියන 1,275ක් හෙවත් රුපියල් කෝටි 127 කට අධික වටිනාකමින් යුත් සිගරට් ලක්‍ෂ 85 ක් ශ්‍රී ලංකා රේගු දෙපාර්තමේන්තුව ඊයේ (30) භාරයට ගත්තේය.",
+        "link": "https://www.lankadeepa.lk/latest_news/කෝටි-127-ක-සිගරට්-රේගුව-අල්ලයි/1-702881",
+        "source": "Lankadeepa Latest",
+        "published": 1798626120
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9c847fcad18a5fb63c89dbb4": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "9c847fcad18a5fb63c89dbb4",
+        "title_si": "දෙහි ගෙඩියක් කඩා ගත්තාට පොලු පහර කෑ දෙදරු පියා මරුට",
+        "summary_si": "සිය වගා භුමියට ඇතුල් වී දෙහි ගෙඩි කිහිපයක් කඩාගත් බවට චෝදනා කරමින් අඹුසැමි යුවලකගේ පොලු පහර කෑමට ලක්ව බරපතල තුවාල ලබා අනුරාධපුර ශික්ෂණ රෝහලේ ප්‍රතිකාර ලබමින් සිටි 49 හැවිරිදි දෙදරු පියා ඊයේ (29)දින මිය ගිය බව අනුරාධපුර මුලස්ථාන පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/දෙහි-ගෙඩියක්-කඩා-ගත්තාට-පොලු-පහර-කෑ-දෙදරු-පියා-මරුට/1-702880",
+        "source": "Lankadeepa Latest",
+        "published": 1798625760
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "19eb9b1b2c68f02580b3de52": {
+      "at": 1798652264.8402612,
+      "article": {
+        "id": "19eb9b1b2c68f02580b3de52",
+        "title_si": "අධිවේගයේ වැරදි කරන රියදුරන් අල්ලන්න අලුත් කැමරා ඇස්",
+        "summary_si": "අධිවේගී මාර්ගවල වැරදි කරන රියදුරන් හදුනාගැනීම සදහා නව කැමරා පද්ධතියක් ලගදීම සවිකරන බව මාර්ග සංවර්ධන අධිකාරිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අධිවේගයේ-වැරදි-කරන-රියදුරන්-අල්ලන්න-අලුත්-කැමරා-ඇස්/1-702879",
+        "source": "Lankadeepa Latest",
+        "published": 1798625460
       },
       "status": "queued",
       "destinations": {}
@@ -84630,6 +84864,42 @@
       },
       "status": "queued",
       "queued_at": 1798648756.3982353
+    },
+    "1146b7071676ff5869ff4548": {
+      "article": {
+        "id": "1146b7071676ff5869ff4548",
+        "title_si": "මන්ත්‍රී ඩී.වී. චානකගේ අයියා අත්අඩංගුවට",
+        "summary_si": "ශ්‍රී ලංකා පොදුජන පෙරමුණේ හම්බන්තොට දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී ඩී. වී. චානක මහතාගේ වැඩිමහල් සහෝදරයා බලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වාගෙන යාමේ සිද්ධියක් සම්බන්ධයෙන් අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව (CID) මඟින් අත්අඩංගුවට ගෙන ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/මන්ත්‍රී-ඩී-වී--චානකගේ-අයියා-අත්අඩංගුවට/1-702895",
+        "source": "Lankadeepa Latest",
+        "published": 1798637340
+      },
+      "status": "queued",
+      "queued_at": 1798652264.8402612
+    },
+    "ef7c54a328b52c76e961b0a4": {
+      "article": {
+        "id": "ef7c54a328b52c76e961b0a4",
+        "title_si": "අස්වැසුම දෙවැනි නාම ලේඛණයට අභියාචනා හා විරෝධතා ජන: 11 දක්වා",
+        "summary_si": "සුබසාධක ප්‍රතිලාභ මණ්ඩලය අස්වැසුම ලබා ගන්නා ප්‍රතිලාභීන්ගේ දෙවන නාම ලේඛනය මේ වන විට නිකුත් කර ඇති බවත් එම දෙවන ලේඛනය සඳහා වන අභියාචනා සහ විරෝධතා දැක්වීම් සඳහා ජනවාරි මස 11 වැනි දින දක්වා කාලයක් ලබා දී ඇති බවත් එම මණ්ලඩයේ සභාපති සහ කොමසාරිස් නිමල් කොටවෙලගෙදර මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අස්වැසුම-දෙවැනි-නාම-ලේඛණයට-අභියාචනා-හා-විරෝධතා-ජන:-11-දක්වා/1-702892",
+        "source": "Lankadeepa Latest",
+        "published": 1798634280
+      },
+      "status": "queued",
+      "queued_at": 1798652264.8402612
+    },
+    "3a0d75c573412b7575b268d5": {
+      "article": {
+        "id": "3a0d75c573412b7575b268d5",
+        "title_si": "නිවසේ ගින්නට මැදි වූ වයෝවෘද මවක් මරුට",
+        "summary_si": "යක්කල , බෝගමුව ප්‍රදේශයේ දෙමහල් නිවසක ඉහළ මහලේ හටගත් ගින්නකින් එම නිවසේ සිටි වයස අවුරුදු 78 ක පමණ කාන්තාවක පිළිසි මියගොස් ඇති බව බෙම්මුල්ල පොලීසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නිවසේ-ගින්නට-මැදි-වූ-වයෝවෘද-මවක්-මරුට/1-702899",
+        "source": "Lankadeepa Latest",
+        "published": 1798650600
+      },
+      "status": "queued",
+      "queued_at": 1798652264.8402612
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -87213,6 +87483,20 @@
       "checked_at": 1798648992.3815393,
       "post_id": "6b35349f0ddb17bb3ef4fb95",
       "provider_status": "error"
+    },
+    "3a0d75c573412b7575b268d5": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 නිවසේ ගින්නට මැදි වූ වයෝවෘද මවක් මරුට\n\nයක්කල , බෝගමුව ප්‍රදේශයේ දෙමහල් නිවසක ඉහළ මහලේ හටගත් ගින්නකින් එම නිවසේ සිටි වයස අවුරුදු 78 ක පමණ කාන්තාවක පිළිසි මියගොස් ඇති බව බෙම්මුල්ල පොලීසිය පවසයි.\n\n🕒 2026-12-30 22:40\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798652543.3749459,
+      "post_id": "6b35427d066df54c829f30b1",
+      "provider_status": "error"
+    },
+    "3e500fe610d28765553e148c": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ගාල්ලේ වෙඩි තැබීමක් – කාන්තාවකට තුවාල\n\nගාල්ල, අම්බලන්වත්ත ප්‍රදේශයේ වෙඩි තැබීමක් සිදුව තිබෙනවා. එහිදි කාන්තාවක් තුවාල ලබා ඇති බවයි පොලීසිය පැවසුවේ. ටී 56 ගිනි අවියකින් එම වෙඩි තැබීම සිදුකර ඇති බවට සැක කෙරෙනවා. වෙඩි තැබීම සිදු වූ ස්ථානයට ගාල්ල පොලිස් ස්ථානයේ නිලධාරීන් මේ වනවිට යමින් සිටින බව පොලිස් මාධ්‍ය ප්‍රකාශකවරයා නෙත් නිවුස් කල විමසීමකදී සදහන් කළා.\n\n🕒 2026-12-30 19:13\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798652548.630935,
+      "post_id": "6b3542831ce30ac4b7057b2e",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -88374,7 +88658,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798642393.0404642,
+      "checked_at": 1798652549.133774,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -88386,7 +88670,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798642411.5150635,
+      "checked_at": 1798652563.6672542,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -93102,34 +93386,73 @@
       "thumbnail": "set"
     },
     "95e88e0aa895c06cb42008de": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798649035.7870195,
+      "checked_at": 1798652577.7788637,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "pvBk5dIgodE",
       "submitted_at": 1798649035.6031656,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/pvBk5dIgodE",
+      "thumbnail": "set"
     },
     "81d56bc4a3e502c314c62c8d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798649046.1712813,
+      "checked_at": 1798652581.856206,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "ekllqYXvEoc",
       "submitted_at": 1798649045.9929953,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/ekllqYXvEoc",
+      "thumbnail": "set"
+    },
+    "e7cc8c56627fb7fb2dad4fe5": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798652586.081803,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "A1Mx5ni0AFE",
+      "submitted_at": 1798649057.0455074,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/A1Mx5ni0AFE",
+      "thumbnail": "set"
+    },
+    "3a0d75c573412b7575b268d5": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798652600.4300895,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ztIaErYzxFQ",
+      "submitted_at": 1798652600.201455,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "e7cc8c56627fb7fb2dad4fe5": {
+    "1146b7071676ff5869ff4548": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798649057.2050686,
+      "checked_at": 1798652612.0171747,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "A1Mx5ni0AFE",
-      "submitted_at": 1798649057.0455074,
+      "post_id": "t1Gq5vG5f7I",
+      "submitted_at": 1798652611.7921336,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ef7c54a328b52c76e961b0a4": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798652624.0192137,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "HNlb08gaDB0",
+      "submitted_at": 1798652623.7062092,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
