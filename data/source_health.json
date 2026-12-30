@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798656445.5603082,
+  "checked_at": 1798664257.7401137,
   "configured_feeds": 26,
   "sources": [
     {
@@ -47,7 +47,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 10
+      "fresh_sinhala": 5
     },
     {
       "source": "Siyatha News",
@@ -55,7 +55,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 18
+      "fresh_sinhala": 16
     },
     {
       "source": "ITN News",

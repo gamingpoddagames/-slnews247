@@ -44450,7 +44450,18 @@
         "source": "Divaina",
         "published": 1798606411
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3847",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133943821318605",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1a42d45fbc062fdbbd09b54f": {
@@ -44462,7 +44473,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798603860
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3848",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133943917318605",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4cc6d739b52ae2dde7d2f1fd": {
@@ -44474,7 +44496,18 @@
         "source": "Neth News",
         "published": 1798603847
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3849",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133944031318605",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1ff6e341ce28371f4a1509a6": {
@@ -44486,7 +44519,18 @@
         "source": "Neth News",
         "published": 1798602824
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3850",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133944115318605",
+          "at": 1798664257.7401137,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "462036ba946e4e96e45c8923": {
@@ -45613,7 +45657,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798656445.5603082,
+  "last_scan_at": 1798664257.7401137,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -75035,8 +75079,18 @@
         "source": "Siyatha News",
         "published": 1798630042
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798664257.7401137,
+      "facebook_receipt": {
+        "id": "1078336278620499",
+        "story_accepted": true,
+        "at": 1798664257.7401137
+      }
     },
     "3d6afb11203e450007c0bcd8": {
       "at": 1798648756.3982353,
@@ -75048,8 +75102,18 @@
         "source": "Lanka Truth Sinhala",
         "published": 1798629701
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798664257.7401137,
+      "facebook_receipt": {
+        "id": "2010449193668134",
+        "story_accepted": true,
+        "at": 1798664257.7401137
+      }
     },
     "34f7e224987c6365cd22a479": {
       "at": 1798648756.3982353,
@@ -75061,8 +75125,18 @@
         "source": "Siyatha News",
         "published": 1798629571
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798664257.7401137,
+      "facebook_receipt": {
+        "id": "2251379039096995",
+        "story_accepted": true,
+        "at": 1798664257.7401137
+      }
     },
     "0319979e63ca5336c624fdfa": {
       "at": 1798648756.3982353,
@@ -75304,6 +75378,58 @@
         "link": "https://www.lankadeepa.lk/latest_news/ඩ්‍රෝන-යානා-හරහා-මගීන්-ප්‍රවාහනයට-බලපත්‍රය-දෙයි:-බේරේවැව-ජලතර-ගුවන්-තොටුපොළක්-වෙයි/1-702878",
         "source": "Lankadeepa Latest",
         "published": 1798621440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "28f96e8d98ad7f5fc1556988": {
+      "at": 1798664257.7401137,
+      "article": {
+        "id": "28f96e8d98ad7f5fc1556988",
+        "title_si": "සමාජවාදී තරුණ සංගමය කියුබානු තානාපතිවරිය හමුවෙයි",
+        "summary_si": "කියුබාව මේ වන විට මුහුණ දී සිටින දේශපාලනික තත්ත්වය සහ අමෙරිකා එක්සත් ජනපදය විසින් එරටට එල්ල කරනු ලබන බලපෑම් සම්බන්ධයෙන් සාකච්ඡා කිරීම සඳහා සමාජවාදී තරුණ සංගමයේ නියෝජිත පිරිසක් කියුබානු තානාපතිවරිය හමුවී තිබේ. ඊයේ (29) කියුබානු තානාපති කාර්යාලයේදී මෙම හමුව පැවැති අතර, එහිදී කියුබාව මුහුණ දී සිටින වත්මන් තත්ත්වය පිළිබඳව දෙපාර්ශ්වය අතර අදහස් හුවමාරු කරගෙන ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/124090",
+        "source": "Divaina",
+        "published": 1798606411
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "1a42d45fbc062fdbbd09b54f": {
+      "at": 1798664257.7401137,
+      "article": {
+        "id": "1a42d45fbc062fdbbd09b54f",
+        "title_si": "වැස්ස ඉදිරි දින කිහිපයේදීත්",
+        "summary_si": "දිවයිනේ දැනට පවතින වැසි සහිත කාලගුණ තත්ත්වය ඉදිරි දින කිහිපයේදී ද තවදුරටත් පවතිනු ඇතැයි අපේක්ෂා කරන බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/වැස්ස-ඉදිරි-දින-කිහිපයේදීත්/1-702843",
+        "source": "Lankadeepa Latest",
+        "published": 1798603860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4cc6d739b52ae2dde7d2f1fd": {
+      "at": 1798664257.7401137,
+      "article": {
+        "id": "4cc6d739b52ae2dde7d2f1fd",
+        "title_si": "තීරුබදු රහිත විදේශීය දුම්වැටි තොගයක් සමඟ සැකකරුවන් දෙදෙනෙකු කෙසෙල්වත්තේදී STF අත්අඩංගුවට",
+        "summary_si": "තීරුබදු නොගෙවා මෙරටට ගෙන්වන ලද විදේශීය දුම්වැටි 28,400ක් සමඟ තරුණයෙකු සහ කාන්තාවක කෙසෙල්වත්තේදී පොලිස් විශේෂ කාර්ය බලකාය විසින් අත්අඩංගුවට ගෙන තිබෙනවා. ලැබුණු තොරතුරකට අනුව සිදු කළ පළමු වැටලීමේදී අලුත්කඩේ ප්‍රදේශයේදී දුම්වැටි 4,000ක් සමඟ 26 හැවිරිදි තරුණයෙකු අත්අඩංගුවට ගත් බවයි පොලීසිය පැවසුවේ. අනතුරුව කොළඹ 12 ප්‍රදේශයේ නිවසක් පරීක්ෂා කිරීමේදී 28 හැවිරිදි කාන්තාවක අත්අඩංගුවට ගෙන තිබෙනවා. එහිදී ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%ad%e0%b7%93%e0%b6%bb%e0%b7%94%e0%b6%b6%e0%b6%af%e0%b7%94-%e0%b6%bb%e0%b7%84%e0%b7%92%e0%b6%ad-%e0%b7%80%e0%b7%92%e0%b6%af%e0%b7%9a%e0%b7%81%e0%b7%93%e0%b6%ba-%e0%b6%af%e0%b7%94%e0%b6%b8/",
+        "source": "Neth News",
+        "published": 1798603847
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "1ff6e341ce28371f4a1509a6": {
+      "at": 1798664257.7401137,
+      "article": {
+        "id": "1ff6e341ce28371f4a1509a6",
+        "title_si": "පොලිස් ප්‍රධානියෙකුට පාතාලයෙන් කෝටි දෙකක් ලැබුණාද? පොලිස්පති නියමයෙන් විමර්ශනයක්",
+        "summary_si": "කණින් කොණින් ඇසුණු කතා….. මේ දවස්වල පොලිසිය සම්බන්ධයෙන්, විශේෂයෙන් මාතර SSP ගැන කතාවක් යනවා. පාතාල මර්දනයට යන්න එපා කියලා පාතාලයෙන් කෝටි දෙකක් දෙන්න හැදුවාද, ගන්න හැදුවාද කියන කතාව මැදිහත්කරුවෙක් හරහා SI කෙනෙක්ට ආවා කියලයි වාර්තා වෙන්නේ. ඒ ගැන පොලිස්පතිවරයාට සෘජුව ලිඛිතව දැනුම් දීලා තියෙනවා; ඒ අනුව විමර්ශනයක් ක්‍රියාත්මක වෙනවා. ඒ වගේම ඉන්දියාවයි ලංකාවයි අතර ගිවිසුම්, ... පොලිස් ප්‍රධානියෙකුට පාතාලයෙන් කෝටි දෙකක් ලැබුණාද?",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b4%e0%b7%9c%e0%b6%bd%e0%b7%92%e0%b7%83%e0%b7%8a-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b6%b0%e0%b7%8f%e0%b6%b1%e0%b7%92%e0%b6%ba%e0%b7%99%e0%b6%9a%e0%b7%94%e0%b6%a7-%e0%b6%b4%e0%b7%8f%e0%b6%ad/",
+        "source": "Neth News",
+        "published": 1798602824
       },
       "status": "queued",
       "destinations": {}
@@ -85158,6 +85284,42 @@
       },
       "status": "queued",
       "queued_at": 1798656445.5603082
+    },
+    "261132a2e3b2ea40c32f2b57": {
+      "article": {
+        "id": "261132a2e3b2ea40c32f2b57",
+        "title_si": "නවසීලන්ත එක්දින තරගාවලියට ශ්‍රී ලංකා සංචිතය නම් කෙරේ",
+        "summary_si": "2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවල පැවැත්වීමට නියමිත ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත සංචාරය සඳහා ක්‍රීඩකයන් 15 දෙනෙකුගෙන් සමන්විත එක්දින සංචිතය නම් කර තිබෙනවා. එහි නායකත්වය කුසල් මෙන්ඩිස්ට හිමිව ඇති අතර, පැතුම් නිස්සංක, අවිශ්ක ප්‍රනාන්දු, කමිඳු මෙන්ඩිස් සහ දසුන් ශානක ඇතුළු ක්‍රීඩකයන් ඊට ඇතුළත්.",
+        "link": "https://siyathanews.lk/archives/175868",
+        "source": "Siyatha News",
+        "published": 1798630042
+      },
+      "status": "queued",
+      "queued_at": 1798664257.7401137
+    },
+    "3d6afb11203e450007c0bcd8": {
+      "article": {
+        "id": "3d6afb11203e450007c0bcd8",
+        "title_si": "ඌවට රුපියල් මිලියන 389ක යන්ත්‍රෝපකරණ",
+        "summary_si": "ඌව පළාතේ පළාත් පාලන ආයතනවල කාර්යක්ෂමතාව ඉහළ නැංවීමේ අරමුණින් රුපියල් මිලියන 389.",
+        "link": "https://lankatruth.com/si/?p=208170",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798629701
+      },
+      "status": "queued",
+      "queued_at": 1798664257.7401137
+    },
+    "34f7e224987c6365cd22a479": {
+      "article": {
+        "id": "34f7e224987c6365cd22a479",
+        "title_si": "කොළඹ වාහන නැවැත්වීමේ ගාස්තු ජනවාරි 1 සිට ඉහළට",
+        "summary_si": "කොළඹ නාගරික බල ප්‍රදේශය තුළ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය කරමින් අතිවිශේෂ ගැසට් නිවේදනයක් නිකුත් කර තිබෙනවා. ඒ අනුව, 2027 ජනවාරි පළමුවැනිදා සිට නව ගාස්තු ක්‍රියාත්මක වන අතර යතුරුපැදි හැර සෙසු වාහන කාණ්ඩවල ගාස්තු ඉහළ දමා තිබෙනවා. නව සංශෝධනය යටතේ කොටුව සහ පිටකොටුව ප්‍රදේශ සඳහාත්, ඉන් පිටත ප්‍රදේශ සඳහාත් වෙනස් ගාස්තු ක්‍රම දෙකක් හඳුන්වා දී තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175862",
+        "source": "Siyatha News",
+        "published": 1798629571
+      },
+      "status": "queued",
+      "queued_at": 1798664257.7401137
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -87757,17 +87919,33 @@
       "provider_status": "error"
     },
     "83fc41ddad2d2986abe98c0e": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 නව ගුවන් හමුදාපති ලෙස එල්. එච්. සුමනවීර පත් කෙරේ\n\nශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වැනි ගුවන් හමුදාපතිවරයා ලෙස එයාර් වයිස් මාර්ෂල් එල්. එච්. සුමනවීර පත් කර තිබෙනවා. ජනාධිපති අනුර කුමාර දිසානායක විසින් මෙම පත් කිරීම සිදුකර ඇති අතර, ඒ අනුව ඔහු එයාර් මාර්ෂල් නිලයට උසස් කර තිබෙනවා.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 17:14\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798656762.0484986,
+      "checked_at": 1798664481.5590367,
       "post_id": "6b3552efbb0f54f22d73fe21",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725171925982416134"
     },
     "e7cc8c56627fb7fb2dad4fe5": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 යාපනය මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකුගේ කෝටි 44 දේපොළ තහනම්\n\nයාපනය ප්‍රදේශයේ පදිංචි ප්‍රබල මත්ද්‍රව්‍ය ජාවාරම්කරුවකු වන ඥානප්‍රකාශම් සුලක්‍ෂන් නැමැත්තා මත්ද්‍රව්‍ය ජාවාරමෙන් උපයා ගත් බවකියන රුපියල් කෝටි 44. 3 ක් වටිනා දේපොළ දින 14 කට ක්‍රියා විරහිත කළ බව අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව පවසයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-30 19:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798656779.2368853,
+      "checked_at": 1798664481.854568,
       "post_id": "6b3552feefeef029ca3453f1",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725171980579786036"
+    },
+    "261132a2e3b2ea40c32f2b57": {
+      "status": "submitted",
+      "caption": "🇱🇰 නවසීලන්ත එක්දින තරගාවලියට ශ්‍රී ලංකා සංචිතය නම් කෙරේ\n\n2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවල පැවැත්වීමට නියමිත ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත සංචාරය සඳහා ක්‍රීඩකයන් 15 දෙනෙකුගෙන් සමන්විත එක්දින සංචිතය නම් කර තිබෙනවා. එහි නායකත්වය කුසල් මෙන්ඩිස්ට හිමිව ඇති අතර, පැතුම් නිස්සංක, අවිශ්ක ප්‍රනාන්දු, කමිඳු මෙන්ඩිස් සහ දසුන් ශානක ඇතුළු ක්‍රීඩකයන් ඊට ඇතුළත්.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 16:57\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798664495.1721537,
+      "post_id": "6b357124bb0f54f22d8219ec",
+      "provider_status": "sending"
+    },
+    "3d6afb11203e450007c0bcd8": {
+      "status": "submitted",
+      "caption": "🇱🇰 ඌවට රුපියල් මිලියන 389ක යන්ත්‍රෝපකරණ\n\nඌව පළාතේ පළාත් පාලන ආයතනවල කාර්යක්ෂමතාව ඉහළ නැංවීමේ අරමුණින් රුපියල් මිලියන 389.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-30 16:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798664510.0739806,
+      "post_id": "6b357132066df54c82b61c62",
       "provider_status": "sending"
     }
   },
@@ -88930,7 +89108,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798652549.133774,
+      "checked_at": 1798664510.5797534,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -88942,7 +89120,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798652563.6672542,
+      "checked_at": 1798664526.6174643,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -93736,34 +93914,73 @@
       "thumbnail": "set"
     },
     "4217124a6cb7c3c7cc3abd3e": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798656816.1000776,
+      "checked_at": 1798664542.0033128,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "zzpXatPutHs",
       "submitted_at": 1798656815.9449472,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/zzpXatPutHs",
+      "thumbnail": "set"
     },
     "95a3ad0a46515d696c585de7": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798656827.5781066,
+      "checked_at": 1798664547.3984668,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "BAAfK3Nm4pU",
       "submitted_at": 1798656827.3967335,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/BAAfK3Nm4pU",
+      "thumbnail": "set"
+    },
+    "83fc41ddad2d2986abe98c0e": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798664552.2053566,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ALLxhqQ5ozU",
+      "submitted_at": 1798656838.3136802,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/ALLxhqQ5ozU",
+      "thumbnail": "set"
+    },
+    "261132a2e3b2ea40c32f2b57": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798664567.2958903,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "coSY-TaB4Vo",
+      "submitted_at": 1798664567.0789135,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "83fc41ddad2d2986abe98c0e": {
+    "3d6afb11203e450007c0bcd8": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798656838.4829953,
+      "checked_at": 1798664576.2584035,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "ALLxhqQ5ozU",
-      "submitted_at": 1798656838.3136802,
+      "post_id": "qOkCHpCjltQ",
+      "submitted_at": 1798664576.013143,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "34f7e224987c6365cd22a479": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798664587.5194914,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "TrFgB6zHwyg",
+      "submitted_at": 1798664587.3065417,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
