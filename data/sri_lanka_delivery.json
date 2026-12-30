@@ -44266,7 +44266,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798608240
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3773",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133829125318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "aadde5e50db3820c6c462c90": {
       "article": {
@@ -44277,7 +44289,19 @@
         "source": "Divaina",
         "published": 1798608118
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3774",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133829203318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "7d79159a6db40865298eddd4": {
       "article": {
@@ -44288,7 +44312,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798607880
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3775",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133829347318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ae7db76b1f4d6e384a96addf": {
       "article": {
@@ -44299,7 +44335,8 @@
         "source": "Siyatha News",
         "published": 1798607649
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b05d4a77c9ae56dcd2146ed9": {
       "article": {
@@ -44310,7 +44347,8 @@
         "source": "Siyatha News",
         "published": 1798607205
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "55032bd51e0289a19deda7e9": {
       "article": {
@@ -44321,7 +44359,8 @@
         "source": "Siyatha News",
         "published": 1798606937
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "873147399258f4715bde1463": {
       "article": {
@@ -44332,7 +44371,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798606860
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "dd4498f2d921dbd5bf63a914": {
       "article": {
@@ -44343,7 +44383,8 @@
         "source": "Divaina",
         "published": 1798606552
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "28f96e8d98ad7f5fc1556988": {
       "article": {
@@ -44354,7 +44395,8 @@
         "source": "Divaina",
         "published": 1798606411
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1a42d45fbc062fdbbd09b54f": {
       "article": {
@@ -44365,7 +44407,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798603860
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "4cc6d739b52ae2dde7d2f1fd": {
       "article": {
@@ -44376,7 +44419,8 @@
         "source": "Neth News",
         "published": 1798603847
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "1ff6e341ce28371f4a1509a6": {
       "article": {
@@ -44387,7 +44431,123 @@
         "source": "Neth News",
         "published": 1798602824
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
+    },
+    "462036ba946e4e96e45c8923": {
+      "article": {
+        "id": "462036ba946e4e96e45c8923",
+        "title_si": "‘රටම එකට’ මෙහෙයුම සාර්ථක කර ගැනීමට පොලිස් ස්ථානාධිපතිවරුන් කැපවිය යුතුයි – ජනපති",
+        "summary_si": "දකුණු පළාතේ ජ්‍යෙෂ්ඨ පොලිස් නිලධාරීන්, ගාල්ල සහ ඇල්පිටිය පොලිස් කොට්ඨාසවල පොලිස් පරීක්ෂකවරුන් සහ පොලිස් ස්ථානාධිපතිවරුන් සමඟ සාකච්ඡාවක් ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (29) පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175810",
+        "source": "Siyatha News",
+        "published": 1798615741
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3768",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133828627318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "3eb89f5f3380fcde155b4c5d": {
+      "article": {
+        "id": "3eb89f5f3380fcde155b4c5d",
+        "title_si": "Irish Village කොට්ටාවේදී විවෘත වේ",
+        "summary_si": "නිවර්තන වැසි වනාන්තරයක අසිරිය සමග උසස් ආහාර පාන අත්දැකීමක් එක් කරන නවීන සංචාරක හා ආගන්තුක සත්කාර ව්‍යාපෘතියක් වන Irish Village කොට්ටාව මාකුඹුර අධිවේගී මාර්ග අන්තර් හුවමාරුව ආසන්නයේදී නිල වශයෙන් විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/Irish-Village-කොට්ටාවේදී-විවෘත-වේ/9-702868",
+        "source": "Lankadeepa Business",
+        "published": 1798614480
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3769",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133828735318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "cbbf950784eb3a6924283145": {
+      "article": {
+        "id": "cbbf950784eb3a6924283145",
+        "title_si": "කරන්දෙණියේ ගෙවතු වගාව ව්‍යාප්ත කිරීමට පැළ ප්‍රදර්ශනයක්",
+        "summary_si": "කරන්දෙණියේ ගෙවතුවල මල්, පලතුරු හා එළවළු ව්‍යාප්ත කිරීමේ අරමුණින් සංවිධානය කෙරුණු මල්, පලතුරු හා එළවළු ඇතුළු පැළ වර්ග ප්‍රදර්ශනයක් කරන්දෙණිය අනුරුද්ධගම මහජන ක්‍රීඩාංගණයේදී පැවැත්විණ.",
+        "link": "https://www.lankadeepa.lk/business/කරන්දෙණියේ-ගෙවතු-වගාව-ව්‍යාප්ත-කිරීමට-පැළ-ප්‍රදර්ශනයක්/9-702867",
+        "source": "Lankadeepa Business",
+        "published": 1798614300
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3770",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133828843318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "090851e3699a9e060def066a": {
+      "article": {
+        "id": "090851e3699a9e060def066a",
+        "title_si": "විදේශ භාෂා ප්‍රගුණ කිරීමෙන් මෙරට පාසල් සිසුන්ට ගෝලීය අවස්ථා රැසක්",
+        "summary_si": "ජාතික භාෂාවන්ට ප්‍රමුඛත්වය ලබා දෙමින් විදේශ භාෂා ප්‍රගුණ කිරීම වර්තමාන ලෝකයේ අත්‍යවශ්‍ය කුසලතාවක් බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පවසනවා. ඇය පෙන්වා දෙන්නේ විදේශ භාෂා දැනුම තුළින් සිසුන්ට ජාත්‍යන්තර මට්ටමේ අධ්‍යාපනික සහ වෘත්තීය අවස්ථා රැසක් උදාකර ගත හැකි බවයි.",
+        "link": "https://siyathanews.lk/archives/175807",
+        "source": "Siyatha News",
+        "published": 1798614257
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3771",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133828927318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4b474babc2ea2c2bb050a320": {
+      "article": {
+        "id": "4b474babc2ea2c2bb050a320",
+        "title_si": "කොස්ගොඩ දිනේෂා කුරුඳු තෙලට ජාතික සම්මානයක්",
+        "summary_si": "ශ්‍රී ලංකා ලාංඡන සම්මාන උළෙලේදී කොස්ගොඩ දිනේෂා කුරුඳු තෙල් නිෂ්පාදනාගාරයේ නිෂ්පාදනය කෙරෙන දිනේෂා කුරුඳු තෙල් සඳහා Made in Sri Lanka සහතිකය හිමිවී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/කොස්ගොඩ-දිනේෂා-කුරුඳු-තෙලට-ජාතික-සම්මානයක්/9-702866",
+        "source": "Lankadeepa Business",
+        "published": 1798614180
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3772",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122133829035318605",
+          "at": 1798620158.0839057,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -44409,7 +44569,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798613662.6657722,
+  "last_scan_at": 1798620158.0839057,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -73165,6 +73325,140 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "462036ba946e4e96e45c8923": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "462036ba946e4e96e45c8923",
+        "title_si": "‘රටම එකට’ මෙහෙයුම සාර්ථක කර ගැනීමට පොලිස් ස්ථානාධිපතිවරුන් කැපවිය යුතුයි – ජනපති",
+        "summary_si": "දකුණු පළාතේ ජ්‍යෙෂ්ඨ පොලිස් නිලධාරීන්, ගාල්ල සහ ඇල්පිටිය පොලිස් කොට්ඨාසවල පොලිස් පරීක්ෂකවරුන් සහ පොලිස් ස්ථානාධිපතිවරුන් සමඟ සාකච්ඡාවක් ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (29) පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175810",
+        "source": "Siyatha News",
+        "published": 1798615741
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798620158.0839057,
+      "facebook_receipt": {
+        "id": "1904749507346821",
+        "story_accepted": true,
+        "at": 1798620158.0839057
+      }
+    },
+    "3eb89f5f3380fcde155b4c5d": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "3eb89f5f3380fcde155b4c5d",
+        "title_si": "Irish Village කොට්ටාවේදී විවෘත වේ",
+        "summary_si": "නිවර්තන වැසි වනාන්තරයක අසිරිය සමග උසස් ආහාර පාන අත්දැකීමක් එක් කරන නවීන සංචාරක හා ආගන්තුක සත්කාර ව්‍යාපෘතියක් වන Irish Village කොට්ටාව මාකුඹුර අධිවේගී මාර්ග අන්තර් හුවමාරුව ආසන්නයේදී නිල වශයෙන් විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/Irish-Village-කොට්ටාවේදී-විවෘත-වේ/9-702868",
+        "source": "Lankadeepa Business",
+        "published": 1798614480
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798620158.0839057,
+      "facebook_receipt": {
+        "id": "1753176259733234",
+        "story_accepted": true,
+        "at": 1798620158.0839057
+      }
+    },
+    "cbbf950784eb3a6924283145": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "cbbf950784eb3a6924283145",
+        "title_si": "කරන්දෙණියේ ගෙවතු වගාව ව්‍යාප්ත කිරීමට පැළ ප්‍රදර්ශනයක්",
+        "summary_si": "කරන්දෙණියේ ගෙවතුවල මල්, පලතුරු හා එළවළු ව්‍යාප්ත කිරීමේ අරමුණින් සංවිධානය කෙරුණු මල්, පලතුරු හා එළවළු ඇතුළු පැළ වර්ග ප්‍රදර්ශනයක් කරන්දෙණිය අනුරුද්ධගම මහජන ක්‍රීඩාංගණයේදී පැවැත්විණ.",
+        "link": "https://www.lankadeepa.lk/business/කරන්දෙණියේ-ගෙවතු-වගාව-ව්‍යාප්ත-කිරීමට-පැළ-ප්‍රදර්ශනයක්/9-702867",
+        "source": "Lankadeepa Business",
+        "published": 1798614300
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "photo_news_reel:licensed_subject_stock",
+      "last_attempt_at": 1798620158.0839057,
+      "facebook_receipt": {
+        "id": "1057922694031712",
+        "story_accepted": true,
+        "at": 1798620158.0839057
+      }
+    },
+    "090851e3699a9e060def066a": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "090851e3699a9e060def066a",
+        "title_si": "විදේශ භාෂා ප්‍රගුණ කිරීමෙන් මෙරට පාසල් සිසුන්ට ගෝලීය අවස්ථා රැසක්",
+        "summary_si": "ජාතික භාෂාවන්ට ප්‍රමුඛත්වය ලබා දෙමින් විදේශ භාෂා ප්‍රගුණ කිරීම වර්තමාන ලෝකයේ අත්‍යවශ්‍ය කුසලතාවක් බව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය පවසනවා. ඇය පෙන්වා දෙන්නේ විදේශ භාෂා දැනුම තුළින් සිසුන්ට ජාත්‍යන්තර මට්ටමේ අධ්‍යාපනික සහ වෘත්තීය අවස්ථා රැසක් උදාකර ගත හැකි බවයි.",
+        "link": "https://siyathanews.lk/archives/175807",
+        "source": "Siyatha News",
+        "published": 1798614257
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4b474babc2ea2c2bb050a320": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "4b474babc2ea2c2bb050a320",
+        "title_si": "කොස්ගොඩ දිනේෂා කුරුඳු තෙලට ජාතික සම්මානයක්",
+        "summary_si": "ශ්‍රී ලංකා ලාංඡන සම්මාන උළෙලේදී කොස්ගොඩ දිනේෂා කුරුඳු තෙල් නිෂ්පාදනාගාරයේ නිෂ්පාදනය කෙරෙන දිනේෂා කුරුඳු තෙල් සඳහා Made in Sri Lanka සහතිකය හිමිවී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/කොස්ගොඩ-දිනේෂා-කුරුඳු-තෙලට-ජාතික-සම්මානයක්/9-702866",
+        "source": "Lankadeepa Business",
+        "published": 1798614180
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a0a0149b0279029ef7e78238": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "a0a0149b0279029ef7e78238",
+        "title_si": "නවසීලන්තයට යන ශ්‍රී ලංකා එක්දින සංචිතය නම් කෙරේ",
+        "summary_si": "2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවලදී පැවැත්වෙන ශ්‍රි ලංකා කණ්ඩායමේ නවසීලන්ත තරග සංචාරය සඳහා කුසල් මෙන්ඩිස්ගේ නායකත්වයෙන් යුත් 15 දෙනෙකුගෙන් සමන්විත ශ්‍රී ලංකා එක්දින ක්‍රිකට් සංචිතය ශ්‍රී ලංකා ක්‍රිකට් තේරීම් කමිටුව විසින් අද (30) නිල වශයෙන් ප්‍රකාශයට පත් කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/නවසීලන්තයට-යන-ශ්‍රී-ලංකා-එක්දින-සංචිතය-නම්-කෙරේ/1-702855",
+        "source": "Lankadeepa Latest",
+        "published": 1798608240
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "aadde5e50db3820c6c462c90": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "aadde5e50db3820c6c462c90",
+        "title_si": "නවසීලන්තයට එරෙහි ශ්‍රී ලංකා එක්දින සංචිතය නම් කරයි",
+        "summary_si": "2027 වසරේ ජනවාරි සහ පෙබරවාරි මාසවලදී පැවැත්වීමට නියමිත ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත සංචාරය සඳහා වන 15 දෙනෙකුගෙන් සමන්විත එක්දින සංචිතය නම් කර තිබේ. ශ්‍රී ලංකා ක්‍රිකට් තේරීම් කමිටුව විසින් නම් කරන ලද මෙම සංචිතයේ නායකත්වය කුසල් මෙන්ඩිස්ට හිමිව ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/124098",
+        "source": "Divaina",
+        "published": 1798608118
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "7d79159a6db40865298eddd4": {
+      "at": 1798620158.0839057,
+      "article": {
+        "id": "7d79159a6db40865298eddd4",
+        "title_si": "’’ඉෂාරගේ මරණයට හේතුව මාරාන්තික පහරදීමක්’’",
+        "summary_si": "හෝමාගම පොලිස් අත්අඩංගුවේදී සිටියදි රෝදී වී මියගිය ඉෂාර හර්ෂ කුමාර නැමැත්තාගේ මරණයට හේතුව පහරදීමක් හේතුවෙන් වූ මරණීය තුවාල බවට කරුණු වාර්තා වී ඇතැයි හෝමාගම මහේස්ත්‍රාත් රජින්ද්‍රා ජයසූරිය මහත්මිය පැවසුවාය.",
+        "link": "https://www.lankadeepa.lk/latest_news/’’ඉෂාරගේ-මරණයට-හේතුව-මාරාන්තික-පහරදීමක්’’/1-702854",
+        "source": "Lankadeepa Latest",
+        "published": 1798607880
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -82753,6 +83047,53 @@
       },
       "status": "queued",
       "queued_at": 1798613662.6657722
+    },
+    "8be4d1ca2255fd66b33a609e": {
+      "article": {
+        "id": "8be4d1ca2255fd66b33a609e",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798613662.6657722
+      },
+      "status": "queued",
+      "queued_at": 1798620158.0839057
+    },
+    "462036ba946e4e96e45c8923": {
+      "article": {
+        "id": "462036ba946e4e96e45c8923",
+        "title_si": "‘රටම එකට’ මෙහෙයුම සාර්ථක කර ගැනීමට පොලිස් ස්ථානාධිපතිවරුන් කැපවිය යුතුයි – ජනපති",
+        "summary_si": "දකුණු පළාතේ ජ්‍යෙෂ්ඨ පොලිස් නිලධාරීන්, ගාල්ල සහ ඇල්පිටිය පොලිස් කොට්ඨාසවල පොලිස් පරීක්ෂකවරුන් සහ පොලිස් ස්ථානාධිපතිවරුන් සමඟ සාකච්ඡාවක් ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (29) පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175810",
+        "source": "Siyatha News",
+        "published": 1798615741
+      },
+      "status": "queued",
+      "queued_at": 1798620158.0839057
+    },
+    "3eb89f5f3380fcde155b4c5d": {
+      "article": {
+        "id": "3eb89f5f3380fcde155b4c5d",
+        "title_si": "Irish Village කොට්ටාවේදී විවෘත වේ",
+        "summary_si": "නිවර්තන වැසි වනාන්තරයක අසිරිය සමග උසස් ආහාර පාන අත්දැකීමක් එක් කරන නවීන සංචාරක හා ආගන්තුක සත්කාර ව්‍යාපෘතියක් වන Irish Village කොට්ටාව මාකුඹුර අධිවේගී මාර්ග අන්තර් හුවමාරුව ආසන්නයේදී නිල වශයෙන් විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/Irish-Village-කොට්ටාවේදී-විවෘත-වේ/9-702868",
+        "source": "Lankadeepa Business",
+        "published": 1798614480
+      },
+      "status": "queued",
+      "queued_at": 1798620158.0839057
+    },
+    "cbbf950784eb3a6924283145": {
+      "article": {
+        "id": "cbbf950784eb3a6924283145",
+        "title_si": "කරන්දෙණියේ ගෙවතු වගාව ව්‍යාප්ත කිරීමට පැළ ප්‍රදර්ශනයක්",
+        "summary_si": "කරන්දෙණියේ ගෙවතුවල මල්, පලතුරු හා එළවළු ව්‍යාප්ත කිරීමේ අරමුණින් සංවිධානය කෙරුණු මල්, පලතුරු හා එළවළු ඇතුළු පැළ වර්ග ප්‍රදර්ශනයක් කරන්දෙණිය අනුරුද්ධගම මහජන ක්‍රීඩාංගණයේදී පැවැත්විණ.",
+        "link": "https://www.lankadeepa.lk/business/කරන්දෙණියේ-ගෙවතු-වගාව-ව්‍යාප්ත-කිරීමට-පැළ-ප්‍රදර්ශනයක්/9-702867",
+        "source": "Lankadeepa Business",
+        "published": 1798614300
+      },
+      "status": "queued",
+      "queued_at": 1798620158.0839057
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -85260,6 +85601,20 @@
       "checked_at": 1798614099.3895104,
       "post_id": "6b34ac51f825697b22a28fd5",
       "provider_status": "error"
+    },
+    "462036ba946e4e96e45c8923": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ‘රටම එකට’ මෙහෙයුම සාර්ථක කර ගැනීමට පොලිස් ස්ථානාධිපතිවරුන් කැපවිය යුතුයි – ජනපති\n\nදකුණු පළාතේ ජ්‍යෙෂ්ඨ පොලිස් නිලධාරීන්, ගාල්ල සහ ඇල්පිටිය පොලිස් කොට්ඨාසවල පොලිස් පරීක්ෂකවරුන් සහ පොලිස් ස්ථානාධිපතිවරුන් සමඟ සාකච්ඡාවක් ජනාධිපති අනුර කුමාර දිසානායකගේ ප්‍රධානත්වයෙන් ඊයේ (29) පැවැත්වුණා.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-30 12:59\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798620470.0207613,
+      "post_id": "6b34c534ea7c68aecb08c759",
+      "provider_status": "error"
+    },
+    "3eb89f5f3380fcde155b4c5d": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 Irish Village කොට්ටාවේදී විවෘත වේ\n\nනිවර්තන වැසි වනාන්තරයක අසිරිය සමග උසස් ආහාර පාන අත්දැකීමක් එක් කරන නවීන සංචාරක හා ආගන්තුක සත්කාර ව්‍යාපෘතියක් වන Irish Village කොට්ටාව මාකුඹුර අධිවේගී මාර්ග අන්තර් හුවමාරුව ආසන්නයේදී නිල වශයෙන් විවෘත කෙරිණි.\n\n🕒 2026-12-30 12:38\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798620473.5773263,
+      "post_id": "6b34c538ee76f8b08e62b578",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -85409,7 +85764,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798602871.0004582,
+      "checked_at": 1798620473.869993,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -86409,7 +86764,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798602887.7161932,
+      "checked_at": 1798620502.1073408,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -90954,34 +91309,73 @@
       "thumbnail": "set"
     },
     "8be4d1ca2255fd66b33a609e": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798614181.9997907,
+      "checked_at": 1798620532.3054786,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "4BenGJX0now",
       "submitted_at": 1798614181.823702,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/4BenGJX0now",
+      "thumbnail": "set"
     },
     "19d08fedcbf9031934f98844": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798614192.9432113,
+      "checked_at": 1798620538.17112,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "qXar5KNoz8k",
       "submitted_at": 1798614192.7606013,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/qXar5KNoz8k",
+      "thumbnail": "set"
+    },
+    "104b77f3bb5356955078055f": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798620543.8992536,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "TECLaTUU-BQ",
+      "submitted_at": 1798614202.6874661,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/TECLaTUU-BQ",
+      "thumbnail": "set"
+    },
+    "462036ba946e4e96e45c8923": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798620557.844094,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "hCS92F7cbhI",
+      "submitted_at": 1798620557.710866,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "104b77f3bb5356955078055f": {
+    "3eb89f5f3380fcde155b4c5d": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798614202.8763463,
+      "checked_at": 1798620566.9470901,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "TECLaTUU-BQ",
-      "submitted_at": 1798614202.6874661,
+      "post_id": "6-vCtl8IMLo",
+      "submitted_at": 1798620566.8112056,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "cbbf950784eb3a6924283145": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798620576.855867,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "8F1rwZAGJnk",
+      "submitted_at": 1798620576.7193978,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
@@ -91079,7 +91473,13 @@
     "sha256:62069e617fda7d50bb4c4aee73fe357243cc2fdc4f35a4f2271ae769885ce8d7": "9e13fd561032113a0200b84a",
     "source:https://www.pexels.com/photo/green-leaves-in-close-up-photography-11669662/": "9e13fd561032113a0200b84a",
     "sha256:60c56a7f833a590b49a298f590efc3baa6526c774643f06f8b12b0a5e6633665": "9e13fd561032113a0200b84a",
-    "source:https://www.pexels.com/photo/green-leafed-plant-1240961/": "9e13fd561032113a0200b84a"
+    "source:https://www.pexels.com/photo/green-leafed-plant-1240961/": "9e13fd561032113a0200b84a",
+    "sha256:68cc34adf37a15f8abb4fd1b1099caeea264bc6ea6f472661bd29242c5775cce": "cbbf950784eb3a6924283145",
+    "source:https://www.pexels.com/photo/vibrant-display-of-fresh-market-vegetables-37321079/": "cbbf950784eb3a6924283145",
+    "sha256:1c971a7ed884649afd712a33a76f36d2c751658edf5f25bdf3a331ce1b3a5dd8": "cbbf950784eb3a6924283145",
+    "source:https://www.pexels.com/photo/fresh-vegetables-in-supermarket-produce-aisle-33214226/": "cbbf950784eb3a6924283145",
+    "sha256:7598f8fc8130543d8ba06964a92effb3790b6f303e55033f5e3483ba037d2c1d": "cbbf950784eb3a6924283145",
+    "source:https://www.pexels.com/photo/lettuce-in-a-store-12955498/": "cbbf950784eb3a6924283145"
   },
   "buffer_retry_at": 1798961301.0940065
 }
