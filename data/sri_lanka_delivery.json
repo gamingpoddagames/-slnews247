@@ -47017,7 +47017,19 @@
         "source": "Lankadeepa Business",
         "published": 1798709100
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3928",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062207318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "2d4dd84036de7b386daefca9": {
       "article": {
@@ -47028,7 +47040,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708980
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3929",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062285318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "508765f402f224a0f8496f1b": {
       "article": {
@@ -47039,7 +47063,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708860
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3930",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062447318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ad3969167c4d4bbb0b03cd9c": {
       "article": {
@@ -47050,7 +47086,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798708680
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3931",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062555318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "c9facab7fda3cf84ed598bb2": {
       "article": {
@@ -47061,7 +47109,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708620
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3932",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062627318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "4006edd270df6738e9b5cade": {
       "article": {
@@ -47072,7 +47132,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708560
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3933",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062723318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "a7dc8e5016f1ebebca832b09": {
       "article": {
@@ -47083,7 +47155,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708440
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3934",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062837318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "942adfed4be79eca00cfae3e": {
       "article": {
@@ -47094,7 +47178,19 @@
         "source": "Lankadeepa Business",
         "published": 1798708260
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "3935",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134062933318605",
+          "at": 1798715825.4227352,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "5d69d08ae7fa78266dbd731b": {
       "article": {
@@ -47105,7 +47201,8 @@
         "source": "Lankadeepa Business",
         "published": 1798708080
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "b4ee83179c333946ba10bbad": {
       "article": {
@@ -47116,7 +47213,8 @@
         "source": "Lankadeepa Business",
         "published": 1798708020
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "5ad94f58fa1e4ea69f7abde7": {
       "article": {
@@ -47127,7 +47225,8 @@
         "source": "Lankadeepa Business",
         "published": 1798707840
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e0020695c13547f1f1efa416": {
       "article": {
@@ -47138,7 +47237,8 @@
         "source": "Siyatha News",
         "published": 1798707106
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "7b73447c846a450452892d3e": {
       "article": {
@@ -47149,7 +47249,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798707060
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     }
   },
   "videos": {
@@ -47171,7 +47272,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798714213.3040652,
+  "last_scan_at": 1798715825.4227352,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -77780,8 +77881,18 @@
         "source": "Siyatha News",
         "published": 1798710243
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798715825.4227352,
+      "facebook_receipt": {
+        "id": "3675549572604942",
+        "story_accepted": true,
+        "at": 1798715825.4227352
+      }
     },
     "f39a2d0f12961fef13ffdd28": {
       "at": 1798714213.3040652,
@@ -77793,8 +77904,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798710180
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798715825.4227352,
+      "facebook_receipt": {
+        "id": "1912654009752100",
+        "story_accepted": true,
+        "at": 1798715825.4227352
+      }
     },
     "4c3217b7c6f6a2ab387b7af4": {
       "at": 1798714213.3040652,
@@ -77806,8 +77927,18 @@
         "source": "Siyatha News",
         "published": 1798709795
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798715825.4227352,
+      "facebook_receipt": {
+        "id": "2437347103744695",
+        "story_accepted": true,
+        "at": 1798715825.4227352
+      }
     },
     "b56ad1cb8450bed931f9092c": {
       "at": 1798714213.3040652,
@@ -77831,6 +77962,110 @@
         "link": "https://siyathanews.lk/archives/175931",
         "source": "Siyatha News",
         "published": 1798709143
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9284158f039cb5df484d2c44": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "9284158f039cb5df484d2c44",
+        "title_si": "නොවැම්බරයේදී ලියාපදිංචි කළ මෝටර් රථවලින් සියයට 98ක්ම ජපානයේ භාවිත කළ ඒවා",
+        "summary_si": "නොවැම්බර් මාසයේදී මෙරට ලියාපදිංචි කළ භාවිත කළ (pre-owned) මගී මෝටර් රථ 1,978ක් අතරින් ආසන්න වශයෙන් සියයට 98 ක්ම ජපානයෙන් ආනයනය කළ රථ බව වාර්තා වේ.",
+        "link": "https://www.lankadeepa.lk/business/නොවැම්බරයේදී-ලියාපදිංචි-කළ-මෝටර්-රථවලින්-සියයට-98ක්ම-ජපානයේ-භාවිත-කළ-ඒවා/9-702952",
+        "source": "Lankadeepa Business",
+        "published": 1798709100
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "2d4dd84036de7b386daefca9": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "2d4dd84036de7b386daefca9",
+        "title_si": "කුළුබඩු අපනයන ආදායම සියයට 66.88 කින් ඉහළට",
+        "summary_si": "2026 නොවැම්බර් මාසයේදී මෙරට කුළුබඩු, සගන්ධ තෙල් (Essential Oils) සහ ඔලියෝරෙසින් (Oleoresins) අපනයන ආදායම එක්සත් ජනපද ඩොලර් මිලියන 62. 53 ක් ලෙස සටහන්ව තිබේ. ඒ අනුව මෙය 2025 නොවැම්බර් වාර්තා වූ ඩොලර් මිලියන 37. 47ක ආදායමට සාපේක්ෂව සියයට 66. 88ක කැපී පෙනෙන වර්ධනයක් බව අපනයන සංවර්ධන මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කුළුබඩු-අපනයන-ආදායම-සියයට--66-88-කින්-ඉහළට/9-702951",
+        "source": "Lankadeepa Business",
+        "published": 1798708980
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "508765f402f224a0f8496f1b": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "508765f402f224a0f8496f1b",
+        "title_si": "දෙසැම්බරයේ දින 13කදී 10,000 ඉක්මවූ දෛනික සංචාරක පැමිණීමක්",
+        "summary_si": "දෙසැම්බරයේ ගත වූ මුල් දින 27න් දින 13කදීම 10,000කට අධික දෛනික සංචාරක පැමිණීමක් සටහන්ව තිබෙන බව සංචාරක සංවර්ධන අධිකාරිය නිකුත් කළ ආසන්නතම දත්ත වාර්තාවේ සටහන්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/දෙසැම්බරයේ-දින-13කදී-10-000-ඉක්මවූ-දෛනික-සංචාරක-පැමිණීමක්/9-702950",
+        "source": "Lankadeepa Business",
+        "published": 1798708860
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ad3969167c4d4bbb0b03cd9c": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "ad3969167c4d4bbb0b03cd9c",
+        "title_si": "අඹුසැමි යුවළ පැහැරගෙන ගොස් මරා දමලා",
+        "summary_si": "​මැදවච්චිය, ඉහළ තම්මැන්නාව ප්‍රදේශයේ පදිංචිව සිටි විශ්‍රාමික පොලිස් සැරයන්වරයකු සහ ඔහුගේ බිරිඳ, සුදු වෑන් රථයකින් මැදවච්චිය කිරිගල් වැව ප්‍රදේශයට පැහැරගෙන ගොස් පහරදී ඝාතනය කර, එම මළ සිරුරු කිරිගල්වැව වැව්රක්ෂිතය අසල තිබියදී සොයා ගත් බව මැදවච්චිය පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අඹුසැමි-යුවළ-පැහැරගෙන-ගොස්-මරා-දමලා/1-702954",
+        "source": "Lankadeepa Latest",
+        "published": 1798708680
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "c9facab7fda3cf84ed598bb2": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "c9facab7fda3cf84ed598bb2",
+        "title_si": "මෙට්‍රෝ බස් මෙහෙයුම් - පාලන මධ්‍යස්ථානය විවෘත කෙරේ",
+        "summary_si": "මෙට්‍රෝ නාගරික සුඛෝපභෝගී බස් රථ සේවාවේ මෙහෙයුම් හා පාලන මධ්‍යස්ථානය ඊයේ (30) තලංගම මෙට්‍රෝ බස් ඩිපෝ අංගනයේ කාර්යාල පරිශ්‍රයේදී ප්‍රවාහන, මහමාර්ග සහ නාගරික සංවර්ධන අමාත්‍ය බිමල් රත්නායක මහතා අතින් විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/මෙට්‍රෝ-බස්-මෙහෙයුම්---පාලන-මධ්‍යස්ථානය-විවෘත-කෙරේ/9-702949",
+        "source": "Lankadeepa Business",
+        "published": 1798708620
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4006edd270df6738e9b5cade": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "4006edd270df6738e9b5cade",
+        "title_si": "තෙවැනි කාර්තුවේදී ලැයිස්තුගත සමාගම්වල ඉපැයීම් රු. බි. 163 ඉක්මවයි",
+        "summary_si": "2026 සැප්තැම්බර් මාසයෙන් අවසන් වූ තෙවැනි කාර්තුවේදී කොළඹ කොටස් වෙළෙඳපොළේ ලැයිස්තුගත සමාගම්වල සමස්ත ඉපැයීම් රුපියල් බිලියන 163. 5ක් ලෙස වාර්තා වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/තෙවැනි-කාර්තුවේදී-ලැයිස්තුගත-සමාගම්වල-ඉපැයීම්-රු--බි--163-ඉක්මවයි/9-702948",
+        "source": "Lankadeepa Business",
+        "published": 1798708560
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a7dc8e5016f1ebebca832b09": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "a7dc8e5016f1ebebca832b09",
+        "title_si": "වසර තුළ බොරතෙල් මිල සියයට 43කින් ඉහළට",
+        "summary_si": "2026 වසර තුළදී ලෝක වෙළෙඳ පොළේ බ්‍රෙන්ට් බොරතෙල් බැරලයක මිල සියයට 40ත් සියයට 47ත් අතර ප්‍රතිශතයකින් ඉහළ ගොස් ඇතැයි වෙළෙඳ පොළ ආරංචි මාර්ග පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වසර-තුළ-බොරතෙල්-මිල-සියයට-43කින්-ඉහළට/9-702947",
+        "source": "Lankadeepa Business",
+        "published": 1798708440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "942adfed4be79eca00cfae3e": {
+      "at": 1798715825.4227352,
+      "article": {
+        "id": "942adfed4be79eca00cfae3e",
+        "title_si": "වියළි මිරිස් කිලෝවක් සියයට 167.7කින් ඉහළ නැගලා",
+        "summary_si": "දෙසැම්බර් මාසයේ සිව්වැනි සතිය වනවිට මෙරට වෙළෙඳපොළේ වියළි මිරිස් කිලෝවක මිල රුපියල් 2600ත් රුපියල් 3000ත් අතර පරාසයක පැවැති බව කොළඹ නගරයේ වෙළෙඳපොළ දත්ත පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වියළි-මිරිස්-කිලෝවක්-සියයට-167-7කින්-ඉහළ-නැගලා/9-702946",
+        "source": "Lankadeepa Business",
+        "published": 1798708260
       },
       "status": "queued",
       "destinations": {}
@@ -88067,6 +88302,42 @@
       },
       "status": "queued",
       "queued_at": 1798714213.3040652
+    },
+    "f8308f0567b3410d5353d784": {
+      "article": {
+        "id": "f8308f0567b3410d5353d784",
+        "title_si": "ඉන්දියන් සාගරයේ භූකම්පනයෙන් ශ්‍රී ලංකාවට අවදානමක් නැහැ (VIDEO)",
+        "summary_si": "ඉන්දියන් සාගරයේ ජාවා දූපත් ආසන්න මුහුදේ සිදුවූ ප්‍රබල භූ කම්පනයෙන්, ශ්‍රී ලංකාවට බලපෑමක් නැති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. අද පෙරවරුවේ ඉන්දුනීසියාව ආසන්නයේ සිදු වූ මෙම භූ කම්පනය සටහන් වූයේ රික්ටර් පරිමාණයේ ඒකක 6 ක් ලෙසයි. කෙසේ වෙතත් මෙම භූ කම්පනය සිදු වූ මොහොතේදී එහි අගය ලෙස සටහන්ව තිබුණේ 6.",
+        "link": "https://siyathanews.lk/archives/175937",
+        "source": "Siyatha News",
+        "published": 1798710243
+      },
+      "status": "queued",
+      "queued_at": 1798715825.4227352
+    },
+    "f39a2d0f12961fef13ffdd28": {
+      "article": {
+        "id": "f39a2d0f12961fef13ffdd28",
+        "title_si": "රන්ජන් ජයලාල් ඉල්ලා අස්වීම පිටිපස්සේ තියෙන්නේ වෙන කතාවක්",
+        "summary_si": "කඩුවෙල නගරාධිපති රංජන් ජයලාල් මහතා නගරාධිපති ධුරයෙන් ඉල්ලා අස්වීම පිටුපස ඇත්තේ දූෂණ විරෝධී ක්‍රියාමාර්ගයක් නොව බරපතල පෞද්ගලික හේතුවක් සහ ආණ්ඩුවේ අභ්‍යන්තර අර්බුදයක් බව සමගි වෘත්තිය දේශකවරුන්ගේ සංගමයේ කොළඹ දිස්ත්‍රික් කැඳවුම්කරු රවී අමරසිංහ මහතා සමගි ජන බලවේග ප්‍රධාන කාර්යාලයේ අද (31) පැවැති මාධ්‍ය හමුවේදී පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රන්ජන්-ජයලාල්-ඉල්ලා-අස්වීම-පිටිපස්සේ-තියෙන්නේ-වෙන-කතාවක්/1-702955",
+        "source": "Lankadeepa Latest",
+        "published": 1798710180
+      },
+      "status": "queued",
+      "queued_at": 1798715825.4227352
+    },
+    "4c3217b7c6f6a2ab387b7af4": {
+      "article": {
+        "id": "4c3217b7c6f6a2ab387b7af4",
+        "title_si": "ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා කිරුළු ද්විත්වයම ගුවන් හමුදාවට",
+        "summary_si": "14 වැනි ආරක්ෂක සේවා ක්‍රීඩා උළෙලට සමගාමීව පැවැති 2026/2027 ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා ශූරතා දෙකම දිනා ගැනීමට ශ්‍රී ලංකා ගුවන් හමුදා කණ්ඩායම් සමත්ව තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175934",
+        "source": "Siyatha News",
+        "published": 1798709795
+      },
+      "status": "queued",
+      "queued_at": 1798715825.4227352
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -90815,17 +91086,33 @@
       "provider_status": "error"
     },
     "1512230be98bad17b82ff34c": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 දෙසැම්බර් උද්ධමනය සියයට 9.0 ට අඩුවේ\n\nකොළඹ පාරිභෝගික මිල දර්ශකය අනුව ගණනය කළ උද්ධමන අනුපාතය 2026 දෙසැම්බර් මාසයේ දී සියයට 9. 0 ක් දක්වා සුළු වශයෙන් අඩු වී ඇත. එය 2026 නොවැම්බර් මාසයේ දී සියයට 9. 4 ක් ලෙස වාර්තා වී තිබුණි. 2026 දෙසැම්බර් මාසයේ දී ආහාර කාණ්ඩයේ උද්ධමන අනුපාතය සියයට 9.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-31 16:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798714424.7779016,
+      "checked_at": 1798716017.5752604,
       "post_id": "6b36342e1ce30ac4b76b1767",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725419525092510983"
     },
     "6fd8f1f1597eee044ca66e9b": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 දිවංගත මිලීනා සුමතිපාල සිහිකරමින් සංවිධානය කෙරුණු සිසු දිරිය ශිෂ්‍යත්ව ප්‍රදානෝත්සවය\n\nදිවංගත මිලිනා සුමතිපාල සිහිකරමින් සංවිධාන කරන සිසු දිරිය ශිෂ්‍යත්ව වැඩසටහන කොළඹදී පැවැත්වුණා. ඒ කලාකරුවන් ඇතුළු ආරාධිතයන් රැසකගේ සහභාගීත්වයෙනුයි.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-31 15:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798714437.9156134,
+      "checked_at": 1798716017.9695468,
       "post_id": "6b36343bbb0f54f22dcf95b4",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725419627076979989"
+    },
+    "b5d189c58d6838c73a599677": {
+      "status": "submitted",
+      "caption": "🇱🇰 නව වසර උදාවට තවත් හෝරා කිහිපයයි – රට පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙළක්\n\n2027 නව වසර උදාවීමට ඇත්තේ තවත් හෝරා කිහිපයක් පමණයි. නව වසරේ උදාව වෙනුවෙන් දිවයින පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙලක් ක්‍රියාත්මක බවයි පොලීසිය පවසන්නේ. මේ අතර “ජී. එච්. ආර්. ග්ලෝබල්” සියත 31 රෑ සංගීත රාත්‍රිය, අද රාත්‍රී 09 සිට ඔබ වෙත ගෙන ඒමට අප සූදානම්.\n\n🕒 2026-12-31 15:19\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798716031.5365875,
+      "post_id": "6b363a75bb0f54f22dd2962d",
+      "provider_status": "sending"
+    },
+    "f8308f0567b3410d5353d784": {
+      "status": "submitted",
+      "caption": "🇱🇰 ඉන්දියන් සාගරයේ භූකම්පනයෙන් ශ්‍රී ලංකාවට අවදානමක් නැහැ\n\nඉන්දියන් සාගරයේ ජාවා දූපත් ආසන්න මුහුදේ සිදුවූ ප්‍රබල භූ කම්පනයෙන්, ශ්‍රී ලංකාවට බලපෑමක් නැති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. අද පෙරවරුවේ ඉන්දුනීසියාව ආසන්නයේ සිදු වූ මෙම භූ කම්පනය සටහන් වූයේ රික්ටර් පරිමාණයේ ඒකක 6 ක් ලෙසයි. කෙසේ වෙතත් මෙම භූ කම්පනය සිදු වූ මොහොතේදී එහි අගය ලෙස සටහන්ව තිබුණේ 6.\n\n🕒 2026-12-31 15:14\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798716043.9526782,
+      "post_id": "6b363a812d966fc1e3252727",
       "provider_status": "sending"
     }
   },
@@ -91988,7 +92275,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798706335.069232,
+      "checked_at": 1798716044.3387885,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -92000,7 +92287,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798706345.6461525,
+      "checked_at": 1798716049.6670084,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -97145,34 +97432,73 @@
       "thumbnail": "set"
     },
     "1512230be98bad17b82ff34c": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798714469.173633,
+      "checked_at": 1798716055.2467568,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "LoUS14nChz4",
       "submitted_at": 1798714468.9963815,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/LoUS14nChz4",
+      "thumbnail": "set"
     },
     "6fd8f1f1597eee044ca66e9b": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798714477.761255,
+      "checked_at": 1798716058.914019,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "fzNp5p-_vl8",
       "submitted_at": 1798714477.588208,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/fzNp5p-_vl8",
+      "thumbnail": "set"
+    },
+    "b5d189c58d6838c73a599677": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798716062.3977613,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "6grc_qVMtZw",
+      "submitted_at": 1798714486.7242258,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/6grc_qVMtZw",
+      "thumbnail": "set"
+    },
+    "f8308f0567b3410d5353d784": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798716073.9037495,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "87MmviwtXCM",
+      "submitted_at": 1798716073.75107,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "b5d189c58d6838c73a599677": {
+    "f39a2d0f12961fef13ffdd28": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798714486.9052055,
+      "checked_at": 1798716082.4173615,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "6grc_qVMtZw",
-      "submitted_at": 1798714486.7242258,
+      "post_id": "yTwgGj9zbjM",
+      "submitted_at": 1798716082.2545886,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "4c3217b7c6f6a2ab387b7af4": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798716090.1481488,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "pUsGEFBrO5M",
+      "submitted_at": 1798716089.9503844,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
