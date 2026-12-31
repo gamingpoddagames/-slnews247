@@ -47201,7 +47201,18 @@
         "source": "Lankadeepa Business",
         "published": 1798708080
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3966",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134135035318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "b4ee83179c333946ba10bbad": {
@@ -47213,7 +47224,18 @@
         "source": "Lankadeepa Business",
         "published": 1798708020
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3967",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134135119318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "5ad94f58fa1e4ea69f7abde7": {
@@ -47225,7 +47247,18 @@
         "source": "Lankadeepa Business",
         "published": 1798707840
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3968",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134135233318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "e0020695c13547f1f1efa416": {
@@ -47237,7 +47270,18 @@
         "source": "Siyatha News",
         "published": 1798707106
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3969",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134135299318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "7b73447c846a450452892d3e": {
@@ -47491,7 +47535,18 @@
         "source": "Divaina",
         "published": 1798716047
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3965",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134134963318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "66628d2a1a8cc35f247949eb": {
@@ -47631,6 +47686,75 @@
         }
       },
       "uncertain": {}
+    },
+    "c69d80000a24cbdd8cd53c08": {
+      "article": {
+        "id": "c69d80000a24cbdd8cd53c08",
+        "title_si": "නව වසරේ පරිවර්තිත ලංකාව හදනවා",
+        "summary_si": "පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැගීමේ ජාතික වගකීම ඉටුකිරීම සඳහා නව වසරේදී නව ජවයකින් සහ තිර අදිටනින් යුතුව සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි ජනාධිපති අනුර කුමාර දිසානායක මහතා නව වසරට සුබ පතමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නව-වසරේ-පරිවර්තිත-ලංකාව-හදනවා/1-702979",
+        "source": "Lankadeepa Latest",
+        "published": 1798741920
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3962",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134134699318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "d9cca90db22d6e07f02b6033": {
+      "article": {
+        "id": "d9cca90db22d6e07f02b6033",
+        "title_si": "අනාගත සිහින සැබෑ වෙන රටක් ඕනෑ",
+        "summary_si": "අපට අවශ්‍ය වන්නේ අතීතයේ අභියෝගවලට පමණක් පිළිතුරු සොයන රටක් නොව, අනාගත පරපුරේ සිහින සැබෑ කළ හැකි රටක් බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා නව වසරට සුබ පතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනාගත-සිහින-සැබෑ-වෙන-රටක්-ඕනෑ/1-702977",
+        "source": "Lankadeepa Latest",
+        "published": 1798741800
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3963",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134134759318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "100b7faec12c0d626e1b4a71": {
+      "article": {
+        "id": "100b7faec12c0d626e1b4a71",
+        "title_si": "පොහොට්ටු ප්‍රබලයාගේ සහෝදරයා ඇතුළු දෙකක් රිමාන්ඩ්",
+        "summary_si": "බලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වා ගෙන ගොස් එහි තැන්පත් කර තිබූ ඩෙටනේටර් තොගයක් වෙනත් පාර්ශ්වයකට විකිණීමේ චෝදනාවට අත් අඩංගුවට ගත් පොහොට්ටු ප්‍රබල දේශපාලකයකුගේ සහෝදරයා ඇතුළු දෙදෙනකු ලබන 13 දක්වා රිමාන්ඩ් බාරයේ තැබීමට අගුණකොළපැලැස්ස වැඩ බලන මහේස්ත්‍රාත් ප්‍රභාත් වීරසිංහ මහතා නියෝග කළේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/පොහොට්ටු-ප්‍රබලයාගේ-සහෝදරයා-ඇතුළු-දෙකක්-රිමාන්ඩ්/1-702973",
+        "source": "Lankadeepa Latest",
+        "published": 1798730460
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3964",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134134843318605",
+          "at": 1798742633.069883,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -47652,7 +47776,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798735400.529136,
+  "last_scan_at": 1798742633.069883,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -78717,6 +78841,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "c69d80000a24cbdd8cd53c08": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "c69d80000a24cbdd8cd53c08",
+        "title_si": "නව වසරේ පරිවර්තිත ලංකාව හදනවා",
+        "summary_si": "පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැගීමේ ජාතික වගකීම ඉටුකිරීම සඳහා නව වසරේදී නව ජවයකින් සහ තිර අදිටනින් යුතුව සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි ජනාධිපති අනුර කුමාර දිසානායක මහතා නව වසරට සුබ පතමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නව-වසරේ-පරිවර්තිත-ලංකාව-හදනවා/1-702979",
+        "source": "Lankadeepa Latest",
+        "published": 1798741920
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798742633.069883,
+      "facebook_receipt": {
+        "id": "1186880893825960",
+        "story_accepted": true,
+        "at": 1798742633.069883
+      }
+    },
+    "d9cca90db22d6e07f02b6033": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "d9cca90db22d6e07f02b6033",
+        "title_si": "අනාගත සිහින සැබෑ වෙන රටක් ඕනෑ",
+        "summary_si": "අපට අවශ්‍ය වන්නේ අතීතයේ අභියෝගවලට පමණක් පිළිතුරු සොයන රටක් නොව, අනාගත පරපුරේ සිහින සැබෑ කළ හැකි රටක් බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා නව වසරට සුබ පතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනාගත-සිහින-සැබෑ-වෙන-රටක්-ඕනෑ/1-702977",
+        "source": "Lankadeepa Latest",
+        "published": 1798741800
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798742633.069883,
+      "facebook_receipt": {
+        "id": "984922487889722",
+        "story_accepted": true,
+        "at": 1798742633.069883
+      }
+    },
+    "100b7faec12c0d626e1b4a71": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "100b7faec12c0d626e1b4a71",
+        "title_si": "පොහොට්ටු ප්‍රබලයාගේ සහෝදරයා ඇතුළු දෙකක් රිමාන්ඩ්",
+        "summary_si": "බලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වා ගෙන ගොස් එහි තැන්පත් කර තිබූ ඩෙටනේටර් තොගයක් වෙනත් පාර්ශ්වයකට විකිණීමේ චෝදනාවට අත් අඩංගුවට ගත් පොහොට්ටු ප්‍රබල දේශපාලකයකුගේ සහෝදරයා ඇතුළු දෙදෙනකු ලබන 13 දක්වා රිමාන්ඩ් බාරයේ තැබීමට අගුණකොළපැලැස්ස වැඩ බලන මහේස්ත්‍රාත් ප්‍රභාත් වීරසිංහ මහතා නියෝග කළේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/පොහොට්ටු-ප්‍රබලයාගේ-සහෝදරයා-ඇතුළු-දෙකක්-රිමාන්ඩ්/1-702973",
+        "source": "Lankadeepa Latest",
+        "published": 1798730460
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798742633.069883,
+      "facebook_receipt": {
+        "id": "4739131486365023",
+        "story_accepted": true,
+        "at": 1798742633.069883
+      }
+    },
+    "f1c59afbdcc9ecfeef8edf45": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "f1c59afbdcc9ecfeef8edf45",
+        "title_si": "සංචාරක සේවා සපයන්නන්ට මාසයක සහන කාලයක්",
+        "summary_si": "2027 වර්ෂයට අදාළ සුරාබදු බලපත්‍ර ලබාගැනීම සඳහා ශ්‍රී ලංකා සංචාරක සංවර්ධන අධිකාරියේ නිර්දේශ ලබාගැනීමේ ක්‍රියාවලිය සම්පූර්ණ කිරීමට සංචාරක සේවා සපයන්නන්ට අමතර මාසයක සහන කාලයක් ලබාදීමට තීරණය කර ඇත.",
+        "link": "https://www.divaina.lk/breaking-news/124275",
+        "source": "Divaina",
+        "published": 1798716047
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5d69d08ae7fa78266dbd731b": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "5d69d08ae7fa78266dbd731b",
+        "title_si": "ලාබම වරාය බවට පළ වන වාර්තා හම්බන්තොට වරාය ප්‍රතික්ෂේප කරයි",
+        "summary_si": "හම්බන්තොට ජාත්‍යන්තර වරාය (HIP) ජාත්‍යන්තර වරාය 14ක් අතුරින් අඩුම ආනයන බහාලුම් බදු ගාස්තුව සහිත වරායක් බවත්, ඒ අනුව අනෙකුත් ජාත්‍යන්තර බහාලුම් වරායන් සඳහා අඩු පිරිවැය විකල්පයක් ලෙස එම වරාය හඳුන්වමින් ජාත්‍යන්තර මාධ්‍යයක පළ කර ඇති වාර්තාව ප්‍රතික්ෂේප කරන බව එම වරාය සමාගම (HIPG) පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ලාබම-වරාය-බවට-පළ-වන-වාර්තා-හම්බන්තොට-වරාය-ප්‍රතික්ෂේප-කරයි/9-702945",
+        "source": "Lankadeepa Business",
+        "published": 1798708080
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b4ee83179c333946ba10bbad": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "b4ee83179c333946ba10bbad",
+        "title_si": "මගී ප්‍රවාහන ඩ්‍රෝන සේවා අනුමත කළ දකුණු ආසියාවේ පළමු රට ශ්‍රී ලංකාව",
+        "summary_si": "මෙරට තුළ මගී ප්‍රවාහන ඩ්‍රෝන සේවා ක්‍රියාත්මක කිරිම සඳහා වන ගුවන් මෙහෙයුම් සහතිකය චීනයේ eVTOL ගුවන් යානා නිෂ්පාදන සමාගමක් වන EHang සමාගම වෙත නිල වශයෙන් පිරිනැමීමට ශ්‍රී ලංකා සිවිල් ගුවන් සේවා අධිකාරිය ඊයේ (30) පියවර ගෙන තිබේ. ඒ අනුව දකුණු ආසියාවේ මගී ප්‍රවාහන ඩ්‍රෝන සේවා ක්‍රියාත්මක කිරීම සඳහා අවසර ලබා දුන් පළමු රට බවට ශ්‍රී ලංකාව පත්ව ඇත.",
+        "link": "https://www.lankadeepa.lk/business/මගී-ප්‍රවාහන-ඩ්‍රෝන-සේවා-අනුමත-කළ--දකුණු-ආසියාවේ-පළමු-රට-ශ්‍රී-ලංකාව/9-702944",
+        "source": "Lankadeepa Business",
+        "published": 1798708020
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5ad94f58fa1e4ea69f7abde7": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "5ad94f58fa1e4ea69f7abde7",
+        "title_si": "උඩපුස්සැල්ලාව ප්ලාන්ටේෂන්ස් සතු ටී ස්මෝල්හෝල්ඩර් ෆැක්ටරීස් කොටස් හිමිකම ඉහළට",
+        "summary_si": "උඩපුස්සැල්ලාව ප්ලාන්ටේෂන්ස් පී. එල්. සී සමාගම විසින් ටී ස්මෝල්හෝල්ඩර් ෆැක්ටරීස් පී. එල්. සී සමාගමේ සාමාන්‍ය ඡන්ද බලය හිමි කොටස් 1,971,082 ක් මිලදී ගෙන ඇතැයි පවසයි. මෙය සමස්ත ඡන්ද හිමි කොටස් අතරින් සියයට 6. 57 ක ප්‍රතිශතයකි.",
+        "link": "https://www.lankadeepa.lk/business/උඩපුස්සැල්ලාව-ප්ලාන්ටේෂන්ස්-සතු-ටී-ස්මෝල්හෝල්ඩර්-ෆැක්ටරීස්-කොටස්-හිමිකම-ඉහළට/9-702943",
+        "source": "Lankadeepa Business",
+        "published": 1798707840
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e0020695c13547f1f1efa416": {
+      "at": 1798742633.069883,
+      "article": {
+        "id": "e0020695c13547f1f1efa416",
+        "title_si": "හෝමාගම නිවසකින් අයිස් කිලෝ 189ක් – පැය 24ක් තුළ වෙඩි තැබීම් 2ක් (VIDEO)",
+        "summary_si": "හෝමාගම නිවසක තිබී අයිස් බවට සැක මත්ද්‍රව්‍ය කිලෝ 189 ක පමණ ප්‍රමාණයක් සොයා ගෙන තිබෙනවා. එක් සැකකරුවෙකු අත්අඩංගුවට ගෙන ඇති අතර, මේ සම්බන්ධයෙන් පුළුල් විමර්ශන ක්‍රියාත්මකයි. මේ අතර ඊයේ රාත්‍රියේ ප්‍රදේශ දෙකක සිදු වූ වෙඩි තැබීම් වලින් කාන්තාවක ජීවිතක්ෂයට පත් වුණා.",
+        "link": "https://siyathanews.lk/archives/175924",
+        "source": "Siyatha News",
+        "published": 1798707106
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -89058,6 +89316,42 @@
       },
       "status": "queued",
       "queued_at": 1798735400.529136
+    },
+    "c69d80000a24cbdd8cd53c08": {
+      "article": {
+        "id": "c69d80000a24cbdd8cd53c08",
+        "title_si": "නව වසරේ පරිවර්තිත ලංකාව හදනවා",
+        "summary_si": "පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැගීමේ ජාතික වගකීම ඉටුකිරීම සඳහා නව වසරේදී නව ජවයකින් සහ තිර අදිටනින් යුතුව සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි ජනාධිපති අනුර කුමාර දිසානායක මහතා නව වසරට සුබ පතමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/නව-වසරේ-පරිවර්තිත-ලංකාව-හදනවා/1-702979",
+        "source": "Lankadeepa Latest",
+        "published": 1798741920
+      },
+      "status": "queued",
+      "queued_at": 1798742633.069883
+    },
+    "d9cca90db22d6e07f02b6033": {
+      "article": {
+        "id": "d9cca90db22d6e07f02b6033",
+        "title_si": "අනාගත සිහින සැබෑ වෙන රටක් ඕනෑ",
+        "summary_si": "අපට අවශ්‍ය වන්නේ අතීතයේ අභියෝගවලට පමණක් පිළිතුරු සොයන රටක් නොව, අනාගත පරපුරේ සිහින සැබෑ කළ හැකි රටක් බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා නව වසරට සුබ පතමින් සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අනාගත-සිහින-සැබෑ-වෙන-රටක්-ඕනෑ/1-702977",
+        "source": "Lankadeepa Latest",
+        "published": 1798741800
+      },
+      "status": "queued",
+      "queued_at": 1798742633.069883
+    },
+    "100b7faec12c0d626e1b4a71": {
+      "article": {
+        "id": "100b7faec12c0d626e1b4a71",
+        "title_si": "පොහොට්ටු ප්‍රබලයාගේ සහෝදරයා ඇතුළු දෙකක් රිමාන්ඩ්",
+        "summary_si": "බලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වා ගෙන ගොස් එහි තැන්පත් කර තිබූ ඩෙටනේටර් තොගයක් වෙනත් පාර්ශ්වයකට විකිණීමේ චෝදනාවට අත් අඩංගුවට ගත් පොහොට්ටු ප්‍රබල දේශපාලකයකුගේ සහෝදරයා ඇතුළු දෙදෙනකු ලබන 13 දක්වා රිමාන්ඩ් බාරයේ තැබීමට අගුණකොළපැලැස්ස වැඩ බලන මහේස්ත්‍රාත් ප්‍රභාත් වීරසිංහ මහතා නියෝග කළේය .",
+        "link": "https://www.lankadeepa.lk/latest_news/පොහොට්ටු-ප්‍රබලයාගේ-සහෝදරයා-ඇතුළු-දෙකක්-රිමාන්ඩ්/1-702973",
+        "source": "Lankadeepa Latest",
+        "published": 1798730460
+      },
+      "status": "queued",
+      "queued_at": 1798742633.069883
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -91862,6 +92156,20 @@
       "status": "uncertain",
       "caption": "🇱🇰 කොළඹ දෙසැම්බර් උද්ධමනය පහළට\n\n2026 දෙසැම්බර් මාසයේ කොළඹ පාරිභෝගික මිල දර්ශකය (CCPI) අනුව පාරිභෝගික උද්ධමන අනුපාතය 0.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-31 21:38\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1798735656.2435877
+    },
+    "c69d80000a24cbdd8cd53c08": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 නව වසරේ පරිවර්තිත ලංකාව හදනවා\n\nපරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැගීමේ ජාතික වගකීම ඉටුකිරීම සඳහා නව වසරේදී නව ජවයකින් සහ තිර අදිටනින් යුතුව සහෝදරත්වයෙන් අත්වැල් බැඳගනිමු යැයි ජනාධිපති අනුර කුමාර දිසානායක මහතා නව වසරට සුබ පතමින් පවසයි.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-01 00:02\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798742814.861821,
+      "post_id": "6b36a31de2ea5b4836725fca",
+      "provider_status": "error"
+    },
+    "d9cca90db22d6e07f02b6033": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 අනාගත සිහින සැබෑ වෙන රටක් ඕනෑ\n\nඅපට අවශ්‍ය වන්නේ අතීතයේ අභියෝගවලට පමණක් පිළිතුරු සොයන රටක් නොව, අනාගත පරපුරේ සිහින සැබෑ කළ හැකි රටක් බව විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා නව වසරට සුබ පතමින් සඳහන් කරයි.\n\n🕒 2027-01-01 00:00\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798742818.1780171,
+      "post_id": "6b36a3202d966fc1e357aadf",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -92011,7 +92319,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798729389.9215496,
+      "checked_at": 1798742818.5252469,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -93011,7 +93319,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798729409.0081708,
+      "checked_at": 1798742825.5283093,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -98297,34 +98605,73 @@
       "thumbnail": "set"
     },
     "66628d2a1a8cc35f247949eb": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798735726.1239443,
+      "checked_at": 1798742832.110305,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "8oqrpS6sg14",
       "submitted_at": 1798735725.9478822,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/8oqrpS6sg14",
+      "thumbnail": "set"
     },
     "5f14e3b4b5c611f68784487d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798735736.3863246,
+      "checked_at": 1798742835.1667972,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "h3nDasBi4lo",
       "submitted_at": 1798735736.2274573,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/h3nDasBi4lo",
+      "thumbnail": "set"
+    },
+    "35f7eb156a2199e9cc88aba3": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798742838.404187,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "kBqf-wEiicg",
+      "submitted_at": 1798735748.612305,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/kBqf-wEiicg",
+      "thumbnail": "set"
+    },
+    "c69d80000a24cbdd8cd53c08": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798742849.0797057,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "A6aw0lVd-KA",
+      "submitted_at": 1798742848.9081094,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "35f7eb156a2199e9cc88aba3": {
+    "d9cca90db22d6e07f02b6033": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798735748.7786772,
+      "checked_at": 1798742856.7234042,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "kBqf-wEiicg",
-      "submitted_at": 1798735748.612305,
+      "post_id": "2nd4Vf6xPns",
+      "submitted_at": 1798742856.5221353,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "100b7faec12c0d626e1b4a71": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798742864.9948266,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "o0yW0SeQxIQ",
+      "submitted_at": 1798742864.8550355,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
