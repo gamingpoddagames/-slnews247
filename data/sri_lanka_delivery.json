@@ -46313,7 +46313,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798697820
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3998",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153563318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bb757dfd26334efc1a959be5": {
@@ -46325,7 +46336,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798697520
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "3999",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153659318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a4b03aae0a8188453607696d": {
@@ -46337,7 +46359,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798696920
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4000",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153743318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a509c249195cc210c594373d": {
@@ -46349,7 +46382,18 @@
         "source": "Siyatha News",
         "published": 1798696539
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4002",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153941318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "4fb59275da4fe5016bfa9274": {
@@ -46361,7 +46405,18 @@
         "source": "Siyatha News",
         "published": 1798696494
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4003",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134154031318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "34ff6c9f2889b612b035b81b": {
@@ -46986,7 +47041,18 @@
         "source": "Lankadeepa Business",
         "published": 1798696620
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4001",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153851318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "1512230be98bad17b82ff34c": {
@@ -47931,6 +47997,52 @@
         }
       },
       "uncertain": {}
+    },
+    "427144ad36c138dbb2bb0276": {
+      "article": {
+        "id": "427144ad36c138dbb2bb0276",
+        "title_si": "සහ කම්පනයෙන් බැඳුණු රටක් හදමු",
+        "summary_si": "සහකම්පනයෙන් බැඳුණු, ලෝකය ඉදිරියේ අභිමානවත් ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව 2027 වසරේ ඉදිරි ගමන තව තවත් ශක්තිමත් කරගන්නට අදිටන් කරගනිමු යැයි අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය නව අවුරුදු සුබ පැතුමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සහ-කම්පනයෙන්-බැඳුණු-රටක්-හදමු/1-702978",
+        "source": "Lankadeepa Latest",
+        "published": 1798741860
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3996",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153395318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "351b0c792e3eaf55dadb9374": {
+      "article": {
+        "id": "351b0c792e3eaf55dadb9374",
+        "title_si": "ලොව සැමට සාමය සතුට සපිරි නව වසරක්!!!!",
+        "summary_si": "ලබන්නා වූ 2027 නව වසර ලෝක වාසී , ශ්‍රී ලංකාව වාසී සියලු දෙනාට, ලංකාදීප පාඨක ඔබ සැමට සාමය සතුට සෞභාග්‍ය සපිරි නව වසරක් වේවයි ලංකාදීප කර්තෘ මණ්ඩලය සුභ පතන්නෙමු.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලොව-සැමට-සාමය-සතුට-සපිරි-නව-වසරක්----/1-702980",
+        "source": "Lankadeepa Latest",
+        "published": 1798741740
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3997",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134153473318605",
+          "at": 1798755628.6301916,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -47952,7 +48064,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798752484.23813,
+  "last_scan_at": 1798755628.6301916,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -78898,8 +79010,18 @@
         "source": "Siyatha News",
         "published": 1798722338
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798755628.6301916,
+      "facebook_receipt": {
+        "id": "29794839350155629",
+        "story_accepted": true,
+        "at": 1798755628.6301916
+      }
     },
     "1d6c081b5126a24b19e7ac10": {
       "at": 1798729145.7252328,
@@ -79416,6 +79538,130 @@
         "link": "https://www.lankadeepa.lk/latest_news/බූරුපොළින්-කතුන්-හතරක්-ඇතුළු-11ක්-මාට්ටු/1-702921",
         "source": "Lankadeepa Latest",
         "published": 1798698780
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "427144ad36c138dbb2bb0276": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "427144ad36c138dbb2bb0276",
+        "title_si": "සහ කම්පනයෙන් බැඳුණු රටක් හදමු",
+        "summary_si": "සහකම්පනයෙන් බැඳුණු, ලෝකය ඉදිරියේ අභිමානවත් ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව 2027 වසරේ ඉදිරි ගමන තව තවත් ශක්තිමත් කරගන්නට අදිටන් කරගනිමු යැයි අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය නව අවුරුදු සුබ පැතුමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සහ-කම්පනයෙන්-බැඳුණු-රටක්-හදමු/1-702978",
+        "source": "Lankadeepa Latest",
+        "published": 1798741860
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798755628.6301916,
+      "facebook_receipt": {
+        "id": "1213864328268427",
+        "story_accepted": true,
+        "at": 1798755628.6301916
+      }
+    },
+    "351b0c792e3eaf55dadb9374": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "351b0c792e3eaf55dadb9374",
+        "title_si": "ලොව සැමට සාමය සතුට සපිරි නව වසරක්!!!!",
+        "summary_si": "ලබන්නා වූ 2027 නව වසර ලෝක වාසී , ශ්‍රී ලංකාව වාසී සියලු දෙනාට, ලංකාදීප පාඨක ඔබ සැමට සාමය සතුට සෞභාග්‍ය සපිරි නව වසරක් වේවයි ලංකාදීප කර්තෘ මණ්ඩලය සුභ පතන්නෙමු.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලොව-සැමට-සාමය-සතුට-සපිරි-නව-වසරක්----/1-702980",
+        "source": "Lankadeepa Latest",
+        "published": 1798741740
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798755628.6301916,
+      "facebook_receipt": {
+        "id": "2160053518731153",
+        "story_accepted": true,
+        "at": 1798755628.6301916
+      }
+    },
+    "9e412a9d8d6cfb53cf22b811": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "9e412a9d8d6cfb53cf22b811",
+        "title_si": "’දරුවන් අපනයන කරන්නා’ යන ලේබලය දකුණු කොරියාවෙන් ගැලවෙයි",
+        "summary_si": "කලක් ලොව විශාලතම ’’දරුවන් අපනයනය කරන්නා’’ ලෙස හැඳින්වූ දකුණු කොරියාව, වසර 70කට වැඩි කාලයකට පසු පළමු වරට විදේශයන්හි දරුකමට හදාගැනීම සඳහා කිසිදු දරුවෙකු පිටත් කර නොහැර මෙම වසර අවසන් කිරීමට නියමිත බව එරට සෞඛ්‍ය අමාත්‍යාංශ නිලධාරියෙක් බීබීසී (BBC) පුවත් සේවයට පවසා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/’දරුවන්-අපනයන-කරන්නා’-යන-ලේබලය-දකුණු-කොරියාවෙන්-ගැලවෙයි/1-702917",
+        "source": "Lankadeepa Latest",
+        "published": 1798697820
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "bb757dfd26334efc1a959be5": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "bb757dfd26334efc1a959be5",
+        "title_si": "ඉන්දීය ධිවරයින් 16ක් සමග යාත්‍රා දෙකක් නාවික හමුදා භාරයට",
+        "summary_si": "ශ්‍රී ලංකා නාවික හමුදාව, ඊයේ රාත්‍රියේ යාපනය ඩෙල්ෆ්ට් දූපත ආශ්‍රිත මුහුදේ සිදුකල මුර සංචාරයකදී, එම මුහුදු සීමාව තුල නීතිවිරෝධී ධීවර කටයුතු සිදුකල ඉන්දීය ධීවරයින් දහසය දෙනෙකු (16) සමඟ ඉන්දීය ධීවර යාත්‍රා දෙකක් (02) නාවික හමුදා භාරයට ගැනීමට කටයුතු කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉන්දීය-ධිවරයින්-16ක්-සමග-යාත්‍රා-දෙකක්-නාවික-හමුදා-භාරයට/1-702916",
+        "source": "Lankadeepa Latest",
+        "published": 1798697520
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a4b03aae0a8188453607696d": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "a4b03aae0a8188453607696d",
+        "title_si": "සුදු වෑනයකින් පැහැරගෙන ගිය විශ්‍රාමික පොලිස් සැරයන් හා බිරිඳ වෙඩි තබා ඝාතනය කරලා",
+        "summary_si": "තම්මැන්නාව ප්‍රදේශයේ පදිංචිව සිටි විශ්‍රාමික පොලිස් සැරයන්වරයෙකු හා ඔහුගේ බිරිද යම් කිසි පුද්ගලයන් පිරිසක් විසින් සුදු වෑන් රථයකින් පැහැර ගෙන ගොස් ඊයේ (30)දින රාත්‍රියේදි වෙඩි තබා ඝාතනය කොට ඇතැයි මැදවච්චිය පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සුදු-වෑනයකින්-පැහැරගෙන-ගිය-විශ්‍රාමික-පොලිස්-සැරයන්-හා-බිරිඳ-වෙඩි-තබා-ඝාතනය-කරලා/1-702914",
+        "source": "Lankadeepa Latest",
+        "published": 1798696920
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a509c249195cc210c594373d": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "a509c249195cc210c594373d",
+        "title_si": "ඇමරිකාව සමඟ සාකච්ඡා ප්‍රතික්ෂේප කරන බව කියුබාව කියයි",
+        "summary_si": "කියුබාවට එරෙහි ඇමරිකානු හමුදා ක්‍රියාමාර්ගයට ජාත්‍යන්තර විරෝධය තවදුරටත් ඉහළ යමින් පවතී. පසුගිය 29වැනිදා පැවති එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේ හදිසි රැස්වීමේදී එක්සත් ජාතීන්ගේ මහලේකම් Antonio Guterres ඇතුළු නියෝජිතයන් රැසක් එම ක්‍රියාමාර්ගයට විරෝධය පළ කර තිබේ. මේ අතර, කියුබාව සමඟ සුහද සාකච්ඡා පවත්වන බවට ඇමරිකානු ජනාධිපති Donald Trump කළ ප්‍රකාශය කියුබාව ප්‍රතික්ෂේප කර ඇත.",
+        "link": "https://siyathanews.lk/archives/175888",
+        "source": "Siyatha News",
+        "published": 1798696539
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4fb59275da4fe5016bfa9274": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "4fb59275da4fe5016bfa9274",
+        "title_si": "පුටින් හා ට්‍රම්ප් අතර දුරකතන සාකච්ඡාවක්",
+        "summary_si": "රුසියානු ජනාධිපති Vladimir Putin සහ ඇමරිකානු ජනාධිපති Donald Trump අතර ඊයේ (30) දුරකථන සාකච්ඡාවක් පවත්වා තිබේ. විනාඩි 40ක් පුරා පැවති මෙම සාකච්ඡාවේදී යුක්රේන ගැටුම අවසන් කිරීමේ උත්සාහයන් සහ කියුබාවේ වත්මන් තත්ත්වය පිළිබඳව අවධානය යොමු වූ බව රුසියානු ජනාධිපති කාර්යාලය සඳහන් කරයි.",
+        "link": "https://siyathanews.lk/archives/175885",
+        "source": "Siyatha News",
+        "published": 1798696494
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "75130c093601a0ea6cda5714": {
+      "at": 1798755628.6301916,
+      "article": {
+        "id": "75130c093601a0ea6cda5714",
+        "title_si": "ප්‍රථම කොරල් සංරක්ෂණ මධ්‍යස්ථානය නිලාවේලියේදී",
+        "summary_si": "ශ්‍රී ලංකාවේ දෙස් විදෙස් සංචාරකයන්ගේ ආකර්ෂණය දිනාගෙන ඇති විනාශ වී යන දුර්ලභ කොරල් සංරක්ෂණය කිරීමේ අරමුණින් ලංකාවේ ප්‍රථම ජාතික කොරල් ක්ෂුද්‍ර ප්‍රචාරණ, පර්යේෂණ හා ප්‍රතිස්ථාපන විද්‍යාගාරය ත්‍රිකුණාමලය, නිලාවේලිහිදී ස්ථාපනය කරනු ලැබ තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/ප්‍රථම-කොරල්-සංරක්ෂණ-මධ්‍යස්ථානය-නිලාවේලියේදී/9-702924",
+        "source": "Lankadeepa Business",
+        "published": 1798696620
       },
       "status": "queued",
       "destinations": {}
@@ -89868,6 +90114,42 @@
       },
       "status": "queued",
       "queued_at": 1798752484.23813
+    },
+    "ab6b1dbceff1843d5d7f1fba": {
+      "article": {
+        "id": "ab6b1dbceff1843d5d7f1fba",
+        "title_si": "උදා වන 2027 නව වසරට චීන ජනපතිගෙන් සුබ පැතුම්",
+        "summary_si": "2027 නව වසර උදා වීම නිමිත්තෙන් චීන ජනාධිපති ෂී ජිනපිං මහතා නව වසරේ සුබ පැතුම් පණිවිඩය නිකුත් කරයි. එහිදී ගෙවී ගිය වසරේ චීනයේ සංවර්ධන ජයග්‍රහණ සිහිපත් කළ ෂී ජින්පිං මහතා, චීනයේ සංවර්ධන සංකල්පය මෙන්ම ජාත්‍යන්තර අදහස් හා යෝජනාවන් ද විග්‍රහ කළේය. එමෙන්ම නව වසරේ චීනය සතු දැක්ම ප්‍රකාශ කරමින් හෙතෙම නව වසරට සුබ පැතුම් පිරිනැමීය.",
+        "link": "https://siyathanews.lk/archives/175950",
+        "source": "Siyatha News",
+        "published": 1798722338
+      },
+      "status": "queued",
+      "queued_at": 1798755628.6301916
+    },
+    "427144ad36c138dbb2bb0276": {
+      "article": {
+        "id": "427144ad36c138dbb2bb0276",
+        "title_si": "සහ කම්පනයෙන් බැඳුණු රටක් හදමු",
+        "summary_si": "සහකම්පනයෙන් බැඳුණු, ලෝකය ඉදිරියේ අභිමානවත් ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව 2027 වසරේ ඉදිරි ගමන තව තවත් ශක්තිමත් කරගන්නට අදිටන් කරගනිමු යැයි අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය නව අවුරුදු සුබ පැතුමින් පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/සහ-කම්පනයෙන්-බැඳුණු-රටක්-හදමු/1-702978",
+        "source": "Lankadeepa Latest",
+        "published": 1798741860
+      },
+      "status": "queued",
+      "queued_at": 1798755628.6301916
+    },
+    "351b0c792e3eaf55dadb9374": {
+      "article": {
+        "id": "351b0c792e3eaf55dadb9374",
+        "title_si": "ලොව සැමට සාමය සතුට සපිරි නව වසරක්!!!!",
+        "summary_si": "ලබන්නා වූ 2027 නව වසර ලෝක වාසී , ශ්‍රී ලංකාව වාසී සියලු දෙනාට, ලංකාදීප පාඨක ඔබ සැමට සාමය සතුට සෞභාග්‍ය සපිරි නව වසරක් වේවයි ලංකාදීප කර්තෘ මණ්ඩලය සුභ පතන්නෙමු.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලොව-සැමට-සාමය-සතුට-සපිරි-නව-වසරක්----/1-702980",
+        "source": "Lankadeepa Latest",
+        "published": 1798741740
+      },
+      "status": "queued",
+      "queued_at": 1798755628.6301916
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -92704,18 +92986,34 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725544147976736021"
     },
     "7476bd75c32c9e6c6cc39f7c": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 බලපත්‍ර රහිත පුපුරණ ද්‍රව්‍ය ගබඩා සිද්ධියට දෙකක් රිමාන්ඩ්\n\nබලපත්‍ර රහිතව පුපුරන ද්‍රව්‍ය ගබඩාවක් පවත්වා ගෙන ගොස් එහි තැන්පත් කර තිබූ ඩෙටනේටර් තොගයක් වෙනත් පාර්ශ්වයකට විකිණීමේ චෝදනාවට අත් අඩංගුවට ගත් පොහොට්ටු ප්‍රබල දේශපාලකයකුගේ සහෝදරයා ඇතුළු දෙදෙනකු ලබන 13 දක්වා රිමාන්ඩ් බාරයේ තැබීමට අගුණකොළපැලැස්ස වැඩ බලන මහේස්ත්‍රාත් ප්‍රභාත් වීරසිංහ මහතා නියෝග කළේය .\n\n🕒 2026-12-31 20:51\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798752696.3300512,
+      "checked_at": 1798755845.883317,
       "post_id": "6b36c9ad5871fb99d516a0fb",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725583950080445717"
     },
     "3f70125b970e8230d53605be": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 තිස්සේ බස් - ත්‍රිරෝද රථ ගැටී හයක් රෝහලට\n\nතිස්සමහාරාම මහසෙන් පුර ප්‍රදේශයේදී අද සවස පුද්ගලික බස්‍ රථයක් හා ත්‍රිරෝද රථයක් එකිනෙක ගැටී සිදුවූ අනතුරකින් ත්‍රිරෝද රථයේ ගමන් ගත් හය දෙනකු තුවාල ලබා රෝහල් ගතකර ඇතැයි පොලිසිය පැවසීය .\n\n🕒 2026-12-31 20:45\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798752711.151721,
+      "checked_at": 1798755846.1159737,
       "post_id": "6b36c9bce2ea5b48368436a3",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725583952261532946"
+    },
+    "427144ad36c138dbb2bb0276": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 සහ කම්පනයෙන් බැඳුණු රටක් හදමු\n\nසහකම්පනයෙන් බැඳුණු, ලෝකය ඉදිරියේ අභිමානවත් ශ්‍රී ලංකාවක් ගොඩනැඟීමේ උදාර අරමුණින් යුතුව 2027 වසරේ ඉදිරි ගමන තව තවත් ශක්තිමත් කරගන්නට අදිටන් කරගනිමු යැයි අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය නව අවුරුදු සුබ පැතුමින් පවසයි.\n\n🕒 2027-01-01 00:01\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798755850.001518,
+      "post_id": "6b36d608392b2fb2d361b5a5",
+      "provider_status": "error"
+    },
+    "351b0c792e3eaf55dadb9374": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ලොව සැමට සාමය සතුට සපිරි නව වසරක්!!!!\n\nලබන්නා වූ 2027 නව වසර ලෝක වාසී , ශ්‍රී ලංකාව වාසී සියලු දෙනාට, ලංකාදීප පාඨක ඔබ සැමට සාමය සතුට සෞභාග්‍ය සපිරි නව වසරක් වේවයි ලංකාදීප කර්තෘ මණ්ඩලය සුභ පතන්නෙමු.\n\n🕒 2026-12-31 23:59\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798755853.7907903,
+      "post_id": "6b36d60c57624d7ef76df3bf",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -93877,7 +94175,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798743427.1369457,
+      "checked_at": 1798755854.2561717,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -93889,7 +94187,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798743433.574922,
+      "checked_at": 1798755865.5431862,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -99268,34 +99566,73 @@
       "thumbnail": "set"
     },
     "fa4518729e02e14f76f950fa": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798752763.4448647,
+      "checked_at": 1798755876.180119,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "Z4iLSgxBW4Y",
       "submitted_at": 1798752763.2875423,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/Z4iLSgxBW4Y",
+      "thumbnail": "set"
     },
     "63f3262dac852b2d5df45f6f": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798752771.6586602,
+      "checked_at": 1798755880.6075096,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "lI8ueBZc9M0",
       "submitted_at": 1798752771.50734,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/lI8ueBZc9M0",
+      "thumbnail": "set"
+    },
+    "3fb5b301a75172d63dc14900": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798755885.2957675,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "uClcfl3Vk0o",
+      "submitted_at": 1798752779.484555,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/uClcfl3Vk0o",
+      "thumbnail": "set"
+    },
+    "427144ad36c138dbb2bb0276": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798755899.0138588,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Ryx27Bfm0ns",
+      "submitted_at": 1798755898.8064206,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "3fb5b301a75172d63dc14900": {
+    "351b0c792e3eaf55dadb9374": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798752779.6379814,
+      "checked_at": 1798755908.317382,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "uClcfl3Vk0o",
-      "submitted_at": 1798752779.484555,
+      "post_id": "nYVm3MPMyIk",
+      "submitted_at": 1798755908.1140132,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "ab6b1dbceff1843d5d7f1fba": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798755919.3522787,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "CEn1EH_sN_U",
+      "submitted_at": 1798755919.1456423,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"

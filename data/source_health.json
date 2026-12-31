@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798752484.23813,
+  "checked_at": 1798755628.6301916,
   "configured_feeds": 26,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 5
+      "fresh_sinhala": 1
     },
     {
       "source": "ITN News",
@@ -125,7 +125,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 5
+      "fresh_sinhala": 4
     },
     {
       "source": "Lankadeepa Politics",
@@ -165,7 +165,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 1
+      "fresh_sinhala": 0
     },
     {
       "source": "Siyatha Business",
