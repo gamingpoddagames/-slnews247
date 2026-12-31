@@ -46641,7 +46641,8 @@
         "source": "Lankadeepa Business",
         "published": 1798703040
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "e4b3de1035feea4a7e50f8cd": {
       "article": {
@@ -46652,7 +46653,8 @@
         "source": "Siyatha News",
         "published": 1798702407
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "cf2929b46d5722664c36390e": {
       "article": {
@@ -46663,7 +46665,8 @@
         "source": "Neth News",
         "published": 1798702371
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9035c241da6cc6beca09f39f": {
       "article": {
@@ -46674,7 +46677,8 @@
         "source": "Neth News",
         "published": 1798702036
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "937ce4a3592ddf9458e65708": {
       "article": {
@@ -46685,7 +46689,8 @@
         "source": "Neth News",
         "published": 1798701877
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "f4484c77e7b135c82a82e120": {
       "article": {
@@ -46696,7 +46701,8 @@
         "source": "Neth News",
         "published": 1798701766
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "45c62a63ebb1a0132f0be4ba": {
       "article": {
@@ -46707,7 +46713,8 @@
         "source": "Neth News",
         "published": 1798700855
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "3ede4c70f04598776c1249a9": {
       "article": {
@@ -46718,7 +46725,8 @@
         "source": "Lankadeepa Business",
         "published": 1798700820
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "cdf90b821197d7d20bde4f84": {
       "article": {
@@ -46729,7 +46737,8 @@
         "source": "Siyatha News",
         "published": 1798700802
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "03b5ccc5042e6a4ef6a1a7c9": {
       "article": {
@@ -46740,7 +46749,8 @@
         "source": "Lankadeepa Business",
         "published": 1798700580
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "af952071837bdefd8311a3e1": {
       "article": {
@@ -46751,7 +46761,8 @@
         "source": "Siyatha News",
         "published": 1798700159
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "c7c186f2d2ff8834c4d44cdf": {
       "article": {
@@ -46762,7 +46773,8 @@
         "source": "Neth News",
         "published": 1798699885
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "29549975caeb7a3fb8611185": {
       "article": {
@@ -46773,7 +46785,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798699860
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "9ad9ac5bf538c7cdfa1cc986": {
       "article": {
@@ -46784,7 +46797,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798699260
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "536a7bc67227a54ec464d7c0": {
       "article": {
@@ -46795,7 +46809,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798698780
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "75130c093601a0ea6cda5714": {
       "article": {
@@ -46805,6 +46820,334 @@
         "link": "https://www.lankadeepa.lk/business/ප්‍රථම-කොරල්-සංරක්ෂණ-මධ්‍යස්ථානය-නිලාවේලියේදී/9-702924",
         "source": "Lankadeepa Business",
         "published": 1798696620
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "1512230be98bad17b82ff34c": {
+      "article": {
+        "id": "1512230be98bad17b82ff34c",
+        "title_si": "දෙසැම්බර් උද්ධමනය සියයට 9.0 ට අඩුවේ",
+        "summary_si": "කොළඹ පාරිභෝගික මිල දර්ශකය අනුව ගණනය කළ උද්ධමන අනුපාතය 2026 දෙසැම්බර් මාසයේ දී සියයට 9. 0 ක් දක්වා සුළු වශයෙන් අඩු වී ඇත. එය 2026 නොවැම්බර් මාසයේ දී සියයට 9. 4 ක් ලෙස වාර්තා වී තිබුණි. 2026 දෙසැම්බර් මාසයේ දී ආහාර කාණ්ඩයේ උද්ධමන අනුපාතය සියයට 9.",
+        "link": "https://www.divaina.lk/breaking-news/124272",
+        "source": "Divaina",
+        "published": 1798714100
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3917",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134057461318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "6fd8f1f1597eee044ca66e9b": {
+      "article": {
+        "id": "6fd8f1f1597eee044ca66e9b",
+        "title_si": "දිවංගත මිලීනා සුමතිපාල සිහිකරමින් සංවිධානය කෙරුණු සිසු දිරිය ශිෂ්‍යත්ව ප්‍රදානෝත්සවය (VIDEO)",
+        "summary_si": "දිවංගත මිලිනා සුමතිපාල සිහිකරමින් සංවිධාන කරන සිසු දිරිය ශිෂ්‍යත්ව වැඩසටහන කොළඹදී පැවැත්වුණා. ඒ කලාකරුවන් ඇතුළු ආරාධිතයන් රැසකගේ සහභාගීත්වයෙනුයි.",
+        "link": "https://siyathanews.lk/archives/175945",
+        "source": "Siyatha News",
+        "published": 1798710862
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3918",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134057551318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "b5d189c58d6838c73a599677": {
+      "article": {
+        "id": "b5d189c58d6838c73a599677",
+        "title_si": "නව වසර උදාවට තවත් හෝරා කිහිපයයි – රට පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙළක් (VIDEO)",
+        "summary_si": "2027 නව වසර උදාවීමට ඇත්තේ තවත් හෝරා කිහිපයක් පමණයි. නව වසරේ උදාව වෙනුවෙන් දිවයින පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙලක් ක්‍රියාත්මක බවයි පොලීසිය පවසන්නේ. මේ අතර “ජී. එච්. ආර්. ග්ලෝබල්” සියත 31 රෑ සංගීත රාත්‍රිය, අද රාත්‍රී 09 සිට ඔබ වෙත ගෙන ඒමට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175940",
+        "source": "Siyatha News",
+        "published": 1798710551
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3919",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134057623318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f8308f0567b3410d5353d784": {
+      "article": {
+        "id": "f8308f0567b3410d5353d784",
+        "title_si": "ඉන්දියන් සාගරයේ භූකම්පනයෙන් ශ්‍රී ලංකාවට අවදානමක් නැහැ (VIDEO)",
+        "summary_si": "ඉන්දියන් සාගරයේ ජාවා දූපත් ආසන්න මුහුදේ සිදුවූ ප්‍රබල භූ කම්පනයෙන්, ශ්‍රී ලංකාවට බලපෑමක් නැති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. අද පෙරවරුවේ ඉන්දුනීසියාව ආසන්නයේ සිදු වූ මෙම භූ කම්පනය සටහන් වූයේ රික්ටර් පරිමාණයේ ඒකක 6 ක් ලෙසයි. කෙසේ වෙතත් මෙම භූ කම්පනය සිදු වූ මොහොතේදී එහි අගය ලෙස සටහන්ව තිබුණේ 6.",
+        "link": "https://siyathanews.lk/archives/175937",
+        "source": "Siyatha News",
+        "published": 1798710243
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3920",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134057791318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f39a2d0f12961fef13ffdd28": {
+      "article": {
+        "id": "f39a2d0f12961fef13ffdd28",
+        "title_si": "රන්ජන් ජයලාල් ඉල්ලා අස්වීම පිටිපස්සේ තියෙන්නේ වෙන කතාවක්",
+        "summary_si": "කඩුවෙල නගරාධිපති රංජන් ජයලාල් මහතා නගරාධිපති ධුරයෙන් ඉල්ලා අස්වීම පිටුපස ඇත්තේ දූෂණ විරෝධී ක්‍රියාමාර්ගයක් නොව බරපතල පෞද්ගලික හේතුවක් සහ ආණ්ඩුවේ අභ්‍යන්තර අර්බුදයක් බව සමගි වෘත්තිය දේශකවරුන්ගේ සංගමයේ කොළඹ දිස්ත්‍රික් කැඳවුම්කරු රවී අමරසිංහ මහතා සමගි ජන බලවේග ප්‍රධාන කාර්යාලයේ අද (31) පැවැති මාධ්‍ය හමුවේදී පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රන්ජන්-ජයලාල්-ඉල්ලා-අස්වීම-පිටිපස්සේ-තියෙන්නේ-වෙන-කතාවක්/1-702955",
+        "source": "Lankadeepa Latest",
+        "published": 1798710180
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3921",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134057887318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "4c3217b7c6f6a2ab387b7af4": {
+      "article": {
+        "id": "4c3217b7c6f6a2ab387b7af4",
+        "title_si": "ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා කිරුළු ද්විත්වයම ගුවන් හමුදාවට",
+        "summary_si": "14 වැනි ආරක්ෂක සේවා ක්‍රීඩා උළෙලට සමගාමීව පැවැති 2026/2027 ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා ශූරතා දෙකම දිනා ගැනීමට ශ්‍රී ලංකා ගුවන් හමුදා කණ්ඩායම් සමත්ව තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175934",
+        "source": "Siyatha News",
+        "published": 1798709795
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3922",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134058019318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "b56ad1cb8450bed931f9092c": {
+      "article": {
+        "id": "b56ad1cb8450bed931f9092c",
+        "title_si": "තේ කර්මාන්තය පල්ලම් බසී",
+        "summary_si": "2025 වසරට සාපේක්ෂව 2026 වසර ලංකා තේ කර්මාන්තයට වඩාත් අභියෝගාත්මක වසරක් වූ බවත්, එම අභියෝග ජයගනිමින් එළැඹෙන 2027 වසරේදීවත් ලංකා තේ කර්මාන්තය රැක ගැනීමට කටයුතු කළ යුතුව තිබෙන බව තේ තැරැව්කාර ආයතනයක් වන Forbes and Walkers පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/තේ-කර්මාන්තය-පල්ලම්-බසී/9-702953",
+        "source": "Lankadeepa Business",
+        "published": 1798709280
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3923",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134058127318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "ce02d7fda08e46f50b740b6e": {
+      "article": {
+        "id": "ce02d7fda08e46f50b740b6e",
+        "title_si": "නව ගුවන් හමුදාපති නිල වශයෙන් රාජකාරි අරඹයි",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාවේ නව ගුවන් හමුදාපති ලෙස පත්වූ එයාර් මාර්ෂල් ලසිත සුමනවීර මහතා නිල වශයෙන් රාජකාරි භාරගැනීම අද (31) ගුවන් හමුදා මූලස්ථානයේදී සිදු කෙරුණා. එහිදී හිටපු ගුවන් හමුදාපතිවරයා විසින් නව ගුවන් හමුදාපතිවරයා වෙත සංකේතාත්මක යෂ්ටිය භාරදෙනු ලැබුවා.",
+        "link": "https://siyathanews.lk/archives/175931",
+        "source": "Siyatha News",
+        "published": 1798709143
+      },
+      "receipts": {
+        "telegram": {
+          "id": "3924",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134058205318605",
+          "at": 1798714213.3040652,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9284158f039cb5df484d2c44": {
+      "article": {
+        "id": "9284158f039cb5df484d2c44",
+        "title_si": "නොවැම්බරයේදී ලියාපදිංචි කළ මෝටර් රථවලින් සියයට 98ක්ම ජපානයේ භාවිත කළ ඒවා",
+        "summary_si": "නොවැම්බර් මාසයේදී මෙරට ලියාපදිංචි කළ භාවිත කළ (pre-owned) මගී මෝටර් රථ 1,978ක් අතරින් ආසන්න වශයෙන් සියයට 98 ක්ම ජපානයෙන් ආනයනය කළ රථ බව වාර්තා වේ.",
+        "link": "https://www.lankadeepa.lk/business/නොවැම්බරයේදී-ලියාපදිංචි-කළ-මෝටර්-රථවලින්-සියයට-98ක්ම-ජපානයේ-භාවිත-කළ-ඒවා/9-702952",
+        "source": "Lankadeepa Business",
+        "published": 1798709100
+      },
+      "receipts": {}
+    },
+    "2d4dd84036de7b386daefca9": {
+      "article": {
+        "id": "2d4dd84036de7b386daefca9",
+        "title_si": "කුළුබඩු අපනයන ආදායම සියයට 66.88 කින් ඉහළට",
+        "summary_si": "2026 නොවැම්බර් මාසයේදී මෙරට කුළුබඩු, සගන්ධ තෙල් (Essential Oils) සහ ඔලියෝරෙසින් (Oleoresins) අපනයන ආදායම එක්සත් ජනපද ඩොලර් මිලියන 62. 53 ක් ලෙස සටහන්ව තිබේ. ඒ අනුව මෙය 2025 නොවැම්බර් වාර්තා වූ ඩොලර් මිලියන 37. 47ක ආදායමට සාපේක්ෂව සියයට 66. 88ක කැපී පෙනෙන වර්ධනයක් බව අපනයන සංවර්ධන මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/කුළුබඩු-අපනයන-ආදායම-සියයට--66-88-කින්-ඉහළට/9-702951",
+        "source": "Lankadeepa Business",
+        "published": 1798708980
+      },
+      "receipts": {}
+    },
+    "508765f402f224a0f8496f1b": {
+      "article": {
+        "id": "508765f402f224a0f8496f1b",
+        "title_si": "දෙසැම්බරයේ දින 13කදී 10,000 ඉක්මවූ දෛනික සංචාරක පැමිණීමක්",
+        "summary_si": "දෙසැම්බරයේ ගත වූ මුල් දින 27න් දින 13කදීම 10,000කට අධික දෛනික සංචාරක පැමිණීමක් සටහන්ව තිබෙන බව සංචාරක සංවර්ධන අධිකාරිය නිකුත් කළ ආසන්නතම දත්ත වාර්තාවේ සටහන්ව තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/දෙසැම්බරයේ-දින-13කදී-10-000-ඉක්මවූ-දෛනික-සංචාරක-පැමිණීමක්/9-702950",
+        "source": "Lankadeepa Business",
+        "published": 1798708860
+      },
+      "receipts": {}
+    },
+    "ad3969167c4d4bbb0b03cd9c": {
+      "article": {
+        "id": "ad3969167c4d4bbb0b03cd9c",
+        "title_si": "අඹුසැමි යුවළ පැහැරගෙන ගොස් මරා දමලා",
+        "summary_si": "​මැදවච්චිය, ඉහළ තම්මැන්නාව ප්‍රදේශයේ පදිංචිව සිටි විශ්‍රාමික පොලිස් සැරයන්වරයකු සහ ඔහුගේ බිරිඳ, සුදු වෑන් රථයකින් මැදවච්චිය කිරිගල් වැව ප්‍රදේශයට පැහැරගෙන ගොස් පහරදී ඝාතනය කර, එම මළ සිරුරු කිරිගල්වැව වැව්රක්ෂිතය අසල තිබියදී සොයා ගත් බව මැදවච්චිය පොලිසිය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/අඹුසැමි-යුවළ-පැහැරගෙන-ගොස්-මරා-දමලා/1-702954",
+        "source": "Lankadeepa Latest",
+        "published": 1798708680
+      },
+      "receipts": {}
+    },
+    "c9facab7fda3cf84ed598bb2": {
+      "article": {
+        "id": "c9facab7fda3cf84ed598bb2",
+        "title_si": "මෙට්‍රෝ බස් මෙහෙයුම් - පාලන මධ්‍යස්ථානය විවෘත කෙරේ",
+        "summary_si": "මෙට්‍රෝ නාගරික සුඛෝපභෝගී බස් රථ සේවාවේ මෙහෙයුම් හා පාලන මධ්‍යස්ථානය ඊයේ (30) තලංගම මෙට්‍රෝ බස් ඩිපෝ අංගනයේ කාර්යාල පරිශ්‍රයේදී ප්‍රවාහන, මහමාර්ග සහ නාගරික සංවර්ධන අමාත්‍ය බිමල් රත්නායක මහතා අතින් විවෘත කෙරිණි.",
+        "link": "https://www.lankadeepa.lk/business/මෙට්‍රෝ-බස්-මෙහෙයුම්---පාලන-මධ්‍යස්ථානය-විවෘත-කෙරේ/9-702949",
+        "source": "Lankadeepa Business",
+        "published": 1798708620
+      },
+      "receipts": {}
+    },
+    "4006edd270df6738e9b5cade": {
+      "article": {
+        "id": "4006edd270df6738e9b5cade",
+        "title_si": "තෙවැනි කාර්තුවේදී ලැයිස්තුගත සමාගම්වල ඉපැයීම් රු. බි. 163 ඉක්මවයි",
+        "summary_si": "2026 සැප්තැම්බර් මාසයෙන් අවසන් වූ තෙවැනි කාර්තුවේදී කොළඹ කොටස් වෙළෙඳපොළේ ලැයිස්තුගත සමාගම්වල සමස්ත ඉපැයීම් රුපියල් බිලියන 163. 5ක් ලෙස වාර්තා වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/business/තෙවැනි-කාර්තුවේදී-ලැයිස්තුගත-සමාගම්වල-ඉපැයීම්-රු--බි--163-ඉක්මවයි/9-702948",
+        "source": "Lankadeepa Business",
+        "published": 1798708560
+      },
+      "receipts": {}
+    },
+    "a7dc8e5016f1ebebca832b09": {
+      "article": {
+        "id": "a7dc8e5016f1ebebca832b09",
+        "title_si": "වසර තුළ බොරතෙල් මිල සියයට 43කින් ඉහළට",
+        "summary_si": "2026 වසර තුළදී ලෝක වෙළෙඳ පොළේ බ්‍රෙන්ට් බොරතෙල් බැරලයක මිල සියයට 40ත් සියයට 47ත් අතර ප්‍රතිශතයකින් ඉහළ ගොස් ඇතැයි වෙළෙඳ පොළ ආරංචි මාර්ග පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වසර-තුළ-බොරතෙල්-මිල-සියයට-43කින්-ඉහළට/9-702947",
+        "source": "Lankadeepa Business",
+        "published": 1798708440
+      },
+      "receipts": {}
+    },
+    "942adfed4be79eca00cfae3e": {
+      "article": {
+        "id": "942adfed4be79eca00cfae3e",
+        "title_si": "වියළි මිරිස් කිලෝවක් සියයට 167.7කින් ඉහළ නැගලා",
+        "summary_si": "දෙසැම්බර් මාසයේ සිව්වැනි සතිය වනවිට මෙරට වෙළෙඳපොළේ වියළි මිරිස් කිලෝවක මිල රුපියල් 2600ත් රුපියල් 3000ත් අතර පරාසයක පැවැති බව කොළඹ නගරයේ වෙළෙඳපොළ දත්ත පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/වියළි-මිරිස්-කිලෝවක්-සියයට-167-7කින්-ඉහළ-නැගලා/9-702946",
+        "source": "Lankadeepa Business",
+        "published": 1798708260
+      },
+      "receipts": {}
+    },
+    "5d69d08ae7fa78266dbd731b": {
+      "article": {
+        "id": "5d69d08ae7fa78266dbd731b",
+        "title_si": "ලාබම වරාය බවට පළ වන වාර්තා හම්බන්තොට වරාය ප්‍රතික්ෂේප කරයි",
+        "summary_si": "හම්බන්තොට ජාත්‍යන්තර වරාය (HIP) ජාත්‍යන්තර වරාය 14ක් අතුරින් අඩුම ආනයන බහාලුම් බදු ගාස්තුව සහිත වරායක් බවත්, ඒ අනුව අනෙකුත් ජාත්‍යන්තර බහාලුම් වරායන් සඳහා අඩු පිරිවැය විකල්පයක් ලෙස එම වරාය හඳුන්වමින් ජාත්‍යන්තර මාධ්‍යයක පළ කර ඇති වාර්තාව ප්‍රතික්ෂේප කරන බව එම වරාය සමාගම (HIPG) පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ලාබම-වරාය-බවට-පළ-වන-වාර්තා-හම්බන්තොට-වරාය-ප්‍රතික්ෂේප-කරයි/9-702945",
+        "source": "Lankadeepa Business",
+        "published": 1798708080
+      },
+      "receipts": {}
+    },
+    "b4ee83179c333946ba10bbad": {
+      "article": {
+        "id": "b4ee83179c333946ba10bbad",
+        "title_si": "මගී ප්‍රවාහන ඩ්‍රෝන සේවා අනුමත කළ දකුණු ආසියාවේ පළමු රට ශ්‍රී ලංකාව",
+        "summary_si": "මෙරට තුළ මගී ප්‍රවාහන ඩ්‍රෝන සේවා ක්‍රියාත්මක කිරිම සඳහා වන ගුවන් මෙහෙයුම් සහතිකය චීනයේ eVTOL ගුවන් යානා නිෂ්පාදන සමාගමක් වන EHang සමාගම වෙත නිල වශයෙන් පිරිනැමීමට ශ්‍රී ලංකා සිවිල් ගුවන් සේවා අධිකාරිය ඊයේ (30) පියවර ගෙන තිබේ. ඒ අනුව දකුණු ආසියාවේ මගී ප්‍රවාහන ඩ්‍රෝන සේවා ක්‍රියාත්මක කිරීම සඳහා අවසර ලබා දුන් පළමු රට බවට ශ්‍රී ලංකාව පත්ව ඇත.",
+        "link": "https://www.lankadeepa.lk/business/මගී-ප්‍රවාහන-ඩ්‍රෝන-සේවා-අනුමත-කළ--දකුණු-ආසියාවේ-පළමු-රට-ශ්‍රී-ලංකාව/9-702944",
+        "source": "Lankadeepa Business",
+        "published": 1798708020
+      },
+      "receipts": {}
+    },
+    "5ad94f58fa1e4ea69f7abde7": {
+      "article": {
+        "id": "5ad94f58fa1e4ea69f7abde7",
+        "title_si": "උඩපුස්සැල්ලාව ප්ලාන්ටේෂන්ස් සතු ටී ස්මෝල්හෝල්ඩර් ෆැක්ටරීස් කොටස් හිමිකම ඉහළට",
+        "summary_si": "උඩපුස්සැල්ලාව ප්ලාන්ටේෂන්ස් පී. එල්. සී සමාගම විසින් ටී ස්මෝල්හෝල්ඩර් ෆැක්ටරීස් පී. එල්. සී සමාගමේ සාමාන්‍ය ඡන්ද බලය හිමි කොටස් 1,971,082 ක් මිලදී ගෙන ඇතැයි පවසයි. මෙය සමස්ත ඡන්ද හිමි කොටස් අතරින් සියයට 6. 57 ක ප්‍රතිශතයකි.",
+        "link": "https://www.lankadeepa.lk/business/උඩපුස්සැල්ලාව-ප්ලාන්ටේෂන්ස්-සතු-ටී-ස්මෝල්හෝල්ඩර්-ෆැක්ටරීස්-කොටස්-හිමිකම-ඉහළට/9-702943",
+        "source": "Lankadeepa Business",
+        "published": 1798707840
+      },
+      "receipts": {}
+    },
+    "e0020695c13547f1f1efa416": {
+      "article": {
+        "id": "e0020695c13547f1f1efa416",
+        "title_si": "හෝමාගම නිවසකින් අයිස් කිලෝ 189ක් – පැය 24ක් තුළ වෙඩි තැබීම් 2ක් (VIDEO)",
+        "summary_si": "හෝමාගම නිවසක තිබී අයිස් බවට සැක මත්ද්‍රව්‍ය කිලෝ 189 ක පමණ ප්‍රමාණයක් සොයා ගෙන තිබෙනවා. එක් සැකකරුවෙකු අත්අඩංගුවට ගෙන ඇති අතර, මේ සම්බන්ධයෙන් පුළුල් විමර්ශන ක්‍රියාත්මකයි. මේ අතර ඊයේ රාත්‍රියේ ප්‍රදේශ දෙකක සිදු වූ වෙඩි තැබීම් වලින් කාන්තාවක ජීවිතක්ෂයට පත් වුණා.",
+        "link": "https://siyathanews.lk/archives/175924",
+        "source": "Siyatha News",
+        "published": 1798707106
+      },
+      "receipts": {}
+    },
+    "7b73447c846a450452892d3e": {
+      "article": {
+        "id": "7b73447c846a450452892d3e",
+        "title_si": "ලබන වසරේ මුල් මාස හයට ජල ගාස්තු වැඩිවීමක් නෑ",
+        "summary_si": "2027 වසරේ මුල් මාස 6 සඳහා ජල ගාස්තු සංශෝධනයක් සිදු නොකරන බව ජාතික ජල සම්පාදන හා ජලාපවහන මණ්ඩලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ලබන-වසරේ-මුල්-මාස-හයට-ජල-ගාස්තු-වැඩිවීමක්-නෑ/1-702941",
+        "source": "Lankadeepa Latest",
+        "published": 1798707060
       },
       "receipts": {}
     }
@@ -46828,7 +47171,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798706079.5120919,
+  "last_scan_at": 1798714213.3040652,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -77357,6 +77700,140 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "1512230be98bad17b82ff34c": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "1512230be98bad17b82ff34c",
+        "title_si": "දෙසැම්බර් උද්ධමනය සියයට 9.0 ට අඩුවේ",
+        "summary_si": "කොළඹ පාරිභෝගික මිල දර්ශකය අනුව ගණනය කළ උද්ධමන අනුපාතය 2026 දෙසැම්බර් මාසයේ දී සියයට 9. 0 ක් දක්වා සුළු වශයෙන් අඩු වී ඇත. එය 2026 නොවැම්බර් මාසයේ දී සියයට 9. 4 ක් ලෙස වාර්තා වී තිබුණි. 2026 දෙසැම්බර් මාසයේ දී ආහාර කාණ්ඩයේ උද්ධමන අනුපාතය සියයට 9.",
+        "link": "https://www.divaina.lk/breaking-news/124272",
+        "source": "Divaina",
+        "published": 1798714100
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798714213.3040652,
+      "facebook_receipt": {
+        "id": "2308513309715955",
+        "story_accepted": true,
+        "at": 1798714213.3040652
+      }
+    },
+    "6fd8f1f1597eee044ca66e9b": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "6fd8f1f1597eee044ca66e9b",
+        "title_si": "දිවංගත මිලීනා සුමතිපාල සිහිකරමින් සංවිධානය කෙරුණු සිසු දිරිය ශිෂ්‍යත්ව ප්‍රදානෝත්සවය (VIDEO)",
+        "summary_si": "දිවංගත මිලිනා සුමතිපාල සිහිකරමින් සංවිධාන කරන සිසු දිරිය ශිෂ්‍යත්ව වැඩසටහන කොළඹදී පැවැත්වුණා. ඒ කලාකරුවන් ඇතුළු ආරාධිතයන් රැසකගේ සහභාගීත්වයෙනුයි.",
+        "link": "https://siyathanews.lk/archives/175945",
+        "source": "Siyatha News",
+        "published": 1798710862
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798714213.3040652,
+      "facebook_receipt": {
+        "id": "1758634352634982",
+        "story_accepted": true,
+        "at": 1798714213.3040652
+      }
+    },
+    "b5d189c58d6838c73a599677": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "b5d189c58d6838c73a599677",
+        "title_si": "නව වසර උදාවට තවත් හෝරා කිහිපයයි – රට පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙළක් (VIDEO)",
+        "summary_si": "2027 නව වසර උදාවීමට ඇත්තේ තවත් හෝරා කිහිපයක් පමණයි. නව වසරේ උදාව වෙනුවෙන් දිවයින පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙලක් ක්‍රියාත්මක බවයි පොලීසිය පවසන්නේ. මේ අතර “ජී. එච්. ආර්. ග්ලෝබල්” සියත 31 රෑ සංගීත රාත්‍රිය, අද රාත්‍රී 09 සිට ඔබ වෙත ගෙන ඒමට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175940",
+        "source": "Siyatha News",
+        "published": 1798710551
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798714213.3040652,
+      "facebook_receipt": {
+        "id": "2730623414053725",
+        "story_accepted": true,
+        "at": 1798714213.3040652
+      }
+    },
+    "f8308f0567b3410d5353d784": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "f8308f0567b3410d5353d784",
+        "title_si": "ඉන්දියන් සාගරයේ භූකම්පනයෙන් ශ්‍රී ලංකාවට අවදානමක් නැහැ (VIDEO)",
+        "summary_si": "ඉන්දියන් සාගරයේ ජාවා දූපත් ආසන්න මුහුදේ සිදුවූ ප්‍රබල භූ කම්පනයෙන්, ශ්‍රී ලංකාවට බලපෑමක් නැති බව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසනවා. අද පෙරවරුවේ ඉන්දුනීසියාව ආසන්නයේ සිදු වූ මෙම භූ කම්පනය සටහන් වූයේ රික්ටර් පරිමාණයේ ඒකක 6 ක් ලෙසයි. කෙසේ වෙතත් මෙම භූ කම්පනය සිදු වූ මොහොතේදී එහි අගය ලෙස සටහන්ව තිබුණේ 6.",
+        "link": "https://siyathanews.lk/archives/175937",
+        "source": "Siyatha News",
+        "published": 1798710243
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f39a2d0f12961fef13ffdd28": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "f39a2d0f12961fef13ffdd28",
+        "title_si": "රන්ජන් ජයලාල් ඉල්ලා අස්වීම පිටිපස්සේ තියෙන්නේ වෙන කතාවක්",
+        "summary_si": "කඩුවෙල නගරාධිපති රංජන් ජයලාල් මහතා නගරාධිපති ධුරයෙන් ඉල්ලා අස්වීම පිටුපස ඇත්තේ දූෂණ විරෝධී ක්‍රියාමාර්ගයක් නොව බරපතල පෞද්ගලික හේතුවක් සහ ආණ්ඩුවේ අභ්‍යන්තර අර්බුදයක් බව සමගි වෘත්තිය දේශකවරුන්ගේ සංගමයේ කොළඹ දිස්ත්‍රික් කැඳවුම්කරු රවී අමරසිංහ මහතා සමගි ජන බලවේග ප්‍රධාන කාර්යාලයේ අද (31) පැවැති මාධ්‍ය හමුවේදී පැවැසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/රන්ජන්-ජයලාල්-ඉල්ලා-අස්වීම-පිටිපස්සේ-තියෙන්නේ-වෙන-කතාවක්/1-702955",
+        "source": "Lankadeepa Latest",
+        "published": 1798710180
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "4c3217b7c6f6a2ab387b7af4": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "4c3217b7c6f6a2ab387b7af4",
+        "title_si": "ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා කිරුළු ද්විත්වයම ගුවන් හමුදාවට",
+        "summary_si": "14 වැනි ආරක්ෂක සේවා ක්‍රීඩා උළෙලට සමගාමීව පැවැති 2026/2027 ආරක්ෂක සේවා මල්ලවපොර ශූරතාවලියේ පිරිමි සහ කාන්තා ශූරතා දෙකම දිනා ගැනීමට ශ්‍රී ලංකා ගුවන් හමුදා කණ්ඩායම් සමත්ව තිබෙනවා.",
+        "link": "https://siyathanews.lk/archives/175934",
+        "source": "Siyatha News",
+        "published": 1798709795
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b56ad1cb8450bed931f9092c": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "b56ad1cb8450bed931f9092c",
+        "title_si": "තේ කර්මාන්තය පල්ලම් බසී",
+        "summary_si": "2025 වසරට සාපේක්ෂව 2026 වසර ලංකා තේ කර්මාන්තයට වඩාත් අභියෝගාත්මක වසරක් වූ බවත්, එම අභියෝග ජයගනිමින් එළැඹෙන 2027 වසරේදීවත් ලංකා තේ කර්මාන්තය රැක ගැනීමට කටයුතු කළ යුතුව තිබෙන බව තේ තැරැව්කාර ආයතනයක් වන Forbes and Walkers පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/තේ-කර්මාන්තය-පල්ලම්-බසී/9-702953",
+        "source": "Lankadeepa Business",
+        "published": 1798709280
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ce02d7fda08e46f50b740b6e": {
+      "at": 1798714213.3040652,
+      "article": {
+        "id": "ce02d7fda08e46f50b740b6e",
+        "title_si": "නව ගුවන් හමුදාපති නිල වශයෙන් රාජකාරි අරඹයි",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාවේ නව ගුවන් හමුදාපති ලෙස පත්වූ එයාර් මාර්ෂල් ලසිත සුමනවීර මහතා නිල වශයෙන් රාජකාරි භාරගැනීම අද (31) ගුවන් හමුදා මූලස්ථානයේදී සිදු කෙරුණා. එහිදී හිටපු ගුවන් හමුදාපතිවරයා විසින් නව ගුවන් හමුදාපතිවරයා වෙත සංකේතාත්මක යෂ්ටිය භාරදෙනු ලැබුවා.",
+        "link": "https://siyathanews.lk/archives/175931",
+        "source": "Siyatha News",
+        "published": 1798709143
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -87554,6 +88031,42 @@
       },
       "status": "queued",
       "queued_at": 1798706079.5120919
+    },
+    "1512230be98bad17b82ff34c": {
+      "article": {
+        "id": "1512230be98bad17b82ff34c",
+        "title_si": "දෙසැම්බර් උද්ධමනය සියයට 9.0 ට අඩුවේ",
+        "summary_si": "කොළඹ පාරිභෝගික මිල දර්ශකය අනුව ගණනය කළ උද්ධමන අනුපාතය 2026 දෙසැම්බර් මාසයේ දී සියයට 9. 0 ක් දක්වා සුළු වශයෙන් අඩු වී ඇත. එය 2026 නොවැම්බර් මාසයේ දී සියයට 9. 4 ක් ලෙස වාර්තා වී තිබුණි. 2026 දෙසැම්බර් මාසයේ දී ආහාර කාණ්ඩයේ උද්ධමන අනුපාතය සියයට 9.",
+        "link": "https://www.divaina.lk/breaking-news/124272",
+        "source": "Divaina",
+        "published": 1798714100
+      },
+      "status": "queued",
+      "queued_at": 1798714213.3040652
+    },
+    "6fd8f1f1597eee044ca66e9b": {
+      "article": {
+        "id": "6fd8f1f1597eee044ca66e9b",
+        "title_si": "දිවංගත මිලීනා සුමතිපාල සිහිකරමින් සංවිධානය කෙරුණු සිසු දිරිය ශිෂ්‍යත්ව ප්‍රදානෝත්සවය (VIDEO)",
+        "summary_si": "දිවංගත මිලිනා සුමතිපාල සිහිකරමින් සංවිධාන කරන සිසු දිරිය ශිෂ්‍යත්ව වැඩසටහන කොළඹදී පැවැත්වුණා. ඒ කලාකරුවන් ඇතුළු ආරාධිතයන් රැසකගේ සහභාගීත්වයෙනුයි.",
+        "link": "https://siyathanews.lk/archives/175945",
+        "source": "Siyatha News",
+        "published": 1798710862
+      },
+      "status": "queued",
+      "queued_at": 1798714213.3040652
+    },
+    "b5d189c58d6838c73a599677": {
+      "article": {
+        "id": "b5d189c58d6838c73a599677",
+        "title_si": "නව වසර උදාවට තවත් හෝරා කිහිපයයි – රට පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙළක් (VIDEO)",
+        "summary_si": "2027 නව වසර උදාවීමට ඇත්තේ තවත් හෝරා කිහිපයක් පමණයි. නව වසරේ උදාව වෙනුවෙන් දිවයින පුරා විශේෂ ආරක්ෂක සහ රථවාහන වැඩපිළිවෙලක් ක්‍රියාත්මක බවයි පොලීසිය පවසන්නේ. මේ අතර “ජී. එච්. ආර්. ග්ලෝබල්” සියත 31 රෑ සංගීත රාත්‍රිය, අද රාත්‍රී 09 සිට ඔබ වෙත ගෙන ඒමට අප සූදානම්.",
+        "link": "https://siyathanews.lk/archives/175940",
+        "source": "Siyatha News",
+        "published": 1798710551
+      },
+      "status": "queued",
+      "queued_at": 1798714213.3040652
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -90300,6 +90813,20 @@
       "checked_at": 1798706334.651578,
       "post_id": "6b36149d1ce30ac4b75e33a1",
       "provider_status": "error"
+    },
+    "1512230be98bad17b82ff34c": {
+      "status": "submitted",
+      "caption": "🇱🇰 දෙසැම්බර් උද්ධමනය සියයට 9.0 ට අඩුවේ\n\nකොළඹ පාරිභෝගික මිල දර්ශකය අනුව ගණනය කළ උද්ධමන අනුපාතය 2026 දෙසැම්බර් මාසයේ දී සියයට 9. 0 ක් දක්වා සුළු වශයෙන් අඩු වී ඇත. එය 2026 නොවැම්බර් මාසයේ දී සියයට 9. 4 ක් ලෙස වාර්තා වී තිබුණි. 2026 දෙසැම්බර් මාසයේ දී ආහාර කාණ්ඩයේ උද්ධමන අනුපාතය සියයට 9.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2026-12-31 16:18\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798714424.7779016,
+      "post_id": "6b36342e1ce30ac4b76b1767",
+      "provider_status": "sending"
+    },
+    "6fd8f1f1597eee044ca66e9b": {
+      "status": "submitted",
+      "caption": "🇱🇰 දිවංගත මිලීනා සුමතිපාල සිහිකරමින් සංවිධානය කෙරුණු සිසු දිරිය ශිෂ්‍යත්ව ප්‍රදානෝත්සවය\n\nදිවංගත මිලිනා සුමතිපාල සිහිකරමින් සංවිධාන කරන සිසු දිරිය ශිෂ්‍යත්ව වැඩසටහන කොළඹදී පැවැත්වුණා. ඒ කලාකරුවන් ඇතුළු ආරාධිතයන් රැසකගේ සහභාගීත්වයෙනුයි.\n\nමේ ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2026-12-31 15:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798714437.9156134,
+      "post_id": "6b36343bbb0f54f22dcf95b4",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -90449,7 +90976,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798699951.7012236,
+      "checked_at": 1798714438.3231778,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -91449,7 +91976,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798699991.512102,
+      "checked_at": 1798714444.5911677,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -96579,34 +97106,73 @@
       "thumbnail": "set"
     },
     "84bd23ddb1a1a5a2fbea6ed2": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798706377.8016515,
+      "checked_at": 1798714450.0728157,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "LusIWxOQ7IM",
       "submitted_at": 1798706377.6095493,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/LusIWxOQ7IM",
+      "thumbnail": "set"
     },
     "bbc73c154af983ecc36d0d64": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798706389.1580362,
+      "checked_at": 1798714453.1139483,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "qiEwxArUwoI",
       "submitted_at": 1798706388.9666257,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/qiEwxArUwoI",
+      "thumbnail": "set"
+    },
+    "053e5181012be1b580634802": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798714456.3678281,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "GJyYMPe455A",
+      "submitted_at": 1798706399.329865,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/GJyYMPe455A",
+      "thumbnail": "set"
+    },
+    "1512230be98bad17b82ff34c": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798714469.173633,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "LoUS14nChz4",
+      "submitted_at": 1798714468.9963815,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "053e5181012be1b580634802": {
+    "6fd8f1f1597eee044ca66e9b": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798706399.5238361,
+      "checked_at": 1798714477.761255,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "GJyYMPe455A",
-      "submitted_at": 1798706399.329865,
+      "post_id": "fzNp5p-_vl8",
+      "submitted_at": 1798714477.588208,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "b5d189c58d6838c73a599677": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798714486.9052055,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "6grc_qVMtZw",
+      "submitted_at": 1798714486.7242258,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
