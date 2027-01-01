@@ -49395,7 +49395,18 @@
         "source": "Siyatha News",
         "published": 1798800083
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4107",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134293855318605",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "da39671b12c7a458c32f0a76": {
@@ -49407,7 +49418,18 @@
         "source": "Siyatha News",
         "published": 1798799651
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4108",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134293969318605",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "fd9ed66233883f5934561b63": {
@@ -49488,7 +49510,65 @@
         "source": "Lanka Truth Sinhala",
         "published": 1798795350
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4109",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134294077318605",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7d79dbc23f6a062d1bae151e": {
+      "article": {
+        "id": "7d79dbc23f6a062d1bae151e",
+        "title_si": "කුසල්ට විවේකයක් : විස්සයි20 නායකත්වය පවන්ට",
+        "summary_si": "ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත තරග සංචාරයේ විස්සයි20 තරගාවලියේ නායකත්වයට නවක ක්‍රීඩක පවන් රත්නායක පත්කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුසල්ට-විවේකයක්-:-විස්සයි20-නායකත්වය-පවන්ට/1-703048",
+        "source": "Lankadeepa Latest",
+        "published": 1798817280
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4106",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134293789318605",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "25a38eba8fca0d9e956b8e44": {
+      "article": {
+        "id": "25a38eba8fca0d9e956b8e44",
+        "title_si": "කොළඹ පාකින් ගාස්තු සංශෝධනය අත්හිටුවයි",
+        "summary_si": "කොළඹ මහ නගර සභාව මගින් අද (1) සිට ක්‍රියාත්මක කිරීමට නියමිතව තිබූ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය අත්හිටුවා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-පාකින්-ගාස්තු-සංශෝධනය-අත්හිටුවයි/1-703043",
+        "source": "Lankadeepa Latest",
+        "published": 1798792920
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4110",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134294161318605",
+          "at": 1798819680.5071616,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -49510,7 +49590,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798809423.744884,
+  "last_scan_at": 1798819680.5071616,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -82100,8 +82180,18 @@
         "source": "Lankadeepa Business",
         "published": 1798802100
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798819680.5071616,
+      "facebook_receipt": {
+        "id": "1883597786002747",
+        "story_accepted": true,
+        "at": 1798819680.5071616
+      }
     },
     "121bcfc08a52794af20c54b9": {
       "at": 1798803777.1231449,
@@ -82113,8 +82203,18 @@
         "source": "Lankadeepa Business",
         "published": 1798801980
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798819680.5071616,
+      "facebook_receipt": {
+        "id": "1963674078376032",
+        "story_accepted": true,
+        "at": 1798819680.5071616
+      }
     },
     "f5162e5d7804d5dd2c5581bb": {
       "at": 1798803777.1231449,
@@ -82304,6 +82404,81 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "7d79dbc23f6a062d1bae151e": {
+      "at": 1798819680.5071616,
+      "article": {
+        "id": "7d79dbc23f6a062d1bae151e",
+        "title_si": "කුසල්ට විවේකයක් : විස්සයි20 නායකත්වය පවන්ට",
+        "summary_si": "ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත තරග සංචාරයේ විස්සයි20 තරගාවලියේ නායකත්වයට නවක ක්‍රීඩක පවන් රත්නායක පත්කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුසල්ට-විවේකයක්-:-විස්සයි20-නායකත්වය-පවන්ට/1-703048",
+        "source": "Lankadeepa Latest",
+        "published": 1798817280
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798819680.5071616,
+      "facebook_receipt": {
+        "id": "2444414979693698",
+        "story_accepted": true,
+        "at": 1798819680.5071616
+      }
+    },
+    "2b22b2323e8a2f7e021104ec": {
+      "at": 1798819680.5071616,
+      "article": {
+        "id": "2b22b2323e8a2f7e021104ec",
+        "title_si": "හෝමාගම කුඩු තොගයේ වටිනාකම බිලියන 2ක පනී (VIDEO)",
+        "summary_si": "හෝමාගම ප්‍රදේශයේදී සොයා ගත් අයිස් මත්ද්‍රව්‍ය තොගයේ වටිනාකම රුපියල් බිලියන 02 කට අධික බව වාර්තා වනවා. භාරයට ගත් අයිස් මත්ද්‍රව්‍ය ප්‍රමාණය කිලෝ 186 ක්. මේ අතර මෙරට පළමු වරට සොයා ගත් මල්පෙති නිෂ්පාදනාගාරයට ප්‍රබල මත්ද්‍රව්‍ය ජාවාරම්කරුවෙකු වන ශිරාන් බාසික් මුදල් අයෝජනය කර ඇති බවටයි අනාවරණය වී ඇත්තේ.",
+        "link": "https://siyathanews.lk/archives/175979",
+        "source": "Siyatha News",
+        "published": 1798800083
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "da39671b12c7a458c32f0a76": {
+      "at": 1798819680.5071616,
+      "article": {
+        "id": "da39671b12c7a458c32f0a76",
+        "title_si": "නව වසර පිළිගැනීමට දිවයින පුරා විවිධ සැමරුම් (VIDEO)",
+        "summary_si": "නව වසර පිළිගනිමින් රට පුරා විවිධ උත්සව සහ වැඩසටහන් සංවිධාන කර තිබෙනවා. ඊයේ මධ්‍යම රාත්‍රියෙන් උදාවූ නව වසර පිළිගැනීමට දහස් සංඛ්‍යාත පිරිසක් නගරබද ප්‍රදේශවලට එක්රොක් වී සිටිනු දක්නට ලැබුණා. එමෙන්ම රටටත් ජනතාවටත් ආශිර්වාද එක්කරමින් ආගමික ස්ථාන කේන්ද්‍ර කර ගනිමින්ද විවිධ වැඩසටහන් සංවිධාන කර තිබුණා.",
+        "link": "https://siyathanews.lk/archives/175976",
+        "source": "Siyatha News",
+        "published": 1798799651
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "e7c0e06e37e3d7a9ade22bf4": {
+      "at": 1798819680.5071616,
+      "article": {
+        "id": "e7c0e06e37e3d7a9ade22bf4",
+        "title_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් ඇතුළු ලාංකිකයන් 93ක් මැලේසියාවේදී අත්අඩංගුවට…",
+        "summary_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් කිහිප දෙනෙකු ඇතුළු ශ්‍රී ලාංකිකයන් 93 දෙනෙකු මැලේසියානු පොලිසිය ක්වාලාලාම්පූර් නගරයේදී අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://lankatruth.com/si/?p=208263",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798795350
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "25a38eba8fca0d9e956b8e44": {
+      "at": 1798819680.5071616,
+      "article": {
+        "id": "25a38eba8fca0d9e956b8e44",
+        "title_si": "කොළඹ පාකින් ගාස්තු සංශෝධනය අත්හිටුවයි",
+        "summary_si": "කොළඹ මහ නගර සභාව මගින් අද (1) සිට ක්‍රියාත්මක කිරීමට නියමිතව තිබූ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය අත්හිටුවා තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කොළඹ-පාකින්-ගාස්තු-සංශෝධනය-අත්හිටුවයි/1-703043",
+        "source": "Lankadeepa Latest",
+        "published": 1798792920
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -93171,6 +93346,53 @@
       },
       "status": "queued",
       "queued_at": 1798809423.744884
+    },
+    "3ad2bf2451f259acb0232b81": {
+      "article": {
+        "id": "3ad2bf2451f259acb0232b81",
+        "title_si": "බහලු‍ මිලියන 09ක් හසුරුවා කොළඹ වරායෙන් නව වාර්තාවක්",
+        "summary_si": "කොළඹ වරාය 2026 වසරේ දී බහලු‍ මිලියන 9 ඉක්මවා මෙහෙයවමින් ඓතිහාසික වාර්තාවක් තබා ඇතැයි පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/බහලු‍-මිලියන-09ක්-හසුරුවා-කොළඹ-වරායෙන්-නව-වාර්තාවක්/9-703034",
+        "source": "Lankadeepa Business",
+        "published": 1798802100
+      },
+      "status": "queued",
+      "queued_at": 1798819680.5071616
+    },
+    "121bcfc08a52794af20c54b9": {
+      "article": {
+        "id": "121bcfc08a52794af20c54b9",
+        "title_si": "ඩිජිටල් ගනුදෙනුවල විශ්වසනීයත්වයට නව නීති හඳුන්වාදීමට අවධානය",
+        "summary_si": "රට තුළ ඩිජිටල් ගනුදෙනුවල විශ්වසනීයත්වය ආරක්ෂා කිරීම උදෙසා අවශ්‍ය නීතිමය රාමුව යාවත්කාලීන කිරීම හා නව නීති සම්පාදනය කිරීම කෙරෙහි රජයේ අවධානය යොමුව ඇතැයි ජනාධිපති කාර්යාලය පවසයි.",
+        "link": "https://www.lankadeepa.lk/business/ඩිජිටල්-ගනුදෙනුවල-විශ්වසනීයත්වයට-නව-නීති-හඳුන්වාදීමට-අවධානය/9-703032",
+        "source": "Lankadeepa Business",
+        "published": 1798801980
+      },
+      "status": "queued",
+      "queued_at": 1798819680.5071616
+    },
+    "1554785861ccfaeb95ce545d": {
+      "article": {
+        "id": "1554785861ccfaeb95ce545d",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798809423.744884
+      },
+      "status": "queued",
+      "queued_at": 1798819680.5071616
+    },
+    "7d79dbc23f6a062d1bae151e": {
+      "article": {
+        "id": "7d79dbc23f6a062d1bae151e",
+        "title_si": "කුසල්ට විවේකයක් : විස්සයි20 නායකත්වය පවන්ට",
+        "summary_si": "ශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත තරග සංචාරයේ විස්සයි20 තරගාවලියේ නායකත්වයට නවක ක්‍රීඩක පවන් රත්නායක පත්කර තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කුසල්ට-විවේකයක්-:-විස්සයි20-නායකත්වය-පවන්ට/1-703048",
+        "source": "Lankadeepa Latest",
+        "published": 1798817280
+      },
+      "status": "queued",
+      "queued_at": 1798819680.5071616
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -96170,17 +96392,33 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725804231466257685"
     },
     "fd9ed66233883f5934561b63": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 නාය අවදානමක් නිසා බදුල්ල-මහියංගන පාර වසා දමයි\n\nබදුල්ල මහියංගන ප්‍රධාන මාර්ගය අද (1) පස්වරුවේ සිට වසා දැමු බව මාර්ග සංවර්ධන අධිකාරියේ විධායක ඉංජිනේරු (බදුල්ල) එස්. එස්. හෙන්නායක මහතා පවසයි .\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2027-01-01 18:23\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798809685.0937247,
+      "checked_at": 1798819894.5246284,
       "post_id": "6b37a84a7dc5efb2733afcec",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725828722430872838"
     },
     "f506548c20d0f0618f27f3b9": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 බ්‍රිතාන්‍යයේ දුම් වැටි තහනමක්\n\nමහා බ්‍රිතාන්‍යයේ දුම්කොළ සහ දුම්වැටි සම්බන්ධ නව නීතිය අද (1) සිට ක්‍රියාත්මක විය. ඒ අනුව, 2009 ජනවාරි 1 වැනිදා හෝ ඉන් පසුව උපත ලැබූ කිසිවකුට සිගරට් සහ දුම්කොළ අලෙවි කිරීම තහනම් වෙයි.\n\n🕒 2027-01-01 18:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798809698.1934097,
+      "checked_at": 1798819894.7779489,
       "post_id": "6b37a857392b2fb2d3b30e20",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725828778961734920"
+    },
+    "7d79dbc23f6a062d1bae151e": {
+      "status": "submitted",
+      "caption": "🇱🇰 කුසල්ට විවේකයක් : විස්සයි20 නායකත්වය පවන්ට\n\nශ්‍රී ලංකා කණ්ඩායමේ නවසීලන්ත තරග සංචාරයේ විස්සයි20 තරගාවලියේ නායකත්වයට නවක ක්‍රීඩක පවන් රත්නායක පත්කර තිබේ.\n\nමේ දක්ෂතාව ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-01 20:58\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798819907.7414637,
+      "post_id": "6b37d0394ded4d9c91069388",
+      "provider_status": "sending"
+    },
+    "9602279dd1fe5e53e9cd9ce3": {
+      "status": "submitted",
+      "caption": "🇱🇰 මාතර සමූපාකාර සිද්ධියේ සැකකරුවන් යළි රිමාන්ඩ්\n\nමාතර සමූපාකාර සමිතිවල මූල්‍ය වංචාවට සම්බන්ධයෙන් රිමාන්ඩ් ගතව සිටි හිටපු රාජ්‍ය අමාත්‍ය බුද්ධික පතිරණ හා හිටපු පොලිස් පරීක්ෂකා වරුණි බෝගහවත්ත, ඇතුලු සැකකරුවන් 11දෙනා යළි ලබන 11 දින දක්වා යළි රිමාන්ඩ් බාරයේ තබන්නැයි මාතර ප්‍රධාන මහේස්ත්‍රාත් චතුර දිසානායක මහතා නියෝග කළේය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-01 18:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798819924.602967,
+      "post_id": "6b37d0495871fb99d57e9048",
       "provider_status": "sending"
     }
   },
@@ -96331,7 +96569,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798803985.6563547,
+      "checked_at": 1798819924.9831934,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -97331,7 +97569,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798803996.7815242,
+      "checked_at": 1798819963.1426425,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -103137,15 +103375,17 @@
       "thumbnail": "set"
     },
     "26a12f5ff2d6ae2a37620dad": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798809730.7371693,
+      "checked_at": 1798820014.8666348,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "v4ztX09hduU",
       "submitted_at": 1798804041.0973997,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/v4ztX09hduU",
+      "thumbnail": "set"
     },
     "9189df19a5f24f5e90770ace": {
       "status": "completed",
@@ -103161,34 +103401,73 @@
       "thumbnail": "set"
     },
     "1554785861ccfaeb95ce545d": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798809745.9523792,
+      "checked_at": 1798820024.0916076,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "X7x6PKMBpjU",
       "submitted_at": 1798809745.7889876,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/X7x6PKMBpjU",
+      "thumbnail": "set"
     },
     "f506548c20d0f0618f27f3b9": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798809754.0229764,
+      "checked_at": 1798820030.2073312,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "cDjiI_KTbIE",
       "submitted_at": 1798809753.8305922,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/cDjiI_KTbIE",
+      "thumbnail": "set"
+    },
+    "fd9ed66233883f5934561b63": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798820036.6829357,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "AA69KyUo0-E",
+      "submitted_at": 1798809761.437956,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/AA69KyUo0-E",
+      "thumbnail": "set"
+    },
+    "7d79dbc23f6a062d1bae151e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798820050.555871,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "L8dSQEDCOEI",
+      "submitted_at": 1798820050.4115953,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "fd9ed66233883f5934561b63": {
+    "9602279dd1fe5e53e9cd9ce3": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798809761.6342893,
+      "checked_at": 1798820059.7140667,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "AA69KyUo0-E",
-      "submitted_at": 1798809761.437956,
+      "post_id": "ZpVzmRk_YHs",
+      "submitted_at": 1798820059.5718644,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "3ad2bf2451f259acb0232b81": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798820067.8671622,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "hRFGVBV9-Pg",
+      "submitted_at": 1798820067.6530857,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
