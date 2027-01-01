@@ -46543,7 +46543,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798687800
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4033",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134173327318605",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a75ab6fcb2a4e47c9f9504cd": {
@@ -46555,7 +46566,18 @@
         "source": "Divaina",
         "published": 1798674300
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4034",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134173435318605",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "bbc73c154af983ecc36d0d64": {
@@ -48351,6 +48373,75 @@
         }
       },
       "uncertain": {}
+    },
+    "5fb513f9ac115444265d9b03": {
+      "article": {
+        "id": "5fb513f9ac115444265d9b03",
+        "title_si": "ආගමික ආශිර්වාද මැද ශ්‍රී ලංකාව නව වසර පිළිගනී",
+        "summary_si": "2026 අවසන්ව 2027 නව වසර ඊයේ මැදියම් රැයෙන් උදා වුණා. ශ්‍රී ලාංකිකයන් නව වසර පිළිගත්තේ ආගමික ආශිර්වාද සමගයි. රටපුරා වෙහෙර විහාරස්ථාන රැසක නව වසර පිළිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. හුණුපිටිය ගංගාරාම විහාරස්ථානයේද නව වසර පිලිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. එම අවස්ථාව ආවරණය කළා නෙත් නිවුස් නියෝජිත වසන්තනිරෝෂන්. ”2027 නව වසර උදාව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b6%9c%e0%b6%b8%e0%b7%92%e0%b6%9a-%e0%b6%86%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b7%8a%e0%b7%80%e0%b7%8f%e0%b6%af-%e0%b6%b8%e0%b7%90%e0%b6%af-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798768833
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4030",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134173063318605",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "10e7e5bf480ec1a703c9e1cd": {
+      "article": {
+        "id": "10e7e5bf480ec1a703c9e1cd",
+        "title_si": "කළුතර ගැටුමකින් අයෙක් මරුට:දෙකකට තුවාල",
+        "summary_si": "නව වසර උදාවෙද්දී කළුතර පයාගල ප්‍රදේශයේ දෙපිරිසක් අතර ඇතිවූ ගැටුමකින් පසු තරුණයකු කපා කොටා ඝාතනය කර ඇති බවත් අනෙක් පාර්ශ්වයේ දෙදෙනකු තුවාල ලබා ඇති බවත් පයාගල පොලිසිය සදහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කළුතර-ගැටුමකින්-අයෙක්-මරුට:දෙකකට-තුවාල/1-702987",
+        "source": "Lankadeepa Latest",
+        "published": 1798766640
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4031",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134173159318605",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "article": {
+        "id": "bd31c1b12b95507cb9cd5905",
+        "title_si": "පරිසර බලපත්‍ර නිකුත් කිරීම අද සිට ඔන්ලයින් ක්‍රමයට",
+        "summary_si": "පරිසර බලපත්‍ර නිකුත් කිරීමේ ක්‍රියාවලිය අද (01) සිට මාර්ගගත ක්‍රමයට සිදු කිරීමට නියමිත බව පරිසර අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පරිසර-බලපත්‍ර-නිකුත්-කිරීම-අද-සිට-ඔන්ලයින්-ක්‍රමයට/1-702983",
+        "source": "Lankadeepa Latest",
+        "published": 1798763700
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4032",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134173243318605",
+          "at": 1798769711.6040504,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -48372,7 +48463,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798763531.992716,
+  "last_scan_at": 1798769711.6040504,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -80257,6 +80348,101 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "5fb513f9ac115444265d9b03": {
+      "at": 1798769711.6040504,
+      "article": {
+        "id": "5fb513f9ac115444265d9b03",
+        "title_si": "ආගමික ආශිර්වාද මැද ශ්‍රී ලංකාව නව වසර පිළිගනී",
+        "summary_si": "2026 අවසන්ව 2027 නව වසර ඊයේ මැදියම් රැයෙන් උදා වුණා. ශ්‍රී ලාංකිකයන් නව වසර පිළිගත්තේ ආගමික ආශිර්වාද සමගයි. රටපුරා වෙහෙර විහාරස්ථාන රැසක නව වසර පිළිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. හුණුපිටිය ගංගාරාම විහාරස්ථානයේද නව වසර පිලිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. එම අවස්ථාව ආවරණය කළා නෙත් නිවුස් නියෝජිත වසන්තනිරෝෂන්. ”2027 නව වසර උදාව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b6%9c%e0%b6%b8%e0%b7%92%e0%b6%9a-%e0%b6%86%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b7%8a%e0%b7%80%e0%b7%8f%e0%b6%af-%e0%b6%b8%e0%b7%90%e0%b6%af-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798768833
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798769711.6040504,
+      "facebook_receipt": {
+        "id": "1547471653944997",
+        "story_accepted": true,
+        "at": 1798769711.6040504
+      }
+    },
+    "10e7e5bf480ec1a703c9e1cd": {
+      "at": 1798769711.6040504,
+      "article": {
+        "id": "10e7e5bf480ec1a703c9e1cd",
+        "title_si": "කළුතර ගැටුමකින් අයෙක් මරුට:දෙකකට තුවාල",
+        "summary_si": "නව වසර උදාවෙද්දී කළුතර පයාගල ප්‍රදේශයේ දෙපිරිසක් අතර ඇතිවූ ගැටුමකින් පසු තරුණයකු කපා කොටා ඝාතනය කර ඇති බවත් අනෙක් පාර්ශ්වයේ දෙදෙනකු තුවාල ලබා ඇති බවත් පයාගල පොලිසිය සදහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කළුතර-ගැටුමකින්-අයෙක්-මරුට:දෙකකට-තුවාල/1-702987",
+        "source": "Lankadeepa Latest",
+        "published": 1798766640
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798769711.6040504,
+      "facebook_receipt": {
+        "id": "2222840404978627",
+        "story_accepted": true,
+        "at": 1798769711.6040504
+      }
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "at": 1798769711.6040504,
+      "article": {
+        "id": "bd31c1b12b95507cb9cd5905",
+        "title_si": "පරිසර බලපත්‍ර නිකුත් කිරීම අද සිට ඔන්ලයින් ක්‍රමයට",
+        "summary_si": "පරිසර බලපත්‍ර නිකුත් කිරීමේ ක්‍රියාවලිය අද (01) සිට මාර්ගගත ක්‍රමයට සිදු කිරීමට නියමිත බව පරිසර අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පරිසර-බලපත්‍ර-නිකුත්-කිරීම-අද-සිට-ඔන්ලයින්-ක්‍රමයට/1-702983",
+        "source": "Lankadeepa Latest",
+        "published": 1798763700
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798769711.6040504,
+      "facebook_receipt": {
+        "id": "1205816405528235",
+        "story_accepted": true,
+        "at": 1798769711.6040504
+      }
+    },
+    "198956040b9526fdda87a335": {
+      "at": 1798769711.6040504,
+      "article": {
+        "id": "198956040b9526fdda87a335",
+        "title_si": "බැල්ලපිටිය ඝාතනයේ තොරතුරු හෙළිවෙයි",
+        "summary_si": "හොරණ බැල්ලපිටිය මාහේන ප්‍රදේශයේදී ඉකුත් 19දා වෙඩි තබා පුද්ගලයකු ඝාතනය කිරීමේ සිද්ධියට අදාළව මීට පෙර අත්අඩංගුවට ගත් කාන්තාවගෙන් සිදුකළ ප්‍රශ්න කිරීම්වලදී අනාවරණය වූ තොරතුරු මත ඝාතනයට සම්බන්ධ බවට සැක කෙරෙන තවත් පුද්ගලයන් දෙදෙනකු ත්‍රිරෝද රථයක්ද සමඟ අත්අඩංගුවට ගත් බව හොරණ මූලස්ථාන පොලිසිය කියයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/බැල්ලපිටිය-ඝාතනයේ-තොරතුරු-හෙළිවෙයි/1-702904",
+        "source": "Lankadeepa Latest",
+        "published": 1798687800
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a75ab6fcb2a4e47c9f9504cd": {
+      "at": 1798769711.6040504,
+      "article": {
+        "id": "a75ab6fcb2a4e47c9f9504cd",
+        "title_si": "මත්ද්‍රව්‍ය නිසා තරුණ පරපුර හමුදාවට පොලිසියට එක්වීමේ කැමැත්ත අඩුවෙලා",
+        "summary_si": "ජනාධිපති අනුර කුමාර දිසානායක දකුණු පළාත් පොලිස් නිලධාරී හමුවේ දී පෙන්වා දෙයිවිශාල විදේශ විනිමයක් රටට අහිමි වෙනවා හමුදාව හා පොලිසිය වැනි විනයගරුක වෘත්තීන්ට එක්වීමට තරුණයන් තුළ ඇති කැමැත්ත තරුණ පරපුර මත්ද්‍රව්‍යවලට ගොදුරුවීම නිසා අඩුවන බවත් මත්ද්‍රව්‍ය ජාවාරම මගින් විශාල විදේශ විනිමය ප්‍රමාණයක් ද රටට අහිමි වන බවත් ජනාධිපති අනුර කුමාර දිසානායක මහතා පැවසීය.",
+        "link": "https://www.divaina.lk/main-news/124261",
+        "source": "Divaina",
+        "published": 1798674300
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -90814,6 +91000,53 @@
       },
       "status": "queued",
       "queued_at": 1798763531.992716
+    },
+    "f5b49fc2e9ca6cccb897f0e6": {
+      "article": {
+        "id": "f5b49fc2e9ca6cccb897f0e6",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798763531.992716
+      },
+      "status": "queued",
+      "queued_at": 1798769711.6040504
+    },
+    "5fb513f9ac115444265d9b03": {
+      "article": {
+        "id": "5fb513f9ac115444265d9b03",
+        "title_si": "ආගමික ආශිර්වාද මැද ශ්‍රී ලංකාව නව වසර පිළිගනී",
+        "summary_si": "2026 අවසන්ව 2027 නව වසර ඊයේ මැදියම් රැයෙන් උදා වුණා. ශ්‍රී ලාංකිකයන් නව වසර පිළිගත්තේ ආගමික ආශිර්වාද සමගයි. රටපුරා වෙහෙර විහාරස්ථාන රැසක නව වසර පිළිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. හුණුපිටිය ගංගාරාම විහාරස්ථානයේද නව වසර පිලිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. එම අවස්ථාව ආවරණය කළා නෙත් නිවුස් නියෝජිත වසන්තනිරෝෂන්. ”2027 නව වසර උදාව ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%86%e0%b6%9c%e0%b6%b8%e0%b7%92%e0%b6%9a-%e0%b6%86%e0%b7%81%e0%b7%92%e0%b6%bb%e0%b7%8a%e0%b7%80%e0%b7%8f%e0%b6%af-%e0%b6%b8%e0%b7%90%e0%b6%af-%e0%b7%81%e0%b7%8a%e0%b6%bb%e0%b7%93/",
+        "source": "Neth News",
+        "published": 1798768833
+      },
+      "status": "queued",
+      "queued_at": 1798769711.6040504
+    },
+    "10e7e5bf480ec1a703c9e1cd": {
+      "article": {
+        "id": "10e7e5bf480ec1a703c9e1cd",
+        "title_si": "කළුතර ගැටුමකින් අයෙක් මරුට:දෙකකට තුවාල",
+        "summary_si": "නව වසර උදාවෙද්දී කළුතර පයාගල ප්‍රදේශයේ දෙපිරිසක් අතර ඇතිවූ ගැටුමකින් පසු තරුණයකු කපා කොටා ඝාතනය කර ඇති බවත් අනෙක් පාර්ශ්වයේ දෙදෙනකු තුවාල ලබා ඇති බවත් පයාගල පොලිසිය සදහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/කළුතර-ගැටුමකින්-අයෙක්-මරුට:දෙකකට-තුවාල/1-702987",
+        "source": "Lankadeepa Latest",
+        "published": 1798766640
+      },
+      "status": "queued",
+      "queued_at": 1798769711.6040504
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "article": {
+        "id": "bd31c1b12b95507cb9cd5905",
+        "title_si": "පරිසර බලපත්‍ර නිකුත් කිරීම අද සිට ඔන්ලයින් ක්‍රමයට",
+        "summary_si": "පරිසර බලපත්‍ර නිකුත් කිරීමේ ක්‍රියාවලිය අද (01) සිට මාර්ගගත ක්‍රමයට සිදු කිරීමට නියමිත බව පරිසර අමාත්‍යංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/පරිසර-බලපත්‍ර-නිකුත්-කිරීම-අද-සිට-ඔන්ලයින්-ක්‍රමයට/1-702983",
+        "source": "Lankadeepa Latest",
+        "published": 1798763700
+      },
+      "status": "queued",
+      "queued_at": 1798769711.6040504
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -93696,17 +93929,32 @@
       "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725622582933785876"
     },
     "f5b49fc2e9ca6cccb897f0e6": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2027-01-01 06:02\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798763808.0772426,
+      "checked_at": 1798769898.4627712,
       "post_id": "6b36f515e2ea5b483694e21e",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725631664675736833"
     },
     "8aaccb2cea86bbada8661bbb": {
       "status": "failed_review_required",
       "caption": "🇱🇰 රජයේ රෝහල්වල හදවත් සැත්කම් ලිස්ට් උතුරයි\n\nකොළඹ ජාතික රෝහලේ පමණක් 11,500ක් පෝලිමේ දිනකට කරන්නේ සැත්කම් 10යි අවුරුදු 2-3 ක් ඊටත් වැඩි කාලයක් බලා සිටින්නට සිදුවෙලා රජයේ රෝහල්වලින් හදවත් සැත්කම් (බයිපාස් සැත්කම් – Bypass Operation) කරගැනීමේ අපේක්‍ෂාවෙන් පොරොත්තු ලේඛනයේ සිටින රෝගීන්ගේ සංඛ්‍යාව මේ වනවිට 25,000 (විසිපන්දහස) ඉක්මවා ඇති බව සෞඛ්‍ය ක්ෂේත්‍රයෙන් ලැබෙන ආරංචි මාර්ග පවසයි.\n\n🕒 2027-01-01 04:10\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1798763813.0636673,
       "post_id": "6b36f523392b2fb2d36de696",
+      "provider_status": "error"
+    },
+    "5fb513f9ac115444265d9b03": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 ආගමික ආශිර්වාද මැද ශ්‍රී ලංකාව නව වසර පිළිගනී\n\n2026 අවසන්ව 2027 නව වසර ඊයේ මැදියම් රැයෙන් උදා වුණා. ශ්‍රී ලාංකිකයන් නව වසර පිළිගත්තේ ආගමික ආශිර්වාද සමගයි. රටපුරා වෙහෙර විහාරස්ථාන රැසක නව වසර පිළිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. හුණුපිටිය ගංගාරාම විහාරස්ථානයේද නව වසර පිලිගැනීම සදහා විශේෂ ආගමික වතාවත් සිදු කෙරුණා. එම අවස්ථාව ආවරණය කළා නෙත් නිවුස් නියෝජිත වසන්තනිරෝෂන්.\n\n🕒 2027-01-01 07:30\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798769902.8497636,
+      "post_id": "6b370ced5871fb99d5305385",
+      "provider_status": "error"
+    },
+    "10e7e5bf480ec1a703c9e1cd": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කළුතර ගැටුමකින් අයෙක් මරුට:දෙකකට තුවාල\n\nනව වසර උදාවෙද්දී කළුතර පයාගල ප්‍රදේශයේ දෙපිරිසක් අතර ඇතිවූ ගැටුමකින් පසු තරුණයකු කපා කොටා ඝාතනය කර ඇති බවත් අනෙක් පාර්ශ්වයේ දෙදෙනකු තුවාල ලබා ඇති බවත් පයාගල පොලිසිය සදහන් කරයි.\n\n🕒 2027-01-01 06:54\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798769907.0765967,
+      "post_id": "6b370cf15871fb99d53054e1",
       "provider_status": "error"
     }
   },
@@ -93857,7 +94105,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798761686.9528975,
+      "checked_at": 1798769907.4726498,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -94857,7 +95105,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798761695.010818,
+      "checked_at": 1798769924.0230176,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -100377,34 +100625,73 @@
       "thumbnail": "set"
     },
     "f5b49fc2e9ca6cccb897f0e6": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798763857.1736238,
+      "checked_at": 1798769940.1042798,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "MsIR9_5PCiA",
       "submitted_at": 1798763857.005562,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/MsIR9_5PCiA",
+      "thumbnail": "set"
     },
     "9f3e1bac21f95d941c88e531": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798763866.3898919,
+      "checked_at": 1798769944.8006382,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "64mF9JgTUkU",
       "submitted_at": 1798763866.2336252,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/64mF9JgTUkU",
+      "thumbnail": "set"
+    },
+    "b49ba096c1a6cf362cae1c4e": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798769950.7262132,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "WAzy9Cg5d0w",
+      "submitted_at": 1798763874.6556127,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/WAzy9Cg5d0w",
+      "thumbnail": "set"
+    },
+    "5fb513f9ac115444265d9b03": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798769966.6692472,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "-kLf4GKFj2M",
+      "submitted_at": 1798769966.506378,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "b49ba096c1a6cf362cae1c4e": {
+    "10e7e5bf480ec1a703c9e1cd": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798763874.81763,
+      "checked_at": 1798769976.546868,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "WAzy9Cg5d0w",
-      "submitted_at": 1798763874.6556127,
+      "post_id": "0OsPzv_i4SY",
+      "submitted_at": 1798769976.325266,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798769985.6329439,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dz8Zj7r6QkI",
+      "submitted_at": 1798769985.4762907,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
