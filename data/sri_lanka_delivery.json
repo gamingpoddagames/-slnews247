@@ -49590,7 +49590,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798827589.0612764,
+  "last_scan_at": 1798836918.5638943,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -82364,8 +82364,18 @@
         "source": "Lankadeepa Business",
         "published": 1798801440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798836918.5638943,
+      "facebook_receipt": {
+        "id": "4896563800571004",
+        "story_accepted": true,
+        "at": 1798836918.5638943
+      }
     },
     "707e040f5fbac74e36f1aa2b": {
       "at": 1798809423.744884,
@@ -82377,8 +82387,18 @@
         "source": "Siyatha News",
         "published": 1798801389
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798836918.5638943,
+      "facebook_receipt": {
+        "id": "1333136868998392",
+        "story_accepted": true,
+        "at": 1798836918.5638943
+      }
     },
     "a52906b8ffec8deb0fcd9fbd": {
       "at": 1798809423.744884,
@@ -82390,8 +82410,18 @@
         "source": "Siyatha News",
         "published": 1798801015
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798836918.5638943,
+      "facebook_receipt": {
+        "id": "2555212801745137",
+        "story_accepted": true,
+        "at": 1798836918.5638943
+      }
     },
     "dab8075a8cc32d37ae1258cc": {
       "at": 1798809423.744884,
@@ -93459,6 +93489,42 @@
       },
       "status": "queued",
       "queued_at": 1798827589.0612764
+    },
+    "54a5fa29f3ae1f6fcfc5dbc5": {
+      "article": {
+        "id": "54a5fa29f3ae1f6fcfc5dbc5",
+        "title_si": "තුර්කිය මෙරට අපනයන ගමනාන්ත අතර ඉදිරියට ඇවිත්",
+        "summary_si": "2026 ජනවාරි සිට නොවැම්බර් දක්වා කාලය තුළ ශ්‍රී ලංකාවේ වෙළෙඳ භාණ්ඩ අපනයන ගමනාන්තයක් ලෙස තුර්කිය ශීඝ්‍ර වර්ධනයක් පෙන්නුම් කර ඇතැයි දත්ත වාර්තා සඳහන් කරයි.",
+        "link": "https://www.lankadeepa.lk/business/තුර්කිය-මෙරට-අපනයන-ගමනාන්ත-අතර-ඉදිරියට-ඇවිත්/9-703028",
+        "source": "Lankadeepa Business",
+        "published": 1798801440
+      },
+      "status": "queued",
+      "queued_at": 1798836918.5638943
+    },
+    "707e040f5fbac74e36f1aa2b": {
+      "article": {
+        "id": "707e040f5fbac74e36f1aa2b",
+        "title_si": "ග්‍රාමීය ජනතාවට ඩිජිටල් දැනුම දෙන්න ‘DigiTruck’ ව්‍යාපෘතිය ඇරඹේ",
+        "summary_si": "ග්‍රාමීය සහ දුෂ්කර ප්‍රදේශවල ජනතාවට ඩිජිටල් තාක්ෂණික දැනුම ලබාදීමේ අරමුණින් ‘DigiTruck’ ජංගම ඉගෙනුම් ව්‍යාපෘතිය හෙට (01) සිට ජාතික මට්ටමින් ආරම්භ කිරීමට නියමිතයි. ජනාධිපති කාර්යාලය, ඩිජිටල් ආර්ථික අමාත්‍යාංශය සහ Huawei ආයතනය ඇතුළු පාර්ශ්ව කිහිපයක සහයෝගයෙන් මෙම ව්‍යාපෘතිය ක්‍රියාත්මක කෙරෙනවා.",
+        "link": "https://siyathanews.lk/archives/176000",
+        "source": "Siyatha News",
+        "published": 1798801389
+      },
+      "status": "queued",
+      "queued_at": 1798836918.5638943
+    },
+    "a52906b8ffec8deb0fcd9fbd": {
+      "article": {
+        "id": "a52906b8ffec8deb0fcd9fbd",
+        "title_si": "ජාතික AI විශිෂ්ටතා මධ්‍යස්ථානයේ ඉදිකිරීම් හා අලුත්වැඩියා කටයුතු ආරක්ෂක අමාත්‍යාංශය යටතට",
+        "summary_si": "ජාතික කෘත්‍රිම බුද්ධි (AI) විශිෂ්ටතා මධ්‍යස්ථානය ස්ථාපිත කිරීම සඳහා අවශ්‍ය අලුත්වැඩියා සහ ඉදිකිරීම් කටයුතු ආරක්ෂක අමාත්‍යාංශයේ මැදිහත්වීමෙන් සිදු කිරීමට සැලසුම් කර තිබෙනවා. ඒ සම්බන්ධයෙන් මූලික සාකච්ඡාවක් ජනාධිපති ලේකම් ආචාර්ය නන්දික සනත් කුමානායකගේ ප්‍රධානත්වයෙන් ඊයේ (31) ජනාධිපති ලේකම් කාර්යාලයේදී පැවැත්වුණා.",
+        "link": "https://siyathanews.lk/archives/175996",
+        "source": "Siyatha News",
+        "published": 1798801015
+      },
+      "status": "queued",
+      "queued_at": 1798836918.5638943
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -96498,6 +96564,20 @@
       "status": "uncertain",
       "caption": "🇱🇰 දෙසැම්බරයේ උද්ධමනය සියයට 9ට බසී\n\nකොළඹ පාරිභෝගික මිල දර්ශකය (CCPI ) මත පදනම් වූ 2026 දෙසැම්බර් මාසයේ කොළඹ වාර්ෂික මතුපිට උද්ධමනය සියයට 9. 0ක් ලෙස සටහන්ව තිබෙන බව ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව පවසයි.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2027-01-01 16:49\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
       "checked_at": 1798827750.734528
+    },
+    "54a5fa29f3ae1f6fcfc5dbc5": {
+      "status": "submitted",
+      "caption": "🇱🇰 තුර්කිය මෙරට අපනයන ගමනාන්ත අතර ඉදිරියට ඇවිත්\n\n2026 ජනවාරි සිට නොවැම්බර් දක්වා කාලය තුළ ශ්‍රී ලංකාවේ වෙළෙඳ භාණ්ඩ අපනයන ගමනාන්තයක් ලෙස තුර්කිය ශීඝ්‍ර වර්ධනයක් පෙන්නුම් කර ඇතැයි දත්ත වාර්තා සඳහන් කරයි.\n\n🕒 2027-01-01 16:34\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798837173.4077694,
+      "post_id": "6b3813aa392b2fb2d3e7eedf",
+      "provider_status": "sending"
+    },
+    "707e040f5fbac74e36f1aa2b": {
+      "status": "submitted",
+      "caption": "🇱🇰 ග්‍රාමීය ජනතාවට ඩිජිටල් දැනුම දෙන්න ‘DigiTruck’ ව්‍යාපෘතිය ඇරඹේ\n\nග්‍රාමීය සහ දුෂ්කර ප්‍රදේශවල ජනතාවට ඩිජිටල් තාක්ෂණික දැනුම ලබාදීමේ අරමුණින් ‘DigiTruck’ ජංගම ඉගෙනුම් ව්‍යාපෘතිය හෙට (01) සිට ජාතික මට්ටමින් ආරම්භ කිරීමට නියමිතයි. ජනාධිපති කාර්යාලය, ඩිජිටල් ආර්ථික අමාත්‍යාංශය සහ Huawei ආයතනය ඇතුළු පාර්ශ්ව කිහිපයක සහයෝගයෙන් මෙම ව්‍යාපෘතිය ක්‍රියාත්මක කෙරෙනවා.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2027-01-01 16:33\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798837186.731758,
+      "post_id": "6b3813b8bb0f54f22da51c16",
+      "provider_status": "sending"
     }
   },
   "buffer_youtube": {
@@ -96647,7 +96727,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798819924.9831934,
+      "checked_at": 1798837187.2435794,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -97647,7 +97727,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798819963.1426425,
+      "checked_at": 1798837210.670552,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -103557,34 +103637,73 @@
       "thumbnail": "set"
     },
     "121bcfc08a52794af20c54b9": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798827804.6760528,
+      "checked_at": 1798837233.8647194,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "zz5gVGop5XU",
       "submitted_at": 1798827804.4688754,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/zz5gVGop5XU",
+      "thumbnail": "set"
     },
     "f5162e5d7804d5dd2c5581bb": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798827812.0191913,
+      "checked_at": 1798837241.9669056,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "BIkXx24xX8o",
       "submitted_at": 1798827811.8418415,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/BIkXx24xX8o",
+      "thumbnail": "set"
+    },
+    "e0de4b1fc6f00aae6825ef9b": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798837248.147248,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "pcGUK9HAlqc",
+      "submitted_at": 1798827820.3595796,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/pcGUK9HAlqc",
+      "thumbnail": "set"
+    },
+    "5cdae874df28e225ee3e999d": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798837309.691354,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "u7fUSonZ5qo",
+      "submitted_at": 1798837309.4952245,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "e0de4b1fc6f00aae6825ef9b": {
+    "54a5fa29f3ae1f6fcfc5dbc5": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798827820.557771,
+      "checked_at": 1798837321.280957,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "pcGUK9HAlqc",
-      "submitted_at": 1798827820.3595796,
+      "post_id": "dKtzkuWf7mk",
+      "submitted_at": 1798837320.8890715,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "707e040f5fbac74e36f1aa2b": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798837333.9658825,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "YCggIlmZeZ8",
+      "submitted_at": 1798837333.7810953,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
