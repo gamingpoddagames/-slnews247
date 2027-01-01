@@ -48728,7 +48728,8 @@
         "source": "Lankadeepa Latest",
         "published": 1798785840
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "daacbd701659e64d9e79934a": {
       "article": {
@@ -48739,7 +48740,8 @@
         "source": "Divaina",
         "published": 1798783718
       },
-      "receipts": {}
+      "receipts": {},
+      "uncertain": {}
     },
     "abd64616341f82f8b460429a": {
       "article": {
@@ -48749,6 +48751,246 @@
         "link": "https://www.lankadeepa.lk/latest_news/ඇමරිකාවෙන්-තෑගි-ලැබුණු-කෝටි-167ක-බෙහෙත්-නරක්-වෙනකම්-ගබඩාවල/1-703001",
         "source": "Lankadeepa Latest",
         "published": 1798783680
+      },
+      "receipts": {},
+      "uncertain": {}
+    },
+    "c16834e99fbc117b0f591163": {
+      "article": {
+        "id": "c16834e99fbc117b0f591163",
+        "title_si": "සීමිත සම්පතින් ලොකු වැඩක් කළා",
+        "summary_si": "පැවති සීමිත සම්පත් යටතේ පසුගිය වසරේ අධිකරණ අමාත්‍යාංශය ඉතා සාධනීය වගකීම් කොටසක් ඉෂ්ට කර තිබෙන බව අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය, නීතිඥ හර්ෂණ නානායක්කාර මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සීමිත-සම්පතින්-ලොකු-වැඩක්-කළා/1-703012",
+        "source": "Lankadeepa Latest",
+        "published": 1798796220
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4060",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134228455318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "fc05fed0708b1ac6ec1590d6": {
+      "article": {
+        "id": "fc05fed0708b1ac6ec1590d6",
+        "title_si": "කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා ඇමරිකාව නව තීරුබදු ඉහළ නංවයි",
+        "summary_si": "කැනඩාව සහ ඇමරිකාව අතර පවතින වෙළෙඳ යුද්ධය තවදුරටත් උත්සන්න කරමින්, කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා පනවා ඇති තීරුබදු තවත් 10%කින් ඉහළ නැංවීමට ඇමරිකානු ජනාධිපති Donald Trump පියවර ගෙන තිබේ. බ්‍රහස්පතින්දා අත්සන් කළ ජනාධිපති ප්‍රකාශනයකට අනුව, මෝටර් රථ සඳහා මෙතෙක් පැවති 25%ක තීරුබද්ද 35% දක්වා ඉහළ නැංවෙන අතර, එය සතියකින් ක්‍රියාත්මක වීමට නියමිතය.",
+        "link": "https://siyathanews.lk/archives/175965",
+        "source": "Siyatha News",
+        "published": 1798795665
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4061",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134228545318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "f760dc0968a03c50ce0e0d81": {
+      "article": {
+        "id": "f760dc0968a03c50ce0e0d81",
+        "title_si": "ශ්‍රී ලංකා ක්‍රිකට් කෙටුම්පත ගැසට්ටුව පිටවේ",
+        "summary_si": "ශ්‍රී ලංකා ක්‍රිකට් පනත සංශෝධනය කිරීම සඳහා වූ ’ශ්‍රී ලංකා ක්‍රිකට්2026 අංක 30 දරන (සංශෝධන)’ පනත් කෙටුම්පත, පිළිබඳ ගැසට්ටුව තරුණ කටයුතු සහ ක්‍රීඩා අමාත්‍යවරයාගේ නියමය පරිදි ඊයේ (31) නිකුත් කෙරිණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකා-ක්‍රිකට්-කෙටුම්පත-ගැසට්ටුව-පිටවේ/1-703011",
+        "source": "Lankadeepa Latest",
+        "published": 1798795620
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4062",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134228779318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "53ef8459cabd4c5782fa443a": {
+      "article": {
+        "id": "53ef8459cabd4c5782fa443a",
+        "title_si": "චීන මහජන දේශපාලන උපදේශක සභාවේ ජාතික කමිටුව නව වසරේ උදාව සමරමින් තේ පැන් සාදයක් පවත්වයි",
+        "summary_si": "2027 නව වසර පිළිගැනීම වෙනුවෙන්, චීන මහජන දේශපාලන උපදේශක සභාවේ ජාතික කමිටුව සංවිධාන කළ තේ පැන් සාදය ඊයේ (31) ජාතික දේශපාලන උපදේශක ශ්‍රවණාගාරයේදී පැවැත්විණ.",
+        "link": "https://siyathanews.lk/archives/175962",
+        "source": "Siyatha News",
+        "published": 1798795513
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4063",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134228887318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "5d5ea368d33a5970538d36ec": {
+      "article": {
+        "id": "5d5ea368d33a5970538d36ec",
+        "title_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් ලාංකිකයන් 93ක් මැලේසියාවේදී අත්අඩංගුවට…",
+        "summary_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් කිහිප දෙනෙකු ඇතුළු ශ්‍රී ලාංකිකයන් 93 දෙනෙකු මැලේසියානු පොලිසිය ක්වාලාලාම්පූර් නගරයේදී අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://lankatruth.com/si/?p=208263",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798795350
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4064",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134228959318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "65f813077190a45c59f420e4": {
+      "article": {
+        "id": "65f813077190a45c59f420e4",
+        "title_si": "චීන ජනපති ජනාධිපති නියෝග කිහිපයකට අත්සන් තබයි",
+        "summary_si": "චීන ජනාධිපති ෂී ජින් පිං ඊයේ (31) අංක 92 සිට 96 දක්වා වන ජනාධිපති නියෝග සඳහා අත්සන් තැබීය. 14 වන චීන ජාතික මහජන කොංග්‍රසයේ ස්ථාවර කමිටුවේ 26 වන රැස්වීමේදී සම්මත කරන ලද නීති කිහිපයක්, එක් තීරණයක් සහ චීනයේ ස්වාභාවික සම්පත් අමාත්‍යාංශයේ නව අමාත්‍යවරයා පත් කිරීම ඒ අනුව බලාත්මක වෙයි.",
+        "link": "https://siyathanews.lk/archives/175959",
+        "source": "Siyatha News",
+        "published": 1798795338
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4065",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134229085318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "9a201de1bd57a828a252b2cd": {
+      "article": {
+        "id": "9a201de1bd57a828a252b2cd",
+        "title_si": "මැලේසියාවේදී ලාංකිකයන් 93ක් අත්අඩංගුවට",
+        "summary_si": "මැලේසියානු පොලිසිය ක්වාලාලම්පූර් නගරයේදී ශ්‍රී ලාංකිකයන් 93 දෙනෙකු අත්අඩංගුවට ගෙන තිබේ. ඔවුන් අතර කාන්තාවන් 15 දෙනෙකු ද සිටින බව බව ආරංචි මාර්ග සඳහන් කරයි. අත්අඩංගුවට පත් පිරිස අතර පාතාල සාමාජිකයන් කිහිප දෙනෙකු ද සිටින බව වාර්තා වේ. ඔවුන්ගෙන් ඇතැමුන් සන්තකයේ ගිනිඅවි සහ මත්ද්‍රව්‍ය තිබූ බවට චෝදනා එල්ල වී ඇති බව සඳහන්ය.",
+        "link": "https://www.divaina.lk/breaking-news/124487",
+        "source": "Divaina",
+        "published": 1798793321
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4066",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134229187318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "b8485c3d4996245b9698cdea": {
+      "article": {
+        "id": "b8485c3d4996245b9698cdea",
+        "title_si": "දුම්රිය තොරතුරු හුවමාරු ජාලයට සයිබර් ප්‍රහාරයක්",
+        "summary_si": "ශ්‍රී ලංකා දුම්රිය මගීන්ගේ තොරතුරු හුවමාරු ජාලය වන RDMNS Railway Network හි පරිශීලක ද්වාරයට (User Portal) සයිබර් ප්‍රහාරයක් එල්ල වී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/දුම්රිය-තොරතුරු-හුවමාරු-ජාලයට-සයිබර්-ප්‍රහාරයක්/1-703010",
+        "source": "Lankadeepa Latest",
+        "published": 1798791480
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4067",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134229277318605",
+          "at": 1798797337.368962,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "ca1b6b1a7a966b448643fbc0": {
+      "article": {
+        "id": "ca1b6b1a7a966b448643fbc0",
+        "title_si": "නැග්ගූ වාහන නැවැත්වීමේ ගාස්තු තාවකාලිකව අත්හිටුවයි",
+        "summary_si": "අද (1) සිට ක්‍රියාත්මක කිරීමට නියමිතව තිබූ සංශෝධිත වාහන නැවැත්වීමේ ගාස්තු තාවකාලිකව අත්හිටුවීමට කොළඹ මහ නගර සභාව තීරණය කර තිබේ. කොළඹ මහ නගර සභාවේ නාගරික කොමසාරිස්වරයා විසින් මේ බව පවසා ඇත. කොළඹ නාගරික බල ප්‍රදේශය තුළ නවතාතබන වාහන සඳහා අයකරනු ලබන වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය කරමින් අතිවිශේෂ ගැසට් නිවේදනයක් පසුගියදා නිකුත්කර තිබුණි.",
+        "link": "https://www.divaina.lk/breaking-news/124482",
+        "source": "Divaina",
+        "published": 1798791035
+      },
+      "receipts": {}
+    },
+    "d0fb59b10c98b0cd3971ecbb": {
+      "article": {
+        "id": "d0fb59b10c98b0cd3971ecbb",
+        "title_si": "අඹගස්වැව වැටලීමක් – සැකකරුවන් දෙදෙනෙකු අත්අඩංගුවට – තවත් සිව් දෙනෙකු පලා යයි",
+        "summary_si": "කපුගොල්ලෑව, අඹගස්වැව ප්‍රදේශයේදී පුරාවස්තු ලබාගැනීමේ අරමුණින් කැණීම් කරමින් සිටි සැකකරුවන් දෙදෙනෙකු කැණීම් උපකරණ ද සමඟ අත්අඩංගුවට ගෙන තිබෙනවා. ඒ, කපුගොල්ලෑව පොලිස් ස්ථානයේ නිලධාරීන් කණ්ඩායමකට ලද තොරතුරක් මත සිදුකළ වැටලීමකදියි. එහිදී අත්අඩංගුවට ගෙන ඇත්තේ අඹගස්වැව ප්‍රදේශයේම පදිංචිකරුවන් දෙදෙනෙක්. වැටලීම සිදු කරන අවස්ථාවේදී තවත් සැකකරුවන් සිව්දෙනෙකු පලා ගොස් තිබෙනවා. ඔවුන් අත්අඩංගුවට ගැනිම සදහා පොලිස් විමර්ශන ක්‍රියාත්කමයි.",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%85%e0%b6%b9%e0%b6%9c%e0%b7%83%e0%b7%8a%e0%b7%80%e0%b7%90%e0%b7%80-%e0%b7%80%e0%b7%90%e0%b6%a7%e0%b6%bd%e0%b7%93%e0%b6%b8%e0%b6%9a%e0%b7%8a-%e0%b7%83%e0%b7%90%e0%b6%9a%e0%b6%9a%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1798790515
+      },
+      "receipts": {}
+    },
+    "2148843e56a67219a3321e72": {
+      "article": {
+        "id": "2148843e56a67219a3321e72",
+        "title_si": "නව වසරේ හිටපු ජනපති මහින්දගෙන් ජනතාවට පණිවිඩයක්",
+        "summary_si": "උදා වූ 2027 නව වසරේදී නොසැලෙන ධෛර්යයෙන් අභියෝග ජය ගනිමින් යළි විකසිත වන මාතෘභූමියක් පිළිබඳ බලාපොරොත්තු සහිතව සියලු දෙනාට සුබපැතුම් එක් කරන බව හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතා පවසනවා. ගෙවී ගිය වසරේ මුහුණ දුන් සෑම අභියෝගයක්ම හෙට දවස වඩාත් ශක්තිමත්ව ගොඩනැඟීම සඳහා සොබාදහම සහ කාලය විසින් ලබාදුන් පූර්ව සූදානමක් බවයි හිටපු ජනාධිපතිවරයා පෙන්වා දෙන්නේ. ශ්‍රී ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b6%b1%e0%b7%80-%e0%b7%80%e0%b7%83%e0%b6%bb%e0%b7%9a-%e0%b7%84%e0%b7%92%e0%b6%a7%e0%b6%b4%e0%b7%94-%e0%b6%a2%e0%b6%b1%e0%b6%b4%e0%b6%ad%e0%b7%92-%e0%b6%b8%e0%b7%84%e0%b7%92%e0%b6%b1%e0%b7%8a/",
+        "source": "Neth News",
+        "published": 1798790244
+      },
+      "receipts": {}
+    },
+    "f776e5c0df231b80571511ba": {
+      "article": {
+        "id": "f776e5c0df231b80571511ba",
+        "title_si": "කැනේඩියානු වාහන සඳහා අමෙරිකානු තීරුබදු 35% දක්වා ඉහළට – වෙළඳ යුද්ධය තවත් උත්සන්න වන ලකුණු",
+        "summary_si": "කැනේඩියානු වාහන සඳහා වන අමෙරිකානු තීරුබදු තවත් 10%කින් ඉහළ නැංවීමට අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් පියවර ගෙන තිබෙනවා. අදාළ ප්‍රකාශනයකට අත්සන් තබමින් ට්‍රම්ප් මෝටර් රථ තීරුබදු 25% සිට 35% දක්වා ඉහළ නැංවා ඇති බවයි විදෙස් මාධ්‍ය වාර්තා කළේ. අදාළ තීරුබදු ඉහළ දැමීම සතියකින් ක්‍රියාත්මක වීමට නියමිතව තිබෙනවා. ෆ්ලොරිඩාවේදී අදහස් දක්වමින් ට්‍රම්ප් ප්‍රකාශ කර ඇත්තේ කැනඩාව ”වසර ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%9a%e0%b7%90%e0%b6%b1%e0%b7%9a%e0%b6%a9%e0%b7%92%e0%b6%ba%e0%b7%8f%e0%b6%b1%e0%b7%94-%e0%b7%80%e0%b7%8f%e0%b7%84%e0%b6%b1-%e0%b7%83%e0%b6%b3%e0%b7%84%e0%b7%8f-%e0%b6%85%e0%b6%b8%e0%b7%99/",
+        "source": "Neth News",
+        "published": 1798790101
+      },
+      "receipts": {}
+    },
+    "3655a2a3ecd010caa9fb7ccb": {
+      "article": {
+        "id": "3655a2a3ecd010caa9fb7ccb",
+        "title_si": "වෙනදාටත් වඩා උත්සාහවන්තව කටයුතු කරන්න – ගිය වසරේ අතපසු වූ දේ ගැනත් සිතන්න – මල්වතු – අස්ගිරි අනුනාහිමියෝ ජනතාවට කියති",
+        "summary_si": "නව වසරේදි වෙනදාටත් වඩා උත්සාහවන්තව කටයුතු කිරීමට සියලු ජනයා අධිටන් කරගත යුතු බව මල්වතු පාර්ශ්වයේ අනුනායක අති පූජ්‍ය දිඹුල්කුඹුරේ විමලධම්ම නාහිමියන් පවසනවා. එලෙස කටයුතු කිරීම සිය ඉදිරි ගමනට මෙන්ම රටේ ඉදිරි ගමන් මගටද වඩාත් ඵලදායි වන බවයි අනු නාහිමියන් පැවසුවේ. නව වසර වෙනුවෙන් රටේ සියළු ජනතාවට ආශිර්වාද කරමින් මල්වතු පාර්ශ්වයේ අනුනායක පූජ්‍ය දිඹුල්කුඹුරේ විමලධම්ම හිමියන් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/%e0%b7%80%e0%b7%99%e0%b6%b1%e0%b6%af%e0%b7%8f%e0%b6%a7%e0%b6%ad%e0%b7%8a-%e0%b7%80%e0%b6%a9%e0%b7%8f-%e0%b6%8b%e0%b6%ad%e0%b7%8a%e0%b7%83%e0%b7%8f%e0%b7%84%e0%b7%80%e0%b6%b1%e0%b7%8a%e0%b6%ad%e0%b7%80/",
+        "source": "Neth News",
+        "published": 1798789397
       },
       "receipts": {}
     }
@@ -48772,7 +49014,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798789280.6327906,
+  "last_scan_at": 1798797337.368962,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -81014,6 +81256,140 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "c16834e99fbc117b0f591163": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "c16834e99fbc117b0f591163",
+        "title_si": "සීමිත සම්පතින් ලොකු වැඩක් කළා",
+        "summary_si": "පැවති සීමිත සම්පත් යටතේ පසුගිය වසරේ අධිකරණ අමාත්‍යාංශය ඉතා සාධනීය වගකීම් කොටසක් ඉෂ්ට කර තිබෙන බව අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය, නීතිඥ හර්ෂණ නානායක්කාර මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සීමිත-සම්පතින්-ලොකු-වැඩක්-කළා/1-703012",
+        "source": "Lankadeepa Latest",
+        "published": 1798796220
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798797337.368962,
+      "facebook_receipt": {
+        "id": "30873986828868096",
+        "story_accepted": true,
+        "at": 1798797337.368962
+      }
+    },
+    "fc05fed0708b1ac6ec1590d6": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "fc05fed0708b1ac6ec1590d6",
+        "title_si": "කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා ඇමරිකාව නව තීරුබදු ඉහළ නංවයි",
+        "summary_si": "කැනඩාව සහ ඇමරිකාව අතර පවතින වෙළෙඳ යුද්ධය තවදුරටත් උත්සන්න කරමින්, කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා පනවා ඇති තීරුබදු තවත් 10%කින් ඉහළ නැංවීමට ඇමරිකානු ජනාධිපති Donald Trump පියවර ගෙන තිබේ. බ්‍රහස්පතින්දා අත්සන් කළ ජනාධිපති ප්‍රකාශනයකට අනුව, මෝටර් රථ සඳහා මෙතෙක් පැවති 25%ක තීරුබද්ද 35% දක්වා ඉහළ නැංවෙන අතර, එය සතියකින් ක්‍රියාත්මක වීමට නියමිතය.",
+        "link": "https://siyathanews.lk/archives/175965",
+        "source": "Siyatha News",
+        "published": 1798795665
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798797337.368962,
+      "facebook_receipt": {
+        "id": "1680100196291367",
+        "story_accepted": true,
+        "at": 1798797337.368962
+      }
+    },
+    "f760dc0968a03c50ce0e0d81": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "f760dc0968a03c50ce0e0d81",
+        "title_si": "ශ්‍රී ලංකා ක්‍රිකට් කෙටුම්පත ගැසට්ටුව පිටවේ",
+        "summary_si": "ශ්‍රී ලංකා ක්‍රිකට් පනත සංශෝධනය කිරීම සඳහා වූ ’ශ්‍රී ලංකා ක්‍රිකට්2026 අංක 30 දරන (සංශෝධන)’ පනත් කෙටුම්පත, පිළිබඳ ගැසට්ටුව තරුණ කටයුතු සහ ක්‍රීඩා අමාත්‍යවරයාගේ නියමය පරිදි ඊයේ (31) නිකුත් කෙරිණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකා-ක්‍රිකට්-කෙටුම්පත-ගැසට්ටුව-පිටවේ/1-703011",
+        "source": "Lankadeepa Latest",
+        "published": 1798795620
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798797337.368962,
+      "facebook_receipt": {
+        "id": "943537825447193",
+        "story_accepted": true,
+        "at": 1798797337.368962
+      }
+    },
+    "53ef8459cabd4c5782fa443a": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "53ef8459cabd4c5782fa443a",
+        "title_si": "චීන මහජන දේශපාලන උපදේශක සභාවේ ජාතික කමිටුව නව වසරේ උදාව සමරමින් තේ පැන් සාදයක් පවත්වයි",
+        "summary_si": "2027 නව වසර පිළිගැනීම වෙනුවෙන්, චීන මහජන දේශපාලන උපදේශක සභාවේ ජාතික කමිටුව සංවිධාන කළ තේ පැන් සාදය ඊයේ (31) ජාතික දේශපාලන උපදේශක ශ්‍රවණාගාරයේදී පැවැත්විණ.",
+        "link": "https://siyathanews.lk/archives/175962",
+        "source": "Siyatha News",
+        "published": 1798795513
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "5d5ea368d33a5970538d36ec": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "5d5ea368d33a5970538d36ec",
+        "title_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් ලාංකිකයන් 93ක් මැලේසියාවේදී අත්අඩංගුවට…",
+        "summary_si": "සංවිධානාත්මක අපරාධ කල්ලි සමාජිකයන් කිහිප දෙනෙකු ඇතුළු ශ්‍රී ලාංකිකයන් 93 දෙනෙකු මැලේසියානු පොලිසිය ක්වාලාලාම්පූර් නගරයේදී අත්අඩංගුවට ගෙන තිබේ.",
+        "link": "https://lankatruth.com/si/?p=208263",
+        "source": "Lanka Truth Sinhala",
+        "published": 1798795350
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "65f813077190a45c59f420e4": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "65f813077190a45c59f420e4",
+        "title_si": "චීන ජනපති ජනාධිපති නියෝග කිහිපයකට අත්සන් තබයි",
+        "summary_si": "චීන ජනාධිපති ෂී ජින් පිං ඊයේ (31) අංක 92 සිට 96 දක්වා වන ජනාධිපති නියෝග සඳහා අත්සන් තැබීය. 14 වන චීන ජාතික මහජන කොංග්‍රසයේ ස්ථාවර කමිටුවේ 26 වන රැස්වීමේදී සම්මත කරන ලද නීති කිහිපයක්, එක් තීරණයක් සහ චීනයේ ස්වාභාවික සම්පත් අමාත්‍යාංශයේ නව අමාත්‍යවරයා පත් කිරීම ඒ අනුව බලාත්මක වෙයි.",
+        "link": "https://siyathanews.lk/archives/175959",
+        "source": "Siyatha News",
+        "published": 1798795338
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9a201de1bd57a828a252b2cd": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "9a201de1bd57a828a252b2cd",
+        "title_si": "මැලේසියාවේදී ලාංකිකයන් 93ක් අත්අඩංගුවට",
+        "summary_si": "මැලේසියානු පොලිසිය ක්වාලාලම්පූර් නගරයේදී ශ්‍රී ලාංකිකයන් 93 දෙනෙකු අත්අඩංගුවට ගෙන තිබේ. ඔවුන් අතර කාන්තාවන් 15 දෙනෙකු ද සිටින බව බව ආරංචි මාර්ග සඳහන් කරයි. අත්අඩංගුවට පත් පිරිස අතර පාතාල සාමාජිකයන් කිහිප දෙනෙකු ද සිටින බව වාර්තා වේ. ඔවුන්ගෙන් ඇතැමුන් සන්තකයේ ගිනිඅවි සහ මත්ද්‍රව්‍ය තිබූ බවට චෝදනා එල්ල වී ඇති බව සඳහන්ය.",
+        "link": "https://www.divaina.lk/breaking-news/124487",
+        "source": "Divaina",
+        "published": 1798793321
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "b8485c3d4996245b9698cdea": {
+      "at": 1798797337.368962,
+      "article": {
+        "id": "b8485c3d4996245b9698cdea",
+        "title_si": "දුම්රිය තොරතුරු හුවමාරු ජාලයට සයිබර් ප්‍රහාරයක්",
+        "summary_si": "ශ්‍රී ලංකා දුම්රිය මගීන්ගේ තොරතුරු හුවමාරු ජාලය වන RDMNS Railway Network හි පරිශීලක ද්වාරයට (User Portal) සයිබර් ප්‍රහාරයක් එල්ල වී ඇත.",
+        "link": "https://www.lankadeepa.lk/latest_news/දුම්රිය-තොරතුරු-හුවමාරු-ජාලයට-සයිබර්-ප්‍රහාරයක්/1-703010",
+        "source": "Lankadeepa Latest",
+        "published": 1798791480
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -91726,6 +92102,53 @@
       },
       "status": "queued",
       "queued_at": 1798789280.6327906
+    },
+    "f9e65afad6140601fe5bf978": {
+      "article": {
+        "id": "f9e65afad6140601fe5bf978",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798789280.6327906
+      },
+      "status": "queued",
+      "queued_at": 1798797337.368962
+    },
+    "c16834e99fbc117b0f591163": {
+      "article": {
+        "id": "c16834e99fbc117b0f591163",
+        "title_si": "සීමිත සම්පතින් ලොකු වැඩක් කළා",
+        "summary_si": "පැවති සීමිත සම්පත් යටතේ පසුගිය වසරේ අධිකරණ අමාත්‍යාංශය ඉතා සාධනීය වගකීම් කොටසක් ඉෂ්ට කර තිබෙන බව අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය, නීතිඥ හර්ෂණ නානායක්කාර මහතා පැවසීය.",
+        "link": "https://www.lankadeepa.lk/latest_news/සීමිත-සම්පතින්-ලොකු-වැඩක්-කළා/1-703012",
+        "source": "Lankadeepa Latest",
+        "published": 1798796220
+      },
+      "status": "queued",
+      "queued_at": 1798797337.368962
+    },
+    "fc05fed0708b1ac6ec1590d6": {
+      "article": {
+        "id": "fc05fed0708b1ac6ec1590d6",
+        "title_si": "කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා ඇමරිකාව නව තීරුබදු ඉහළ නංවයි",
+        "summary_si": "කැනඩාව සහ ඇමරිකාව අතර පවතින වෙළෙඳ යුද්ධය තවදුරටත් උත්සන්න කරමින්, කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා පනවා ඇති තීරුබදු තවත් 10%කින් ඉහළ නැංවීමට ඇමරිකානු ජනාධිපති Donald Trump පියවර ගෙන තිබේ. බ්‍රහස්පතින්දා අත්සන් කළ ජනාධිපති ප්‍රකාශනයකට අනුව, මෝටර් රථ සඳහා මෙතෙක් පැවති 25%ක තීරුබද්ද 35% දක්වා ඉහළ නැංවෙන අතර, එය සතියකින් ක්‍රියාත්මක වීමට නියමිතය.",
+        "link": "https://siyathanews.lk/archives/175965",
+        "source": "Siyatha News",
+        "published": 1798795665
+      },
+      "status": "queued",
+      "queued_at": 1798797337.368962
+    },
+    "f760dc0968a03c50ce0e0d81": {
+      "article": {
+        "id": "f760dc0968a03c50ce0e0d81",
+        "title_si": "ශ්‍රී ලංකා ක්‍රිකට් කෙටුම්පත ගැසට්ටුව පිටවේ",
+        "summary_si": "ශ්‍රී ලංකා ක්‍රිකට් පනත සංශෝධනය කිරීම සඳහා වූ ’ශ්‍රී ලංකා ක්‍රිකට්2026 අංක 30 දරන (සංශෝධන)’ පනත් කෙටුම්පත, පිළිබඳ ගැසට්ටුව තරුණ කටයුතු සහ ක්‍රීඩා අමාත්‍යවරයාගේ නියමය පරිදි ඊයේ (31) නිකුත් කෙරිණ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ශ්‍රී-ලංකා-ක්‍රිකට්-කෙටුම්පත-ගැසට්ටුව-පිටවේ/1-703011",
+        "source": "Lankadeepa Latest",
+        "published": 1798795620
+      },
+      "status": "queued",
+      "queued_at": 1798797337.368962
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -94679,6 +95102,20 @@
       "checked_at": 1798789662.2556572,
       "post_id": "6b375a1c57624d7ef79e52a7",
       "provider_status": "error"
+    },
+    "c16834e99fbc117b0f591163": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 සීමිත සම්පතින් ලොකු වැඩක් කළා\n\nපැවති සීමිත සම්පත් යටතේ පසුගිය වසරේ අධිකරණ අමාත්‍යාංශය ඉතා සාධනීය වගකීම් කොටසක් ඉෂ්ට කර තිබෙන බව අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය, නීතිඥ හර්ෂණ නානායක්කාර මහතා පැවසීය.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-01 15:07\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798797620.0556467,
+      "post_id": "6b3779307dc5efb273261dce",
+      "provider_status": "error"
+    },
+    "fc05fed0708b1ac6ec1590d6": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා ඇමරිකාව නව තීරුබදු ඉහළ නංවයි\n\nකැනඩාව සහ ඇමරිකාව අතර පවතින වෙළෙඳ යුද්ධය තවදුරටත් උත්සන්න කරමින්, කැනඩාවෙන් ආනයනය කරන මෝටර් රථ සඳහා පනවා ඇති තීරුබදු තවත් 10%කින් ඉහළ නැංවීමට ඇමරිකානු ජනාධිපති Donald Trump පියවර ගෙන තිබේ. බ්‍රහස්පතින්දා අත්සන් කළ ජනාධිපති ප්‍රකාශනයකට අනුව, මෝටර් රථ සඳහා මෙතෙක් පැවති 25%ක තීරුබද්ද 35% දක්වා ඉහළ නැංවෙන අතර, එය සතියකින් ක්‍රියාත්මක වීමට නියමිතය.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2027-01-01 14:57\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798797633.6139884,
+      "post_id": "6b377938bb0f54f22d5a3af8",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -94828,7 +95265,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798779258.237316,
+      "checked_at": 1798797633.9952872,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -95828,7 +96265,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798779269.9594448,
+      "checked_at": 1798797676.0809958,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -101504,34 +101941,73 @@
       "thumbnail": "set"
     },
     "f9e65afad6140601fe5bf978": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798789697.15773,
+      "checked_at": 1798797715.5983362,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "0eaUJ_gqLhE",
       "submitted_at": 1798789696.9733133,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/0eaUJ_gqLhE",
+      "thumbnail": "set"
     },
     "92e1a4f6a96507fe62083bb4": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798789710.1113448,
+      "checked_at": 1798797724.600731,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "UOgCSOR0Nkk",
       "submitted_at": 1798789709.9014926,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/UOgCSOR0Nkk",
+      "thumbnail": "set"
+    },
+    "6defdbd4354e6f3e28ab3c2c": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798797732.2603745,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "sgPdhiPRQng",
+      "submitted_at": 1798789719.7939742,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/sgPdhiPRQng",
+      "thumbnail": "set"
+    },
+    "c16834e99fbc117b0f591163": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798797746.753616,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ep4fTAWEhSM",
+      "submitted_at": 1798797746.554909,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "6defdbd4354e6f3e28ab3c2c": {
+    "fc05fed0708b1ac6ec1590d6": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798789719.9826179,
+      "checked_at": 1798797757.1691933,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "sgPdhiPRQng",
-      "submitted_at": 1798789719.7939742,
+      "post_id": "Ab1iljW0dxI",
+      "submitted_at": 1798797757.0309,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "f760dc0968a03c50ce0e0d81": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798797765.99071,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "qyXxU5P0qWc",
+      "submitted_at": 1798797765.8419504,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
