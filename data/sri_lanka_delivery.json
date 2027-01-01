@@ -46428,7 +46428,18 @@
         "source": "Siyatha News",
         "published": 1798696437
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4021",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166289318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "6b7db557322a4ba86f0559f7": {
@@ -46440,7 +46451,18 @@
         "source": "Siyatha News",
         "published": 1798696378
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4022",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166445318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "a7e8fbf156ed6732e62980e8": {
@@ -46452,7 +46474,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798694700
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4023",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166559318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "644a9fa0800cea50840a4859": {
@@ -46464,7 +46497,18 @@
         "source": "Lankadeepa Latest",
         "published": 1798693980
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4024",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166643318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "288c0ba16208e9c4ed82fccc": {
@@ -46476,7 +46520,18 @@
         "source": "Neth News",
         "published": 1798690255
       },
-      "receipts": {},
+      "receipts": {
+        "telegram": {
+          "id": "4025",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166727318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
       "uncertain": {}
     },
     "198956040b9526fdda87a335": {
@@ -48237,7 +48292,19 @@
         "source": "Divaina",
         "published": 1798756440
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4018",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166055318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "731742b31ced41599efd2d80": {
       "article": {
@@ -48248,7 +48315,19 @@
         "source": "Divaina",
         "published": 1798756380
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4019",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166139318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "d39e1e5f038b70d0295e6ad6": {
       "article": {
@@ -48259,7 +48338,19 @@
         "source": "Divaina",
         "published": 1798756380
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4020",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134166223318605",
+          "at": 1798763531.992716,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -48281,7 +48372,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798761418.2552269,
+  "last_scan_at": 1798763531.992716,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -79962,8 +80053,18 @@
         "source": "Divaina",
         "published": 1798756740
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798763531.992716,
+      "facebook_receipt": {
+        "id": "2413168952813971",
+        "story_accepted": true,
+        "at": 1798763531.992716
+      }
     },
     "b49ba096c1a6cf362cae1c4e": {
       "at": 1798761418.2552269,
@@ -79975,8 +80076,18 @@
         "source": "Divaina",
         "published": 1798756680
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798763531.992716,
+      "facebook_receipt": {
+        "id": "1185555237396317",
+        "story_accepted": true,
+        "at": 1798763531.992716
+      }
     },
     "c84ae993705b19c22440ae83": {
       "at": 1798761418.2552269,
@@ -79988,8 +80099,18 @@
         "source": "Divaina",
         "published": 1798756620
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798763531.992716,
+      "facebook_receipt": {
+        "id": "2519200621952556",
+        "story_accepted": true,
+        "at": 1798763531.992716
+      }
     },
     "e16d2f2b5a6f381ba488582b": {
       "at": 1798761418.2552269,
@@ -80016,6 +80137,126 @@
       },
       "status": "queued",
       "destinations": {}
+    },
+    "192852bef41a485e73f0eea5": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "192852bef41a485e73f0eea5",
+        "title_si": "දෙමටගොඩ රුවන්ගේ සහ ලක්‍ෂ්මන්ගේ කෝටි 20ක දේපළ ක්‍රියා විරහිත කරයි",
+        "summary_si": "මෙරට ප්‍රධාන පෙළේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් දෙදෙනකු වන දෙමටගොඩ රුවන් සහ ලක්ෂමන් යන අයට අයත් රුපියල් කෝටි විස්සකට අධික වටිනාකමෙන් යුත් දේපළ නීති විරෝධී වත්කම් විමර්ශන ඒකකය මගින් ඊයේ (31දා) සිට ක්‍රියා විරහිත කර ඇත.",
+        "link": "https://www.divaina.lk/main-news/124304",
+        "source": "Divaina",
+        "published": 1798756440
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "731742b31ced41599efd2d80": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "731742b31ced41599efd2d80",
+        "title_si": "දෙහිවල වෙඩිල්ලේ ඉලක්කය වරදී…නිවස තුළට ගිය උණ්ඩයේ කැබැල්ලක් වැදී මේසය අසල පාඩම් කරමින් සිටි දරුවකුට තුවාල",
+        "summary_si": "දෙහිවල වෛද්‍ය පාර, නිවසකට ඉකුත් 30දා රාත්‍රි යතුරුපැදියකින් පැමිණි දෙදෙනකු පුද්ගලයකු ඉලක්ක කර වෙඩි තබා පලා ගොස් ඇතැයි දෙහිවල පොලිසිය කියයි. මෙදින රාත්‍රි 9.",
+        "link": "https://www.divaina.lk/provincial-news/124302",
+        "source": "Divaina",
+        "published": 1798756380
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "d39e1e5f038b70d0295e6ad6": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "d39e1e5f038b70d0295e6ad6",
+        "title_si": "ප්‍රශ්නගත ඉන්දීය සමාගමකට සංවේදී ඖෂධයක් ගෙන්වීමේ ටෙන්ඩරය දෙන්න හදනවා",
+        "summary_si": "සෞඛ්‍ය ඇමැති වහා අවධානය යොමු කළ යුතුයි – විශේෂඥ වෛද්‍ය චමල් සංජීව ප්‍රශ්නගත බවට තහවුරු වී ඇති ඉන්දියානු සමාගමක් වෙත ඉමියුනොග්ලොබියුලින් එන්නත් ගෙන්වීමේ ටෙන්ඩරයක් යළි ලබාදීමේ සූදානමක් ඇතැයි වෛද්‍ය හා සිවිල් අයිතිවාසිකම් පිළිබඳ වෛද්‍යවරුන්ගේ වෘත්තීය සමිති සන්ධානය චෝදනා කරයි.",
+        "link": "https://www.divaina.lk/main-news/124300",
+        "source": "Divaina",
+        "published": 1798756380
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "34ff6c9f2889b612b035b81b": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "34ff6c9f2889b612b035b81b",
+        "title_si": "නව වසර පිළිගන්න ඔපෙරා ප්‍රසංගයට එක් වූ චීන ජනපති",
+        "summary_si": "2027 නව වසර පිළිගැනීම වෙනුවෙන් සංවිධාන කෙරුණු ඔපෙරා ප්‍රසංගයට චීන ජනාධිපති ෂී ජින්පිං මහතා එක් විය. ඊයේ (30) රාත්‍රියේ බෙයිජිං හි පිහිටි ජාතික මහා රඟහලේදී පැවති මෙම ප්‍රසංගයට අග්‍රාමාත්‍ය ලි ච්‍යං මහතා ඇතුළු රජයේ ප්‍රධානීහූ මෙන්ම විවිධ ක්ෂේත්‍රවල මහජන නියෝජිතයෝ ද එක් වූහ.",
+        "link": "https://siyathanews.lk/archives/175882",
+        "source": "Siyatha News",
+        "published": 1798696437
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "6b7db557322a4ba86f0559f7": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "6b7db557322a4ba86f0559f7",
+        "title_si": "ඔත්තු බැලීම් මර්දන නීතිය ක්‍රියාත්මක කිරීම සඳහා චීනයෙන් නව රෙගුලාසි‍‍‍‍‍",
+        "summary_si": "චීනයේ ඔත්තු බැලීම් මර්දන නීතිය ක්‍රියාත්මක කිරීම සඳහා වන රෙගුලාසි‍‍‍‍‍ ප්‍රකාශයට පත් කිරීමේ රාජ්‍ය මණ්ඩල නියෝගයකට චීන අග්‍රාමාත්‍ය Li Qiang මහතා අත්සන් තබයි. පරිච්ඡේද 06කින් සහ වගන්ති 46කින් සමන්විත මෙම රෙගුලාසි 2027 වසරේ පෙබරවාරි පළමුවැනිදා සිට බලාත්මක වනු ඇත.",
+        "link": "https://siyathanews.lk/archives/175879",
+        "source": "Siyatha News",
+        "published": 1798696378
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "a7e8fbf156ed6732e62980e8": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "a7e8fbf156ed6732e62980e8",
+        "title_si": "2048 දක්වා චීන මෝටර් රථවලට අමෙරිකාව තහනම්",
+        "summary_si": "2042 වසර දක්වා චීන මෝටර් රථ අමෙරිකාව තුළ අලෙවි කිරීම තහනම් කිරීමේ පනතකට අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් අත්සන් තබයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/2048-දක්වා-චීන-මෝටර්-රථවලට-අමෙරිකාව-තහනම්/1-702909",
+        "source": "Lankadeepa Latest",
+        "published": 1798694700
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "644a9fa0800cea50840a4859": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "644a9fa0800cea50840a4859",
+        "title_si": "ජී.එස්.පී ගැන අගමැතිනිය යුරෝපා සංගමය එක්ක සාකච්ඡා කරයි",
+        "summary_si": "යුරෝපා සංගමයේ GSP+ වෙළඳ සහනය සඳහා ශ්‍රී ලංකාව නැවත අයැදුම් කිරීම සහ ඊට අදාල අයැදුම්පත් ක්‍රියාවලිය පහසු කිරීමේ වැදගත්කම පිළිබඳව අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය සහ ශ්‍රී ලංකාවේ යුරෝපා සංගමයේ තානාපතිනි සිල්වියා හාට්ලිෆ් (H. E. Sylvia Hartleif) මහත්මිය අතර සාකච්ඡාවක් පැවැත්විණි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ජී-එස්-පී-ගැන-අගමැතිනිය-යුරෝපා-සංගමය-එක්ක-සාකච්ඡා-කරයි/1-702906",
+        "source": "Lankadeepa Latest",
+        "published": 1798693980
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "288c0ba16208e9c4ed82fccc": {
+      "at": 1798763531.992716,
+      "article": {
+        "id": "288c0ba16208e9c4ed82fccc",
+        "title_si": "හොරණ වෙඩි තැබීමට සම්බන්ධ සැකකරුවන් දෙදෙනෙකු අත්අඩංගුවට",
+        "summary_si": "හොරණ, මාහේන බැල්ලපිටිය මාර්ගයේ අස්වැද්දුම ප්‍රදේශයේදී පුද්ගලයෙකුට වෙඩි තබා ඝාතනය කිරීමේ සිද්ධියට සම්බන්ධ සැකකරුවන් දෙදෙනෙකු අත්අඩංගුවට ගෙන තිබෙනවා. පසුගිය 19 වනදා සිදු වූ එම ඝාතනයට අදාළව හොරණ පොලිස් ස්ථානයේ නිලධාරීන් කණ්ඩායමකට ලැබුණු තොරතුරකට අනුව සැකකරුවන් අත්අඩංගුවට ගෙන ඇත්තේ ඇඹිලිපිටිය සහ මාකුඹුර ප්‍රදේශවලදීයි. අපරාධය සිදු කිරීම සඳහා පැමිණි බවට සැක කෙරෙන ත්‍රිරෝද රථයක් ද එහිදි පොලිස් ...",
+        "link": "https://www.nethnews.lk/breaking-news/local-news/46906/",
+        "source": "Neth News",
+        "published": 1798690255
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "f5b49fc2e9ca6cccb897f0e6": {
+      "article": {
+        "id": "f5b49fc2e9ca6cccb897f0e6",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798763531.992716
+      },
+      "at": 1798763531.992716,
+      "format": "original_news_reel",
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      }
     }
   },
   "reels_started_at": 1795349700,
@@ -90537,6 +90778,42 @@
       },
       "status": "queued",
       "queued_at": 1798761418.2552269
+    },
+    "9f3e1bac21f95d941c88e531": {
+      "article": {
+        "id": "9f3e1bac21f95d941c88e531",
+        "title_si": "යෂ්ටිය ද සමග ගුවන් හමුදාවේ වගකීම් නව ගුවන් හමුදාපතිට",
+        "summary_si": "ශ්‍රී ලංකා ගුවන් හමුදාවේ නව ගුවන් හමුදාපති ලෙස පත්වූ එයාර් මාර්ෂල් ලසිත සුමනවීර වෙත හිටපු ගුවන් හමුදාපති එයාර් චීෆ් මාර්ෂල් බන්දු එදිරිසිංහ විසින් සංකේතාත්මක යෂ්ටිය ගුවන් හමුදා මූලස්ථානයේදී ඊයේ (31දා) භාරදුන් අවස්ථාව. ගුවන් හමුදාවේ 21 වැනි ගුවන් හමුදාපතිවරයා වන එයාර් මාර්ෂල් ලසිත සුමනවීර මහතා මිනුවන්ගොඩ ජනාධිපති විද්‍යාලයේ ආදි ශිෂ්‍යයෙකි.",
+        "link": "https://www.divaina.lk/main-news/124309",
+        "source": "Divaina",
+        "published": 1798756740
+      },
+      "status": "queued",
+      "queued_at": 1798763531.992716
+    },
+    "b49ba096c1a6cf362cae1c4e": {
+      "article": {
+        "id": "b49ba096c1a6cf362cae1c4e",
+        "title_si": "මතින් තොර ලස්සන පවුලක්…ගඟසිරිපුර හිමියන්ගේ ජාතික පා ගමනේ සමාප්තියට ගාලුමුවදොර පිටිය ලබා දෙන්න",
+        "summary_si": "සජිත් රජයෙන් ඉල්ලයි මත්ද්‍රව්‍ය උවදුරින් දේශයත් තරුණ පරපුරත් මුදා ගැනීමට ගඟසිරපුර හිමිපාණන් කිලෝමීටර් 1400 කට ආසනන් දුරක් පා ගමනින් වැඩම කරමින් සිදු කරන ජාතික පා ගමනේ සමාප්තියට කොළඹ… ගාලු මුවදොර පිටිය ලබාදීමට කටයුතු කර දෙන ලෙස විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා ඉල්ලීමක් කරයි. ඒ මහතා විසින් නිකුත්කර ඇති විශේෂ නිවේදනයේ මෙසේද සඳහන් වේ.",
+        "link": "https://www.divaina.lk/main-news/124307",
+        "source": "Divaina",
+        "published": 1798756680
+      },
+      "status": "queued",
+      "queued_at": 1798763531.992716
+    },
+    "c84ae993705b19c22440ae83": {
+      "article": {
+        "id": "c84ae993705b19c22440ae83",
+        "title_si": "මත්ද්‍රව්‍ය උවදුරින් රට මුදාගැනීම රාජකාරියක් නොව ජාතික වගකීමක්",
+        "summary_si": "ජනපති කොළඹ කොට්ඨාස පොලිස් නිලධාරීන් හමුවේ කියයි විදේශවල සිටි අපරාධකරුවන් 94ක් මෙරටට ගෙන්වා ගත්තා පොලිස්පති නීතිඥ ප්‍රියන්ත වීරසූරිය විෂ මත්ද්‍රව්‍ය උවදුරින් රට මුදාගැනීමේ ජාතික මෙහෙයුම තවදුරටත් හුදෙක් රාජකාරියකට සීමා නොවන අතර එය වත්මන් යුගයේදීම ඉටුකළ යුතු අත්හළ නොහැකි සමාජ වගකීමක් බව ජනාධිපති අනුර කුමාර දිසානායක මහතා අවධාරණය කළේය.",
+        "link": "https://www.divaina.lk/main-news/124306",
+        "source": "Divaina",
+        "published": 1798756620
+      },
+      "status": "queued",
+      "queued_at": 1798763531.992716
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -93403,18 +93680,34 @@
       "provider_status": "error"
     },
     "27826064060b0a03ffa9b6ec": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 කියුබාවේ සිටින ඇමෙරිකානුවන් ගැන ට්‍රම්ප් තීරණයක් ගනී\n\nකියුබාවට එල්ල වූ අමෙරිකානු ප්‍රහාරයෙන් පසු එරට සිරවී සිටින අමෙරිකානුවන් ඉවත් කර ගැනීමට කටයුතු කරමින් සිටින බව ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් පවසා තිබෙනවා. ෆ්ලොරිඩාවේ සිය වතුයායට කියුබානු ඩ්‍රෝන තර්ජනයක් ගැන බුද්ධි තොරතුරු ලැබුණු බව ඔහු සඳහන් කළත්, හිටපු ඊශ්‍රායල අග්‍රාමාත්‍ය බෙන්ජමින් නෙතන්යාහු එම ප්‍රකාශය ප්‍රතික්ෂේප කර ඇති බවයි වාර්තා වන්නේ.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-01 05:11\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798761673.5471623,
+      "checked_at": 1798763795.0908935,
       "post_id": "6b36ecbe57624d7ef7769317",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725622586004229383"
     },
     "0684fe00e85fd1fc47e658fb": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අයවැය චක්‍රලේඛ කඩා:විදාතා මධ්‍යස්ථාන 88ක් කුලී ගොඩනැගිලිවල\n\nවිදාතා මධ්‍යස්ථාන 88ක් කුලී ගොඩනැගිලිවල පවත්වාගෙන යෑමට ගිය වසරේදී රුපියල් දෙකෝටියකට ආසන්න මුදලක් වියදම් කර ඇතැයි ජාතික විගණන කාර්යාලය නිකුත් කළ අලුත්ම වාර්තාවක සඳහන්වේ.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2027-01-01 04:55\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798761686.6036668,
+      "checked_at": 1798763795.2587497,
       "post_id": "6b36eccb5871fb99d523be93",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7725622582933785876"
+    },
+    "f5b49fc2e9ca6cccb897f0e6": {
+      "status": "submitted",
+      "caption": "🇱🇰 දිවයිනේ කාලගුණ අනාවැකිය\n\nදිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.\n\n🕒 2027-01-01 06:02\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798763808.0772426,
+      "post_id": "6b36f515e2ea5b483694e21e",
       "provider_status": "sending"
+    },
+    "8aaccb2cea86bbada8661bbb": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 රජයේ රෝහල්වල හදවත් සැත්කම් ලිස්ට් උතුරයි\n\nකොළඹ ජාතික රෝහලේ පමණක් 11,500ක් පෝලිමේ දිනකට කරන්නේ සැත්කම් 10යි අවුරුදු 2-3 ක් ඊටත් වැඩි කාලයක් බලා සිටින්නට සිදුවෙලා රජයේ රෝහල්වලින් හදවත් සැත්කම් (බයිපාස් සැත්කම් – Bypass Operation) කරගැනීමේ අපේක්‍ෂාවෙන් පොරොත්තු ලේඛනයේ සිටින රෝගීන්ගේ සංඛ්‍යාව මේ වනවිට 25,000 (විසිපන්දහස) ඉක්මවා ඇති බව සෞඛ්‍ය ක්ෂේත්‍රයෙන් ලැබෙන ආරංචි මාර්ග පවසයි.\n\n🕒 2027-01-01 04:10\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798763813.0636673,
+      "post_id": "6b36f523392b2fb2d36de696",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -94576,7 +94869,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798755854.2561717,
+      "checked_at": 1798763813.5038111,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -94588,7 +94881,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798755865.5431862,
+      "checked_at": 1798763824.1413763,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -100045,34 +100338,73 @@
       "thumbnail": "set"
     },
     "27826064060b0a03ffa9b6ec": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798761725.0409129,
+      "checked_at": 1798763834.7520185,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "CqIoI6PEI4U",
       "submitted_at": 1798761724.8659554,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/CqIoI6PEI4U",
+      "thumbnail": "set"
     },
     "0684fe00e85fd1fc47e658fb": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798761734.1170795,
+      "checked_at": 1798763838.7286465,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "nk1JikV-Ifs",
       "submitted_at": 1798761733.9413378,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/nk1JikV-Ifs",
+      "thumbnail": "set"
+    },
+    "8aaccb2cea86bbada8661bbb": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798763844.101193,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "tPu_cHZ02ns",
+      "submitted_at": 1798761745.5894346,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/tPu_cHZ02ns",
+      "thumbnail": "set"
+    },
+    "f5b49fc2e9ca6cccb897f0e6": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798763857.1736238,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "MsIR9_5PCiA",
+      "submitted_at": 1798763857.005562,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "8aaccb2cea86bbada8661bbb": {
+    "9f3e1bac21f95d941c88e531": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798761745.7780094,
+      "checked_at": 1798763866.3898919,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "tPu_cHZ02ns",
-      "submitted_at": 1798761745.5894346,
+      "post_id": "64mF9JgTUkU",
+      "submitted_at": 1798763866.2336252,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "b49ba096c1a6cf362cae1c4e": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798763874.81763,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "WAzy9Cg5d0w",
+      "submitted_at": 1798763874.6556127,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
