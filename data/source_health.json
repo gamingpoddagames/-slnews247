@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798836918.5638943,
+  "checked_at": 1798841804.9695644,
   "configured_feeds": 26,
   "sources": [
     {
@@ -31,7 +31,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 10,
-      "fresh_sinhala": 0
+      "fresh_sinhala": 1
     },
     {
       "source": "Lankadeepa Latest",
@@ -39,7 +39,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 12,
-      "fresh_sinhala": 12
+      "fresh_sinhala": 9
     },
     {
       "source": "Lankadeepa Business",
@@ -55,7 +55,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 13
+      "fresh_sinhala": 9
     },
     {
       "source": "ITN News",
@@ -125,7 +125,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 24,
-      "fresh_sinhala": 4
+      "fresh_sinhala": 3
     },
     {
       "source": "Lankadeepa Politics",
@@ -181,7 +181,7 @@
       "attempts": 1,
       "http": 200,
       "entries": 50,
-      "fresh_sinhala": 3
+      "fresh_sinhala": 0
     },
     {
       "source": "Lanka Truth World",
