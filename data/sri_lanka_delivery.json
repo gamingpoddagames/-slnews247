@@ -48463,7 +48463,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798769711.6040504,
+  "last_scan_at": 1798771871.1548607,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -80213,8 +80213,18 @@
         "source": "Divaina",
         "published": 1798756560
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798771871.1548607,
+      "facebook_receipt": {
+        "id": "41165801719732600",
+        "story_accepted": true,
+        "at": 1798771871.1548607
+      }
     },
     "3db44ce42d34615ef896ed41": {
       "at": 1798761418.2552269,
@@ -80226,8 +80236,18 @@
         "source": "Divaina",
         "published": 1798756500
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798771871.1548607,
+      "facebook_receipt": {
+        "id": "1043619441541184",
+        "story_accepted": true,
+        "at": 1798771871.1548607
+      }
     },
     "192852bef41a485e73f0eea5": {
       "at": 1798763531.992716,
@@ -80239,8 +80259,18 @@
         "source": "Divaina",
         "published": 1798756440
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798771871.1548607,
+      "facebook_receipt": {
+        "id": "1479464440572830",
+        "story_accepted": true,
+        "at": 1798771871.1548607
+      }
     },
     "731742b31ced41599efd2d80": {
       "at": 1798763531.992716,
@@ -91047,6 +91077,42 @@
       },
       "status": "queued",
       "queued_at": 1798769711.6040504
+    },
+    "e16d2f2b5a6f381ba488582b": {
+      "article": {
+        "id": "e16d2f2b5a6f381ba488582b",
+        "title_si": "සුදුවෑන් රියකින් පැහැරගෙන ගිය හිටපු පොලිස් සැරයන් හා බිරිඳ වෙඩිතබා මරාදමලා",
+        "summary_si": "මැදවච්චිය කිරිගල්වැව් ඉවුර අසලින් මළසිරුරු හමුවෙයි සමුපකාර බැංකු කළමනාකරුගේ ප්‍රකාශය ගැන පොලිස් විමර්ශන මැදවච්චිය ඉහළ තම්මැන්නාව ප්‍රදේශයේ පිහිටි නිවසින් සුදුවෑන් රථයකින් පැහැරගෙන ගිය බවට වාර්තා වූ විශ්‍රාමික පොලිස් සැරයන්වරයකු සහ ඔහුගේ බිරිඳ ඝාතනය කර තිබියදී සිරුරු සොයාගත් බව මැදවච්චිය පොලිසිය පවසයි.",
+        "link": "https://www.divaina.lk/provincial-news/124305",
+        "source": "Divaina",
+        "published": 1798756560
+      },
+      "status": "queued",
+      "queued_at": 1798771871.1548607
+    },
+    "3db44ce42d34615ef896ed41": {
+      "article": {
+        "id": "3db44ce42d34615ef896ed41",
+        "title_si": "හෝමාගම දීපංගොඩ සුවිසල් නිවසකින් පරෙවි සුදාගේ කෝටි 200ක අයිස් තොගයක් අල්ලය",
+        "summary_si": "ප්‍රාදේශීය ජාවාරම්කරුවන්ට කිලෝ ගණනින් අයිස් බෙදුවේ මෙතැනින් හෝමාගම දීපංගොඩ ප්‍රදේශයේ සුවිසල් නිවසක සඟවා තිබියදී පෑලියගොඩ අපරාධ කොට්ඨාසයේ නිලධාරීන් විසින් පෙරේදා (30දා) රාත්‍රී අත්අඩංගුවට ගත් රුපියල් කෝටි 200කට අධික වටිනාකමෙන් යුත් අයිස් මත්ද්‍රව්‍ය තොගය පරෙවි සුදා නමැති මත්ද්‍රව්‍ය ජාවාරම්කරුට අයත් බවට විමර්ශන නිලධාරීහු සැක පහළ කරති.",
+        "link": "https://www.divaina.lk/provincial-news/124310",
+        "source": "Divaina",
+        "published": 1798756500
+      },
+      "status": "queued",
+      "queued_at": 1798771871.1548607
+    },
+    "192852bef41a485e73f0eea5": {
+      "article": {
+        "id": "192852bef41a485e73f0eea5",
+        "title_si": "දෙමටගොඩ රුවන්ගේ සහ ලක්‍ෂ්මන්ගේ කෝටි 20ක දේපළ ක්‍රියා විරහිත කරයි",
+        "summary_si": "මෙරට ප්‍රධාන පෙළේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් දෙදෙනකු වන දෙමටගොඩ රුවන් සහ ලක්ෂමන් යන අයට අයත් රුපියල් කෝටි විස්සකට අධික වටිනාකමෙන් යුත් දේපළ නීති විරෝධී වත්කම් විමර්ශන ඒකකය මගින් ඊයේ (31දා) සිට ක්‍රියා විරහිත කර ඇත.",
+        "link": "https://www.divaina.lk/main-news/124304",
+        "source": "Divaina",
+        "published": 1798756440
+      },
+      "status": "queued",
+      "queued_at": 1798771871.1548607
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -93956,6 +94022,20 @@
       "checked_at": 1798769907.0765967,
       "post_id": "6b370cf15871fb99d53054e1",
       "provider_status": "error"
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 පරිසර බලපත්‍ර නිකුත් කිරීම අද සිට ඔන්ලයින් ක්‍රමයට\n\nපරිසර බලපත්‍ර නිකුත් කිරීමේ ක්‍රියාවලිය අද (01) සිට මාර්ගගත ක්‍රමයට සිදු කිරීමට නියමිත බව පරිසර අමාත්‍යංශය පවසයි.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2027-01-01 06:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798772028.3850386,
+      "post_id": "6b37153a1ce30ac4b7cecf92",
+      "provider_status": "error"
+    },
+    "192852bef41a485e73f0eea5": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 දෙමටගොඩ රුවන්ගේ සහ ලක්‍ෂ්මන්ගේ කෝටි 20ක දේපළ ක්‍රියා විරහිත කරයි\n\nමෙරට ප්‍රධාන පෙළේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන් දෙදෙනකු වන දෙමටගොඩ රුවන් සහ ලක්ෂමන් යන අයට අයත් රුපියල් කෝටි විස්සකට අධික වටිනාකමෙන් යුත් දේපළ නීති විරෝධී වත්කම් විමර්ශන ඒකකය මගින් ඊයේ (31දා) සිට ක්‍රියා විරහිත කර ඇත.\n\nමේ වෙනස ඔබේ දෛනික ජීවිතයට බලපාන්නේ කොහොමද?\n\n🕒 2027-01-01 04:04\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798772031.9874089,
+      "post_id": "6b37153e1ce30ac4b7cecfca",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -95117,7 +95197,7 @@
     "0cd19525c715ca37d21ae3b8": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798763813.5038111,
+      "checked_at": 1798772032.425177,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "is7_HJw9p7I",
       "submitted_at": 1797431395.4726722,
@@ -95129,7 +95209,7 @@
     "ae7722d0f4c54ecb17e3c2a3": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798763824.1413763,
+      "checked_at": 1798772043.3611808,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "R5cLkW9Mubg",
       "submitted_at": 1797431408.56491,
@@ -100664,34 +100744,73 @@
       "thumbnail": "set"
     },
     "5fb513f9ac115444265d9b03": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798769966.6692472,
+      "checked_at": 1798772054.4860187,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-kLf4GKFj2M",
       "submitted_at": 1798769966.506378,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/-kLf4GKFj2M",
+      "thumbnail": "set"
     },
     "10e7e5bf480ec1a703c9e1cd": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798769976.546868,
+      "checked_at": 1798772059.396913,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "0OsPzv_i4SY",
       "submitted_at": 1798769976.325266,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/0OsPzv_i4SY",
+      "thumbnail": "set"
+    },
+    "bd31c1b12b95507cb9cd5905": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798772063.8695757,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "dz8Zj7r6QkI",
+      "submitted_at": 1798769985.4762907,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dz8Zj7r6QkI",
+      "thumbnail": "set"
+    },
+    "c84ae993705b19c22440ae83": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798772105.3411255,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "qTQ47gKWDOc",
+      "submitted_at": 1798772105.1697843,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "bd31c1b12b95507cb9cd5905": {
+    "e16d2f2b5a6f381ba488582b": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798769985.6329439,
+      "checked_at": 1798772114.2953792,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "dz8Zj7r6QkI",
-      "submitted_at": 1798769985.4762907,
+      "post_id": "10K2mWezRhs",
+      "submitted_at": 1798772114.0957658,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "3db44ce42d34615ef896ed41": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798772123.117207,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "XGE6ywB-TY4",
+      "submitted_at": 1798772122.966271,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
