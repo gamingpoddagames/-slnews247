@@ -50533,7 +50533,19 @@
         "source": "Divaina",
         "published": 1798896120
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4202",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134446087318605",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "ab2dee6014257a48afe0b024": {
       "article": {
@@ -50544,7 +50556,19 @@
         "source": "Lankadeepa Latest",
         "published": 1798893120
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4203",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134446249318605",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "aa9465b74c2a2010eff66a47": {
       "article": {
@@ -50555,7 +50579,65 @@
         "source": "Lankadeepa Latest",
         "published": 1798859040
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4204",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134446315318605",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "03376870bff14c2ed7876284": {
+      "article": {
+        "id": "03376870bff14c2ed7876284",
+        "title_si": "ඉරානයේ හිටපු බ්‍රිගේඩියර් ජනරාලවරයෙක් මරුට",
+        "summary_si": "ඉරානයට එල්ල වූ අමෙරිකානු සහ ඊශ්‍රායල ඒකාබද්ධ ප්‍රහාරවලින් ඉරානයේ හිටපු වැඩබලන ආරක්ෂක අමාත්‍ය බ්‍රිගේඩියර් ජෙනරාල් මජීඩ් එබ්න්-ඊ-රෙසා ජීවිතක්ෂයට පත්ව ඇති බව එරට රාජ්‍ය මාධ්‍ය ආයතනය වන ’අයි. ආර්. අයි. බී. ’ පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-හිටපු-බ්‍රිගේඩියර්-ජනරාලවරයෙක්-මරුට/1-703070",
+        "source": "Lankadeepa Latest",
+        "published": 1798901640
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4200",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134445901318605",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "7c14384de24e5fb2ef527219": {
+      "article": {
+        "id": "7c14384de24e5fb2ef527219",
+        "title_si": "ඉරානයේ 97ක් මරුට",
+        "summary_si": "අමෙරිකාව සහ ඊශ්‍රායලය ඉරානයට එරෙහිව නැවත ආරම්භ කළ ගුවන් ප්‍රහාර හේතුවෙන් ඉරානයේ පුද්ගලයන් 97 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බව ඉරාන සෞඛ්‍ය අමාත්‍යාංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-97ක්-මරුට/1-703067",
+        "source": "Lankadeepa Latest",
+        "published": 1798900500
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4201",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134445985318605",
+          "at": 1798904636.9002695,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -50577,7 +50659,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798898916.162344,
+  "last_scan_at": 1798904636.9002695,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -84304,8 +84386,18 @@
         "source": "Divaina",
         "published": 1798896420
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798904636.9002695,
+      "facebook_receipt": {
+        "id": "1518118216928035",
+        "story_accepted": true,
+        "at": 1798904636.9002695
+      }
     },
     "b0d2c558496365a355b33ec9": {
       "at": 1798898916.162344,
@@ -84374,6 +84466,91 @@
         "telegram": "accepted",
         "facebook": "accepted"
       }
+    },
+    "03376870bff14c2ed7876284": {
+      "at": 1798904636.9002695,
+      "article": {
+        "id": "03376870bff14c2ed7876284",
+        "title_si": "ඉරානයේ හිටපු බ්‍රිගේඩියර් ජනරාලවරයෙක් මරුට",
+        "summary_si": "ඉරානයට එල්ල වූ අමෙරිකානු සහ ඊශ්‍රායල ඒකාබද්ධ ප්‍රහාරවලින් ඉරානයේ හිටපු වැඩබලන ආරක්ෂක අමාත්‍ය බ්‍රිගේඩියර් ජෙනරාල් මජීඩ් එබ්න්-ඊ-රෙසා ජීවිතක්ෂයට පත්ව ඇති බව එරට රාජ්‍ය මාධ්‍ය ආයතනය වන ’අයි. ආර්. අයි. බී. ’ පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-හිටපු-බ්‍රිගේඩියර්-ජනරාලවරයෙක්-මරුට/1-703070",
+        "source": "Lankadeepa Latest",
+        "published": 1798901640
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798904636.9002695,
+      "facebook_receipt": {
+        "id": "1543526004343672",
+        "story_accepted": true,
+        "at": 1798904636.9002695
+      }
+    },
+    "7c14384de24e5fb2ef527219": {
+      "at": 1798904636.9002695,
+      "article": {
+        "id": "7c14384de24e5fb2ef527219",
+        "title_si": "ඉරානයේ 97ක් මරුට",
+        "summary_si": "අමෙරිකාව සහ ඊශ්‍රායලය ඉරානයට එරෙහිව නැවත ආරම්භ කළ ගුවන් ප්‍රහාර හේතුවෙන් ඉරානයේ පුද්ගලයන් 97 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බව ඉරාන සෞඛ්‍ය අමාත්‍යාංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-97ක්-මරුට/1-703067",
+        "source": "Lankadeepa Latest",
+        "published": 1798900500
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798904636.9002695,
+      "facebook_receipt": {
+        "id": "1528173289459050",
+        "story_accepted": true,
+        "at": 1798904636.9002695
+      }
+    },
+    "48c1fa0ea6e7c861bdbb4b1d": {
+      "at": 1798904636.9002695,
+      "article": {
+        "id": "48c1fa0ea6e7c861bdbb4b1d",
+        "title_si": "ජැස්මින් වැලි ග්‍රීන් හවුස් තේ කර්මාන්ත ශාලාවේ ලේ දන්දීමේ පිංකම",
+        "summary_si": "ජැස්මින් වැලි ග්‍රීන් හවුස් තේ කර්මාන්ත ශාලාව මගින් සෑම වසරකම දෙසැම්බර් මස 25 වැනි දින පවත්වන ලද ලේ දන්දීමේ මහා පින්කම මෙවරද හත්වැනි වරටත් ගොඩගම ශ්‍රීපන්තාරාමයේදී පවත්වන ලදී.",
+        "link": "https://www.divaina.lk/business-news/124918",
+        "source": "Divaina",
+        "published": 1798896120
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "ab2dee6014257a48afe0b024": {
+      "at": 1798904636.9002695,
+      "article": {
+        "id": "ab2dee6014257a48afe0b024",
+        "title_si": "භාණ්ඩ පනස් අටකට අලුතින් බදු පනවා නෑ",
+        "summary_si": "විශේෂ වෙළඳ භාණ්ඩ බද්ද යටතේ අත්‍යවශ්‍ය ආහාර ඇතුළු භාණ්ඩ වර්ග 58ක් සඳහා අලුතින් බදු පනවා ඇති බවට සිදුකරන ප්‍රචාර සාවද්‍ය බවත් දැනට ක්‍රියාත්මක බදු අනුපාත වෙනසකින් තොරව තවත් වසරක කාලයක් සඳහා දීර්ඝ කිරීම පමණක් සිදුකර ඇති බවත්, කම්කරු අමාත්‍ය සහ මුදල් හා ක්‍රමසම්පාදන නියෝජ්‍ය අමාත්‍ය ආචාර්ය අනිල් ජයන්ත මහතා පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/භාණ්ඩ-පනස්-අටකට-අලුතින්-බදු-පනවා-නෑ/1-703066",
+        "source": "Lankadeepa Latest",
+        "published": 1798893120
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "aa9465b74c2a2010eff66a47": {
+      "at": 1798904636.9002695,
+      "article": {
+        "id": "aa9465b74c2a2010eff66a47",
+        "title_si": "ට්‍රම්ප් අලුත් බොරු කියනවා - ඉරානය",
+        "summary_si": "(UPDATE 10. 50 AM) ඉරානය විසින් එල්ල කරන මිසයිල ප්‍රහාර හේතුවෙන් එක්සත් අරාබි එමීර් රාජ්‍යය, කටාර්, සෞදි අරාබිය සහ බහරේනය ඇතුළු ගල්ෆ් කලාපයේ රටවල් කිහිපයකින් ප්‍රබල පිපිරීම් හඬවල් වාර්තා වී තිබේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/ට්‍රම්ප්-අලුත්-බොරු-කියනවා---ඉරානය/1-703054",
+        "source": "Lankadeepa Latest",
+        "published": 1798859040
+      },
+      "status": "queued",
+      "destinations": {}
     }
   },
   "reels_started_at": 1795349700,
@@ -95695,6 +95872,53 @@
       },
       "status": "queued",
       "queued_at": 1798898916.162344
+    },
+    "3b0f3e7515f30f4f6a1e1695": {
+      "article": {
+        "id": "3b0f3e7515f30f4f6a1e1695",
+        "title_si": "Centre Functions Annual Awards 2025 උළෙලේදී යූනියන් ඇෂුවරන්ස් සුවිශිෂ්ට දක්ෂතා අගයයි",
+        "summary_si": "යූනියන් ඇෂුවරන්ස් විසින් පසුගියදා Shangri-La Colombo හි පැවැති Centre Functions Annual Awards 2025 උළෙලේදී සිය සේවකයින්ගේ ජයග්‍රහණ සමරනු ලැබිණි.",
+        "link": "https://www.divaina.lk/business-news/124889",
+        "source": "Divaina",
+        "published": 1798896420
+      },
+      "status": "queued",
+      "queued_at": 1798904636.9002695
+    },
+    "c65e88a1324aded8ba3fdddb": {
+      "article": {
+        "id": "c65e88a1324aded8ba3fdddb",
+        "title_si": "දිවයිනේ කාලගුණ අනාවැකිය",
+        "summary_si": "දිවයිනේ කාලගුණ අනාවැකිය සහ වැසි, උෂ්ණත්වය හා සුළං තත්ත්වය.",
+        "link": "https://open-meteo.com/",
+        "published": 1798898916.162344
+      },
+      "status": "queued",
+      "queued_at": 1798904636.9002695
+    },
+    "03376870bff14c2ed7876284": {
+      "article": {
+        "id": "03376870bff14c2ed7876284",
+        "title_si": "ඉරානයේ හිටපු බ්‍රිගේඩියර් ජනරාලවරයෙක් මරුට",
+        "summary_si": "ඉරානයට එල්ල වූ අමෙරිකානු සහ ඊශ්‍රායල ඒකාබද්ධ ප්‍රහාරවලින් ඉරානයේ හිටපු වැඩබලන ආරක්ෂක අමාත්‍ය බ්‍රිගේඩියර් ජෙනරාල් මජීඩ් එබ්න්-ඊ-රෙසා ජීවිතක්ෂයට පත්ව ඇති බව එරට රාජ්‍ය මාධ්‍ය ආයතනය වන ’අයි. ආර්. අයි. බී. ’ පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-හිටපු-බ්‍රිගේඩියර්-ජනරාලවරයෙක්-මරුට/1-703070",
+        "source": "Lankadeepa Latest",
+        "published": 1798901640
+      },
+      "status": "queued",
+      "queued_at": 1798904636.9002695
+    },
+    "7c14384de24e5fb2ef527219": {
+      "article": {
+        "id": "7c14384de24e5fb2ef527219",
+        "title_si": "ඉරානයේ 97ක් මරුට",
+        "summary_si": "අමෙරිකාව සහ ඊශ්‍රායලය ඉරානයට එරෙහිව නැවත ආරම්භ කළ ගුවන් ප්‍රහාර හේතුවෙන් ඉරානයේ පුද්ගලයන් 97 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බව ඉරාන සෞඛ්‍ය අමාත්‍යාංශය පවසයි.",
+        "link": "https://www.lankadeepa.lk/latest_news/ඉරානයේ-97ක්-මරුට/1-703067",
+        "source": "Lankadeepa Latest",
+        "published": 1798900500
+      },
+      "status": "queued",
+      "queued_at": 1798904636.9002695
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -98862,18 +99086,32 @@
       "provider_status": "error"
     },
     "585bac06f99f37eb9ee02d0b": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 අමෙරිකාව සහ ඊශ්‍රායලය ඉරානයට යළි එල්ල කළ ප්‍රහාර හමුවේ ලෝක නායකයින්ගෙන් දැඩි ප්‍රතිචාර\n\nඅමෙරිකාව සහ ඊශ්‍රායලය විසින් ඉරානයට එල්ල කරන ලද නවතම ප්‍රහාර මාලාව සම්බන්ධයෙන් ලෝක නායකයින් රැසක් සිය ප්‍රතිචාර පළ කර තිබෙනවා. බ්‍රිතාන්‍ය අග්‍රාමාත්‍ය ඇන්ඩි බර්න්හැම්, අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් සමඟ දුරකථන සංවාදයක නිරත වෙමින් යුදමය ක්‍රියාමාර්ග වෙනුවට විකල්ප විසඳුම් කෙරෙහි අවධානය යොමු කරන ලෙස ඉල්ලා සිටි බවයි බ්‍රිතාන්‍ය අග්‍රාමාත්‍ය කාර්යාලය නිවේදනය කළේ.\n\nමේ ගැන ඔබේ ප්‍රදේශයේ තත්ත්වය කොහොමද?\n\n🕒 2027-01-02 16:41\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798899385.054536,
+      "checked_at": 1798904828.9966664,
       "post_id": "6b3906ae57624d7ef75c0161",
-      "provider_status": "sending"
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7726213980582087988"
     },
     "a55d3a57421ec0bd6de67820": {
-      "status": "submitted",
+      "status": "completed",
       "caption": "🇱🇰 2026 TAGS සම්මාන උළෙලේදී SLT-MOBITEL දුරකථන සන්නිවේදන සහ ඩිජිටල් වේදිකා කාණ්ඩයේ රන් සම්මානයෙන් පිදුම් ලබයි\n\nPowering the Pulse යන තේමාව යටතේ එළිදැක්වූ SLT-MOBITEL හි 2025 වාර්ෂික වාර්තාවට රන් සම්මානයක් හිමි වූ අතර, එහි අනුබද්ධ සමාගමක් වන eChannelling PLC සමාගමට එම කාණ්ඩයේ රිදී සම්මානයකුත්, තිරසාරත්ව වාර්තාකරණය වෙනුවෙන් විශේෂ ඇගයීමකුත් හිමි විය.\n\n🕒 2027-01-02 19:00\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
-      "checked_at": 1798899398.0386684,
+      "checked_at": 1798904829.4862106,
       "post_id": "6b3906bb85d68a419cd26004",
+      "provider_status": "sent",
+      "post_url": "https://tiktok.com/@slnewstwentyfourseven/video/7726214023544392981"
+    },
+    "03376870bff14c2ed7876284": {
+      "status": "submitted",
+      "caption": "🇱🇰 ඉරානයේ හිටපු බ්‍රිගේඩියර් ජනරාලවරයෙක් මරුට\n\nඉරානයට එල්ල වූ අමෙරිකානු සහ ඊශ්‍රායල ඒකාබද්ධ ප්‍රහාරවලින් ඉරානයේ හිටපු වැඩබලන ආරක්ෂක අමාත්‍ය බ්‍රිගේඩියර් ජෙනරාල් මජීඩ් එබ්න්-ඊ-රෙසා ජීවිතක්ෂයට පත්ව ඇති බව එරට රාජ්‍ය මාධ්‍ය ආයතනය වන ’අයි. ආර්. අයි. බී. ’ පවසයි.\n\nමේ තීරණය ගැන ඔබේ අදහස මොකක්ද?\n\n🕒 2027-01-02 20:24\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798904842.445412,
+      "post_id": "6b391bff85d68a419cdc6cd8",
       "provider_status": "sending"
+    },
+    "7c14384de24e5fb2ef527219": {
+      "status": "uncertain",
+      "caption": "🇱🇰 ඉරානයේ 97ක් මරුට\n\nඅමෙරිකාව සහ ඊශ්‍රායලය ඉරානයට එරෙහිව නැවත ආරම්භ කළ ගුවන් ප්‍රහාර හේතුවෙන් ඉරානයේ පුද්ගලයන් 97 දෙනෙකු ජීවිතක්ෂයට පත්ව ඇති බව ඉරාන සෞඛ්‍ය අමාත්‍යාංශය පවසයි.\n\n🕒 2027-01-02 20:05\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798904828.2974558
     }
   },
   "buffer_youtube": {
@@ -99023,7 +99261,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798886999.8717744,
+      "checked_at": 1798904845.3290923,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -100023,7 +100261,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798887011.1058562,
+      "checked_at": 1798904890.208498,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -106297,34 +106535,73 @@
       "thumbnail": "set"
     },
     "c65e88a1324aded8ba3fdddb": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798899455.329273,
+      "checked_at": 1798904926.7737467,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "ZbUwZZzOxJE",
       "submitted_at": 1798899455.11639,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/ZbUwZZzOxJE",
+      "thumbnail": "set"
     },
     "a55d3a57421ec0bd6de67820": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798899466.9298732,
+      "checked_at": 1798904936.42831,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "dk6k8pGmzDM",
       "submitted_at": 1798899466.7285256,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/dk6k8pGmzDM",
+      "thumbnail": "set"
+    },
+    "fef16e954ccc80394b2afe7a": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798904942.0080328,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "V7oHbhqbEG8",
+      "submitted_at": 1798899479.1894486,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/V7oHbhqbEG8",
+      "thumbnail": "set"
+    },
+    "03376870bff14c2ed7876284": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798904957.5892,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ol3lFUakqxk",
+      "submitted_at": 1798904957.369786,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "fef16e954ccc80394b2afe7a": {
+    "7c14384de24e5fb2ef527219": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798899479.4208438,
+      "checked_at": 1798904966.466051,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "V7oHbhqbEG8",
-      "submitted_at": 1798899479.1894486,
+      "post_id": "YUXDRzoKsUQ",
+      "submitted_at": 1798904966.3190823,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "3b0f3e7515f30f4f6a1e1695": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798904974.7180517,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "Q0l-hgufhVc",
+      "submitted_at": 1798904974.577299,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
@@ -106430,5 +106707,5 @@
     "sha256:7598f8fc8130543d8ba06964a92effb3790b6f303e55033f5e3483ba037d2c1d": "cbbf950784eb3a6924283145",
     "source:https://www.pexels.com/photo/lettuce-in-a-store-12955498/": "cbbf950784eb3a6924283145"
   },
-  "buffer_retry_at": 1798961301.0940065
+  "buffer_retry_at": 1800546154.9556162
 }
