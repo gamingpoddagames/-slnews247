@@ -50257,7 +50257,19 @@
         "source": "Neth News",
         "published": 1798881511
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4182",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134409685318605",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "781ee3f8da97758c8ae3ccf8": {
       "article": {
@@ -50268,7 +50280,19 @@
         "source": "Neth News",
         "published": 1798881279
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4183",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134410015318605",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     },
     "9088dca857bc693c8abb58ca": {
       "article": {
@@ -50279,7 +50303,42 @@
         "source": "Neth News",
         "published": 1798880800
       },
-      "receipts": {}
+      "receipts": {
+        "telegram": {
+          "id": "4184",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134410267318605",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
+    },
+    "69b8208a6d53afeabaebc2bd": {
+      "article": {
+        "id": "69b8208a6d53afeabaebc2bd",
+        "title_si": "කඩුවෙල නව නගරාධිපති චන්ද්‍රසේන",
+        "summary_si": "කරලහින්ගේ චන්ද්‍රසේන මහතා කඩුවෙල මහ නගර සභාවේ නව නගරාධිපතිවරයා ලෙස පත් කරනු ලැබ ඇත. ඊට අදාළ ගැසට් නිවේදනය කඩුවෙල මහා නගර සභාවේ තේරීම්භාර නිලධාරි විසින් නිකුත් කරනු ලැබීය. රංජන් ජයලාල් මහතාගේ ඉල්ලා අස්වීමෙන් පුරප්පාඩු වූ ධුරය සඳහා මෙම පත් කිරීම කෙරුණු බව අදාළ ගැසට් නිවේදනයේ සඳහන්වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කඩුවෙල-නව-නගරාධිපති-චන්ද්‍රසේන/1-703065",
+        "source": "Lankadeepa Latest",
+        "published": 1798885560
+      },
+      "receipts": {
+        "telegram": {
+          "id": "4181",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        },
+        "facebook": {
+          "id": "1020689164470492_122134409307318605",
+          "at": 1798886715.9568527,
+          "format": "branded_news_graphic"
+        }
+      },
+      "uncertain": {}
     }
   },
   "videos": {
@@ -50301,7 +50360,7 @@
     }
   },
   "last_video_at": 1794857263.9764938,
-  "last_scan_at": 1798885172.9070137,
+  "last_scan_at": 1798886715.9568527,
   "video_style": "photo-v1",
   "editorial_updates": {
     "981e87262c5a1a7e8bc1db61": {
@@ -83812,8 +83871,18 @@
         "source": "Divaina",
         "published": 1798883340
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798886715.9568527,
+      "facebook_receipt": {
+        "id": "1481131490900276",
+        "story_accepted": true,
+        "at": 1798886715.9568527
+      }
     },
     "3914aa0db9a3a8f9aa5c42a0": {
       "at": 1798885172.9070137,
@@ -83825,8 +83894,18 @@
         "source": "Divaina",
         "published": 1798883220
       },
-      "status": "queued",
-      "destinations": {}
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798886715.9568527,
+      "facebook_receipt": {
+        "id": "1928314791853325",
+        "story_accepted": true,
+        "at": 1798886715.9568527
+      }
     },
     "dd3967eb3e9b5994d58e3cd5": {
       "at": 1798885172.9070137,
@@ -83863,6 +83942,68 @@
         "link": "https://www.divaina.lk/nakatha/124557",
         "source": "Divaina",
         "published": 1798882800
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "69b8208a6d53afeabaebc2bd": {
+      "at": 1798886715.9568527,
+      "article": {
+        "id": "69b8208a6d53afeabaebc2bd",
+        "title_si": "කඩුවෙල නව නගරාධිපති චන්ද්‍රසේන",
+        "summary_si": "කරලහින්ගේ චන්ද්‍රසේන මහතා කඩුවෙල මහ නගර සභාවේ නව නගරාධිපතිවරයා ලෙස පත් කරනු ලැබ ඇත. ඊට අදාළ ගැසට් නිවේදනය කඩුවෙල මහා නගර සභාවේ තේරීම්භාර නිලධාරි විසින් නිකුත් කරනු ලැබීය. රංජන් ජයලාල් මහතාගේ ඉල්ලා අස්වීමෙන් පුරප්පාඩු වූ ධුරය සඳහා මෙම පත් කිරීම කෙරුණු බව අදාළ ගැසට් නිවේදනයේ සඳහන්වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කඩුවෙල-නව-නගරාධිපති-චන්ද්‍රසේන/1-703065",
+        "source": "Lankadeepa Latest",
+        "published": 1798885560
+      },
+      "status": "delivered",
+      "destinations": {
+        "telegram": "accepted",
+        "facebook": "accepted"
+      },
+      "format": "original_news_reel",
+      "last_attempt_at": 1798886715.9568527,
+      "facebook_receipt": {
+        "id": "3686364428197687",
+        "story_accepted": true,
+        "at": 1798886715.9568527
+      }
+    },
+    "e5d13c1f506b4bd7fee28a58": {
+      "at": 1798886715.9568527,
+      "article": {
+        "id": "e5d13c1f506b4bd7fee28a58",
+        "title_si": "ආක්‍රමණිකයන්ට ‘විනාශකාරී’ ප්‍රතිචාරයක් – ඉරාන ජනාධිපති මසූඩ් පෙසෙෂ්කියන් අනතුරු අඟවයි",
+        "summary_si": "ඉරානයට එල්ල වන ප්‍රහාරවලට සිය රටේ ප්‍රතිචාරය ”විනාශකාරී” වනු ඇති බවට ඉරාන ජනාධිපති මසූඩ් පෙසෙෂ්කියන් අනතුරු අඟවා තිබෙනවා. ඉරාන රාජ්‍ය විකාශන සේවය වන ‘අයි. ආර්. අයි. බී. ‘ ටෙලිග්‍රෑම් ඔස්සේ පළ කළ ප්‍රකාශයක මේ බව සඳහන්. අමෙරිකා – ඊශ්‍රායල ප්‍රහාර එල්ල වී ඇත්තේ, ”ශ්‍රේෂ්ඨ හා වීරෝදාර ඉරාන ජාතිය යටත් කර ගැනීමේ දුෂ්ට හා පහත් අභිප්‍රායෙන්” බව ඔහු පවසනවා. මීට ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%86%e0%b6%9a%e0%b7%8a%e0%b6%bb%e0%b6%b8%e0%b6%ab%e0%b7%92%e0%b6%9a%e0%b6%ba%e0%b6%b1%e0%b7%8a%e0%b6%a7-%e0%b7%80%e0%b7%92%e0%b6%b1%e0%b7%8f%e0%b7%81%e0%b6%9a%e0%b7%8f%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1798881511
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "781ee3f8da97758c8ae3ccf8": {
+      "at": 1798886715.9568527,
+      "article": {
+        "id": "781ee3f8da97758c8ae3ccf8",
+        "title_si": "බැග්ඩෑඩ් සහ රියාද්හි අමෙරිකා තානාපති කාර්යාලවලට ඩ්‍රෝන ප්‍රහාර; ඉරාකයේ තවත් ස්ථාන කිහිපයකටත් ප්‍රහාර",
+        "summary_si": "ඉරාකයේ බැග්ඩෑඩ් අගනුවර පිහිටි අමෙරිකා තානාපති කාර්යාලය අද උදෑසන ඩ්‍රෝන ප්‍රහාර පහකට ඉලක්ක වී ඇති බව ඉරාක ආරක්ෂක මාධ්‍ය ඒකකය පවසනවා. ‘x‘ සමාජ මාධ්‍ය ඔස්සේ යාවත්කාලීනයක් නිකුත් කරමින් එම ඒකකය සඳහන් කර ඇත්තේ, එර්බිල් ගුවන්තොටුපළට එල්ල වූ ප්‍රහාර හතරක් සහ කර්බාලා පළාතේ දෙවැනි ප්‍රහාරයක් ඇතුළු රට තුළ තවත් ප්‍රහාර වාර්තා වී ඇති බවයි. එම ප්‍රහාරවලින් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/46997/",
+        "source": "Neth News",
+        "published": 1798881279
+      },
+      "status": "queued",
+      "destinations": {}
+    },
+    "9088dca857bc693c8abb58ca": {
+      "at": 1798886715.9568527,
+      "article": {
+        "id": "9088dca857bc693c8abb58ca",
+        "title_si": "ටෙහෙරායට එල්ල වූ ප්‍රහාරවලින් පීඩිවට පත් ජනතාව හෝටල් වෙත",
+        "summary_si": "ටෙහෙරාන් නගරයට එල්ල වූ ප්‍රහාරවලින් පීඩාවට පත් පවුල්වලට හෝටල්වල තාවකාලික නවාතැන් පහසුකම් ලබා දීමට පියවර ගන්නා බව ඉරාන බලධාරින් උපුටා දක්වමින් තස්නිම් පුවත් සේවය වාර්තා කරනවා. එම පවුල්වල මූලික අවශ්‍යතා සපුරාලීමට මෙන්ම සුබසාධන සහ සහන සේවා සැලසීමට ද වැඩපිළිවෙළක් සකස් කර ඇති බවයි සඳහන් වන්නේ. මීට අමතරව, ඉරාන අගනුවර සියලුම මෙට්‍රෝ දුම්රිය සහ බස් රථවලින් ...",
+        "link": "https://www.nethnews.lk/breaking-news/foreign-news/%e0%b6%a7%e0%b7%99%e0%b7%84%e0%b7%99%e0%b6%bb%e0%b7%8f%e0%b6%ba%e0%b6%a7-%e0%b6%91%e0%b6%bd%e0%b7%8a%e0%b6%bd-%e0%b7%80%e0%b7%96-%e0%b6%b4%e0%b7%8a%e0%b6%bb%e0%b7%84%e0%b7%8f%e0%b6%bb/",
+        "source": "Neth News",
+        "published": 1798880800
       },
       "status": "queued",
       "destinations": {}
@@ -95115,6 +95256,42 @@
       },
       "status": "queued",
       "queued_at": 1798885172.9070137
+    },
+    "bce5fb995f4f285035b9797f": {
+      "article": {
+        "id": "bce5fb995f4f285035b9797f",
+        "title_si": "සිනමාවේ අත්දැකීම් ටිකක් වෙනස් – නිම්මි මනෝහාරි",
+        "summary_si": "මේ ආපු ගමන ගැන තෘප්තිමත් නාඩගම්කාරයෝ ටෙලි නාට්‍යයේ පොඩ්ඩි ලෙසින් පසුගිය කාලයේ කතාබහට ලක්වූ ඇය නමින් නිම්මි මනෝහාරි. වියළි ටෙලි නාට්‍යයේ නයෝමිගේ චරිතය වෙනුවෙන් සුමති සම්මාන උලෙළේ ” නැඟී එන හොඳම නිළිය ලෙසින් පිදුම් ලැබූ ඇය මේ දිනවල අලුත් සර්, අරුමෝසම් උඩුසුළඟ ටෙලිනාට්‍ය වලින් වගේම ඉසුරු වීරසිංහමුදලිගේ කොකෝ සිනමා නිර්මාණයෙන්ද දකින්න ලැබෙනවා.",
+        "link": "https://www.divaina.lk/meevitha/124518",
+        "source": "Divaina",
+        "published": 1798883340
+      },
+      "status": "queued",
+      "queued_at": 1798886715.9568527
+    },
+    "3914aa0db9a3a8f9aa5c42a0": {
+      "article": {
+        "id": "3914aa0db9a3a8f9aa5c42a0",
+        "title_si": "නමක් නැති කන්දක් ඇරඹේ…",
+        "summary_si": "සුබ සිහින සහ සුළඟ මත මොහොතක් වැනි ටෙලි නාට්‍ය ඔබ වෙත තිළිණ කළ අධ්‍යක්ෂවරයෙකු මෙන්ම දක්ෂ රංගන ශිල්පියකු වන රුක්මල් නිරෝෂන් වසර දාහතරකට පසුව අධ්‍යක්ෂණය කරනු ලබන නමක් නැති කන්දක් ටෙලිනාට්‍යයේ මුහුරත් උළෙල පසුගියදා බත්තරමුල්ල වෝටර්ස් එජ් හෝටල් පරිශ්‍රයේදී පැවැත්විණි. වෛද්‍ය අසංක සේනානායක මේ සඳහා නිෂ්පාදනයෙන් එකතුවෙති. මෙහි පිටපත රචනාව අරුණ ප්‍රේමරත්න විසින් සිදුකෙරේ.",
+        "link": "https://www.divaina.lk/meevitha/124546",
+        "source": "Divaina",
+        "published": 1798883220
+      },
+      "status": "queued",
+      "queued_at": 1798886715.9568527
+    },
+    "69b8208a6d53afeabaebc2bd": {
+      "article": {
+        "id": "69b8208a6d53afeabaebc2bd",
+        "title_si": "කඩුවෙල නව නගරාධිපති චන්ද්‍රසේන",
+        "summary_si": "කරලහින්ගේ චන්ද්‍රසේන මහතා කඩුවෙල මහ නගර සභාවේ නව නගරාධිපතිවරයා ලෙස පත් කරනු ලැබ ඇත. ඊට අදාළ ගැසට් නිවේදනය කඩුවෙල මහා නගර සභාවේ තේරීම්භාර නිලධාරි විසින් නිකුත් කරනු ලැබීය. රංජන් ජයලාල් මහතාගේ ඉල්ලා අස්වීමෙන් පුරප්පාඩු වූ ධුරය සඳහා මෙම පත් කිරීම කෙරුණු බව අදාළ ගැසට් නිවේදනයේ සඳහන්වේ.",
+        "link": "https://www.lankadeepa.lk/latest_news/කඩුවෙල-නව-නගරාධිපති-චන්ද්‍රසේන/1-703065",
+        "source": "Lankadeepa Latest",
+        "published": 1798885560
+      },
+      "status": "queued",
+      "queued_at": 1798886715.9568527
     }
   },
   "tiktok_started_at": 1795370479.455068,
@@ -98266,6 +98443,20 @@
       "checked_at": 1798885412.2414513,
       "post_id": "6b38d0225871fb99d5eda0cd",
       "provider_status": "error"
+    },
+    "69b8208a6d53afeabaebc2bd": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 කඩුවෙල නව නගරාධිපති චන්ද්‍රසේන\n\nකරලහින්ගේ චන්ද්‍රසේන මහතා කඩුවෙල මහ නගර සභාවේ නව නගරාධිපතිවරයා ලෙස පත් කරනු ලැබ ඇත. ඊට අදාළ ගැසට් නිවේදනය කඩුවෙල මහා නගර සභාවේ තේරීම්භාර නිලධාරි විසින් නිකුත් කරනු ලැබීය. රංජන් ජයලාල් මහතාගේ ඉල්ලා අස්වීමෙන් පුරප්පාඩු වූ ධුරය සඳහා මෙම පත් කිරීම කෙරුණු බව අදාළ ගැසට් නිවේදනයේ සඳහන්වේ.\n\n🕒 2027-01-02 15:56\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798886994.5632212,
+      "post_id": "6b38d6517dc5efb273c01d8a",
+      "provider_status": "error"
+    },
+    "3545979544e170a853b7063a": {
+      "status": "failed_review_required",
+      "caption": "🇱🇰 මේ අවුරුද්දේ කිසිම මැතිවරණයක් නෑ\n\nමේ වසරේ කිසිදු මැතිවරණයක් නොමැති බව පරිසර අමාත්‍ය වෛද්‍ය ධම්මික පටබැඳී මහතා පැවසීය. මේ වසරේ කැලැන්ඩරයේ එවැන්නක් නොමැති බවද ඔහු කීවේය.\n\n🕒 2027-01-02 15:27\n━━━━━━━━━━━━\nSL NEWS 24/7\n\nSponsored: https://asiafilm.org/4/d3112ec57056454b827d46eab87de1df\n@highlight @tag",
+      "checked_at": 1798886999.4406765,
+      "post_id": "6b38d6567dc5efb273c02084",
+      "provider_status": "error"
     }
   },
   "buffer_youtube": {
@@ -98415,7 +98606,7 @@
     "b2e7a866c26c2d43bfdc1f59": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798878981.429539,
+      "checked_at": 1798886999.8717744,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "F2604UGFT6o",
       "submitted_at": 1796424718.965775,
@@ -99415,7 +99606,7 @@
     "326c1a011a6875746aa66bd5": {
       "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798878987.7502768,
+      "checked_at": 1798887011.1058562,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "-9_mhDohNvU",
       "submitted_at": 1797431379.4101424,
@@ -105611,34 +105802,73 @@
       "thumbnail": "set"
     },
     "3545979544e170a853b7063a": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798885456.2957377,
+      "checked_at": 1798887021.9411871,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "8BNzkFV58yA",
       "submitted_at": 1798885456.103981,
-      "provider_status": "uploaded",
+      "provider_status": "processed",
       "privacy": "public",
-      "processing_status": "processing"
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/8BNzkFV58yA",
+      "thumbnail": "set"
     },
     "0f35148976c65356c72ed8b9": {
-      "status": "submitted",
+      "status": "completed",
       "route": "youtube_direct",
-      "checked_at": 1798885466.9262698,
+      "checked_at": 1798887025.791237,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
       "post_id": "NCUH0UJ9FNM",
       "submitted_at": 1798885466.7314637,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/NCUH0UJ9FNM",
+      "thumbnail": "set"
+    },
+    "9d515913bbd384249857938d": {
+      "status": "completed",
+      "route": "youtube_direct",
+      "checked_at": 1798887029.955358,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "nAC2gQEehtw",
+      "submitted_at": 1798885477.0347433,
+      "provider_status": "processed",
+      "privacy": "public",
+      "processing_status": "succeeded",
+      "post_url": "https://www.youtube.com/shorts/nAC2gQEehtw",
+      "thumbnail": "set"
+    },
+    "69b8208a6d53afeabaebc2bd": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798887047.1403253,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "54Q9amTT7Pk",
+      "submitted_at": 1798887046.9428236,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
     },
-    "9d515913bbd384249857938d": {
+    "bce5fb995f4f285035b9797f": {
       "status": "submitted",
       "route": "youtube_direct",
-      "checked_at": 1798885477.214291,
+      "checked_at": 1798887060.0505881,
       "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
-      "post_id": "nAC2gQEehtw",
-      "submitted_at": 1798885477.0347433,
+      "post_id": "P_auNGsovj8",
+      "submitted_at": 1798887059.8104908,
+      "provider_status": "uploaded",
+      "privacy": "public",
+      "processing_status": "processing"
+    },
+    "3914aa0db9a3a8f9aa5c42a0": {
+      "status": "submitted",
+      "route": "youtube_direct",
+      "checked_at": 1798887072.6885712,
+      "channel_id": "UCixl1iZWPK-o8EWxwAz_xJg",
+      "post_id": "ceSy6o2BY6k",
+      "submitted_at": 1798887072.495095,
       "provider_status": "uploaded",
       "privacy": "public",
       "processing_status": "processing"
